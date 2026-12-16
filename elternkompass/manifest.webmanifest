@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "ELTERNKOMPASS – klickwinkel apps",
+  "short_name": "ElternKompass",
+  "description": "Elternratgeber Medienbildung für Familien mit Kindern von 0 bis 18 Jahren – geprüfte Tipps mit Quellen, 59 Medienprojekte, 93 App-Empfehlungen für iOS, Android, Windows und Mac. In 11 Sprachen: Deutsch, Englisch, Türkisch, Vietnamesisch, Russisch, Arabisch, Polnisch, Französisch, Spanisch, Italienisch, Bulgarisch. Offline, ohne Konto, ohne Tracking.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF8F2",
+  "theme_color": "#FAF8F2",
+  "categories": [
+    "education",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
