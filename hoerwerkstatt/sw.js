@@ -1,7 +1,7 @@
-/* HÖRWERKSTATT · klickwinkel apps – Offline-Speicher (Service Worker), Version 6965002962
+/* HÖRWERKSTATT · klickwinkel apps – Offline-Speicher (Service Worker), Version 915af5db85
    Beim ersten Öffnen wird alles auf dem Gerät gespeichert; danach startet HÖRWERKSTATT ohne Internet.
    Neue Versionen werden im Hintergrund geladen und gelten ab dem nächsten Start. */
-const CACHE = 'hoerwerkstatt-6965002962';
+const CACHE = 'hoerwerkstatt-915af5db85';
 const FILES = ["./","index.html","manifest.webmanifest","icons/icon-1024.png","icons/icon-152.png","icons/icon-167.png","icons/icon-180.png","icons/icon-192.png","icons/icon-32.png","icons/icon-512.png"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('hoerwerkstatt-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
