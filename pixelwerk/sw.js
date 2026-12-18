@@ -1,8 +1,8 @@
 /* PIXELWERK · klickwinkel apps – Offline-Speicher (Service Worker)
-   Version 79544e0802. Beim ersten Öffnen wird alles auf dem Gerät gespeichert.
+   Version 4ef0870de1. Beim ersten Öffnen wird alles auf dem Gerät gespeichert.
    Danach startet PIXELWERK sofort aus dem Speicher – auch ohne Internet.
    Gibt es online eine neue Version, wird sie im Hintergrund geladen und gilt ab dem nächsten Start. */
-const CACHE = 'pixelwerk-79544e0802';
+const CACHE = 'pixelwerk-4ef0870de1';
 const FILES = ["./","index.html","manifest.webmanifest","icons/icon-1024.png","icons/icon-152.png","icons/icon-167.png","icons/icon-180.png","icons/icon-192.png","icons/icon-32.png","icons/icon-512.png"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
