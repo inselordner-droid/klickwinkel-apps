@@ -1,0 +1,13 @@
+/* Spielt jede Vorlage bis zum Ende. Aufruf: node tests/spiel.mjs [jump,race,…] */
+import { serve, launch, page, shot, sleep, open } from './lib.mjs'; import fs from 'node:fs';
+const G = (process.argv[2] || 'jump,shooter,race,strat').split(','), srv = await serve(), br = await launch(), bot = fs.readFileSync(new URL('./bot.js', import.meta.url), 'utf8'); let bad = 0;
+await Promise.all(G.map(async g => { const p = await page(br, 'pc', srv.url); try {
+  await open(p, g); await p.evaluate(bot); await p.evaluate(() => document.querySelectorAll('.dlg .close').forEach(d => d.click())); await p.evaluate(() => [...document.querySelectorAll('button')].find(b => b.innerText.trim() === 'Spielen' && b.offsetParent).click()); await p.waitForFunction(() => WB.S.rt && WB.S.rt.state === 'play', { timeout: 30000 });
+  await p.evaluate(x => { WB.S.rt.speed = x; }, { jump: 1, shooter: 1, race: 2, strat: 3 }[g]); if (g !== 'strat') await p.evaluate(g => startBot(g), g);
+  const t0 = Date.now(), max = 75; let r, n = 0, mn = 999; while ((Date.now() - t0) / 1000 < max) { r = await p.evaluate(() => { const R = WB.S.rt; return { st: R.state, won: R.won, lives: R.lives, gold: R.gold, score: R.score, lap: R.lap, t: Math.round(R.time), pos: R.player && R.player.pos.toArray().map(x => +x.toFixed(1)), at: Bot.at, foes: R.ents.filter(e => e.foe && !e.dead).length, fps: R.view && R.view.fps, log: window.botLog }; });
+    if (r.st === 'end') break; if (n++ % 8 === 0) { await shot(p, `spiel-${g}-${Math.min(9, n >> 3)}`); if (process.env.V) console.log(g, JSON.stringify(r)); }
+    if (g === 'strat') { const o = await p.evaluate(() => { const R = WB.S.rt; if (R.menu.classList.contains('on')) return { menu: 1 }; if (R.gold < 50) return null; const c = R.ents.filter(e => e.site && !e.built); if (!c.length) return null; const T = c[0]; R.look.x = T.pos.x; R.look.z = T.pos.z; return new Promise(q => setTimeout(() => { const v = T.pos.clone().project(R.view.cam || R.cam), b = R.view.r.domElement.getBoundingClientRect(); q({ x: b.left + (v.x + 1) / 2 * b.width, y: b.top + (1 - v.y) / 2 * b.height }); }, 120)); }); if (o && o.x) { await p.mouse.click(o.x, o.y); await sleep(250); await p.evaluate(() => { const b = [...document.querySelectorAll('[data-r=build]:not([disabled])')]; b.length && b[0].click(); }); } }
+    await sleep(500); }
+  await sleep(1200); await shot(p, `spiel-${g}-ende`); const ok = r.st === 'end' && r.won && !p.errs.length; if (!ok) bad++; console.log(ok ? 'OK  ' : 'FEHLER', g, JSON.stringify(r), [...new Set(p.errs)].slice(0, 6));
+} catch (e) { bad++; console.log('FEHLER', g, e.message, p.errs.slice(0, 5)); } }));
+await br.close(); srv.close(); process.exit(bad ? 1 : 0);

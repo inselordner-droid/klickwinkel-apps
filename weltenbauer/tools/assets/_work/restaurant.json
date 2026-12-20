@@ -1,0 +1,3183 @@
+{
+ "pack": "restaurant",
+ "items": [
+  {
+   "base": "bowl",
+   "kind": "static",
+   "tri": 256,
+   "s": [
+    0.71,
+    0.23,
+    0.71
+   ],
+   "min": [
+    -0.356,
+    0,
+    -0.356
+   ],
+   "bytes": 7016,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bowl_dirty",
+   "kind": "static",
+   "tri": 319,
+   "s": [
+    0.71,
+    0.23,
+    0.71
+   ],
+   "min": [
+    -0.356,
+    0,
+    -0.356
+   ],
+   "bytes": 9008,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bowl_small",
+   "kind": "static",
+   "tri": 256,
+   "s": [
+    0.56,
+    0.23,
+    0.56
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 7348,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_a",
+   "kind": "static",
+   "tri": 428,
+   "s": [
+    0.56,
+    0.91,
+    0.6
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.316
+   ],
+   "bytes": 12800,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_b",
+   "kind": "static",
+   "tri": 428,
+   "s": [
+    0.56,
+    0.91,
+    0.6
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.316
+   ],
+   "bytes": 12800,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_stool",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    0.56,
+    0.38,
+    0.56
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 8152,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.5,
+    0.6,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 7192,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_buns",
+   "kind": "static",
+   "tri": 2772,
+   "s": [
+    1.5,
+    0.6,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 71772,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_carrots",
+   "kind": "static",
+   "tri": 1752,
+   "s": [
+    1.5,
+    0.71,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 44736,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_cheese",
+   "kind": "static",
+   "tri": 1164,
+   "s": [
+    1.5,
+    0.71,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 35324,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_ham",
+   "kind": "static",
+   "tri": 676,
+   "s": [
+    1.5,
+    0.67,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 19308,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_lettuce",
+   "kind": "static",
+   "tri": 1980,
+   "s": [
+    1.5,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 49148,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_lid",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    1.5,
+    0.15,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 9388,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_onions",
+   "kind": "static",
+   "tri": 1652,
+   "s": [
+    1.5,
+    0.69,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 42932,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_potatoes",
+   "kind": "static",
+   "tri": 1068,
+   "s": [
+    1.5,
+    0.72,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 22432,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_steak",
+   "kind": "static",
+   "tri": 1188,
+   "s": [
+    1.5,
+    0.66,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 34788,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crate_tomatoes",
+   "kind": "static",
+   "tri": 2072,
+   "s": [
+    1.5,
+    0.69,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 57160,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cuttingboard",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    1.13,
+    0.11,
+    0.75
+   ],
+   "min": [
+    -0.563,
+    0,
+    -0.375
+   ],
+   "bytes": 2680,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "dishrack",
+   "kind": "static",
+   "tri": 240,
+   "s": [
+    0.9,
+    0.45,
+    0.9
+   ],
+   "min": [
+    -0.45,
+    0,
+    -0.45
+   ],
+   "bytes": 10152,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "dishrack_plates",
+   "kind": "static",
+   "tri": 880,
+   "s": [
+    0.9,
+    0.82,
+    0.9
+   ],
+   "min": [
+    -0.45,
+    0,
+    -0.45
+   ],
+   "bytes": 26972,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "door_a",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    1.2,
+    2.1,
+    0.58
+   ],
+   "min": [
+    0,
+    0,
+    -0.289
+   ],
+   "bytes": 9024,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "door_b",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    1.2,
+    2.1,
+    0.58
+   ],
+   "min": [
+    0,
+    0,
+    -0.289
+   ],
+   "bytes": 9024,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "extractorhood",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    1.5,
+    1.5,
+    1.21
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 9120,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "floor_kitchen",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    3,
+    0.38,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3320,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "floor_kitchen_small",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    1.5,
+    0.38,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 3336,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_burger",
+   "kind": "static",
+   "tri": 1622,
+   "s": [
+    0.71,
+    0.64,
+    0.71
+   ],
+   "min": [
+    -0.356,
+    0,
+    -0.356
+   ],
+   "bytes": 43872,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_dinner",
+   "kind": "static",
+   "tri": 1196,
+   "s": [
+    0.78,
+    0.68,
+    0.71
+   ],
+   "min": [
+    -0.393,
+    0,
+    -0.356
+   ],
+   "bytes": 31940,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_bun",
+   "kind": "static",
+   "tri": 440,
+   "s": [
+    0.53,
+    0.38,
+    0.53
+   ],
+   "min": [
+    -0.262,
+    0,
+    -0.262
+   ],
+   "bytes": 12036,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_bun_bottom",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    0.52,
+    0.15,
+    0.52
+   ],
+   "min": [
+    -0.26,
+    0,
+    -0.26
+   ],
+   "bytes": 4716,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_bun_top",
+   "kind": "static",
+   "tri": 320,
+   "s": [
+    0.53,
+    0.23,
+    0.53
+   ],
+   "min": [
+    -0.262,
+    0,
+    -0.262
+   ],
+   "bytes": 9480,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_burger_cooked",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    0.53,
+    0.15,
+    0.53
+   ],
+   "min": [
+    -0.262,
+    0,
+    -0.262
+   ],
+   "bytes": 6300,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_burger_trash",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    0.53,
+    0.15,
+    0.53
+   ],
+   "min": [
+    -0.262,
+    0,
+    -0.262
+   ],
+   "bytes": 6296,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_burger_uncooked",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    0.53,
+    0.15,
+    0.53
+   ],
+   "min": [
+    -0.262,
+    0,
+    -0.262
+   ],
+   "bytes": 5944,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_carrot",
+   "kind": "static",
+   "tri": 324,
+   "s": [
+    0.42,
+    0.95,
+    0.41
+   ],
+   "min": [
+    -0.21,
+    0,
+    -0.21
+   ],
+   "bytes": 8324,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_carrot_chopped",
+   "kind": "static",
+   "tri": 534,
+   "s": [
+    1,
+    0.42,
+    0.42
+   ],
+   "min": [
+    -0.658,
+    0,
+    -0.212
+   ],
+   "bytes": 13936,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_carrot_pieces",
+   "kind": "static",
+   "tri": 576,
+   "s": [
+    0.41,
+    0.24,
+    0.54
+   ],
+   "min": [
+    -0.293,
+    0,
+    -0.244
+   ],
+   "bytes": 16468,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_cheese",
+   "kind": "static",
+   "tri": 258,
+   "s": [
+    0.73,
+    0.38,
+    0.54
+   ],
+   "min": [
+    -0.251,
+    0,
+    -0.269
+   ],
+   "bytes": 8168,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_cheese_chopped",
+   "kind": "static",
+   "tri": 254,
+   "s": [
+    0.77,
+    0.38,
+    0.54
+   ],
+   "min": [
+    -0.506,
+    0,
+    -0.269
+   ],
+   "bytes": 8096,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_cheese_slice",
+   "kind": "static",
+   "tri": 54,
+   "s": [
+    0.62,
+    0.08,
+    0.62
+   ],
+   "min": [
+    -0.309,
+    0,
+    -0.309
+   ],
+   "bytes": 2688,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_ham",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    1.04,
+    0.62,
+    0.62
+   ],
+   "min": [
+    -0.372,
+    0,
+    -0.311
+   ],
+   "bytes": 7340,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_ham_cooked",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    1.04,
+    0.62,
+    0.62
+   ],
+   "min": [
+    -0.372,
+    0,
+    -0.311
+   ],
+   "bytes": 7352,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_ham_trash",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    1.04,
+    0.62,
+    0.62
+   ],
+   "min": [
+    -0.372,
+    0,
+    -0.311
+   ],
+   "bytes": 7352,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_lettuce",
+   "kind": "static",
+   "tri": 462,
+   "s": [
+    0.83,
+    0.61,
+    0.85
+   ],
+   "min": [
+    -0.414,
+    0,
+    -0.464
+   ],
+   "bytes": 11672,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_lettuce_chopped",
+   "kind": "static",
+   "tri": 462,
+   "s": [
+    1.35,
+    0.61,
+    0.91
+   ],
+   "min": [
+    -0.438,
+    0,
+    -0.464
+   ],
+   "bytes": 12204,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_lettuce_slice",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.6,
+    0.07,
+    0.6
+   ],
+   "min": [
+    -0.302,
+    0,
+    -0.302
+   ],
+   "bytes": 5272,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_onion",
+   "kind": "static",
+   "tri": 304,
+   "s": [
+    0.56,
+    0.65,
+    0.56
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 8460,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_onion_chopped",
+   "kind": "static",
+   "tri": 704,
+   "s": [
+    0.92,
+    0.56,
+    0.56
+   ],
+   "min": [
+    -0.488,
+    0,
+    -0.289
+   ],
+   "bytes": 19024,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_onion_rings",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    0.58,
+    0.08,
+    0.55
+   ],
+   "min": [
+    -0.287,
+    0,
+    -0.289
+   ],
+   "bytes": 11312,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_potato",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    0.45,
+    0.58,
+    0.51
+   ],
+   "min": [
+    -0.262,
+    0,
+    -0.255
+   ],
+   "bytes": 3852,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_potato_chopped",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    0.79,
+    0.45,
+    0.53
+   ],
+   "min": [
+    -0.507,
+    0,
+    -0.259
+   ],
+   "bytes": 7680,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_potato_mashed",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.45,
+    0.16,
+    0.48
+   ],
+   "min": [
+    -0.132,
+    0,
+    -0.315
+   ],
+   "bytes": 2212,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_steak",
+   "kind": "static",
+   "tri": 352,
+   "s": [
+    0.79,
+    0.21,
+    0.68
+   ],
+   "min": [
+    -0.393,
+    0,
+    -0.338
+   ],
+   "bytes": 10504,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_steak_pieces",
+   "kind": "static",
+   "tri": 264,
+   "s": [
+    0.48,
+    0.33,
+    0.47
+   ],
+   "min": [
+    -0.23,
+    0,
+    -0.241
+   ],
+   "bytes": 7712,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_tomato",
+   "kind": "static",
+   "tri": 388,
+   "s": [
+    0.56,
+    0.53,
+    0.56
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 10464,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_tomato_slice",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    0.49,
+    0.07,
+    0.49
+   ],
+   "min": [
+    -0.244,
+    0,
+    -0.244
+   ],
+   "bytes": 7748,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_tomato_slices",
+   "kind": "static",
+   "tri": 476,
+   "s": [
+    0.57,
+    0.23,
+    0.49
+   ],
+   "min": [
+    -0.266,
+    0,
+    -0.244
+   ],
+   "bytes": 15304,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_vegetableburger_cooked",
+   "kind": "static",
+   "tri": 338,
+   "s": [
+    0.55,
+    0.16,
+    0.54
+   ],
+   "min": [
+    -0.271,
+    0,
+    -0.262
+   ],
+   "bytes": 12332,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_ingredient_vegetableburger_uncooked",
+   "kind": "static",
+   "tri": 338,
+   "s": [
+    0.55,
+    0.16,
+    0.54
+   ],
+   "min": [
+    -0.271,
+    0,
+    -0.262
+   ],
+   "bytes": 11976,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_stew",
+   "kind": "static",
+   "tri": 560,
+   "s": [
+    0.71,
+    0.28,
+    0.71
+   ],
+   "min": [
+    -0.356,
+    0,
+    -0.356
+   ],
+   "bytes": 16892,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "food_vegetableburger",
+   "kind": "static",
+   "tri": 1698,
+   "s": [
+    0.71,
+    0.64,
+    0.71
+   ],
+   "min": [
+    -0.356,
+    0,
+    -0.356
+   ],
+   "bytes": 48488,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fridge_a",
+   "kind": "static",
+   "tri": 614,
+   "s": [
+    1.5,
+    1.88,
+    1.68
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 21296,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 2
+  },
+  {
+   "base": "fridge_a_decorated",
+   "kind": "static",
+   "tri": 2398,
+   "s": [
+    1.5,
+    1.88,
+    1.68
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 63620,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 2
+  },
+  {
+   "base": "fridge_b",
+   "kind": "static",
+   "tri": 426,
+   "s": [
+    1.5,
+    1.88,
+    1.68
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 15128,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 1
+  },
+  {
+   "base": "jar_a_large",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.38,
+    0.56,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 5680,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_a_medium",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    0.38,
+    0.49,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 6204,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_a_small",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    0.42,
+    0.41,
+    0.42
+   ],
+   "min": [
+    -0.212,
+    0,
+    -0.212
+   ],
+   "bytes": 6088,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_b_large",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.38,
+    0.56,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 5680,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_b_medium",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    0.38,
+    0.49,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 6204,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_b_small",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    0.42,
+    0.41,
+    0.42
+   ],
+   "min": [
+    -0.212,
+    0,
+    -0.212
+   ],
+   "bytes": 6088,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_c_large",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.38,
+    0.56,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 5680,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_c_medium",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    0.38,
+    0.49,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 6204,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_c_small",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    0.42,
+    0.41,
+    0.42
+   ],
+   "min": [
+    -0.212,
+    0,
+    -0.212
+   ],
+   "bytes": 6088,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_d_large",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.38,
+    0.56,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 5680,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_d_medium",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    0.38,
+    0.49,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 6204,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "jar_d_small",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    0.42,
+    0.41,
+    0.42
+   ],
+   "min": [
+    -0.212,
+    0,
+    -0.212
+   ],
+   "bytes": 6088,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "ketchup",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.23,
+    0.58,
+    0.23
+   ],
+   "min": [
+    -0.112,
+    0,
+    -0.112
+   ],
+   "bytes": 5656,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencabinet",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    1.5,
+    1.5,
+    0.78
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 6192,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencabinet_corner",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 6852,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencabinet_corner_half",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    1.5,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 6944,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencabinet_half",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    1.5,
+    0.75,
+    0.78
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 6204,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_innercorner",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    1.5,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 2812,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_innercorner_backsplash",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    1.5,
+    0.9,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 3496,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_outercorner",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    1.5,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 2832,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_outercorner_backsplash",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    1.5,
+    0.9,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 3516,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_sink",
+   "kind": "static",
+   "tri": 674,
+   "s": [
+    1.5,
+    1.35,
+    1.53
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 21072,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_sink_backsplash",
+   "kind": "static",
+   "tri": 686,
+   "s": [
+    1.5,
+    1.35,
+    1.53
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 21544,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_straight_a",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    1.5,
+    0.75,
+    1.53
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 6912,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_straight_a_backsplash",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    1.5,
+    0.9,
+    1.53
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 7380,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_straight_a_decorated",
+   "kind": "static",
+   "tri": 1456,
+   "s": [
+    1.5,
+    1.57,
+    1.7
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 44280,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_straight_b",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    1.5,
+    0.75,
+    1.53
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 6692,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_straight_b_backsplash",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    1.5,
+    0.9,
+    1.53
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 7160,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchencounter_straight_decorated",
+   "kind": "static",
+   "tri": 894,
+   "s": [
+    1.5,
+    1.44,
+    1.53
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 26460,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_a",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    1.5,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 9092,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_a_large",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    2.25,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 9068,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_a_large_decorated",
+   "kind": "static",
+   "tri": 1996,
+   "s": [
+    2.25,
+    1.45,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 54376,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_b",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    1.5,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 9092,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_b_large",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    2.25,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 9068,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_sink",
+   "kind": "static",
+   "tri": 742,
+   "s": [
+    1.5,
+    1.35,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 23256,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_sink_large",
+   "kind": "static",
+   "tri": 846,
+   "s": [
+    2.25,
+    1.35,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 27180,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "kitchentable_sink_large_decorated",
+   "kind": "static",
+   "tri": 2589,
+   "s": [
+    2.25,
+    1.46,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 73200,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "knife",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    0.19,
+    0.86,
+    0.07
+   ],
+   "min": [
+    -0.15,
+    0,
+    -0.037
+   ],
+   "bytes": 4360,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lid_a",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    0.75,
+    0.15,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 6140,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lid_b",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    0.75,
+    0.15,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 6140,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lid_large",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    1.13,
+    0.23,
+    0.9
+   ],
+   "min": [
+    -0.563,
+    0,
+    -0.45
+   ],
+   "bytes": 6072,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "menu",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.38,
+    0.6,
+    0.23
+   ],
+   "min": [
+    -0.187,
+    0,
+    -0.113
+   ],
+   "bytes": 4888,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "mustard",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.23,
+    0.58,
+    0.23
+   ],
+   "min": [
+    -0.112,
+    0,
+    -0.112
+   ],
+   "bytes": 5656,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "oven",
+   "kind": "static",
+   "tri": 542,
+   "s": [
+    1.5,
+    1.51,
+    1.76
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.773
+   ],
+   "bytes": 24988,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 1
+  },
+  {
+   "base": "pan_006",
+   "kind": "static",
+   "tri": 278,
+   "s": [
+    0.56,
+    0.26,
+    0.96
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 8692,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pan_a",
+   "kind": "static",
+   "tri": 310,
+   "s": [
+    0.75,
+    0.19,
+    1.13
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 8836,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pan_b",
+   "kind": "static",
+   "tri": 310,
+   "s": [
+    0.75,
+    0.19,
+    1.13
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 8836,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "papertowel",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    0.38,
+    0.69,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 7104,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pillar_a",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.45,
+    3.08,
+    0.45
+   ],
+   "min": [
+    -0.225,
+    0,
+    -0.225
+   ],
+   "bytes": 3260,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pillar_b",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.75,
+    3.08,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 3260,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "plate",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    0.71,
+    0.07,
+    0.71
+   ],
+   "min": [
+    -0.356,
+    0,
+    -0.356
+   ],
+   "bytes": 5460,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "plate_dirty",
+   "kind": "static",
+   "tri": 262,
+   "s": [
+    0.71,
+    0.07,
+    0.71
+   ],
+   "min": [
+    -0.356,
+    0,
+    -0.356
+   ],
+   "bytes": 8808,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "plate_small",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    0.56,
+    0.07,
+    0.56
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 4396,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pot_a",
+   "kind": "static",
+   "tri": 324,
+   "s": [
+    1.05,
+    0.38,
+    0.75
+   ],
+   "min": [
+    -0.525,
+    0,
+    -0.375
+   ],
+   "bytes": 10092,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pot_a_stew",
+   "kind": "static",
+   "tri": 612,
+   "s": [
+    1.05,
+    0.39,
+    0.75
+   ],
+   "min": [
+    -0.525,
+    0,
+    -0.375
+   ],
+   "bytes": 19548,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pot_b",
+   "kind": "static",
+   "tri": 324,
+   "s": [
+    1.05,
+    0.38,
+    0.75
+   ],
+   "min": [
+    -0.525,
+    0,
+    -0.375
+   ],
+   "bytes": 10092,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pot_b_stew",
+   "kind": "static",
+   "tri": 612,
+   "s": [
+    1.05,
+    0.39,
+    0.75
+   ],
+   "min": [
+    -0.525,
+    0,
+    -0.375
+   ],
+   "bytes": 19548,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pot_large",
+   "kind": "static",
+   "tri": 388,
+   "s": [
+    1.5,
+    0.56,
+    0.9
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.45
+   ],
+   "bytes": 12544,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_papertowel",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    1.5,
+    0.8,
+    0.45
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 10740,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_papertowel_decorated",
+   "kind": "static",
+   "tri": 832,
+   "s": [
+    1.5,
+    1.28,
+    0.47
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 24892,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stew_bowl",
+   "kind": "static",
+   "tri": 304,
+   "s": [
+    0.59,
+    0.19,
+    0.59
+   ],
+   "min": [
+    -0.295,
+    0,
+    -0.295
+   ],
+   "bytes": 11136,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stew_pot",
+   "kind": "static",
+   "tri": 304,
+   "s": [
+    0.55,
+    0.19,
+    0.55
+   ],
+   "min": [
+    -0.276,
+    0,
+    -0.276
+   ],
+   "bytes": 11156,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stove_multi",
+   "kind": "static",
+   "tri": 1084,
+   "s": [
+    1.5,
+    0.9,
+    1.72
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.773
+   ],
+   "bytes": 37900,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stove_multi_countertop",
+   "kind": "static",
+   "tri": 708,
+   "s": [
+    1.31,
+    0.2,
+    1.31
+   ],
+   "min": [
+    -0.655,
+    0,
+    -0.655
+   ],
+   "bytes": 25164,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stove_multi_decorated",
+   "kind": "static",
+   "tri": 2270,
+   "s": [
+    1.65,
+    1.29,
+    1.72
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.773
+   ],
+   "bytes": 70916,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stove_single",
+   "kind": "static",
+   "tri": 680,
+   "s": [
+    1.5,
+    0.91,
+    1.72
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.773
+   ],
+   "bytes": 25540,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stove_single_countertop",
+   "kind": "static",
+   "tri": 304,
+   "s": [
+    1.31,
+    0.21,
+    1.31
+   ],
+   "min": [
+    -0.655,
+    0,
+    -0.655
+   ],
+   "bytes": 13040,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_round_a",
+   "kind": "static",
+   "tri": 312,
+   "s": [
+    2.25,
+    0.75,
+    2.25
+   ],
+   "min": [
+    -1.125,
+    0,
+    -1.125
+   ],
+   "bytes": 9736,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_round_a_decorated",
+   "kind": "static",
+   "tri": 4422,
+   "s": [
+    2.25,
+    1.39,
+    2.25
+   ],
+   "min": [
+    -1.125,
+    0,
+    -1.125
+   ],
+   "bytes": 119080,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_round_a_small",
+   "kind": "static",
+   "tri": 312,
+   "s": [
+    1.13,
+    0.75,
+    1.13
+   ],
+   "min": [
+    -0.563,
+    0,
+    -0.563
+   ],
+   "bytes": 9752,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_round_a_small_decorated",
+   "kind": "static",
+   "tri": 756,
+   "s": [
+    1.13,
+    1.35,
+    1.13
+   ],
+   "min": [
+    -0.563,
+    0,
+    -0.563
+   ],
+   "bytes": 22324,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_round_b",
+   "kind": "static",
+   "tri": 300,
+   "s": [
+    2.25,
+    0.75,
+    2.25
+   ],
+   "min": [
+    -1.125,
+    0,
+    -1.125
+   ],
+   "bytes": 10016,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "towelrail",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    1.2,
+    0.44,
+    0.35
+   ],
+   "min": [
+    -0.6,
+    0,
+    0.6
+   ],
+   "bytes": 6704,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    3,
+    3,
+    0.38
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.188
+   ],
+   "bytes": 4756,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_decorated",
+   "kind": "static",
+   "tri": 3880,
+   "s": [
+    3,
+    3,
+    2.18
+   ],
+   "min": [
+    -1.504,
+    0,
+    -0.187
+   ],
+   "bytes": 118348,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_doorway",
+   "kind": "static",
+   "tri": 162,
+   "s": [
+    3,
+    3,
+    0.38
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.188
+   ],
+   "bytes": 8088,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_half",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    1.5,
+    3,
+    0.38
+   ],
+   "min": [
+    0,
+    0,
+    -0.188
+   ],
+   "bytes": 4720,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_orderwindow",
+   "kind": "static",
+   "tri": 206,
+   "s": [
+    3,
+    3,
+    0.68
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.337
+   ],
+   "bytes": 9320,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_orderwindow_decorated",
+   "kind": "static",
+   "tri": 650,
+   "s": [
+    3,
+    3,
+    0.68
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.337
+   ],
+   "bytes": 21768,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_window_closed",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    3,
+    3,
+    0.38
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.188
+   ],
+   "bytes": 9028,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_window_open",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    3,
+    3,
+    0.38
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.188
+   ],
+   "bytes": 8840,
+   "texNames": [
+    "restaurant"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "restaurant": {
+   "file": "assets/restaurant/restaurant.webp",
+   "bytes": 20788,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [],
+ "errors": []
+}

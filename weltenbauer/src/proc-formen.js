@@ -1,0 +1,30 @@
+// Formen: weiß/hell, damit die App sie einfärben kann.
+import { D, bx, cy, bl, hs, to, rb, lt, ex, pf, ngon, star, heart, PI } from './proc-core.js';
+const W = 0xf1f1f4, F = { g: .1 };
+const F4 = (n, t, w, f) => D(n, t, 'formen', w, f, F);
+F4('wuerfel', 'Würfel', 'wuerfel box quader block cube', () => bx(1, 1, 1, 0, 0, 0, W, { v: .05 }));
+F4('platte', 'Flache Platte', 'platte boden flaeche plate slab', () => bx(4, .5, 4, 0, 0, 0, W, { v: .05 }));
+F4('rampe', 'Rampe', 'rampe schraege slope ramp', () => pf([[-1, 0], [1, 0], [1, 1]], 2, 0, 0, 0, W, { r: [0, -PI / 2, 0], v: .05 }));
+F4('keil', 'Keil', 'keil dach dreieck wedge', () => bx(2, 1, 2, 0, 0, 0, W, { t: [1, 0], v: .05 }));
+F4('treppe', 'Treppe', 'treppe stufen stairs', () => { for (let i = 0; i < 5; i++) bx(2, .4 * (i + 1), .5, 0, 0, -1 + i * .5 + .25, W, { v: .05 }); });
+F4('halbkugel', 'Halbkugel', 'halbkugel kuppel hemisphere dome', () => hs(1, 1, 1, 0, 0, 0, W, { sg: 14, rg: 5, v: .04 }));
+F4('kugel', 'Kugel', 'kugel ball sphere', () => bl(1, 1, 1, 0, 0, 0, W, { sg: 14, rg: 8, v: .04 }));
+F4('zylinder', 'Zylinder', 'zylinder walze rolle cylinder', () => cy(.5, 1, 0, 0, 0, W, { sg: 14, v: .04 }));
+F4('kegel', 'Kegel', 'kegel spitz cone', () => cy(.5, 1, 0, 0, 0, W, { sg: 14, t: 0, v: .04 }));
+F4('pyramide', 'Pyramide', 'pyramide spitze pyramid', () => bx(1.4, 1.2, 1.4, 0, 0, 0, W, { t: 0, v: .05 }));
+F4('ring', 'Ring', 'ring reifen torus donut', () => to(.8, .25, 0, .25, 0, W, { sg: 16, m: 6, v: .04 }));
+F4('torbogen', 'Torbogen', 'torbogen tor bogen arch gate', () => {
+  const P = [[-2, 0], [-1, 0], [-1, 2]]; for (let i = 1; i < 8; i++) { const a = PI - PI * i / 8; P.push([Math.cos(a), 2 + Math.sin(a)]); } P.push([1, 2], [1, 0], [2, 0], [2, 4], [-2, 4]); pf(P, 1, 0, 0, 0, W, { v: .05 });
+});
+F4('saeule', 'Säule', 'saeule pfeiler column pillar', () => { bx(1.1, .25, 1.1, 0, 0, 0, W); cy(.4, 2.5, 0, .25, 0, W, { sg: 10, t: .9 }); bx(1.1, .25, 1.1, 0, 2.75, 0, W); });
+F4('wand', 'Wand', 'wand mauer wall', () => bx(4, 3, .4, 0, 0, 0, W, { v: .05 }));
+F4('wand-tuer', 'Wand mit Tür', 'wand tuer tor door wall', () => pf([[-2, 0], [-.6, 0], [-.6, 2.2], [.6, 2.2], [.6, 0], [2, 0], [2, 3], [-2, 3]], .4, 0, 0, 0, W, { v: .05 }));
+F4('wand-fenster', 'Wand mit Fenster', 'wand fenster window wall', () => pf([[-2, 0], [2, 0], [2, 3], [-2, 3]], .4, 0, 0, 0, W, { v: .05 }, [[[-.6, 1], [.6, 1], [.6, 2.2], [-.6, 2.2]]]));
+F4('wuerfel-rund', 'Abgerundeter Würfel', 'wuerfel rund abgerundet weich rounded cube', () => rb(1, 1, 1, .25, 0, 0, 0, W, { v: .04 }));
+F4('prisma', 'Prisma', 'prisma dreieck prism triangle', () => ex(ngon(.7, 3, PI / 2), 1.2, 0, 0, 0, W, { v: .05 }));
+F4('rohr', 'Rohr', 'rohr roehre tunnel pipe tube', () => lt([[.5, 0], [.5, 2], [.34, 2], [.34, 0]], 12, 0, 0, 0, W, { v: .04 }));
+F4('stern', 'Stern-Form', 'stern star form', () => pf(star(.7, .33), .4, 0, .7, 0, W, { v: .05 }));
+F4('herz', 'Herz-Form', 'herz heart form', () => pf(heart(1.4), .4, 0, 0, 0, W, { v: .05 }));
+F4('kapsel', 'Kapsel', 'kapsel pille capsule', () => { cy(.4, 1, 0, .4, 0, W, { sg: 12, v: .04 }); hs(.4, .4, .4, 0, 1.4, 0, W, { sg: 12, rg: 4 }); hs(.4, -.4, .4, 0, .4, 0, W, { sg: 12, rg: 4 }); });
+F4('platte-rund', 'Runde Platte', 'platte rund scheibe disc round', () => cy(2, .5, 0, 0, 0, W, { sg: 20, v: .05 }));
+F4('halbrohr', 'Halbrohr', 'halbrohr rinne halfpipe gutter', () => { const P = []; for (let i = 0; i <= 8; i++) { const a = PI * i / 8; P.push([-Math.cos(a) * 1.5, 1.5 - Math.sin(a) * 1.5]); } for (let i = 8; i >= 0; i--) { const a = PI * i / 8; P.push([-Math.cos(a) * 1.1, 1.5 - Math.sin(a) * 1.1]); } pf(P, 2, 0, 0, 0, W, { v: .05 }); });

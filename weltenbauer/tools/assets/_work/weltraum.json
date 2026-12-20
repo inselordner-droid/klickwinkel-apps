@@ -1,0 +1,1269 @@
+{
+ "pack": "weltraum",
+ "items": [
+  {
+   "base": "basemodule_a",
+   "kind": "static",
+   "tri": 586,
+   "s": [
+    8.99,
+    4,
+    8.7
+   ],
+   "min": [
+    -4.704,
+    0,
+    -4
+   ],
+   "bytes": 25752,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "basemodule_b",
+   "kind": "static",
+   "tri": 620,
+   "s": [
+    8.32,
+    4,
+    9.27
+   ],
+   "min": [
+    -4.159,
+    0,
+    -4.444
+   ],
+   "bytes": 27476,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "basemodule_c",
+   "kind": "static",
+   "tri": 644,
+   "s": [
+    8,
+    4,
+    8.82
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 28560,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "basemodule_d",
+   "kind": "static",
+   "tri": 780,
+   "s": [
+    9.78,
+    4,
+    8.58
+   ],
+   "min": [
+    -4.889,
+    0,
+    -4.289
+   ],
+   "bytes": 34620,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "basemodule_e",
+   "kind": "static",
+   "tri": 732,
+   "s": [
+    8.89,
+    6.6,
+    9.11
+   ],
+   "min": [
+    -4.444,
+    0,
+    -4.289
+   ],
+   "bytes": 32528,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "basemodule_garage",
+   "kind": "static",
+   "tri": 770,
+   "s": [
+    8,
+    4,
+    9.5
+   ],
+   "min": [
+    -4,
+    0,
+    -4.385
+   ],
+   "bytes": 34832,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 1
+  },
+  {
+   "base": "cargo_a",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    2,
+    2.08,
+    2.08
+   ],
+   "min": [
+    -1,
+    0,
+    -1.041
+   ],
+   "bytes": 5332,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargo_a_packed",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    2.08,
+    2.12,
+    2.08
+   ],
+   "min": [
+    -1.041,
+    0,
+    -1.041
+   ],
+   "bytes": 6912,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargo_a_stacked",
+   "kind": "static",
+   "tri": 488,
+   "s": [
+    4.08,
+    4.08,
+    4.08
+   ],
+   "min": [
+    -2.041,
+    0,
+    -2.041
+   ],
+   "bytes": 20212,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargo_b",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    2,
+    2.08,
+    2.08
+   ],
+   "min": [
+    -1,
+    0,
+    -1.041
+   ],
+   "bytes": 5332,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargo_b_packed",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    2.08,
+    2.12,
+    2.08
+   ],
+   "min": [
+    -1.041,
+    0,
+    -1.041
+   ],
+   "bytes": 6912,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargo_b_stacked",
+   "kind": "static",
+   "tri": 488,
+   "s": [
+    4.08,
+    4.08,
+    4.08
+   ],
+   "min": [
+    -2.041,
+    0,
+    -2.041
+   ],
+   "bytes": 20212,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargodepot_a",
+   "kind": "static",
+   "tri": 924,
+   "s": [
+    8.29,
+    4.48,
+    8.33
+   ],
+   "min": [
+    -4.289,
+    0,
+    -4.289
+   ],
+   "bytes": 37240,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargodepot_b",
+   "kind": "static",
+   "tri": 966,
+   "s": [
+    8.33,
+    4.08,
+    8.71
+   ],
+   "min": [
+    -4.29,
+    0,
+    -4.423
+   ],
+   "bytes": 39092,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cargodepot_c",
+   "kind": "static",
+   "tri": 1310,
+   "s": [
+    8.29,
+    4.08,
+    8.38
+   ],
+   "min": [
+    -4.254,
+    0,
+    -4
+   ],
+   "bytes": 49876,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "containers_a",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    2,
+    0.8,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 10832,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "containers_b",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    2,
+    0.8,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 10832,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "containers_c",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    2,
+    0.8,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 10832,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "containers_d",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    2,
+    0.8,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 10832,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "drill_structure",
+   "kind": "static",
+   "tri": 1198,
+   "s": [
+    7,
+    8,
+    7
+   ],
+   "min": [
+    -3.5,
+    0,
+    -3.5
+   ],
+   "bytes": 47520,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 1
+  },
+  {
+   "base": "lander_a",
+   "kind": "static",
+   "tri": 1464,
+   "s": [
+    5.49,
+    4.77,
+    5.69
+   ],
+   "min": [
+    -2.687,
+    0,
+    -2.687
+   ],
+   "bytes": 55356,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lander_b",
+   "kind": "static",
+   "tri": 1208,
+   "s": [
+    5.49,
+    4.38,
+    5.69
+   ],
+   "min": [
+    -2.687,
+    0,
+    -2.687
+   ],
+   "bytes": 48640,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lander_base",
+   "kind": "static",
+   "tri": 638,
+   "s": [
+    5.37,
+    2,
+    5.37
+   ],
+   "min": [
+    -2.687,
+    0,
+    -2.687
+   ],
+   "bytes": 25688,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "landingpad_large",
+   "kind": "static",
+   "tri": 478,
+   "s": [
+    10,
+    2,
+    10
+   ],
+   "min": [
+    -5,
+    0,
+    -5
+   ],
+   "bytes": 19572,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "landingpad_small",
+   "kind": "static",
+   "tri": 454,
+   "s": [
+    7.6,
+    2,
+    7.6
+   ],
+   "min": [
+    -3.8,
+    0,
+    -3.8
+   ],
+   "bytes": 18808,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lights",
+   "kind": "static",
+   "tri": 356,
+   "s": [
+    2.72,
+    3.99,
+    2.72
+   ],
+   "min": [
+    -1.36,
+    0,
+    -1.36
+   ],
+   "bytes": 13504,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rock_a",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    2.13,
+    1,
+    2
+   ],
+   "min": [
+    -0.866,
+    0,
+    -1
+   ],
+   "bytes": 2396,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rock_b",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    2.78,
+    1.61,
+    3.21
+   ],
+   "min": [
+    -1.391,
+    0,
+    -1.606
+   ],
+   "bytes": 2516,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rocks_a",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    5.26,
+    1.42,
+    6.57
+   ],
+   "min": [
+    -3.161,
+    0,
+    -3.287
+   ],
+   "bytes": 4748,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rocks_b",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    7.52,
+    4.27,
+    6.95
+   ],
+   "min": [
+    -3.798,
+    0,
+    -3.503
+   ],
+   "bytes": 7120,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "roofmodule_base",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    5.58,
+    0.8,
+    5.58
+   ],
+   "min": [
+    -2.79,
+    -0.4,
+    -2.79
+   ],
+   "bytes": 3304,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "roofmodule_cargo_a",
+   "kind": "static",
+   "tri": 784,
+   "s": [
+    5.58,
+    2.88,
+    5.58
+   ],
+   "min": [
+    -2.79,
+    0,
+    -2.79
+   ],
+   "bytes": 28200,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "roofmodule_cargo_b",
+   "kind": "static",
+   "tri": 760,
+   "s": [
+    5.58,
+    4.88,
+    5.58
+   ],
+   "min": [
+    -2.79,
+    0,
+    -2.79
+   ],
+   "bytes": 26696,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "roofmodule_cargo_c",
+   "kind": "static",
+   "tri": 1158,
+   "s": [
+    5.58,
+    4.88,
+    5.58
+   ],
+   "min": [
+    -2.79,
+    0,
+    -2.79
+   ],
+   "bytes": 40724,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "roofmodule_solarpanels",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    5.58,
+    2.28,
+    5.58
+   ],
+   "min": [
+    -2.79,
+    0,
+    -2.79
+   ],
+   "bytes": 12240,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "solarpanel",
+   "kind": "static",
+   "tri": 118,
+   "s": [
+    3.6,
+    1.48,
+    1.8
+   ],
+   "min": [
+    -1.8,
+    0,
+    -0.9
+   ],
+   "bytes": 5724,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "spacetruck",
+   "kind": "static",
+   "tri": 830,
+   "s": [
+    1.96,
+    2.27,
+    3.57
+   ],
+   "min": [
+    -0.979,
+    0,
+    -1.782
+   ],
+   "bytes": 30916,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "spacetruck_large",
+   "kind": "static",
+   "tri": 1146,
+   "s": [
+    2.02,
+    2.74,
+    4.11
+   ],
+   "min": [
+    -1.009,
+    0,
+    -2.287
+   ],
+   "bytes": 43068,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "spacetruck_trailer",
+   "kind": "static",
+   "tri": 536,
+   "s": [
+    1.92,
+    1.35,
+    4
+   ],
+   "min": [
+    -0.96,
+    0,
+    -2
+   ],
+   "bytes": 19832,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "structure_low",
+   "kind": "static",
+   "tri": 422,
+   "s": [
+    7,
+    4,
+    7
+   ],
+   "min": [
+    -3.5,
+    0,
+    -3.5
+   ],
+   "bytes": 18532,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "structure_tall",
+   "kind": "static",
+   "tri": 670,
+   "s": [
+    7,
+    8,
+    7
+   ],
+   "min": [
+    -3.5,
+    0,
+    -3.5
+   ],
+   "bytes": 28760,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_low",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    8,
+    4,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 1748,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_low_curved",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    8,
+    4,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 2632,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_mining",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    8,
+    8.29,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 4208,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_slope",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    8,
+    8,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 2148,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_slope_inner_corner",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    8,
+    8,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 2372,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_slope_outer_corner",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    8,
+    8,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 2372,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_tall",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    8,
+    8,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 1728,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "terrain_tall_curved",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    8,
+    8,
+    8
+   ],
+   "min": [
+    -4,
+    -4,
+    -4
+   ],
+   "bytes": 2612,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "tunnel_diagonal_long_a",
+   "kind": "static",
+   "tri": 608,
+   "s": [
+    11.76,
+    2.4,
+    11.76
+   ],
+   "min": [
+    -5.878,
+    0,
+    -5.878
+   ],
+   "bytes": 28964,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "tunnel_diagonal_long_b",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    11.76,
+    2.4,
+    11.76
+   ],
+   "min": [
+    -5.878,
+    0,
+    -5.878
+   ],
+   "bytes": 14536,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "tunnel_diagonal_short_a",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    3.76,
+    2.4,
+    3.76
+   ],
+   "min": [
+    -1.878,
+    0,
+    -1.878
+   ],
+   "bytes": 8868,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "tunnel_diagonal_short_b",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    3.76,
+    2.4,
+    3.76
+   ],
+   "min": [
+    -1.878,
+    0,
+    -1.878
+   ],
+   "bytes": 8868,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "tunnel_straight_a",
+   "kind": "static",
+   "tri": 608,
+   "s": [
+    8,
+    2.4,
+    3.72
+   ],
+   "min": [
+    -4,
+    0,
+    -1.86
+   ],
+   "bytes": 26808,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "tunnel_straight_b",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    8,
+    2.4,
+    3.2
+   ],
+   "min": [
+    -4,
+    0,
+    -1.6
+   ],
+   "bytes": 13180,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "windturbine_low",
+   "kind": "static",
+   "tri": 826,
+   "s": [
+    4.57,
+    5.86,
+    5.16
+   ],
+   "min": [
+    -2.287,
+    0,
+    -2.581
+   ],
+   "bytes": 31668,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 1
+  },
+  {
+   "base": "windturbine_tall",
+   "kind": "static",
+   "tri": 632,
+   "s": [
+    6.66,
+    12,
+    4
+   ],
+   "min": [
+    -3.33,
+    0,
+    -2.219
+   ],
+   "bytes": 22336,
+   "texNames": [
+    "spacebits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 1
+  }
+ ],
+ "textures": {
+  "spacebits_texture": {
+   "file": "assets/weltraum/spacebits-texture.webp",
+   "bytes": 12924,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [],
+ "errors": []
+}

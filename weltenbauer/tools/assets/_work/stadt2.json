@@ -1,0 +1,345 @@
+{
+ "pack": "stadt2",
+ "items": [
+  {
+   "base": "building-garage",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    8,
+    4.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 7932,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "building-small-a",
+   "kind": "static",
+   "tri": 452,
+   "s": [
+    8,
+    7.6,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 16196,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "building-small-b",
+   "kind": "static",
+   "tri": 600,
+   "s": [
+    8,
+    13.01,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 20452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "building-small-c",
+   "kind": "static",
+   "tri": 834,
+   "s": [
+    8,
+    14,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 29940,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "building-small-d",
+   "kind": "static",
+   "tri": 448,
+   "s": [
+    8,
+    8,
+    8.4
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 15900,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "grass",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    8,
+    0.48,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 2580,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "grass-trees",
+   "kind": "static",
+   "tri": 380,
+   "s": [
+    8,
+    5.09,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 12628,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "grass-trees-tall",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    8.57,
+    6.08,
+    8.05
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 15436,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "pavement",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    8,
+    0.48,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 2128,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "pavement-fountain",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    8,
+    4.29,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 5196,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "road-corner",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    8,
+    0.48,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 5060,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "road-intersection",
+   "kind": "static",
+   "tri": 154,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 6164,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "road-split",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 4580,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "road-straight",
+   "kind": "static",
+   "tri": 54,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 3276,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "road-straight-lightposts",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    8,
+    4.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 7412,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "models",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/stadt2/colormap.webp",
+   "bytes": 2314,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

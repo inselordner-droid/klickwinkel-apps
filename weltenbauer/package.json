@@ -1,0 +1,18 @@
+{
+  "name": "klickwinkel-weltenbauer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tests/run.mjs",
+    "start": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "blockly": "^13.5.1",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.187.0"
+  }
+}

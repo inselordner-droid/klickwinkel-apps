@@ -1,0 +1,301 @@
+{
+ "pack": "rennen",
+ "items": [
+  {
+   "base": "decoration-empty",
+   "kind": "static",
+   "tri": 596,
+   "s": [
+    10.16,
+    4.94,
+    10
+   ],
+   "min": [
+    -5.164,
+    0,
+    -5
+   ],
+   "bytes": 17088,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "decoration-forest",
+   "kind": "static",
+   "tri": 2006,
+   "s": [
+    10,
+    5.33,
+    10
+   ],
+   "min": [
+    -5,
+    0,
+    -5
+   ],
+   "bytes": 54288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "decoration-tents",
+   "kind": "static",
+   "tri": 1900,
+   "s": [
+    10,
+    4.2,
+    10
+   ],
+   "min": [
+    -5,
+    0,
+    -5
+   ],
+   "bytes": 55016,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "track-bump",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    3.38,
+    0.59,
+    3.38
+   ],
+   "min": [
+    -1.69,
+    0,
+    -1.69
+   ],
+   "bytes": 4668,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "track-corner",
+   "kind": "static",
+   "tri": 1136,
+   "s": [
+    10.06,
+    4.94,
+    10
+   ],
+   "min": [
+    -5,
+    0,
+    -5
+   ],
+   "bytes": 31656,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "track-finish",
+   "kind": "static",
+   "tri": 274,
+   "s": [
+    14.04,
+    7.02,
+    10
+   ],
+   "min": [
+    -7.017,
+    -0.001,
+    -5
+   ],
+   "bytes": 9724,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "track-straight",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    10,
+    0.75,
+    10
+   ],
+   "min": [
+    -5,
+    0,
+    -5
+   ],
+   "bytes": 5296,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "track-tents",
+   "kind": "static",
+   "tri": 1900,
+   "s": [
+    10,
+    4.2,
+    10
+   ],
+   "min": [
+    -5,
+    0,
+    -5
+   ],
+   "bytes": 55000,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "vehicle-motorcycle",
+   "kind": "static",
+   "tri": 960,
+   "s": [
+    1.09,
+    1.27,
+    2.44
+   ],
+   "min": [
+    -0.545,
+    0,
+    -1.118
+   ],
+   "bytes": 21600,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 2
+  },
+  {
+   "base": "vehicle-truck-green",
+   "kind": "static",
+   "tri": 1104,
+   "s": [
+    1.5,
+    1.4,
+    2.9
+   ],
+   "min": [
+    -0.75,
+    0,
+    -1.403
+   ],
+   "bytes": 36416,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 4
+  },
+  {
+   "base": "vehicle-truck-purple",
+   "kind": "static",
+   "tri": 814,
+   "s": [
+    1.5,
+    1.3,
+    2.8
+   ],
+   "min": [
+    -0.75,
+    0,
+    -1.4
+   ],
+   "bytes": 27520,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 4
+  },
+  {
+   "base": "vehicle-truck-red",
+   "kind": "static",
+   "tri": 946,
+   "s": [
+    1.5,
+    1.3,
+    2.8
+   ],
+   "min": [
+    -0.75,
+    0,
+    -1.4
+   ],
+   "bytes": 32264,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 4
+  },
+  {
+   "base": "vehicle-truck-yellow",
+   "kind": "static",
+   "tri": 989,
+   "s": [
+    1.5,
+    1.55,
+    2.8
+   ],
+   "min": [
+    -0.75,
+    0,
+    -1.4
+   ],
+   "bytes": 32872,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "models",
+   "parts": 4
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/rennen/colormap.webp",
+   "bytes": 2380,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

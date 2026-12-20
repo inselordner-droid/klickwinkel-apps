@@ -1,0 +1,134 @@
+/* Alle Blöcke an einer Stelle: daraus entstehen Blockly-Blöcke, Werkzeugkasten und die Schnell-Einstellungen im Bau-Modus.
+   s: hat = Kopfblock, st = Befehl, end = letzter Befehl, c = Klammer, num/bool/txt = Wert */
+const N = (n, v, l) => ({ k: 'num', n, v, l }), T = (n, v, l) => ({ k: 'txt', n, v, l }), B = n => ({ k: 'bool', n }), S = n => ({ k: 'st', n });
+const F = (n, v, min, max, l, p = 0) => ({ k: 'fnum', n, v, min, max, l, p }), D = (n, o, l) => ({ k: 'dd', n, o, l }), O = (n, v, l, w = '') => ({ k: 'obj', n, v, l, w }), V = (n, l) => ({ k: 'var', n, l }), X = (n, v, l) => ({ k: 'ftxt', n, v, l }), C = n => ({ k: 'col', n, l: 'Farbe' }), W = n => ({ k: 'weg', n, l: 'Weg' });
+export const CATS = [
+  ['ev', 'Ereignisse', '#E9A62C'], ['sp', 'Spielart', '#E2654F'], ['mo', 'Bewegung', '#4C8FE0'], ['lo', 'Aussehen', '#9B6FD0'], ['so', 'Klang', '#CF63CF'],
+  ['co', 'Steuerung', '#E98A2C'], ['ga', 'Spiel', '#2DA68D'], ['se', 'Fühlen', '#3FA9C9'], ['op', 'Rechnen', '#5FB14B'], ['va', 'Variablen', '#E5762E']];
+const AXIS = [['nach vorne', 'f'], ['nach hinten', 'b'], ['nach links', 'l'], ['nach rechts', 'r'], ['nach oben', 'u'], ['nach unten', 'd']];
+export const KEYS = [['Leertaste', ' '], ['Pfeil hoch', 'ArrowUp'], ['Pfeil runter', 'ArrowDown'], ['Pfeil links', 'ArrowLeft'], ['Pfeil rechts', 'ArrowRight'], ['Aktion (E)', 'e'], ['F', 'f'], ['Q', 'q'], ['R', 'r'], ['1', '1'], ['2', '2'], ['3', '3']];
+export const SOUNDS = [['Münze', 'coin'], ['Sprung', 'jump'], ['Treffer', 'hit'], ['Explosion', 'boom'], ['Kraft', 'power'], ['Jubel', 'cheer'], ['Tür', 'door'], ['Schuss', 'shoot'], ['Zerbrechen', 'break'], ['Platsch', 'splash'], ['Teleport', 'warp'], ['Klick', 'click'], ['Fehler', 'lose'], ['Gong', 'gong']];
+const ANIM = [['stehen', 'idle'], ['gehen', 'walk'], ['rennen', 'run'], ['springen', 'jump'], ['angreifen', 'attack'], ['schießen', 'shoot'], ['getroffen', 'hit'], ['umfallen', 'die'], ['jubeln', 'cheer'], ['sitzen', 'sit'], ['benutzen', 'interact']];
+export const DEFS = [
+  /* Ereignisse */
+  { t: 'e_start', c: 'ev', s: 'hat', m: ['▶ Wenn das Spiel startet'] },
+  { t: 'e_touch', c: 'ev', s: 'hat', m: ['Wenn %1 mich berührt'], a: [O('O', '@player', 'Wer', 'any')] },
+  { t: 'e_click', c: 'ev', s: 'hat', m: ['Wenn ich angetippt werde'] },
+  { t: 'e_key', c: 'ev', s: 'hat', m: ['Wenn Taste %1 gedrückt wird'], a: [D('K', KEYS, 'Taste')] },
+  { t: 'e_near', c: 'ev', s: 'hat', m: ['Wenn %1 näher als %2 m kommt'], a: [O('O', '@player', 'Wer'), F('D', 4, .5, 100, 'Abstand', .5)] },
+  { t: 'e_hit', c: 'ev', s: 'hat', m: ['Wenn ich getroffen werde'] },
+  { t: 'e_dead', c: 'ev', s: 'hat', m: ['Wenn ich besiegt werde'] },
+  { t: 'e_every', c: 'ev', s: 'hat', m: ['Alle %1 Sekunden'], a: [F('S', 3, .1, 600, 'Sekunden', .1)] },
+  { t: 'e_msg', c: 'ev', s: 'hat', m: ['Wenn ich Nachricht %1 höre'], a: [X('M', 'los', 'Nachricht')] },
+  { t: 'e_clone', c: 'ev', s: 'hat', m: ['Wenn ich als Kopie entstehe'] },
+  { t: 'co_msg', c: 'ev', s: 'st', m: ['sende Nachricht %1 an alle'], a: [X('M', 'los', 'Nachricht')] },
+  /* Spielart: fertige Steuerungen */
+  { t: 'p_jump', c: 'sp', s: 'st', m: ['🏃 Ich bin die Jump’n’Run-Figur', 'Tempo %1 Sprungkraft %2', 'Sprünge %3 Angriff %4'], a: [F('V', 6, 1, 30, 'Tempo', .5), F('J', 9, 1, 40, 'Sprungkraft', .5), F('N', 2, 1, 5, 'Sprünge in der Luft', 1), D('A', [['keiner', '0'], ['Nahkampf', 'm'], ['Schuss', 's']], 'Angriff')], tip: 'Kamera von hinten, Laufen und Springen. Auf Gegner springen besiegt sie.' },
+  { t: 'p_fps', c: 'sp', s: 'st', m: ['🎯 Ich-Ansicht wie im Ego-Shooter', 'Tempo %1 Sprungkraft %2', 'Schaden %3 Schüsse pro Sekunde %4', 'Magazin %5 Waffe %6'], a: [F('V', 6, 1, 30, 'Tempo', .5), F('J', 7, 0, 40, 'Sprungkraft', .5), F('D', 1, 0, 100, 'Schaden', 1), F('R', 4, .5, 20, 'Schüsse pro Sekunde', .5), F('M', 12, 0, 999, 'Magazin (0 = endlos)', 1), D('W', [['Blaster', 'blaster'], ['Schnellfeuer', 'repeater'], ['keine', '']], 'Waffe')] },
+  { t: 'p_car', c: 'sp', s: 'st', m: ['🏎 Ich bin das Rennauto', 'Höchsttempo %1 Beschleunigung %2', 'Lenkung %3 Gas %4'], a: [F('V', 24, 2, 80, 'Höchsttempo', 1), F('A', 14, 1, 60, 'Beschleunigung', 1), F('L', 2.4, .5, 6, 'Lenkung', .1), D('G', [['selbst geben', 'm'], ['automatisch', 'a']], 'Gas')] },
+  { t: 'p_strat', c: 'sp', s: 'st', m: ['🏰 Strategie-Ansicht von oben', 'Höhe %1 Startgold %2'], a: [F('H', 24, 8, 80, 'Kamerahöhe', 1), F('G', 100, 0, 99999, 'Startgold', 10)], tip: 'Kamera verschieben und zoomen, Bauplätze antippen, Einheiten auswählen und losschicken.' },
+  { t: 'b_enemy', c: 'sp', s: 'end', m: ['👾 Ich bin ein Gegner: %1', 'Tempo %2 sieht %3 m weit', 'Leben %4 Schaden %5'], a: [D('A', [['läuft hin und her', 'p'], ['jagt den Spieler', 'j'], ['schießt auf den Spieler', 's'], ['fliegt und schießt', 'f']], 'Verhalten'), F('V', 2.5, 0, 30, 'Tempo', .5), F('S', 12, 1, 100, 'Sichtweite', 1), F('H', 1, 1, 9999, 'Leben', 1), F('D', 1, 0, 99, 'Schaden', 1)] },
+  { t: 'b_racer', c: 'sp', s: 'end', m: ['🏁 Ich fahre selbst auf Weg %1', 'Tempo %2'], a: [W('W'), F('V', 17, 1, 80, 'Tempo', .5)] },
+  { t: 'b_tower', c: 'sp', s: 'end', m: ['🗼 Ich bin ein Turm', 'Reichweite %1 Schaden %2', 'Schüsse pro Sekunde %3 Art %4'], a: [F('R', 10, 1, 60, 'Reichweite', 1), F('D', 1, 0, 999, 'Schaden', 1), F('T', 1, .1, 20, 'Schüsse pro Sekunde', .1), D('A', [['Pfeil', 'p'], ['Kanonenkugel', 'k'], ['Zauber (bremst)', 'z']], 'Art')] },
+  { t: 'b_unit', c: 'sp', s: 'end', m: ['🛡 Ich bin eine Einheit zum Befehlen', 'Tempo %1 Schaden %2 Leben %3'], a: [F('V', 4, .5, 20, 'Tempo', .5), F('D', 1, 0, 99, 'Schaden', 1), F('H', 5, 1, 999, 'Leben', 1)] },
+  { t: 'b_site', c: 'sp', s: 'st', m: ['🔨 Bauplatz: %1 für %2 Gold', 'oder %3 für %4 Gold', 'oder %5 für %6 Gold'], a: [O('O1', '', 'Bauwerk 1', 'none'), F('G1', 50, 0, 99999, 'Preis 1', 5), O('O2', '', 'Bauwerk 2', 'none'), F('G2', 80, 0, 99999, 'Preis 2', 5), O('O3', '', 'Bauwerk 3', 'none'), F('G3', 120, 0, 99999, 'Preis 3', 5)], tip: 'Die Bauwerke sind Vorlagen-Objekte irgendwo in der Welt. Am besten dort „als Vorlage verstecken“.' },
+  { t: 'b_wave', c: 'sp', s: 'st', m: ['🌊 Welle: %1 × %2 auf Weg %3', 'alle %4 Sekunden, Tempo %5'], a: [F('N', 5, 1, 200, 'Anzahl', 1), O('O', '', 'Gegner', 'none'), W('W'), F('T', 1.5, .1, 60, 'Abstand in Sekunden', .1), F('V', 2, .2, 30, 'Tempo', .1)] },
+  { t: 'b_path', c: 'sp', s: 'st', m: ['gehe den Weg %1 entlang, Tempo %2'], a: [W('W'), F('V', 3, .1, 60, 'Tempo', .5)] },
+  /* Bewegung */
+  { t: 'm_move', c: 'mo', s: 'st', m: ['bewege mich %1 m %2 in %3 s'], a: [N('M', 2, 'Meter'), D('D', AXIS, 'Richtung'), N('S', 1, 'Sekunden')] },
+  { t: 'm_turn', c: 'mo', s: 'st', m: ['drehe mich um %1 ° nach %2 in %3 s'], a: [N('G', 90, 'Grad'), D('D', [['links', 'l'], ['rechts', 'r']], 'Richtung'), N('S', .5, 'Sekunden')] },
+  { t: 'm_chase', c: 'mo', s: 'st', m: ['laufe einen Schritt zu %1 Tempo %2'], a: [O('O', '@player', 'Ziel'), N('V', 3, 'Tempo')], tip: 'In „wiederhole für immer“ stecken.' },
+  { t: 'm_face', c: 'mo', s: 'st', m: ['schaue zu %1'], a: [O('O', '@player', 'Ziel')] },
+  { t: 'm_goto', c: 'mo', s: 'st', m: ['springe zu %1'], a: [O('O', '@player', 'Ziel')] },
+  { t: 'm_send', c: 'mo', s: 'st', m: ['setze %1 zu %2'], a: [O('A', '@player', 'Wer'), O('O', '@me', 'Ziel')] },
+  { t: 'm_pos', c: 'mo', s: 'st', m: ['gleite in %1 s zu x %2 Höhe %3 z %4'], a: [N('S', 1, 'Sekunden'), N('X', 0, 'x'), N('Y', 0, 'Höhe'), N('Z', 0, 'z')] },
+  { t: 'm_jump', c: 'mo', s: 'st', m: ['springe mit Kraft %1'], a: [N('J', 7, 'Kraft')] },
+  { t: 'm_boost', c: 'mo', s: 'st', m: ['schleudere %1 %2 mit Kraft %3'], a: [O('O', '@player', 'Wen'), D('D', [['nach oben', 'u'], ['in meine Richtung', 'f'], ['in Fahrtrichtung', 'v'], ['von mir weg', 'a']], 'Richtung'), N('J', 14, 'Kraft')] },
+  { t: 'm_spin', c: 'mo', s: 'st', m: ['drehe mich dauernd mit %1 ° pro Sekunde'], a: [N('G', 90, 'Grad pro Sekunde')] },
+  { t: 'm_bob', c: 'mo', s: 'st', m: ['schwebe dauernd %1 m auf und ab'], a: [N('M', .25, 'Meter')] },
+  { t: 'm_solid', c: 'mo', s: 'st', m: ['mache mich %1'], a: [D('A', [['fest', 'fest'], ['durchlässig', 'durch'], ['umwerfbar', 'dyn']], 'Art')] },
+  /* Aussehen */
+  { t: 'l_say', c: 'lo', s: 'st', m: ['sage %1 für %2 s'], a: [T('T', 'Hallo!', 'Text'), N('S', 2, 'Sekunden')] },
+  { t: 'l_title', c: 'lo', s: 'st', m: ['zeige groß %1 für %2 s'], a: [T('T', 'Los geht’s!', 'Text'), N('S', 2, 'Sekunden')] },
+  { t: 'l_show', c: 'lo', s: 'st', m: ['%1'], a: [D('A', [['verstecke mich', '0'], ['zeige mich', '1']], 'Sichtbar')] },
+  { t: 'l_col', c: 'lo', s: 'st', m: ['färbe mich %1'], a: [C('C')] },
+  { t: 'l_size', c: 'lo', s: 'st', m: ['setze meine Größe auf %1 %% in %2 s'], a: [N('P', 150, 'Prozent'), N('S', .3, 'Sekunden')] },
+  { t: 'l_anim', c: 'lo', s: 'st', m: ['spiele Bewegung %1'], a: [D('A', ANIM, 'Bewegung')] },
+  { t: 'l_fx', c: 'lo', s: 'st', m: ['Effekt %1'], a: [D('A', [['Funkeln', 'spark'], ['Explosion', 'boom'], ['Rauch', 'smoke'], ['Konfetti', 'konfetti']], 'Effekt')] },
+  /* Klang */
+  { t: 's_play', c: 'so', s: 'st', m: ['spiele Klang %1'], a: [D('A', SOUNDS, 'Klang')] },
+  { t: 's_music', c: 'so', s: 'st', m: ['Musik %1'], a: [D('A', [['aus', ''], ['Heiter', 'heiter'], ['Abenteuer', 'abenteuer'], ['Tempo', 'tempo'], ['Geheimnis', 'geheim']], 'Musik')] },
+  /* Steuerung */
+  { t: 'c_wait', c: 'co', s: 'st', m: ['warte %1 Sekunden'], a: [N('S', 1, 'Sekunden')] },
+  { t: 'c_rep', c: 'co', s: 'c', m: ['wiederhole %1 mal', '%2'], a: [N('N', 10, 'Anzahl'), S('DO')] },
+  { t: 'c_ever', c: 'co', s: 'cend', m: ['wiederhole für immer', '%1'], a: [S('DO')] },
+  { t: 'c_if', c: 'co', s: 'c', m: ['falls %1 dann', '%2'], a: [B('C'), S('DO')] },
+  { t: 'c_else', c: 'co', s: 'c', m: ['falls %1 dann', '%2', 'sonst', '%3'], a: [B('C'), S('DO'), S('EL')] },
+  { t: 'c_until', c: 'co', s: 'c', m: ['wiederhole bis %1', '%2'], a: [B('C'), S('DO')] },
+  { t: 'c_waitu', c: 'co', s: 'st', m: ['warte bis %1'], a: [B('C')] },
+  { t: 'c_stop', c: 'co', s: 'end', m: ['stoppe %1'], a: [D('A', [['dieses Skript', 'me'], ['alle meine Skripte', 'all']], 'Was')] },
+  { t: 'c_clone', c: 'co', s: 'st', m: ['erzeuge Kopie von %1 bei mir'], a: [O('O', '@me', 'Objekt')] },
+  { t: 'c_del', c: 'co', s: 'end', m: ['lösche mich'] },
+  { t: 'c_delo', c: 'co', s: 'st', m: ['lösche %1'], a: [O('O', '', 'Objekt', 'none')] },
+  /* Spiel */
+  { t: 'g_score', c: 'ga', s: 'st', m: ['gib %1 Punkte'], a: [N('N', 1, 'Punkte')] },
+  { t: 'g_gold', c: 'ga', s: 'st', m: ['gib %1 Gold'], a: [N('N', 10, 'Gold')] },
+  { t: 'g_live', c: 'ga', s: 'st', m: ['ändere Herzen um %1'], a: [N('N', 1, 'Herzen')] },
+  { t: 'g_hurt', c: 'ga', s: 'st', m: ['füge %1 Schaden zu: %2'], a: [O('O', '@player', 'Wem'), N('N', 1, 'Schaden')] },
+  { t: 'g_hp', c: 'ga', s: 'st', m: ['ich habe %1 Leben'], a: [N('N', 3, 'Leben')] },
+  { t: 'g_check', c: 'ga', s: 'st', m: ['merke diesen Ort als Startpunkt'] },
+  { t: 'g_shoot', c: 'ga', s: 'st', m: ['schieße auf %1 Schaden %2'], a: [O('O', '@player', 'Ziel'), N('D', 1, 'Schaden')] },
+  { t: 'g_lap', c: 'ga', s: 'st', m: ['Start und Ziel: %1 Runden'], a: [F('N', 3, 1, 99, 'Runden', 1)], tip: 'Unter „Wenn das Spiel startet“ an das Zieltor hängen. Es zählt nur, wenn alle Kontrollpunkte durchfahren wurden.' },
+  { t: 'g_cp', c: 'ga', s: 'st', m: ['ich bin ein Runden-Kontrollpunkt'] },
+  { t: 'g_ammo', c: 'ga', s: 'st', m: ['gib %1 Schuss Munition'], a: [N('N', 12, 'Munition')] },
+  { t: 'g_win', c: 'ga', s: 'end', m: ['🏆 gewonnen!'] },
+  { t: 'g_lose', c: 'ga', s: 'end', m: ['💔 verloren'] },
+  /* Fühlen */
+  { t: 'f_touch', c: 'se', s: 'bool', m: ['berühre ich %1?'], a: [O('O', '@player', 'Wen')] },
+  { t: 'f_key', c: 'se', s: 'bool', m: ['Taste %1 gedrückt?'], a: [D('K', KEYS, 'Taste')] },
+  { t: 'f_dist', c: 'se', s: 'num', m: ['Abstand zu %1'], a: [O('O', '@player', 'Wem')] },
+  { t: 'f_pos', c: 'se', s: 'num', m: ['%1 von %2'], a: [D('A', [['x', 'x'], ['Höhe', 'y'], ['z', 'z'], ['Drehung', 'r'], ['Leben', 'hp']], 'Was'), O('O', '@me', 'Wem')] },
+  { t: 'f_game', c: 'se', s: 'num', m: ['%1'], a: [D('A', [['Punkte', 'score'], ['Gold', 'gold'], ['Herzen', 'lives'], ['Spielzeit', 'time'], ['Runde', 'lap']], 'Was')] },
+  { t: 'f_count', c: 'se', s: 'num', m: ['Anzahl von %1'], a: [O('O', '', 'Objekt', 'foes')] },
+  /* Rechnen */
+  { t: 'o_calc', c: 'op', s: 'num', m: ['%1 %2 %3'], a: [N('A', 1), D('O', [['+', '+'], ['−', '-'], ['×', '*'], ['÷', '/']]), N('B', 1)] },
+  { t: 'o_rand', c: 'op', s: 'num', m: ['Zufallszahl von %1 bis %2'], a: [N('A', 1), N('B', 10)] },
+  { t: 'o_cmp', c: 'op', s: 'bool', m: ['%1 %2 %3'], a: [N('A', 1), D('O', [['=', '='], ['>', '>'], ['<', '<']]), N('B', 10)] },
+  { t: 'o_and', c: 'op', s: 'bool', m: ['%1 %2 %3'], a: [B('A'), D('O', [['und', '&'], ['oder', '|']]), B('B')] },
+  { t: 'o_not', c: 'op', s: 'bool', m: ['nicht %1'], a: [B('A')] },
+  { t: 'o_round', c: 'op', s: 'num', m: ['runde %1'], a: [N('A', 1.5)] },
+  { t: 'o_join', c: 'op', s: 'txt', m: ['verbinde %1 %2'], a: [T('A', 'Punkte: '), T('B', '0')] },
+  /* Variablen */
+  { t: 'v_set', c: 'va', s: 'st', m: ['setze %1 auf %2'], a: [V('V', 'Variable'), N('N', 0, 'Wert')] },
+  { t: 'v_add', c: 'va', s: 'st', m: ['ändere %1 um %2'], a: [V('V', 'Variable'), N('N', 1, 'Wert')] },
+  { t: 'v_get', c: 'va', s: 'num', m: ['%1'], a: [V('V', 'Variable')] },
+  { t: 'v_show', c: 'va', s: 'st', m: ['%2 %1 auf dem Bildschirm'], a: [V('V', 'Variable'), D('A', [['zeige', '1'], ['verstecke', '0']], 'Anzeige')] }
+];
+export const DEF = Object.fromEntries(DEFS.map(d => [d.t, d]));
+export const catColor = c => CATS.find(x => x[0] === c)[2];
+
+/* ---- Blockstapel als JSON bauen (für Verhalten und Vorlagen) ----  J('m_move', {M:2, D:'f', S:1}, DO:[…]) */
+let seq = 0; const bid = () => 'b' + (++seq).toString(36) + Math.random().toString(36).slice(2, 8);
+const isBlock = v => v && typeof v === 'object' && v.type;
+export function J(t, v = {}) {
+  const d = DEF[t]; if (!d) throw new Error('Block ' + t); const b = { type: t, id: bid() };
+  for (const a of d.a || []) { const x = v[a.n];
+    if (a.k === 'num') (b.inputs ??= {})[a.n] = { shadow: { type: 'math_number', id: bid(), fields: { NUM: isBlock(x) ? a.v : x ?? a.v } }, ...(isBlock(x) ? { block: x } : {}) };
+    else if (a.k === 'txt') (b.inputs ??= {})[a.n] = { shadow: { type: 'text', id: bid(), fields: { TEXT: isBlock(x) ? a.v : String(x ?? a.v) } }, ...(isBlock(x) ? { block: x } : {}) };
+    else if (a.k === 'bool') { if (x) (b.inputs ??= {})[a.n] = { block: x }; }
+    else if (a.k === 'st') { if (x) (b.inputs ??= {})[a.n] = { block: chain(x) }; }
+    else (b.fields ??= {})[a.n] = x ?? (a.k === 'dd' ? a.o[0][1] : a.k === 'col' ? '#E2654F' : a.k === 'weg' ? 'A' : a.v ?? ''); }
+  return b;
+}
+export function chain(list) { for (let i = 0; i < list.length - 1; i++) list[i].next = { block: list[i + 1] }; return list[0]; }
+export const stack = (...l) => chain(l);
+export function ws(...stacks) { let y = 20; const blocks = stacks.map(s => { const b = { ...s, x: 24, y }; y += 60 + height(s); return b; }); return { blocks: { languageVersion: 0, blocks } }; }
+export function height(b) { let h = 0; for (let x = b; x; x = x.next && x.next.block) { h += 56 * (DEF[x.type] ? DEF[x.type].m.filter(m => m !== '%1' && m !== '%2' && m !== '%3').length : 1); for (const k in x.inputs || {}) if (/^(DO|EL)$/.test(k) && x.inputs[k].block) h += height(x.inputs[k].block) + 20; } return h; }
+export function addStacks(bl, stacks) { const o = bl && bl.blocks ? JSON.parse(JSON.stringify(bl)) : { blocks: { languageVersion: 0, blocks: [] } }; let y = 20; for (const b of o.blocks.blocks) y = Math.max(y, (b.y || 0) + height(b) + 50); for (const s of stacks) { const b = JSON.parse(JSON.stringify(s)); fresh(b); b.x = 24; b.y = y; y += height(b) + 50; o.blocks.blocks.push(b); } return o; }
+function fresh(b) { if (!b) return; b.id = bid(); for (const k in b.inputs || {}) { fresh(b.inputs[k].block); fresh(b.inputs[k].shadow); } if (b.next) fresh(b.next.block); }
+export const heads = bl => bl && bl.blocks && Array.isArray(bl.blocks.blocks) ? bl.blocks.blocks : [];
+export function* walk(b) { for (let x = b; x; x = x.next && x.next.block) { yield x; for (const k in x.inputs || {}) { const i = x.inputs[k]; if (i.block) yield* walk(i.block); } } }
+/* einstellbare Werte eines Stapels für das schnelle Ändern ohne Block-Editor */
+export function params(stackHead) { const out = []; for (const b of walk(stackHead)) { const d = DEF[b.type]; if (!d) continue; for (const a of d.a || []) { if (!a.l) continue;
+  if (a.k === 'num' || a.k === 'txt') { const i = b.inputs && b.inputs[a.n]; if (!i || i.block || !i.shadow) continue; const f = a.k === 'num' ? 'NUM' : 'TEXT'; out.push({ b, a, get: () => i.shadow.fields[f], set: v => { i.shadow.fields[f] = v; } }); }
+  else if (['fnum', 'dd', 'ftxt', 'obj', 'var', 'weg', 'col'].includes(a.k)) out.push({ b, a, get: () => (b.fields || {})[a.n], set: v => { (b.fields ??= {})[a.n] = v; } }); } } return out; }

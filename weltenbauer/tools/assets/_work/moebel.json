@@ -1,0 +1,1181 @@
+{
+ "pack": "moebel",
+ "items": [
+  {
+   "base": "armchair",
+   "kind": "static",
+   "tri": 528,
+   "s": [
+    1.35,
+    0.92,
+    1.2
+   ],
+   "min": [
+    -0.675,
+    0,
+    -0.563
+   ],
+   "bytes": 13280,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "armchair_pillows",
+   "kind": "static",
+   "tri": 614,
+   "s": [
+    1.35,
+    0.92,
+    1.2
+   ],
+   "min": [
+    -0.675,
+    0,
+    -0.563
+   ],
+   "bytes": 15436,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bed_double_a",
+   "kind": "static",
+   "tri": 540,
+   "s": [
+    2.33,
+    0.75,
+    2.25
+   ],
+   "min": [
+    -1.162,
+    0,
+    -1.125
+   ],
+   "bytes": 17884,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bed_double_b",
+   "kind": "static",
+   "tri": 600,
+   "s": [
+    2.33,
+    0.75,
+    2.25
+   ],
+   "min": [
+    -1.163,
+    0,
+    -1.125
+   ],
+   "bytes": 20044,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bed_single_a",
+   "kind": "static",
+   "tri": 474,
+   "s": [
+    1.2,
+    0.75,
+    2.25
+   ],
+   "min": [
+    -0.6,
+    0,
+    -1.125
+   ],
+   "bytes": 16068,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bed_single_b",
+   "kind": "static",
+   "tri": 534,
+   "s": [
+    1.2,
+    0.75,
+    2.25
+   ],
+   "min": [
+    -0.6,
+    0,
+    -1.125
+   ],
+   "bytes": 18268,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "book_set",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    0.58,
+    0.38,
+    0.27
+   ],
+   "min": [
+    -0.292,
+    0,
+    -0.133
+   ],
+   "bytes": 8972,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "book_single",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    0.2,
+    0.38,
+    0.27
+   ],
+   "min": [
+    -0.097,
+    0,
+    -0.133
+   ],
+   "bytes": 3948,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cabinet_medium",
+   "kind": "static",
+   "tri": 428,
+   "s": [
+    1.5,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.375
+   ],
+   "bytes": 16760,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cabinet_medium_decorated",
+   "kind": "static",
+   "tri": 1018,
+   "s": [
+    1.53,
+    1.37,
+    0.75
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.375
+   ],
+   "bytes": 34260,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cabinet_small",
+   "kind": "static",
+   "tri": 322,
+   "s": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 14164,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cabinet_small_decorated",
+   "kind": "static",
+   "tri": 464,
+   "s": [
+    0.79,
+    1.21,
+    0.83
+   ],
+   "min": [
+    -0.408,
+    0,
+    -0.375
+   ],
+   "bytes": 19588,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cactus_medium_a",
+   "kind": "static",
+   "tri": 448,
+   "s": [
+    0.66,
+    0.62,
+    0.63
+   ],
+   "min": [
+    -0.33,
+    0,
+    -0.314
+   ],
+   "bytes": 13264,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cactus_medium_b",
+   "kind": "static",
+   "tri": 448,
+   "s": [
+    0.66,
+    0.62,
+    0.63
+   ],
+   "min": [
+    -0.33,
+    0,
+    -0.314
+   ],
+   "bytes": 13264,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cactus_small_a",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    0.38,
+    0.41,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 7708,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cactus_small_b",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    0.38,
+    0.41,
+    0.38
+   ],
+   "min": [
+    -0.188,
+    0,
+    -0.188
+   ],
+   "bytes": 7708,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_a",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    0.56,
+    0.94,
+    0.63
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.353
+   ],
+   "bytes": 12280,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_a_wood",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    0.56,
+    0.94,
+    0.63
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.353
+   ],
+   "bytes": 12288,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_b",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    0.56,
+    0.94,
+    0.63
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.353
+   ],
+   "bytes": 13556,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_b_wood",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    0.56,
+    0.94,
+    0.63
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.353
+   ],
+   "bytes": 13564,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_c",
+   "kind": "static",
+   "tri": 288,
+   "s": [
+    0.56,
+    0.9,
+    0.7
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.42
+   ],
+   "bytes": 9816,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_stool",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    0.56,
+    0.38,
+    0.56
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 8508,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chair_stool_wood",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    0.56,
+    0.38,
+    0.56
+   ],
+   "min": [
+    -0.281,
+    0,
+    -0.281
+   ],
+   "bytes": 8520,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "couch",
+   "kind": "static",
+   "tri": 636,
+   "s": [
+    2.25,
+    0.92,
+    1.2
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.563
+   ],
+   "bytes": 16084,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "couch_pillows",
+   "kind": "static",
+   "tri": 808,
+   "s": [
+    2.25,
+    0.92,
+    1.2
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.563
+   ],
+   "bytes": 20372,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lamp_standing",
+   "kind": "static",
+   "tri": 320,
+   "s": [
+    0.75,
+    1.89,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 9284,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lamp_table",
+   "kind": "static",
+   "tri": 392,
+   "s": [
+    0.75,
+    0.77,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 10168,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_large_a",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    0.76,
+    0.9,
+    0.15
+   ],
+   "min": [
+    -0.375,
+    0,
+    0
+   ],
+   "bytes": 3432,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_large_b",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    1.5,
+    0.9,
+    0.15
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 3428,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_medium",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    0.53,
+    0.68,
+    0.15
+   ],
+   "min": [
+    -0.263,
+    0,
+    0
+   ],
+   "bytes": 3412,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_small_a",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    0.38,
+    0.45,
+    0.15
+   ],
+   "min": [
+    -0.188,
+    0,
+    0
+   ],
+   "bytes": 3412,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_small_b",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    0.53,
+    0.33,
+    0.15
+   ],
+   "min": [
+    -0.263,
+    0,
+    0
+   ],
+   "bytes": 3408,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_small_c",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    0.38,
+    0.38,
+    0.15
+   ],
+   "min": [
+    -0.188,
+    0,
+    0
+   ],
+   "bytes": 3416,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_standing_a",
+   "kind": "static",
+   "tri": 74,
+   "s": [
+    0.38,
+    0.46,
+    0.28
+   ],
+   "min": [
+    -0.187,
+    0,
+    -0.156
+   ],
+   "bytes": 4028,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pictureframe_standing_b",
+   "kind": "static",
+   "tri": 74,
+   "s": [
+    0.53,
+    0.35,
+    0.27
+   ],
+   "min": [
+    -0.263,
+    0,
+    -0.139
+   ],
+   "bytes": 4104,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pillow_a",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    0.49,
+    0.15,
+    0.38
+   ],
+   "min": [
+    -0.244,
+    0,
+    -0.188
+   ],
+   "bytes": 3188,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pillow_b",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    0.49,
+    0.15,
+    0.38
+   ],
+   "min": [
+    -0.244,
+    0,
+    -0.188
+   ],
+   "bytes": 3188,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rug_oval_a",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    2.25,
+    0.07,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 5716,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rug_oval_b",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    2.25,
+    0.07,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 5716,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rug_rectangle_a",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    2.25,
+    0.07,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 2448,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rug_rectangle_b",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    2.25,
+    0.07,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 2448,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rug_rectangle_stripes_a",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    2.25,
+    0.07,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 3088,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rug_rectangle_stripes_b",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    2.25,
+    0.07,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 3088,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_a_big",
+   "kind": "static",
+   "tri": 212,
+   "s": [
+    1.5,
+    0.3,
+    0.38
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 8024,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_a_small",
+   "kind": "static",
+   "tri": 212,
+   "s": [
+    0.75,
+    0.3,
+    0.38
+   ],
+   "min": [
+    -0.375,
+    0,
+    0
+   ],
+   "bytes": 8036,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_b_large",
+   "kind": "static",
+   "tri": 212,
+   "s": [
+    1.5,
+    0.3,
+    0.38
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 8088,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_b_large_decorated",
+   "kind": "static",
+   "tri": 482,
+   "s": [
+    1.5,
+    0.61,
+    0.38
+   ],
+   "min": [
+    -0.75,
+    0,
+    0
+   ],
+   "bytes": 18516,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_b_small",
+   "kind": "static",
+   "tri": 212,
+   "s": [
+    0.75,
+    0.3,
+    0.38
+   ],
+   "min": [
+    -0.375,
+    0,
+    0
+   ],
+   "bytes": 8092,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shelf_b_small_decorated",
+   "kind": "static",
+   "tri": 532,
+   "s": [
+    0.75,
+    0.76,
+    0.43
+   ],
+   "min": [
+    -0.375,
+    0,
+    0
+   ],
+   "bytes": 17156,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_low",
+   "kind": "static",
+   "tri": 276,
+   "s": [
+    1.8,
+    0.38,
+    1.13
+   ],
+   "min": [
+    -0.9,
+    0,
+    -0.562
+   ],
+   "bytes": 9616,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_medium",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    1.5,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 7416,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_medium_long",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    2.25,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.75
+   ],
+   "bytes": 7428,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_small",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 7416,
+   "texNames": [
+    "furniture_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "furniture_texture": {
+   "file": "assets/moebel/furniture-texture.webp",
+   "bytes": 13216,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [],
+ "errors": []
+}

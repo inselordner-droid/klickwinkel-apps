@@ -1,0 +1,307 @@
+{
+ "pack": "plattform",
+ "items": [
+  {
+   "base": "block-coin",
+   "kind": "static",
+   "tri": 788,
+   "s": [
+    1.63,
+    1.5,
+    1.63
+   ],
+   "min": [
+    -0.813,
+    0,
+    -0.813
+   ],
+   "bytes": 19556,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "brick",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 4812,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "character",
+   "kind": "animated",
+   "tri": 550,
+   "s": [
+    1.8,
+    1.65,
+    0.95
+   ],
+   "min": [
+    -0.9,
+    0,
+    -0.486
+   ],
+   "bytes": 63568,
+   "texNames": [
+    "colormap"
+   ],
+   "anim": [
+    "static",
+    "idle",
+    "walk",
+    "jump"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "cloud",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 4508,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "coin",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    0.62,
+    0.63,
+    0.25
+   ],
+   "min": [
+    -0.311,
+    0,
+    -0.125
+   ],
+   "bytes": 8048,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "flag",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    0.3,
+    1.85,
+    1.03
+   ],
+   "min": [
+    -0.15,
+    0,
+    -0.15
+   ],
+   "bytes": 5260,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "grass",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    0.77,
+    0.46,
+    0.8
+   ],
+   "min": [
+    -0.383,
+    0,
+    -0.402
+   ],
+   "bytes": 2648,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "grass-small",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    0.37,
+    0.39,
+    0.47
+   ],
+   "min": [
+    -0.186,
+    0,
+    -0.235
+   ],
+   "bytes": 2668,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "platform",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    3,
+    0.82,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 5124,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "platform-falling",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    3.3,
+    0.75,
+    3.3
+   ],
+   "min": [
+    -1.65,
+    0,
+    -1.65
+   ],
+   "bytes": 6836,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "platform-grass-large-round",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    7.5,
+    0.75,
+    7.5
+   ],
+   "min": [
+    -3.75,
+    0,
+    -3.75
+   ],
+   "bytes": 4568,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "platform-large",
+   "kind": "static",
+   "tri": 254,
+   "s": [
+    7.5,
+    0.82,
+    7.5
+   ],
+   "min": [
+    -3.75,
+    0,
+    -3.75
+   ],
+   "bytes": 8208,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "platform-medium",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    4.5,
+    0.82,
+    4.5
+   ],
+   "min": [
+    -2.25,
+    0,
+    -2.25
+   ],
+   "bytes": 6372,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.5,
+   "dir": "models",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/plattform/colormap.webp",
+   "bytes": 2314,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

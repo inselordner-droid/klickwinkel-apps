@@ -1,0 +1,1599 @@
+{
+ "pack": "prototyp",
+ "items": [
+  {
+   "base": "barrel_a",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 11244,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "barrel_b",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 11244,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "barrel_c",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 11244,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "box_a",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    0.34,
+    0.38,
+    0.35
+   ],
+   "min": [
+    -0.171,
+    0,
+    -0.171
+   ],
+   "bytes": 3900,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "box_b",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    0.45,
+    0.3,
+    0.3
+   ],
+   "min": [
+    -0.225,
+    0,
+    -0.15
+   ],
+   "bytes": 5120,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "box_c",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    0.6,
+    0.3,
+    0.46
+   ],
+   "min": [
+    -0.3,
+    0,
+    -0.225
+   ],
+   "bytes": 5952,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "can_a",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    0.23,
+    0.36,
+    0.23
+   ],
+   "min": [
+    -0.113,
+    0,
+    -0.113
+   ],
+   "bytes": 7276,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "can_b",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    0.23,
+    0.36,
+    0.23
+   ],
+   "min": [
+    -0.113,
+    0,
+    -0.113
+   ],
+   "bytes": 7276,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "coin_a",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    0.75,
+    0.75,
+    0.26
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.131
+   ],
+   "bytes": 7808,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "coin_b",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    0.75,
+    0.75,
+    0.26
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.131
+   ],
+   "bytes": 7808,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "coin_c",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    0.75,
+    0.75,
+    0.26
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.131
+   ],
+   "bytes": 7808,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cube_prototype_large_a",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2776,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cube_prototype_large_b",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2776,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "cube_prototype_small",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 2852,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "door_a",
+   "kind": "static",
+   "tri": 296,
+   "s": [
+    1.2,
+    2.1,
+    0.41
+   ],
+   "min": [
+    0,
+    0,
+    -0.205
+   ],
+   "bytes": 11196,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "door_a_decorated",
+   "kind": "static",
+   "tri": 392,
+   "s": [
+    1.2,
+    2.1,
+    0.47
+   ],
+   "min": [
+    0,
+    0,
+    -0.205
+   ],
+   "bytes": 13592,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "door_b",
+   "kind": "static",
+   "tri": 167,
+   "s": [
+    1.2,
+    2.1,
+    0.4
+   ],
+   "min": [
+    0,
+    0,
+    -0.112
+   ],
+   "bytes": 8380,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "dummy_base",
+   "kind": "static",
+   "tri": 2454,
+   "s": [
+    1.46,
+    1.65,
+    0.74
+   ],
+   "min": [
+    -0.728,
+    0,
+    -0.338
+   ],
+   "bytes": 69764,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "floor",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    0.38,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3112,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "floor_dirt",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    3,
+    0.4,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 6744,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "floor_prototype",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    3,
+    0.38,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2148,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pallet_large",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    3,
+    0.38,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 7300,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pallet_small",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.5,
+    0.38,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 7304,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pallet_small_decorated_a",
+   "kind": "static",
+   "tri": 1668,
+   "s": [
+    1.5,
+    1.13,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 47424,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pallet_small_decorated_b",
+   "kind": "static",
+   "tri": 3130,
+   "s": [
+    1.5,
+    2.25,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 90816,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pillar_a",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.45,
+    3.08,
+    0.45
+   ],
+   "min": [
+    -0.225,
+    0,
+    -0.225
+   ],
+   "bytes": 3284,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pillar_b",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.75,
+    3.08,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 3284,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_beam",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.375
+   ],
+   "bytes": 1772,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_cube",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1824,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_cube_small",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 1836,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_doorway",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    3,
+    3,
+    0.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.375
+   ],
+   "bytes": 2404,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_floor",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    0.75,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1776,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_floor_hole",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    3,
+    0.75,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2616,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_pillar",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.75,
+    3,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 1824,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_slope",
+   "kind": "static",
+   "tri": 8,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1680,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_slope_half",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1980,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_slope_half_innercorner",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2096,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_slope_half_outercorner",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2096,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_slope_innercorner",
+   "kind": "static",
+   "tri": 10,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1836,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_slope_outercorner",
+   "kind": "static",
+   "tri": 6,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1652,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_stairs",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3932,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_stairs_half",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    1.5,
+    1.5,
+    3
+   ],
+   "min": [
+    0,
+    0,
+    -1.5
+   ],
+   "bytes": 2664,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_wall",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    3,
+    0.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.375
+   ],
+   "bytes": 1820,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_wall_half",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    1.5,
+    3,
+    0.75
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.375
+   ],
+   "bytes": 1832,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_wall_opencorner",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    3,
+    3,
+    0.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.375
+   ],
+   "bytes": 2132,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_wall_short",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    1.5,
+    0.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.375
+   ],
+   "bytes": 1788,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_wall_slope",
+   "kind": "static",
+   "tri": 8,
+   "s": [
+    3,
+    3,
+    0.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.375
+   ],
+   "bytes": 1684,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "primitive_window",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    3,
+    3,
+    0.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.375
+   ],
+   "bytes": 2428,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_medium",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    1.5,
+    0.6,
+    1.13
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.562
+   ],
+   "bytes": 6864,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_medium_decorated",
+   "kind": "static",
+   "tri": 900,
+   "s": [
+    1.5,
+    1.28,
+    1.13
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.562
+   ],
+   "bytes": 32240,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "table_medium_long",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    2.25,
+    0.75,
+    1.13
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.563
+   ],
+   "bytes": 6864,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    0.75,
+    0.75,
+    0.15
+   ],
+   "min": [
+    -0.375,
+    0,
+    0
+   ],
+   "bytes": 7008,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_pieces_a",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    0.33,
+    0.38,
+    0.15
+   ],
+   "min": [
+    0,
+    0,
+    0
+   ],
+   "bytes": 2924,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_pieces_b",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.38,
+    0.51,
+    0.15
+   ],
+   "min": [
+    0,
+    0,
+    0
+   ],
+   "bytes": 3436,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_pieces_c",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    0.19,
+    0.38,
+    0.15
+   ],
+   "min": [
+    0,
+    0,
+    0
+   ],
+   "bytes": 2424,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_pieces_d",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    0.33,
+    0.38,
+    0.15
+   ],
+   "min": [
+    -0.325,
+    0,
+    0
+   ],
+   "bytes": 2924,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_pieces_e",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.38,
+    0.51,
+    0.15
+   ],
+   "min": [
+    -0.375,
+    0,
+    0
+   ],
+   "bytes": 3396,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_pieces_f",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    0.19,
+    0.38,
+    0.15
+   ],
+   "min": [
+    -0.188,
+    0,
+    0
+   ],
+   "bytes": 2424,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_small",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    0.38,
+    0.82,
+    0.11
+   ],
+   "min": [
+    -0.187,
+    0,
+    0
+   ],
+   "bytes": 7784,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_stand_a",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    0.75,
+    1.5,
+    1.13
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.825
+   ],
+   "bytes": 10708,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_stand_a_decorated",
+   "kind": "static",
+   "tri": 1216,
+   "s": [
+    1.46,
+    1.83,
+    1.13
+   ],
+   "min": [
+    -0.729,
+    0,
+    -0.825
+   ],
+   "bytes": 48720,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_stand_b",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    0.75,
+    1.5,
+    1.13
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.825
+   ],
+   "bytes": 10708,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_wall_large_a",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    1.5,
+    1.5,
+    0.15
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.075
+   ],
+   "bytes": 1796,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_wall_large_b",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    1.5,
+    1.5,
+    0.15
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.075
+   ],
+   "bytes": 1796,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "target_wall_small",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    0.89,
+    0.86,
+    0.24
+   ],
+   "min": [
+    -0.442,
+    0,
+    0.004
+   ],
+   "bytes": 3696,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    3,
+    3,
+    0.4
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.187
+   ],
+   "bytes": 5536,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_decorated",
+   "kind": "static",
+   "tri": 288,
+   "s": [
+    3,
+    3,
+    0.69
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.188
+   ],
+   "bytes": 10308,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_doorway",
+   "kind": "static",
+   "tri": 178,
+   "s": [
+    3,
+    3,
+    0.4
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.187
+   ],
+   "bytes": 8608,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_half",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    1.5,
+    3,
+    0.4
+   ],
+   "min": [
+    0,
+    0,
+    -0.187
+   ],
+   "bytes": 4948,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_target",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    3,
+    3,
+    0.74
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.187
+   ],
+   "bytes": 6788,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_window_closed",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    3,
+    3,
+    0.4
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.187
+   ],
+   "bytes": 9512,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wall_window_open",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    3,
+    3,
+    0.4
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.187
+   ],
+   "bytes": 8956,
+   "texNames": [
+    "prototype_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "prototype_texture": {
+   "file": "assets/prototyp/prototype-texture.webp",
+   "bytes": 15356,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [],
+ "errors": []
+}

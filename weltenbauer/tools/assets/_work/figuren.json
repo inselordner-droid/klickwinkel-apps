@@ -1,0 +1,761 @@
+{
+ "pack": "figuren",
+ "items": [
+  {
+   "base": "arrow",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    0.09,
+    0.56,
+    0.08
+   ],
+   "min": [
+    -0.044,
+    0,
+    -0.038
+   ],
+   "bytes": 2736,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "arrow_bundle",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    0.22,
+    0.55,
+    0.21
+   ],
+   "min": [
+    -0.11,
+    0,
+    -0.108
+   ],
+   "bytes": 9792,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "axe_1handed",
+   "kind": "static",
+   "tri": 274,
+   "s": [
+    0.54,
+    0.93,
+    0.14
+   ],
+   "min": [
+    -0.268,
+    0,
+    -0.069
+   ],
+   "bytes": 8364,
+   "texNames": [
+    "barbarian_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "axe_2handed",
+   "kind": "static",
+   "tri": 508,
+   "s": [
+    0.93,
+    1.29,
+    0.2
+   ],
+   "min": [
+    -0.465,
+    0,
+    -0.098
+   ],
+   "bytes": 13780,
+   "texNames": [
+    "barbarian_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "barbarian",
+   "kind": "rig",
+   "tri": 5051,
+   "s": [
+    1.83,
+    1.8,
+    1.15
+   ],
+   "min": [
+    -1.104,
+    0,
+    -0.394
+   ],
+   "bytes": 161156,
+   "texNames": [
+    "barbarian_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Characters/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crossbow_1handed",
+   "kind": "static",
+   "tri": 584,
+   "s": [
+    0.68,
+    0.3,
+    0.92
+   ],
+   "min": [
+    -0.342,
+    0,
+    -0.458
+   ],
+   "bytes": 15640,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "crossbow_2handed",
+   "kind": "static",
+   "tri": 792,
+   "s": [
+    0.92,
+    0.36,
+    1.08
+   ],
+   "min": [
+    -0.459,
+    0,
+    -0.54
+   ],
+   "bytes": 21112,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "dagger",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    0.19,
+    0.9,
+    0.11
+   ],
+   "min": [
+    -0.097,
+    0,
+    -0.057
+   ],
+   "bytes": 5608,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "knight",
+   "kind": "rig",
+   "tri": 5296,
+   "s": [
+    1.84,
+    1.85,
+    1.49
+   ],
+   "min": [
+    -0.851,
+    0,
+    -0.407
+   ],
+   "bytes": 176392,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Characters/gltf",
+   "parts": 0
+  },
+  {
+   "base": "mage",
+   "kind": "rig",
+   "tri": 4949,
+   "s": [
+    1.63,
+    2.04,
+    1.7
+   ],
+   "min": [
+    -0.846,
+    0,
+    -0.763
+   ],
+   "bytes": 159956,
+   "texNames": [
+    "mage_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Characters/gltf",
+   "parts": 0
+  },
+  {
+   "base": "mug_empty",
+   "kind": "static",
+   "tri": 366,
+   "s": [
+    0.4,
+    0.36,
+    0.3
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.148
+   ],
+   "bytes": 9696,
+   "texNames": [
+    "barbarian_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "mug_full",
+   "kind": "static",
+   "tri": 426,
+   "s": [
+    0.4,
+    0.41,
+    0.3
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.148
+   ],
+   "bytes": 10440,
+   "texNames": [
+    "barbarian_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "quiver",
+   "kind": "static",
+   "tri": 255,
+   "s": [
+    0.23,
+    0.7,
+    0.15
+   ],
+   "min": [
+    -0.115,
+    0,
+    -0.073
+   ],
+   "bytes": 8972,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rogue",
+   "kind": "rig",
+   "tri": 4931,
+   "s": [
+    2.02,
+    1.64,
+    0.76
+   ],
+   "min": [
+    -1.292,
+    0,
+    -0.372
+   ],
+   "bytes": 157364,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Characters/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rogue_hooded",
+   "kind": "rig",
+   "tri": 4589,
+   "s": [
+    2.02,
+    1.69,
+    0.87
+   ],
+   "min": [
+    -1.292,
+    0,
+    -0.426
+   ],
+   "bytes": 146500,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Characters/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_badge",
+   "kind": "static",
+   "tri": 262,
+   "s": [
+    0.66,
+    0.77,
+    0.18
+   ],
+   "min": [
+    -0.331,
+    0,
+    -0.092
+   ],
+   "bytes": 7380,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_badge_color",
+   "kind": "static",
+   "tri": 262,
+   "s": [
+    0.66,
+    0.77,
+    0.18
+   ],
+   "min": [
+    -0.331,
+    0,
+    -0.092
+   ],
+   "bytes": 7328,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_round",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    0.66,
+    0.66,
+    0.25
+   ],
+   "min": [
+    -0.331,
+    0,
+    -0.124
+   ],
+   "bytes": 8132,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_round_barbarian",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    0.66,
+    0.66,
+    0.25
+   ],
+   "min": [
+    -0.331,
+    0,
+    -0.124
+   ],
+   "bytes": 8028,
+   "texNames": [
+    "barbarian_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_round_color",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    0.66,
+    0.66,
+    0.25
+   ],
+   "min": [
+    -0.331,
+    0,
+    -0.124
+   ],
+   "bytes": 8016,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_spikes",
+   "kind": "static",
+   "tri": 420,
+   "s": [
+    0.76,
+    0.78,
+    0.34
+   ],
+   "min": [
+    -0.378,
+    0,
+    -0.172
+   ],
+   "bytes": 13276,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_spikes_color",
+   "kind": "static",
+   "tri": 420,
+   "s": [
+    0.76,
+    0.78,
+    0.34
+   ],
+   "min": [
+    -0.378,
+    0,
+    -0.172
+   ],
+   "bytes": 13288,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_square",
+   "kind": "static",
+   "tri": 262,
+   "s": [
+    0.66,
+    0.9,
+    0.23
+   ],
+   "min": [
+    -0.331,
+    0,
+    -0.113
+   ],
+   "bytes": 7428,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shield_square_color",
+   "kind": "static",
+   "tri": 262,
+   "s": [
+    0.66,
+    0.9,
+    0.23
+   ],
+   "min": [
+    -0.331,
+    0,
+    -0.113
+   ],
+   "bytes": 7440,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "smokebomb",
+   "kind": "static",
+   "tri": 310,
+   "s": [
+    0.29,
+    0.32,
+    0.27
+   ],
+   "min": [
+    -0.143,
+    0,
+    -0.136
+   ],
+   "bytes": 7936,
+   "texNames": [
+    "rogue_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "spellbook_closed",
+   "kind": "static",
+   "tri": 292,
+   "s": [
+    0.22,
+    0.43,
+    0.32
+   ],
+   "min": [
+    -0.11,
+    0,
+    -0.16
+   ],
+   "bytes": 9424,
+   "texNames": [
+    "mage_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "spellbook_open",
+   "kind": "static",
+   "tri": 292,
+   "s": [
+    0.62,
+    0.43,
+    0.17
+   ],
+   "min": [
+    -0.311,
+    0,
+    -0.083
+   ],
+   "bytes": 9720,
+   "texNames": [
+    "mage_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "staff",
+   "kind": "static",
+   "tri": 440,
+   "s": [
+    0.43,
+    1.62,
+    0.22
+   ],
+   "min": [
+    -0.216,
+    0,
+    -0.11
+   ],
+   "bytes": 11868,
+   "texNames": [
+    "mage_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "sword_1handed",
+   "kind": "static",
+   "tri": 300,
+   "s": [
+    0.38,
+    1.33,
+    0.1
+   ],
+   "min": [
+    -0.189,
+    0,
+    -0.049
+   ],
+   "bytes": 8804,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "sword_2handed",
+   "kind": "static",
+   "tri": 412,
+   "s": [
+    0.63,
+    1.77,
+    0.19
+   ],
+   "min": [
+    -0.315,
+    0,
+    -0.093
+   ],
+   "bytes": 12472,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "sword_2handed_color",
+   "kind": "static",
+   "tri": 412,
+   "s": [
+    0.63,
+    1.77,
+    0.19
+   ],
+   "min": [
+    -0.315,
+    0,
+    -0.093
+   ],
+   "bytes": 12468,
+   "texNames": [
+    "knight_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wand",
+   "kind": "static",
+   "tri": 150,
+   "s": [
+    0.12,
+    0.72,
+    0.12
+   ],
+   "min": [
+    -0.06,
+    0,
+    -0.06
+   ],
+   "bytes": 4684,
+   "texNames": [
+    "mage_texture"
+   ],
+   "scale": 0.75,
+   "dir": "Assets/gltf",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "rogue_texture": {
+   "file": "assets/figuren/rogue-texture.webp",
+   "bytes": 15852,
+   "lossless": true,
+   "px": 1024
+  },
+  "barbarian_texture": {
+   "file": "assets/figuren/barbarian-texture.webp",
+   "bytes": 13136,
+   "lossless": true,
+   "px": 1024
+  },
+  "knight_texture": {
+   "file": "assets/figuren/knight-texture.webp",
+   "bytes": 12508,
+   "lossless": true,
+   "px": 1024
+  },
+  "mage_texture": {
+   "file": "assets/figuren/mage-texture.webp",
+   "bytes": 16414,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [
+  "barbarian: behalten 1H_Axe,Barbarian_Hat,Barbarian_Cape | entfernt 4",
+  "knight: behalten Round_Shield,1H_Sword,Knight_Helmet,Knight_Cape | entfernt 5",
+  "mage: behalten 2H_Staff,Mage_Hat,Mage_Cape | entfernt 3",
+  "rogue: behalten 1H_Crossbow,Rogue_Cape | entfernt 4",
+  "rogue_hooded: behalten 1H_Crossbow,Rogue_Cape | entfernt 4"
+ ],
+ "errors": [],
+ "anim": {
+  "bytes": 147396,
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "jump",
+   "fall",
+   "land",
+   "attack",
+   "shoot",
+   "hit",
+   "die",
+   "cheer",
+   "sit",
+   "interact"
+  ]
+ }
+}

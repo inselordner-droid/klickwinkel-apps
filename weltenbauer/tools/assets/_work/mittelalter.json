@@ -1,0 +1,4437 @@
+{
+ "pack": "mittelalter",
+ "items": [
+  {
+   "base": "barrel",
+   "kind": "static",
+   "tri": 240,
+   "s": [
+    0.4,
+    0.42,
+    0.4
+   ],
+   "min": [
+    -0.201,
+    0,
+    -0.201
+   ],
+   "bytes": 11560,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "bucket_arrows",
+   "kind": "static",
+   "tri": 260,
+   "s": [
+    0.28,
+    0.46,
+    0.28
+   ],
+   "min": [
+    -0.14,
+    0,
+    -0.14
+   ],
+   "bytes": 12028,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "bucket_empty",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    0.28,
+    0.25,
+    0.28
+   ],
+   "min": [
+    -0.14,
+    0,
+    -0.14
+   ],
+   "bytes": 5932,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "bucket_water",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    0.28,
+    0.21,
+    0.28
+   ],
+   "min": [
+    -0.14,
+    0,
+    -0.14
+   ],
+   "bytes": 5928,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "building_archeryrange_blue",
+   "kind": "static",
+   "tri": 3819,
+   "s": [
+    3.34,
+    3.58,
+    3.1
+   ],
+   "min": [
+    -1.6,
+    0,
+    -1.747
+   ],
+   "bytes": 136332,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_archeryrange_green",
+   "kind": "static",
+   "tri": 3819,
+   "s": [
+    3.34,
+    3.58,
+    3.1
+   ],
+   "min": [
+    -1.6,
+    0,
+    -1.747
+   ],
+   "bytes": 136336,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_archeryrange_red",
+   "kind": "static",
+   "tri": 3819,
+   "s": [
+    3.34,
+    3.58,
+    3.1
+   ],
+   "min": [
+    -1.6,
+    0,
+    -1.747
+   ],
+   "bytes": 136332,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_archeryrange_yellow",
+   "kind": "static",
+   "tri": 3819,
+   "s": [
+    3.34,
+    3.58,
+    3.1
+   ],
+   "min": [
+    -1.6,
+    0,
+    -1.747
+   ],
+   "bytes": 136336,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_barracks_blue",
+   "kind": "static",
+   "tri": 4007,
+   "s": [
+    2.88,
+    3.28,
+    3.13
+   ],
+   "min": [
+    -1.44,
+    0,
+    -1.44
+   ],
+   "bytes": 153848,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_barracks_green",
+   "kind": "static",
+   "tri": 4007,
+   "s": [
+    2.88,
+    3.28,
+    3.13
+   ],
+   "min": [
+    -1.44,
+    0,
+    -1.44
+   ],
+   "bytes": 153852,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_barracks_red",
+   "kind": "static",
+   "tri": 4007,
+   "s": [
+    2.88,
+    3.28,
+    3.13
+   ],
+   "min": [
+    -1.44,
+    0,
+    -1.44
+   ],
+   "bytes": 153848,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_barracks_yellow",
+   "kind": "static",
+   "tri": 4007,
+   "s": [
+    2.88,
+    3.28,
+    3.13
+   ],
+   "min": [
+    -1.44,
+    0,
+    -1.44
+   ],
+   "bytes": 153852,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_blacksmith_blue",
+   "kind": "static",
+   "tri": 2410,
+   "s": [
+    2.58,
+    1.97,
+    2.49
+   ],
+   "min": [
+    -1.26,
+    -0.01,
+    -1.12
+   ],
+   "bytes": 83652,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_blacksmith_green",
+   "kind": "static",
+   "tri": 2410,
+   "s": [
+    2.58,
+    1.97,
+    2.49
+   ],
+   "min": [
+    -1.26,
+    -0.01,
+    -1.12
+   ],
+   "bytes": 83652,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_blacksmith_red",
+   "kind": "static",
+   "tri": 2410,
+   "s": [
+    2.58,
+    1.97,
+    2.49
+   ],
+   "min": [
+    -1.26,
+    -0.01,
+    -1.12
+   ],
+   "bytes": 83648,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_blacksmith_yellow",
+   "kind": "static",
+   "tri": 2410,
+   "s": [
+    2.58,
+    1.97,
+    2.49
+   ],
+   "min": [
+    -1.26,
+    -0.01,
+    -1.12
+   ],
+   "bytes": 83656,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_bridge_a",
+   "kind": "static",
+   "tri": 604,
+   "s": [
+    2.67,
+    2.5,
+    3.85
+   ],
+   "min": [
+    -1.333,
+    -2,
+    -1.925
+   ],
+   "bytes": 18652,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_bridge_b",
+   "kind": "static",
+   "tri": 604,
+   "s": [
+    2.67,
+    2.5,
+    3.85
+   ],
+   "min": [
+    -1.333,
+    -2,
+    -1.925
+   ],
+   "bytes": 18652,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_castle_blue",
+   "kind": "static",
+   "tri": 5659,
+   "s": [
+    3.95,
+    7.96,
+    4.51
+   ],
+   "min": [
+    -1.975,
+    0,
+    -2.256
+   ],
+   "bytes": 212616,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_castle_green",
+   "kind": "static",
+   "tri": 5659,
+   "s": [
+    3.95,
+    7.96,
+    4.51
+   ],
+   "min": [
+    -1.975,
+    0,
+    -2.256
+   ],
+   "bytes": 212620,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_castle_red",
+   "kind": "static",
+   "tri": 5659,
+   "s": [
+    3.95,
+    7.96,
+    4.51
+   ],
+   "min": [
+    -1.975,
+    0,
+    -2.256
+   ],
+   "bytes": 212616,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_castle_yellow",
+   "kind": "static",
+   "tri": 5659,
+   "s": [
+    3.95,
+    7.96,
+    4.51
+   ],
+   "min": [
+    -1.975,
+    0,
+    -2.256
+   ],
+   "bytes": 212620,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_church_blue",
+   "kind": "static",
+   "tri": 1601,
+   "s": [
+    2.06,
+    3.29,
+    2.31
+   ],
+   "min": [
+    -1.029,
+    0,
+    -1.12
+   ],
+   "bytes": 61008,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_church_green",
+   "kind": "static",
+   "tri": 1601,
+   "s": [
+    2.06,
+    3.29,
+    2.31
+   ],
+   "min": [
+    -1.029,
+    0,
+    -1.12
+   ],
+   "bytes": 61012,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_church_red",
+   "kind": "static",
+   "tri": 1601,
+   "s": [
+    2.06,
+    3.29,
+    2.31
+   ],
+   "min": [
+    -1.029,
+    0,
+    -1.12
+   ],
+   "bytes": 61008,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_church_yellow",
+   "kind": "static",
+   "tri": 1601,
+   "s": [
+    2.06,
+    3.29,
+    2.31
+   ],
+   "min": [
+    -1.029,
+    0,
+    -1.12
+   ],
+   "bytes": 61012,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_destroyed",
+   "kind": "static",
+   "tri": 882,
+   "s": [
+    3.08,
+    1.99,
+    2.61
+   ],
+   "min": [
+    -1.438,
+    -0.028,
+    -1.427
+   ],
+   "bytes": 38728,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_dirt",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    3.59,
+    0.17,
+    4.01
+   ],
+   "min": [
+    -1.795,
+    -0.04,
+    -2.007
+   ],
+   "bytes": 6216,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_grain",
+   "kind": "static",
+   "tri": 230,
+   "s": [
+    3.75,
+    0.79,
+    4.19
+   ],
+   "min": [
+    -1.874,
+    0,
+    -2.094
+   ],
+   "bytes": 10320,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_home_a_blue",
+   "kind": "static",
+   "tri": 1011,
+   "s": [
+    1.58,
+    1.86,
+    1.71
+   ],
+   "min": [
+    -0.792,
+    0,
+    -0.937
+   ],
+   "bytes": 38188,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_home_a_green",
+   "kind": "static",
+   "tri": 1011,
+   "s": [
+    1.58,
+    1.86,
+    1.71
+   ],
+   "min": [
+    -0.792,
+    0,
+    -0.937
+   ],
+   "bytes": 38188,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_home_a_red",
+   "kind": "static",
+   "tri": 1011,
+   "s": [
+    1.58,
+    1.86,
+    1.71
+   ],
+   "min": [
+    -0.792,
+    0,
+    -0.937
+   ],
+   "bytes": 38184,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_home_a_yellow",
+   "kind": "static",
+   "tri": 1011,
+   "s": [
+    1.58,
+    1.86,
+    1.71
+   ],
+   "min": [
+    -0.792,
+    0,
+    -0.937
+   ],
+   "bytes": 38192,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_home_b_blue",
+   "kind": "static",
+   "tri": 1393,
+   "s": [
+    1.75,
+    2.56,
+    2.2
+   ],
+   "min": [
+    -0.878,
+    0,
+    -1.077
+   ],
+   "bytes": 55784,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_home_b_green",
+   "kind": "static",
+   "tri": 1393,
+   "s": [
+    1.75,
+    2.56,
+    2.2
+   ],
+   "min": [
+    -0.878,
+    0,
+    -1.077
+   ],
+   "bytes": 55784,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_home_b_red",
+   "kind": "static",
+   "tri": 1393,
+   "s": [
+    1.75,
+    2.56,
+    2.2
+   ],
+   "min": [
+    -0.878,
+    0,
+    -1.077
+   ],
+   "bytes": 55780,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_home_b_yellow",
+   "kind": "static",
+   "tri": 1393,
+   "s": [
+    1.75,
+    2.56,
+    2.2
+   ],
+   "min": [
+    -0.878,
+    0,
+    -1.077
+   ],
+   "bytes": 55788,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_lumbermill_blue",
+   "kind": "static",
+   "tri": 3170,
+   "s": [
+    2.73,
+    3.42,
+    2.38
+   ],
+   "min": [
+    -1.372,
+    -0.007,
+    -0.919
+   ],
+   "bytes": 114272,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 2
+  },
+  {
+   "base": "building_lumbermill_green",
+   "kind": "static",
+   "tri": 3170,
+   "s": [
+    2.73,
+    3.42,
+    2.38
+   ],
+   "min": [
+    -1.372,
+    -0.007,
+    -0.919
+   ],
+   "bytes": 114280,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 2
+  },
+  {
+   "base": "building_lumbermill_red",
+   "kind": "static",
+   "tri": 3170,
+   "s": [
+    2.73,
+    3.42,
+    2.38
+   ],
+   "min": [
+    -1.372,
+    -0.007,
+    -0.919
+   ],
+   "bytes": 114264,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 2
+  },
+  {
+   "base": "building_lumbermill_yellow",
+   "kind": "static",
+   "tri": 3170,
+   "s": [
+    2.73,
+    3.42,
+    2.38
+   ],
+   "min": [
+    -1.372,
+    -0.007,
+    -0.919
+   ],
+   "bytes": 114288,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 2
+  },
+  {
+   "base": "building_market_blue",
+   "kind": "static",
+   "tri": 3125,
+   "s": [
+    3.6,
+    1.96,
+    2.63
+   ],
+   "min": [
+    -1.803,
+    -0.011,
+    -1.43
+   ],
+   "bytes": 103456,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_market_green",
+   "kind": "static",
+   "tri": 3125,
+   "s": [
+    3.6,
+    1.96,
+    2.63
+   ],
+   "min": [
+    -1.803,
+    -0.011,
+    -1.43
+   ],
+   "bytes": 103460,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_market_red",
+   "kind": "static",
+   "tri": 3125,
+   "s": [
+    3.6,
+    1.96,
+    2.63
+   ],
+   "min": [
+    -1.803,
+    -0.011,
+    -1.43
+   ],
+   "bytes": 103456,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_market_yellow",
+   "kind": "static",
+   "tri": 3125,
+   "s": [
+    3.6,
+    1.96,
+    2.63
+   ],
+   "min": [
+    -1.803,
+    -0.011,
+    -1.43
+   ],
+   "bytes": 103460,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_mine_blue",
+   "kind": "static",
+   "tri": 1126,
+   "s": [
+    3.21,
+    2.27,
+    3.84
+   ],
+   "min": [
+    -1.634,
+    0,
+    -2.039
+   ],
+   "bytes": 45112,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_mine_green",
+   "kind": "static",
+   "tri": 1126,
+   "s": [
+    3.21,
+    2.27,
+    3.84
+   ],
+   "min": [
+    -1.634,
+    0,
+    -2.039
+   ],
+   "bytes": 45116,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_mine_red",
+   "kind": "static",
+   "tri": 1126,
+   "s": [
+    3.21,
+    2.27,
+    3.84
+   ],
+   "min": [
+    -1.634,
+    0,
+    -2.039
+   ],
+   "bytes": 45112,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_mine_yellow",
+   "kind": "static",
+   "tri": 1126,
+   "s": [
+    3.21,
+    2.27,
+    3.84
+   ],
+   "min": [
+    -1.634,
+    0,
+    -2.039
+   ],
+   "bytes": 45116,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_scaffolding",
+   "kind": "static",
+   "tri": 2672,
+   "s": [
+    3.8,
+    2.6,
+    4.22
+   ],
+   "min": [
+    -1.857,
+    -0.005,
+    -2.174
+   ],
+   "bytes": 110792,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_stage_a",
+   "kind": "static",
+   "tri": 784,
+   "s": [
+    2.09,
+    0.57,
+    1.75
+   ],
+   "min": [
+    -0.961,
+    -0.012,
+    -0.685
+   ],
+   "bytes": 29192,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_stage_b",
+   "kind": "static",
+   "tri": 902,
+   "s": [
+    2.04,
+    1.27,
+    2.26
+   ],
+   "min": [
+    -0.993,
+    -0.012,
+    -1.15
+   ],
+   "bytes": 34164,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_stage_c",
+   "kind": "static",
+   "tri": 1218,
+   "s": [
+    2.32,
+    1.97,
+    2.25
+   ],
+   "min": [
+    -1,
+    -0.012,
+    -1.147
+   ],
+   "bytes": 47120,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "building_tavern_blue",
+   "kind": "static",
+   "tri": 2992,
+   "s": [
+    2.34,
+    2.79,
+    2.67
+   ],
+   "min": [
+    -1.19,
+    0,
+    -1.405
+   ],
+   "bytes": 114836,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_tavern_green",
+   "kind": "static",
+   "tri": 2992,
+   "s": [
+    2.34,
+    2.79,
+    2.67
+   ],
+   "min": [
+    -1.19,
+    0,
+    -1.405
+   ],
+   "bytes": 114840,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_tavern_red",
+   "kind": "static",
+   "tri": 2992,
+   "s": [
+    2.34,
+    2.79,
+    2.67
+   ],
+   "min": [
+    -1.19,
+    0,
+    -1.405
+   ],
+   "bytes": 114836,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_tavern_yellow",
+   "kind": "static",
+   "tri": 2992,
+   "s": [
+    2.34,
+    2.79,
+    2.67
+   ],
+   "min": [
+    -1.19,
+    0,
+    -1.405
+   ],
+   "bytes": 114840,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_tower_a_blue",
+   "kind": "static",
+   "tri": 2138,
+   "s": [
+    1.99,
+    4.38,
+    2.31
+   ],
+   "min": [
+    -0.993,
+    0,
+    -1.147
+   ],
+   "bytes": 77476,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_a_green",
+   "kind": "static",
+   "tri": 2138,
+   "s": [
+    1.99,
+    4.38,
+    2.31
+   ],
+   "min": [
+    -0.993,
+    0,
+    -1.147
+   ],
+   "bytes": 77484,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_a_red",
+   "kind": "static",
+   "tri": 2138,
+   "s": [
+    1.99,
+    4.38,
+    2.31
+   ],
+   "min": [
+    -0.993,
+    0,
+    -1.147
+   ],
+   "bytes": 77472,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_a_yellow",
+   "kind": "static",
+   "tri": 2138,
+   "s": [
+    1.99,
+    4.38,
+    2.31
+   ],
+   "min": [
+    -0.993,
+    0,
+    -1.147
+   ],
+   "bytes": 77488,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_b_blue",
+   "kind": "static",
+   "tri": 2418,
+   "s": [
+    2.4,
+    4.97,
+    2.77
+   ],
+   "min": [
+    -1.197,
+    0,
+    -1.383
+   ],
+   "bytes": 89420,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_b_green",
+   "kind": "static",
+   "tri": 2418,
+   "s": [
+    2.4,
+    4.97,
+    2.77
+   ],
+   "min": [
+    -1.197,
+    0,
+    -1.383
+   ],
+   "bytes": 89424,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_b_red",
+   "kind": "static",
+   "tri": 2418,
+   "s": [
+    2.4,
+    4.97,
+    2.77
+   ],
+   "min": [
+    -1.197,
+    0,
+    -1.383
+   ],
+   "bytes": 89416,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_b_yellow",
+   "kind": "static",
+   "tri": 2418,
+   "s": [
+    2.4,
+    4.97,
+    2.77
+   ],
+   "min": [
+    -1.197,
+    0,
+    -1.383
+   ],
+   "bytes": 89432,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_base_blue",
+   "kind": "static",
+   "tri": 1538,
+   "s": [
+    1.86,
+    3,
+    2.22
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.062
+   ],
+   "bytes": 55776,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_tower_base_green",
+   "kind": "static",
+   "tri": 1538,
+   "s": [
+    1.86,
+    3,
+    2.22
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.062
+   ],
+   "bytes": 55780,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_tower_base_red",
+   "kind": "static",
+   "tri": 1538,
+   "s": [
+    1.86,
+    3,
+    2.22
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.062
+   ],
+   "bytes": 55776,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_tower_base_yellow",
+   "kind": "static",
+   "tri": 1538,
+   "s": [
+    1.86,
+    3,
+    2.22
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.062
+   ],
+   "bytes": 55780,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_tower_catapult_blue",
+   "kind": "static",
+   "tri": 2864,
+   "s": [
+    1.86,
+    3.93,
+    2.61
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.447
+   ],
+   "bytes": 100312,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_catapult_green",
+   "kind": "static",
+   "tri": 2864,
+   "s": [
+    1.86,
+    3.93,
+    2.61
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.447
+   ],
+   "bytes": 100320,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_catapult_red",
+   "kind": "static",
+   "tri": 2864,
+   "s": [
+    1.86,
+    3.93,
+    2.61
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.447
+   ],
+   "bytes": 100304,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 1
+  },
+  {
+   "base": "building_tower_catapult_yellow",
+   "kind": "static",
+   "tri": 2864,
+   "s": [
+    1.86,
+    3.93,
+    2.61
+   ],
+   "min": [
+    -0.93,
+    0,
+    -1.447
+   ],
+   "bytes": 100328,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 1
+  },
+  {
+   "base": "building_watermill_blue",
+   "kind": "static",
+   "tri": 1921,
+   "s": [
+    2.1,
+    3.14,
+    2.47
+   ],
+   "min": [
+    -1.05,
+    -0.7,
+    -0.74
+   ],
+   "bytes": 76196,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 1
+  },
+  {
+   "base": "building_watermill_green",
+   "kind": "static",
+   "tri": 1921,
+   "s": [
+    2.1,
+    3.14,
+    2.47
+   ],
+   "min": [
+    -1.05,
+    -0.7,
+    -0.74
+   ],
+   "bytes": 76204,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 1
+  },
+  {
+   "base": "building_watermill_red",
+   "kind": "static",
+   "tri": 1921,
+   "s": [
+    2.1,
+    3.14,
+    2.47
+   ],
+   "min": [
+    -1.05,
+    -0.7,
+    -0.74
+   ],
+   "bytes": 76192,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 1
+  },
+  {
+   "base": "building_watermill_yellow",
+   "kind": "static",
+   "tri": 1921,
+   "s": [
+    2.1,
+    3.14,
+    2.47
+   ],
+   "min": [
+    -1.05,
+    -0.7,
+    -0.74
+   ],
+   "bytes": 76208,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 1
+  },
+  {
+   "base": "building_well_blue",
+   "kind": "static",
+   "tri": 726,
+   "s": [
+    1.3,
+    1.65,
+    1.5
+   ],
+   "min": [
+    -0.63,
+    0,
+    -0.751
+   ],
+   "bytes": 29396,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 0
+  },
+  {
+   "base": "building_well_green",
+   "kind": "static",
+   "tri": 726,
+   "s": [
+    1.3,
+    1.65,
+    1.5
+   ],
+   "min": [
+    -0.63,
+    0,
+    -0.751
+   ],
+   "bytes": 29396,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 0
+  },
+  {
+   "base": "building_well_red",
+   "kind": "static",
+   "tri": 726,
+   "s": [
+    1.3,
+    1.65,
+    1.5
+   ],
+   "min": [
+    -0.63,
+    0,
+    -0.751
+   ],
+   "bytes": 29392,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 0
+  },
+  {
+   "base": "building_well_yellow",
+   "kind": "static",
+   "tri": 726,
+   "s": [
+    1.3,
+    1.65,
+    1.5
+   ],
+   "min": [
+    -0.63,
+    0,
+    -0.751
+   ],
+   "bytes": 29400,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 0
+  },
+  {
+   "base": "building_windmill_blue",
+   "kind": "static",
+   "tri": 2653,
+   "s": [
+    2.25,
+    2.92,
+    1.63
+   ],
+   "min": [
+    -1.116,
+    0,
+    -0.758
+   ],
+   "bytes": 97744,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/blue",
+   "parts": 1
+  },
+  {
+   "base": "building_windmill_green",
+   "kind": "static",
+   "tri": 2653,
+   "s": [
+    2.25,
+    2.92,
+    1.63
+   ],
+   "min": [
+    -1.116,
+    0,
+    -0.758
+   ],
+   "bytes": 97752,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/green",
+   "parts": 1
+  },
+  {
+   "base": "building_windmill_red",
+   "kind": "static",
+   "tri": 2653,
+   "s": [
+    2.25,
+    2.92,
+    1.63
+   ],
+   "min": [
+    -1.116,
+    0,
+    -0.758
+   ],
+   "bytes": 97736,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/red",
+   "parts": 1
+  },
+  {
+   "base": "building_windmill_yellow",
+   "kind": "static",
+   "tri": 2653,
+   "s": [
+    2.25,
+    2.92,
+    1.63
+   ],
+   "min": [
+    -1.116,
+    0,
+    -0.758
+   ],
+   "bytes": 97760,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/yellow",
+   "parts": 1
+  },
+  {
+   "base": "cloud_big",
+   "kind": "static",
+   "tri": 672,
+   "s": [
+    7.21,
+    3.89,
+    4.48
+   ],
+   "min": [
+    -3.595,
+    -1.768,
+    -2.187
+   ],
+   "bytes": 12084,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "cloud_small",
+   "kind": "static",
+   "tri": 366,
+   "s": [
+    4.68,
+    3.68,
+    3.58
+   ],
+   "min": [
+    -2.326,
+    -1.816,
+    -1.926
+   ],
+   "bytes": 7192,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "crate_a_big",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    0.42,
+    0.42,
+    0.42
+   ],
+   "min": [
+    -0.21,
+    0,
+    -0.21
+   ],
+   "bytes": 5932,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_a_small",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    0.28,
+    0.28,
+    0.28
+   ],
+   "min": [
+    -0.14,
+    0,
+    -0.14
+   ],
+   "bytes": 5936,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_b_big",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    0.42,
+    0.42,
+    0.42
+   ],
+   "min": [
+    -0.21,
+    0,
+    -0.21
+   ],
+   "bytes": 5932,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_b_small",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    0.28,
+    0.28,
+    0.28
+   ],
+   "min": [
+    -0.14,
+    0,
+    -0.14
+   ],
+   "bytes": 5936,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_long_a",
+   "kind": "static",
+   "tri": 522,
+   "s": [
+    0.8,
+    0.3,
+    0.4
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.2
+   ],
+   "bytes": 11316,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_long_b",
+   "kind": "static",
+   "tri": 522,
+   "s": [
+    0.8,
+    0.3,
+    0.4
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.2
+   ],
+   "bytes": 11316,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_long_c",
+   "kind": "static",
+   "tri": 266,
+   "s": [
+    0.8,
+    0.4,
+    0.4
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.2
+   ],
+   "bytes": 8336,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_long_empty",
+   "kind": "static",
+   "tri": 42,
+   "s": [
+    0.8,
+    0.3,
+    0.4
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.2
+   ],
+   "bytes": 3036,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "crate_open",
+   "kind": "static",
+   "tri": 260,
+   "s": [
+    0.66,
+    0.41,
+    0.4
+   ],
+   "min": [
+    -0.2,
+    -0.011,
+    -0.2
+   ],
+   "bytes": 9396,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "fence_stone_straight",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    0.4,
+    0.54,
+    2.31
+   ],
+   "min": [
+    -2.2,
+    -0.1,
+    -1.155
+   ],
+   "bytes": 10572,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "fence_stone_straight_gate",
+   "kind": "static",
+   "tri": 296,
+   "s": [
+    0.4,
+    0.59,
+    2.31
+   ],
+   "min": [
+    -2.2,
+    -0.1,
+    -1.155
+   ],
+   "bytes": 12996,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 1
+  },
+  {
+   "base": "fence_wood_straight",
+   "kind": "static",
+   "tri": 212,
+   "s": [
+    0.2,
+    1.1,
+    2.31
+   ],
+   "min": [
+    -2.1,
+    -0.1,
+    -1.155
+   ],
+   "bytes": 11184,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "fence_wood_straight_gate",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    0.28,
+    1.3,
+    2.31
+   ],
+   "min": [
+    -2.14,
+    -0.1,
+    -1.155
+   ],
+   "bytes": 15064,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 1
+  },
+  {
+   "base": "flag_blue",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.11,
+    0.56,
+    0.53
+   ],
+   "min": [
+    -0.054,
+    0,
+    -0.484
+   ],
+   "bytes": 2940,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "flag_green",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.11,
+    0.56,
+    0.53
+   ],
+   "min": [
+    -0.054,
+    0,
+    -0.484
+   ],
+   "bytes": 2940,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "flag_red",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.11,
+    0.56,
+    0.53
+   ],
+   "min": [
+    -0.054,
+    0,
+    -0.484
+   ],
+   "bytes": 2936,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "flag_yellow",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.11,
+    0.56,
+    0.53
+   ],
+   "min": [
+    -0.054,
+    0,
+    -0.484
+   ],
+   "bytes": 2944,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "hex_coast_a",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 5080,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/coast",
+   "parts": 0
+  },
+  {
+   "base": "hex_coast_b",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 4848,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/coast",
+   "parts": 0
+  },
+  {
+   "base": "hex_coast_c",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 4956,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/coast",
+   "parts": 0
+  },
+  {
+   "base": "hex_coast_d",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 4460,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/coast",
+   "parts": 0
+  },
+  {
+   "base": "hex_coast_e",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 4072,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/coast",
+   "parts": 0
+  },
+  {
+   "base": "hex_grass",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 2852,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/base",
+   "parts": 0
+  },
+  {
+   "base": "hex_grass_bottom",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 2104,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/base",
+   "parts": 0
+  },
+  {
+   "base": "hex_grass_sloped_high",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    4,
+    4,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 2620,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/base",
+   "parts": 0
+  },
+  {
+   "base": "hex_grass_sloped_low",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    4,
+    3,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 2604,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/base",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_a",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 4412,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_a_curvy",
+   "kind": "static",
+   "tri": 210,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 7432,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_b",
+   "kind": "static",
+   "tri": 186,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6976,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_c",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6992,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_crossing_a",
+   "kind": "static",
+   "tri": 134,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6580,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_crossing_b",
+   "kind": "static",
+   "tri": 134,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6580,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_d",
+   "kind": "static",
+   "tri": 226,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 8096,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_e",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 7228,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_f",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 7228,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_g",
+   "kind": "static",
+   "tri": 242,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 8572,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_h",
+   "kind": "static",
+   "tri": 274,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 9604,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_i",
+   "kind": "static",
+   "tri": 274,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 9620,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_j",
+   "kind": "static",
+   "tri": 234,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 8704,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_k",
+   "kind": "static",
+   "tri": 322,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 11112,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_river_l",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 12848,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/rivers",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_a",
+   "kind": "static",
+   "tri": 58,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 3704,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_a_sloped_high",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    4,
+    4,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 4928,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_a_sloped_low",
+   "kind": "static",
+   "tri": 102,
+   "s": [
+    4,
+    3,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 5032,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_b",
+   "kind": "static",
+   "tri": 118,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 5464,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_c",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 5660,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_d",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6756,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_e",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6132,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_f",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6132,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_g",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 6524,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_h",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 7960,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_i",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 7900,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_j",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 7092,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_k",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 8880,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_l",
+   "kind": "static",
+   "tri": 264,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 10280,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_road_m",
+   "kind": "static",
+   "tri": 94,
+   "s": [
+    4,
+    2,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 4460,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/roads",
+   "parts": 0
+  },
+  {
+   "base": "hex_water",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    4,
+    1.6,
+    4.62
+   ],
+   "min": [
+    -2,
+    -2,
+    -2.309
+   ],
+   "bytes": 2232,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/tiles/base",
+   "parts": 0
+  },
+  {
+   "base": "hill_single_a",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    2.22,
+    0.61,
+    1.62
+   ],
+   "min": [
+    -1.038,
+    0,
+    -0.803
+   ],
+   "bytes": 3432,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hill_single_b",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    1.99,
+    0.84,
+    2.72
+   ],
+   "min": [
+    -1.074,
+    0,
+    -1.533
+   ],
+   "bytes": 3472,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hill_single_c",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    2.05,
+    1.18,
+    2.65
+   ],
+   "min": [
+    -1.022,
+    0,
+    -1.412
+   ],
+   "bytes": 3496,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hills_a",
+   "kind": "static",
+   "tri": 383,
+   "s": [
+    3.51,
+    1.59,
+    3.47
+   ],
+   "min": [
+    -1.643,
+    0,
+    -1.667
+   ],
+   "bytes": 15952,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hills_a_trees",
+   "kind": "static",
+   "tri": 518,
+   "s": [
+    3.51,
+    2.66,
+    3.47
+   ],
+   "min": [
+    -1.643,
+    0,
+    -1.667
+   ],
+   "bytes": 21872,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hills_b",
+   "kind": "static",
+   "tri": 226,
+   "s": [
+    2.95,
+    0.73,
+    3.25
+   ],
+   "min": [
+    -1.541,
+    0,
+    -1.771
+   ],
+   "bytes": 10084,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hills_b_trees",
+   "kind": "static",
+   "tri": 406,
+   "s": [
+    2.95,
+    2.74,
+    3.25
+   ],
+   "min": [
+    -1.541,
+    0,
+    -1.771
+   ],
+   "bytes": 17976,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hills_c",
+   "kind": "static",
+   "tri": 238,
+   "s": [
+    3.06,
+    1.11,
+    2.95
+   ],
+   "min": [
+    -1.355,
+    0,
+    -1.104
+   ],
+   "bytes": 10816,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "hills_c_trees",
+   "kind": "static",
+   "tri": 616,
+   "s": [
+    3.39,
+    2.59,
+    3.8
+   ],
+   "min": [
+    -1.693,
+    -0.041,
+    -1.956
+   ],
+   "bytes": 27304,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "ladder",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    0.51,
+    1.54,
+    0.1
+   ],
+   "min": [
+    -0.253,
+    0,
+    -0.035
+   ],
+   "bytes": 5148,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "mountain_a",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    3.6,
+    2.85,
+    3.75
+   ],
+   "min": [
+    -1.787,
+    0,
+    -1.874
+   ],
+   "bytes": 6336,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_a_grass",
+   "kind": "static",
+   "tri": 288,
+   "s": [
+    3.6,
+    3,
+    3.75
+   ],
+   "min": [
+    -1.787,
+    0,
+    -1.874
+   ],
+   "bytes": 11556,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_a_grass_trees",
+   "kind": "static",
+   "tri": 468,
+   "s": [
+    3.71,
+    4.35,
+    3.75
+   ],
+   "min": [
+    -1.787,
+    0,
+    -1.874
+   ],
+   "bytes": 19452,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_b",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    3.6,
+    3.54,
+    3.75
+   ],
+   "min": [
+    -1.776,
+    0,
+    -1.868
+   ],
+   "bytes": 6332,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_b_grass",
+   "kind": "static",
+   "tri": 288,
+   "s": [
+    3.6,
+    3.67,
+    3.75
+   ],
+   "min": [
+    -1.776,
+    0,
+    -1.868
+   ],
+   "bytes": 11476,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_b_grass_trees",
+   "kind": "static",
+   "tri": 558,
+   "s": [
+    3.6,
+    5.01,
+    3.75
+   ],
+   "min": [
+    -1.776,
+    0,
+    -1.868
+   ],
+   "bytes": 23308,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_c",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    3.52,
+    3.02,
+    4.05
+   ],
+   "min": [
+    -1.703,
+    0,
+    -2.036
+   ],
+   "bytes": 9696,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_c_grass",
+   "kind": "static",
+   "tri": 480,
+   "s": [
+    3.52,
+    3.11,
+    4.05
+   ],
+   "min": [
+    -1.703,
+    0,
+    -2.036
+   ],
+   "bytes": 18272,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "mountain_c_grass_trees",
+   "kind": "static",
+   "tri": 750,
+   "s": [
+    3.52,
+    4.22,
+    4.05
+   ],
+   "min": [
+    -1.703,
+    0,
+    -2.036
+   ],
+   "bytes": 30108,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "pallet",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    0.6,
+    0.16,
+    0.6
+   ],
+   "min": [
+    -0.3,
+    0,
+    -0.3
+   ],
+   "bytes": 4560,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "projectile_catapult",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    0.48,
+    0.56,
+    0.51
+   ],
+   "min": [
+    -0.24,
+    -0.283,
+    -0.253
+   ],
+   "bytes": 9216,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "resource_lumber",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    1.37,
+    0.42,
+    0.66
+   ],
+   "min": [
+    -0.689,
+    0,
+    -0.327
+   ],
+   "bytes": 9228,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "resource_stone",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    0.84,
+    0.56,
+    0.72
+   ],
+   "min": [
+    -0.421,
+    0,
+    -0.354
+   ],
+   "bytes": 9032,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "rock_single_a",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    0.6,
+    0.14,
+    0.57
+   ],
+   "min": [
+    -0.298,
+    0,
+    -0.314
+   ],
+   "bytes": 2100,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "rock_single_b",
+   "kind": "static",
+   "tri": 26,
+   "s": [
+    0.57,
+    0.27,
+    0.5
+   ],
+   "min": [
+    -0.284,
+    0,
+    -0.256
+   ],
+   "bytes": 2372,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "rock_single_c",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.69,
+    0.39,
+    0.69
+   ],
+   "min": [
+    -0.371,
+    0,
+    -0.364
+   ],
+   "bytes": 2760,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "rock_single_d",
+   "kind": "static",
+   "tri": 22,
+   "s": [
+    0.57,
+    0.33,
+    0.5
+   ],
+   "min": [
+    -0.284,
+    0,
+    -0.259
+   ],
+   "bytes": 2188,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "rock_single_e",
+   "kind": "static",
+   "tri": 71,
+   "s": [
+    0.98,
+    0.39,
+    0.69
+   ],
+   "min": [
+    -0.511,
+    0,
+    -0.37
+   ],
+   "bytes": 4148,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "sack",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    0.21,
+    0.13,
+    0.32
+   ],
+   "min": [
+    -0.107,
+    -0.005,
+    -0.171
+   ],
+   "bytes": 3516,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "target",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    0.48,
+    0.6,
+    0.28
+   ],
+   "min": [
+    -0.239,
+    0,
+    -0.2
+   ],
+   "bytes": 6084,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "tent",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    1.03,
+    1.03,
+    1.03
+   ],
+   "min": [
+    -0.516,
+    0,
+    -0.516
+   ],
+   "bytes": 5280,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "tree_single_a",
+   "kind": "static",
+   "tri": 50,
+   "s": [
+    1.15,
+    2.39,
+    1.09
+   ],
+   "min": [
+    -0.575,
+    -0.205,
+    -0.603
+   ],
+   "bytes": 3500,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "tree_single_a_cut",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    0.34,
+    0.66,
+    0.32
+   ],
+   "min": [
+    -0.17,
+    -0.205,
+    -0.178
+   ],
+   "bytes": 2000,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "tree_single_b",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    1.37,
+    2.42,
+    1.44
+   ],
+   "min": [
+    -0.685,
+    -0.2,
+    -0.72
+   ],
+   "bytes": 6404,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "tree_single_b_cut",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    0.36,
+    0.47,
+    0.38
+   ],
+   "min": [
+    -0.181,
+    -0.2,
+    -0.19
+   ],
+   "bytes": 2520,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_a_cut",
+   "kind": "static",
+   "tri": 288,
+   "s": [
+    3.33,
+    0.42,
+    3.37
+   ],
+   "min": [
+    -1.686,
+    -0.026,
+    -1.705
+   ],
+   "bytes": 13828,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_a_large",
+   "kind": "static",
+   "tri": 864,
+   "s": [
+    3.89,
+    1.85,
+    3.93
+   ],
+   "min": [
+    -1.937,
+    -0.027,
+    -1.983
+   ],
+   "bytes": 38892,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_a_medium",
+   "kind": "static",
+   "tri": 480,
+   "s": [
+    3.5,
+    2.59,
+    3.63
+   ],
+   "min": [
+    -1.723,
+    -0.041,
+    -1.746
+   ],
+   "bytes": 22180,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_a_small",
+   "kind": "static",
+   "tri": 432,
+   "s": [
+    2.85,
+    2.22,
+    2.87
+   ],
+   "min": [
+    -1.521,
+    -0.041,
+    -1.461
+   ],
+   "bytes": 20096,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_b_cut",
+   "kind": "static",
+   "tri": 266,
+   "s": [
+    2.8,
+    0.35,
+    2.92
+   ],
+   "min": [
+    -1.331,
+    -0.044,
+    -1.48
+   ],
+   "bytes": 9852,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_b_large",
+   "kind": "static",
+   "tri": 1540,
+   "s": [
+    3.7,
+    2.35,
+    3.87
+   ],
+   "min": [
+    -1.814,
+    -0.044,
+    -1.971
+   ],
+   "bytes": 37248,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_b_medium",
+   "kind": "static",
+   "tri": 1100,
+   "s": [
+    3.73,
+    2.35,
+    3.67
+   ],
+   "min": [
+    -1.783,
+    -0.043,
+    -1.947
+   ],
+   "bytes": 26964,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "trees_b_small",
+   "kind": "static",
+   "tri": 660,
+   "s": [
+    2.66,
+    1.84,
+    2.28
+   ],
+   "min": [
+    -1.386,
+    -0.013,
+    -1.006
+   ],
+   "bytes": 16644,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "wall_corner_a_gate",
+   "kind": "static",
+   "tri": 796,
+   "s": [
+    3.52,
+    2.83,
+    3.06
+   ],
+   "min": [
+    -2,
+    -0.1,
+    -2.132
+   ],
+   "bytes": 33600,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 2
+  },
+  {
+   "base": "wall_corner_a_inside",
+   "kind": "static",
+   "tri": 364,
+   "s": [
+    3.69,
+    2.2,
+    2.83
+   ],
+   "min": [
+    -2,
+    0,
+    -2.032
+   ],
+   "bytes": 15440,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "wall_corner_a_outside",
+   "kind": "static",
+   "tri": 414,
+   "s": [
+    3.52,
+    2.2,
+    2.86
+   ],
+   "min": [
+    -2,
+    0,
+    -2.132
+   ],
+   "bytes": 17744,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "wall_corner_b_inside",
+   "kind": "static",
+   "tri": 304,
+   "s": [
+    1.93,
+    2.2,
+    2.93
+   ],
+   "min": [
+    -2,
+    0,
+    -2.132
+   ],
+   "bytes": 12416,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "wall_corner_b_outside",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    1.93,
+    2.2,
+    2.7
+   ],
+   "min": [
+    -2,
+    0,
+    -2.032
+   ],
+   "bytes": 16360,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "wall_straight",
+   "kind": "static",
+   "tri": 504,
+   "s": [
+    4,
+    2.2,
+    1.6
+   ],
+   "min": [
+    -2,
+    0,
+    -0.8
+   ],
+   "bytes": 21780,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 0
+  },
+  {
+   "base": "wall_straight_gate",
+   "kind": "static",
+   "tri": 820,
+   "s": [
+    4,
+    2.83,
+    1.79
+   ],
+   "min": [
+    -2,
+    -0.1,
+    -0.8
+   ],
+   "bytes": 34504,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/buildings/neutral",
+   "parts": 2
+  },
+  {
+   "base": "waterlily_a",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    0.29,
+    0.03,
+    0.29
+   ],
+   "min": [
+    -0.145,
+    0,
+    -0.145
+   ],
+   "bytes": 3068,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "waterlily_b",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    0.42,
+    0.03,
+    0.42
+   ],
+   "min": [
+    -0.211,
+    0,
+    -0.211
+   ],
+   "bytes": 3228,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "waterplant_a",
+   "kind": "static",
+   "tri": 66,
+   "s": [
+    0.4,
+    0.27,
+    0.43
+   ],
+   "min": [
+    -0.244,
+    -0.039,
+    -0.246
+   ],
+   "bytes": 3316,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "waterplant_b",
+   "kind": "static",
+   "tri": 162,
+   "s": [
+    0.32,
+    0.51,
+    0.21
+   ],
+   "min": [
+    -0.169,
+    -0.038,
+    -0.128
+   ],
+   "bytes": 5292,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "waterplant_c",
+   "kind": "static",
+   "tri": 338,
+   "s": [
+    0.4,
+    0.49,
+    0.43
+   ],
+   "min": [
+    -0.244,
+    -0.039,
+    -0.246
+   ],
+   "bytes": 9472,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/nature",
+   "parts": 0
+  },
+  {
+   "base": "weaponrack",
+   "kind": "static",
+   "tri": 42,
+   "s": [
+    0.4,
+    0.48,
+    0.26
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.14
+   ],
+   "bytes": 3232,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  },
+  {
+   "base": "wheelbarrow",
+   "kind": "static",
+   "tri": 396,
+   "s": [
+    0.48,
+    0.38,
+    1.01
+   ],
+   "min": [
+    -0.238,
+    0,
+    -0.426
+   ],
+   "bytes": 14072,
+   "texNames": [
+    "hexagons_medieval"
+   ],
+   "scale": 2,
+   "dir": "Assets/gltf/decoration/props",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "hexagons_medieval": {
+   "file": "assets/mittelalter/hexagons-medieval.webp",
+   "bytes": 17440,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [],
+ "errors": []
+}

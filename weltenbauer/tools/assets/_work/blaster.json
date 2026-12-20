@@ -1,0 +1,169 @@
+{
+ "pack": "blaster",
+ "items": [
+  {
+   "base": "blaster",
+   "kind": "static",
+   "tri": 624,
+   "s": [
+    0.35,
+    0.36,
+    0.64
+   ],
+   "min": [
+    -0.176,
+    0,
+    -0.32
+   ],
+   "bytes": 17612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 0.4,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "blaster-repeater",
+   "kind": "static",
+   "tri": 700,
+   "s": [
+    0.32,
+    0.34,
+    0.75
+   ],
+   "min": [
+    -0.157,
+    0,
+    -0.376
+   ],
+   "bytes": 20300,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 0.4,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "enemy-flying",
+   "kind": "static",
+   "tri": 544,
+   "s": [
+    1.92,
+    1.4,
+    1.21
+   ],
+   "min": [
+    -0.96,
+    0,
+    -0.518
+   ],
+   "bytes": 15324,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "platform",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    4,
+    0.91,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 6784,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.8182,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "platform-large-grass",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    10,
+    0.96,
+    10
+   ],
+   "min": [
+    -5,
+    0,
+    -5
+   ],
+   "bytes": 6812,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.9231,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "wall-high",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    3,
+    3.4,
+    1.4
+   ],
+   "min": [
+    -1.5,
+    0,
+    -0.7
+   ],
+   "bytes": 8240,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2,
+   "dir": "models",
+   "parts": 0
+  },
+  {
+   "base": "wall-low",
+   "kind": "static",
+   "tri": 178,
+   "s": [
+    4.4,
+    1.6,
+    1.4
+   ],
+   "min": [
+    -2.2,
+    0,
+    -0.699
+   ],
+   "bytes": 7112,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2,
+   "dir": "models",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/blaster/colormap.webp",
+   "bytes": 5032,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

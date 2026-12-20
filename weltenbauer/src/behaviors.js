@@ -1,0 +1,45 @@
+/* Fertige Verhalten: jeder Eintrag erzeugt ganz normale Blockstapel, die man danach frei ändern kann */
+import { J, stack } from './blockdefs.js';
+const st = (...l) => stack(J('e_start'), ...l), touch = (...l) => stack(J('e_touch', { O: '@player' }), ...l);
+export const GROUPS = { figur: 'Spielfigur', sammeln: 'Sammeln', gegner: 'Gegner & Gefahren', plattform: 'Bewegliche Teile', welt: 'Welt & Geschichte', rennen: 'Rennen', strategie: 'Strategie' };
+export const BEH = [
+  { id: 'jump', g: 'figur', n: 'Jump’n’Run-Figur', ic: 'jump', d: 'Laufen und springen, Kamera von hinten', solo: 1, mk: () => [st(J('p_jump'))] },
+  { id: 'held', g: 'figur', n: 'Abenteuer-Held', ic: 'sword', d: 'Wie Jump’n’Run, dazu Nahkampf', solo: 1, mk: () => [st(J('p_jump', { V: 5, J: 8, N: 1, A: 'm' }))] },
+  { id: 'fps', g: 'figur', n: 'Ego-Shooter', ic: 'target', d: 'Durch die Augen der Figur, mit Waffe', solo: 1, mk: () => [st(J('p_fps'))] },
+  { id: 'car', g: 'figur', n: 'Rennauto', ic: 'car', d: 'Fahren, lenken, bremsen', solo: 1, mk: () => [st(J('p_car'))] },
+  { id: 'strat', g: 'figur', n: 'Strategie-Ansicht', ic: 'tower', d: 'Von oben bauen und befehlen', solo: 1, mk: () => [st(J('p_strat'))] },
+  { id: 'coin', g: 'sammeln', n: 'Münze', ic: 'coin', d: 'Dreht sich, gibt einen Punkt', mk: () => [st(J('m_solid', { A: 'durch' }), J('m_spin', { G: 120 })), touch(J('g_score', { N: 1 }), J('s_play', { A: 'coin' }), J('l_fx', { A: 'spark' }), J('c_del'))] },
+  { id: 'heart', g: 'sammeln', n: 'Herz', ic: 'heart', d: 'Gibt ein Herz zurück', mk: () => [st(J('m_solid', { A: 'durch' }), J('m_bob'), J('m_spin', { G: 60 })), touch(J('g_live', { N: 1 }), J('s_play', { A: 'power' }), J('c_del'))] },
+  { id: 'key', g: 'sammeln', n: 'Schlüssel', ic: 'key', d: 'Öffnet Türen mit „Tür mit Schlüssel“', v: ['Schlüssel'], mk: () => [st(J('m_solid', { A: 'durch' }), J('m_spin'), J('v_show', { V: 'Schlüssel', A: '1' })), touch(J('v_add', { V: 'Schlüssel', N: 1 }), J('s_play', { A: 'power' }), J('c_del'))] },
+  { id: 'ammo', g: 'sammeln', n: 'Munition', ic: 'box', d: 'Füllt das Magazin auf', mk: () => [st(J('m_solid', { A: 'durch' }), J('m_bob')), touch(J('g_ammo'), J('s_play', { A: 'power' }), J('c_del'))] },
+  { id: 'patrol', g: 'gegner', n: 'Gegner: läuft herum', ic: 'ghost', d: 'Kann man durch Draufspringen besiegen', mk: () => [st(J('b_enemy', { A: 'p' })), stack(J('e_dead'), J('g_score', { N: 5 }))] },
+  { id: 'chase', g: 'gegner', n: 'Gegner: jagt dich', ic: 'ghost', d: 'Läuft los, sobald er dich sieht', mk: () => [st(J('b_enemy', { A: 'j', V: 3.5, H: 2 })), stack(J('e_dead'), J('g_score', { N: 10 }))] },
+  { id: 'shooter', g: 'gegner', n: 'Gegner: schießt', ic: 'target', d: 'Bleibt auf Abstand und schießt', mk: () => [st(J('b_enemy', { A: 's', V: 2, S: 18, H: 3 })), stack(J('e_dead'), J('g_score', { N: 10 }))] },
+  { id: 'flyer', g: 'gegner', n: 'Gegner: fliegt', ic: 'cloud', d: 'Schwebt um dich herum und schießt', mk: () => [st(J('b_enemy', { A: 'f', V: 3, S: 20, H: 2 })), stack(J('e_dead'), J('g_score', { N: 15 }))] },
+  { id: 'spikes', g: 'gegner', n: 'Gefahr', ic: 'spike', d: 'Berühren kostet ein Herz', mk: () => [touch(J('g_hurt', { O: '@player', N: 1 }))] },
+  { id: 'move', g: 'plattform', n: 'Fährt hin und her', ic: 'move', d: 'Nimmt die Spielfigur mit', mk: () => [st(J('c_ever', { DO: [J('m_move', { M: 6, D: 'r', S: 3 }), J('c_wait', { S: .5 }), J('m_move', { M: 6, D: 'l', S: 3 }), J('c_wait', { S: .5 })] }))] },
+  { id: 'lift', g: 'plattform', n: 'Aufzug', ic: 'lift', d: 'Fährt hoch und runter', mk: () => [st(J('c_ever', { DO: [J('m_move', { M: 4, D: 'u', S: 2.5 }), J('c_wait', { S: 1 }), J('m_move', { M: 4, D: 'd', S: 2.5 }), J('c_wait', { S: 1 })] }))] },
+  { id: 'fall', g: 'plattform', n: 'Bröckel-Plattform', ic: 'fall', d: 'Fällt, wenn man draufsteht', mk: () => [touch(J('c_wait', { S: .6 }), J('m_move', { M: 12, D: 'd', S: 1 }), J('c_wait', { S: 2 }), J('m_move', { M: 12, D: 'u', S: .5 }))] },
+  { id: 'tramp', g: 'plattform', n: 'Trampolin', ic: 'jump', d: 'Schleudert hoch', mk: () => [touch(J('m_boost', { O: '@player', D: 'u', J: 15 }), J('s_play', { A: 'jump' }))] },
+  { id: 'spin', g: 'plattform', n: 'Dreht sich', ic: 'rot', d: 'Immer im Kreis', mk: () => [st(J('m_spin', { G: 60 }))] },
+  { id: 'crate', g: 'plattform', n: 'Umwerfbar', ic: 'box', d: 'Kann geschoben und umgeworfen werden', mk: () => [st(J('m_solid', { A: 'dyn' }))] },
+  { id: 'check', g: 'welt', n: 'Speicherpunkt', ic: 'flag', d: 'Hier geht es nach einem Sturz weiter', mk: () => [st(J('m_solid', { A: 'durch' })), touch(J('g_check'), J('l_fx', { A: 'spark' }), J('s_play', { A: 'power' }))] },
+  { id: 'goal', g: 'welt', n: 'Ziel', ic: 'trophy', d: 'Berühren = gewonnen', mk: () => [st(J('m_solid', { A: 'durch' })), touch(J('l_fx', { A: 'konfetti' }), J('g_win'))] },
+  { id: 'door', g: 'welt', n: 'Tür mit Schlüssel', ic: 'door', d: 'Öffnet sich, wenn man einen Schlüssel hat', v: ['Schlüssel'], mk: () => [stack(J('e_near', { O: '@player', D: 3.5 }), J('c_else', { C: J('o_cmp', { A: J('v_get', { V: 'Schlüssel' }), O: '>', B: 0 }), DO: [J('v_add', { V: 'Schlüssel', N: -1 }), J('s_play', { A: 'door' }), J('m_move', { M: 4, D: 'd', S: 1 }), J('c_del')], EL: [J('l_say', { T: 'Du brauchst einen Schlüssel!', S: 2 })] }))] },
+  { id: 'talk', g: 'welt', n: 'Sprechende Figur', ic: 'talk', d: 'Sagt etwas, wenn man näher kommt', mk: () => [stack(J('e_near', { O: '@player', D: 4 }), J('m_face', { O: '@player' }), J('l_say', { T: 'Hallo! Schön, dass du da bist.', S: 3 }))] },
+  { id: 'switch', g: 'welt', n: 'Schalter', ic: 'switch', d: 'Sendet die Nachricht „auf“', mk: () => [touch(J('s_play', { A: 'click' }), J('l_col', { C: '#5FB14B' }), J('co_msg', { M: 'auf' }))] },
+  { id: 'gate', g: 'welt', n: 'Tor zum Schalter', ic: 'door', d: 'Öffnet sich bei Nachricht „auf“', mk: () => [stack(J('e_msg', { M: 'auf' }), J('s_play', { A: 'door' }), J('m_move', { M: 4, D: 'u', S: 1.5 }))] },
+  { id: 'tele', g: 'welt', n: 'Teleporter', ic: 'portal', d: 'Bringt dich zu einem anderen Objekt', mk: () => [st(J('m_solid', { A: 'durch' })), touch(J('s_play', { A: 'warp' }), J('m_send', { A: '@player', O: 'Teleporter-Ziel' }))] },
+  { id: 'break', g: 'welt', n: 'Zerbrechlich', ic: 'box', d: 'Geht beim Treffen kaputt', mk: () => [st(J('g_hp', { N: 1 })), stack(J('e_dead'), J('l_fx', { A: 'smoke' }), J('s_play', { A: 'break' }), J('g_score', { N: 2 }))] },
+  { id: 'lap', g: 'rennen', n: 'Start und Ziel', ic: 'flag', d: 'Zählt die Runden', mk: () => [st(J('m_solid', { A: 'durch' }), J('g_lap', { N: 3 }))] },
+  { id: 'cp', g: 'rennen', n: 'Kontrollpunkt', ic: 'check', d: 'Muss in jeder Runde durchfahren werden', mk: () => [st(J('m_solid', { A: 'durch' }), J('g_cp'))] },
+  { id: 'racer', g: 'rennen', n: 'Gegner-Auto', ic: 'car', d: 'Fährt den Weg A entlang', mk: () => [st(J('b_racer'))] },
+  { id: 'turbo', g: 'rennen', n: 'Turbo-Feld', ic: 'bolt', d: 'Gibt Schwung nach vorne', mk: () => [st(J('m_solid', { A: 'durch' })), touch(J('m_boost', { O: '@player', D: 'v', J: 12 }), J('s_play', { A: 'power' }))] },
+  { id: 'site', g: 'strategie', n: 'Bauplatz', ic: 'hammer', d: 'Antippen und etwas bauen', mk: () => [st(J('b_site'))] },
+  { id: 'tower', g: 'strategie', n: 'Schießender Turm', ic: 'tower', d: 'Trifft Gegner in Reichweite', mk: () => [st(J('b_tower'))] },
+  { id: 'unit', g: 'strategie', n: 'Einheit', ic: 'shield', d: 'Antippen, dann Ziel antippen', mk: () => [st(J('b_unit'))] },
+  { id: 'base', g: 'strategie', n: 'Meine Basis', ic: 'home', d: 'Gegner, die ankommen, kosten ein Herz', mk: () => [stack(J('e_touch', { O: '@foe' }), J('g_live', { N: -1 }), J('s_play', { A: 'hit' }), J('l_fx', { A: 'boom' }))] },
+  { id: 'mine', g: 'strategie', n: 'Goldmine', ic: 'coin', d: 'Bringt regelmäßig Gold', mk: () => [stack(J('e_every', { S: 4 }), J('g_gold', { N: 10 }), J('l_fx', { A: 'spark' }))] },
+  { id: 'waves', g: 'strategie', n: 'Gegner-Wellen', ic: 'ghost', d: 'Schickt Gegner auf Weg A', mk: () => [st(J('c_wait', { S: 5 }), J('b_wave', { N: 5 }), J('c_wait', { S: 10 }), J('b_wave', { N: 10, T: 1 }), J('c_waitu', { C: J('o_cmp', { A: J('f_count', { O: '@foe' }), O: '=', B: 0 }) }), J('g_win'))] }
+];
+export const BEHX = Object.fromEntries(BEH.map(b => [b.id, b]));

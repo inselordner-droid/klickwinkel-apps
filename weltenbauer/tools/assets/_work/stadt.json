@@ -1,0 +1,917 @@
+{
+ "pack": "stadt",
+ "items": [
+  {
+   "base": "base",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 3484,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bench",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    1.6,
+    0.4,
+    0.6
+   ],
+   "min": [
+    -0.8,
+    0,
+    -0.3
+   ],
+   "bytes": 3120,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "box_a",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.8,
+    0.71,
+    0.81
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 2748,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "box_b",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    0.61,
+    0.68,
+    0.62
+   ],
+   "min": [
+    -0.304,
+    0,
+    -0.304
+   ],
+   "bytes": 2156,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_a",
+   "kind": "static",
+   "tri": 828,
+   "s": [
+    8,
+    6.6,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 34032,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_a_withoutbase",
+   "kind": "static",
+   "tri": 435,
+   "s": [
+    4.83,
+    6.2,
+    5.8
+   ],
+   "min": [
+    -2.414,
+    0,
+    -2.6
+   ],
+   "bytes": 20308,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_b",
+   "kind": "static",
+   "tri": 1082,
+   "s": [
+    8,
+    6.6,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 44576,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_b_withoutbase",
+   "kind": "static",
+   "tri": 586,
+   "s": [
+    6.43,
+    6.2,
+    5.2
+   ],
+   "min": [
+    -3.213,
+    0,
+    -2.6
+   ],
+   "bytes": 26896,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_c",
+   "kind": "static",
+   "tri": 1020,
+   "s": [
+    8,
+    11.91,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 42012,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_c_withoutbase",
+   "kind": "static",
+   "tri": 666,
+   "s": [
+    4.83,
+    9,
+    5.2
+   ],
+   "min": [
+    -2.414,
+    0,
+    -2.6
+   ],
+   "bytes": 30012,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_d",
+   "kind": "static",
+   "tri": 1118,
+   "s": [
+    8,
+    11.88,
+    8.08
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 47440,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_d_withoutbase",
+   "kind": "static",
+   "tri": 848,
+   "s": [
+    6.43,
+    9,
+    5.2
+   ],
+   "min": [
+    -3.213,
+    0,
+    -2.6
+   ],
+   "bytes": 38004,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_e",
+   "kind": "static",
+   "tri": 1356,
+   "s": [
+    8.03,
+    9.4,
+    8
+   ],
+   "min": [
+    -4.014,
+    0,
+    -4
+   ],
+   "bytes": 57348,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_e_withoutbase",
+   "kind": "static",
+   "tri": 950,
+   "s": [
+    8.03,
+    9,
+    5.8
+   ],
+   "min": [
+    -4.013,
+    0,
+    -2.6
+   ],
+   "bytes": 42256,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_f",
+   "kind": "static",
+   "tri": 1389,
+   "s": [
+    8.03,
+    9.4,
+    8
+   ],
+   "min": [
+    -4.014,
+    0,
+    -4
+   ],
+   "bytes": 56888,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_f_withoutbase",
+   "kind": "static",
+   "tri": 1097,
+   "s": [
+    8.03,
+    9,
+    5.2
+   ],
+   "min": [
+    -4.013,
+    0,
+    -2.6
+   ],
+   "bytes": 48080,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_g",
+   "kind": "static",
+   "tri": 1711,
+   "s": [
+    8.03,
+    11.9,
+    8
+   ],
+   "min": [
+    -4.014,
+    0,
+    -4
+   ],
+   "bytes": 69864,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_g_withoutbase",
+   "kind": "static",
+   "tri": 1053,
+   "s": [
+    8.03,
+    9,
+    5.8
+   ],
+   "min": [
+    -4.013,
+    0,
+    -2.6
+   ],
+   "bytes": 46656,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_h",
+   "kind": "static",
+   "tri": 1885,
+   "s": [
+    8.03,
+    12.2,
+    8
+   ],
+   "min": [
+    -4.013,
+    0,
+    -4
+   ],
+   "bytes": 79228,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "building_h_withoutbase",
+   "kind": "static",
+   "tri": 1333,
+   "s": [
+    8.03,
+    11.8,
+    5.2
+   ],
+   "min": [
+    -4.014,
+    0,
+    -2.6
+   ],
+   "bytes": 58516,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bush",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    0.76,
+    1.52,
+    0.8
+   ],
+   "min": [
+    -0.358,
+    0,
+    -0.398
+   ],
+   "bytes": 3368,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "car_hatchback",
+   "kind": "static",
+   "tri": 906,
+   "s": [
+    1.68,
+    1.48,
+    3.22
+   ],
+   "min": [
+    -0.838,
+    0,
+    -1.581
+   ],
+   "bytes": 33696,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "car_police",
+   "kind": "static",
+   "tri": 1028,
+   "s": [
+    1.68,
+    1.65,
+    3.75
+   ],
+   "min": [
+    -0.838,
+    0,
+    -1.889
+   ],
+   "bytes": 39236,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "car_sedan",
+   "kind": "static",
+   "tri": 934,
+   "s": [
+    1.68,
+    1.48,
+    3.75
+   ],
+   "min": [
+    -0.838,
+    0,
+    -1.889
+   ],
+   "bytes": 34816,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "car_stationwagon",
+   "kind": "static",
+   "tri": 946,
+   "s": [
+    1.68,
+    1.48,
+    3.75
+   ],
+   "min": [
+    -0.838,
+    0,
+    -1.889
+   ],
+   "bytes": 35452,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "car_taxi",
+   "kind": "static",
+   "tri": 968,
+   "s": [
+    1.68,
+    1.74,
+    3.75
+   ],
+   "min": [
+    -0.838,
+    0,
+    -1.889
+   ],
+   "bytes": 36992,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 4
+  },
+  {
+   "base": "dumpster",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    2.26,
+    1.27,
+    1.41
+   ],
+   "min": [
+    -1.132,
+    0,
+    -0.706
+   ],
+   "bytes": 6660,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "firehydrant",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    0.54,
+    0.9,
+    0.53
+   ],
+   "min": [
+    -0.271,
+    0,
+    -0.26
+   ],
+   "bytes": 6756,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "road_corner",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 6192,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "road_corner_curved",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 6608,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "road_junction",
+   "kind": "static",
+   "tri": 170,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 7752,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "road_straight",
+   "kind": "static",
+   "tri": 58,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 3652,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "road_straight_crossing",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 3944,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "road_tsplit",
+   "kind": "static",
+   "tri": 138,
+   "s": [
+    8,
+    0.4,
+    8
+   ],
+   "min": [
+    -4,
+    0,
+    -4
+   ],
+   "bytes": 6248,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "streetlight",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    1.08,
+    3.84,
+    0.28
+   ],
+   "min": [
+    -0.957,
+    0,
+    -0.138
+   ],
+   "bytes": 6164,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "trafficlight_a",
+   "kind": "static",
+   "tri": 508,
+   "s": [
+    0.7,
+    2.92,
+    0.6
+   ],
+   "min": [
+    -0.538,
+    0,
+    -0.159
+   ],
+   "bytes": 21624,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "trafficlight_b",
+   "kind": "static",
+   "tri": 636,
+   "s": [
+    1.12,
+    3.84,
+    0.6
+   ],
+   "min": [
+    -0.957,
+    0,
+    -0.159
+   ],
+   "bytes": 24992,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "trafficlight_c",
+   "kind": "static",
+   "tri": 444,
+   "s": [
+    3.19,
+    3.88,
+    1.09
+   ],
+   "min": [
+    -3.056,
+    0,
+    -0.548
+   ],
+   "bytes": 17404,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "trash_a",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    0.51,
+    0.21,
+    0.53
+   ],
+   "min": [
+    -0.24,
+    0,
+    -0.267
+   ],
+   "bytes": 1704,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "trash_b",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    0.27,
+    0.16,
+    0.28
+   ],
+   "min": [
+    -0.106,
+    0,
+    -0.129
+   ],
+   "bytes": 1728,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "watertower",
+   "kind": "static",
+   "tri": 146,
+   "s": [
+    2,
+    2.68,
+    2
+   ],
+   "min": [
+    -0.998,
+    0,
+    -0.998
+   ],
+   "bytes": 6808,
+   "texNames": [
+    "citybits_texture"
+   ],
+   "scale": 4,
+   "dir": "Assets/gltf",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "citybits_texture": {
+   "file": "assets/stadt/citybits-texture.webp",
+   "bytes": 18790,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [],
+ "errors": []
+}

@@ -1,0 +1,109 @@
+<!doctype html><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<body style="margin:0;background:#888">
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const loader = new GLTFLoader();
+const texLoader = new THREE.TextureLoader();
+const texCache = new Map();
+async function getTex(url) {
+  if (!texCache.has(url)) {
+    const t = await texLoader.loadAsync(url);
+    t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4;
+    texCache.set(url, t);
+  }
+  return texCache.get(url);
+}
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setClearColor(0x000000, 0);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NoToneMapping;
+const scene = new THREE.Scene();
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8f98a8, 2.4));
+const sun = new THREE.DirectionalLight(0xfff3e0, 2.6); sun.position.set(-3, 6, 5); scene.add(sun);
+const fill = new THREE.DirectionalLight(0xdde8ff, 0.8); fill.position.set(5, 2, -2); scene.add(fill);
+const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 1000);
+
+async function loadModel(it) {
+  const gltf = await loader.loadAsync(it.url);
+  const obj = gltf.scene;
+  const mats = new Set();
+  obj.traverse((o) => { if (o.isMesh) (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => mats.add(m)); });
+  for (const m of mats) {
+    const u = it.tex && it.tex[m.name];
+    if (u) { m.map = await getTex(u); m.needsUpdate = true; }
+  }
+  return { gltf, obj };
+}
+
+function fit(obj, view) {
+  obj.updateMatrixWorld(true);
+  const box = new THREE.Box3().setFromObject(obj, true);
+  const c = box.getCenter(new THREE.Vector3());
+  let d;
+  if (view === 'top') d = new THREE.Vector3(0, 1, 0.0001);
+  else if (view === 'front') d = new THREE.Vector3(0, 0.15, 1);
+  else d = new THREE.Vector3(0.5, 0.52, 0.7);
+  d.normalize();
+  cam.position.copy(c).addScaledVector(d, 200);
+  cam.up.set(0, 1, 0); if (view === 'top') cam.up.set(0, 0, -1);
+  cam.lookAt(c); cam.updateMatrixWorld(true);
+  const inv = cam.matrixWorldInverse;
+  let minx = 1e9, maxx = -1e9, miny = 1e9, maxy = -1e9;
+  for (let i = 0; i < 8; i++) {
+    const p = new THREE.Vector3(i & 1 ? box.max.x : box.min.x, i & 2 ? box.max.y : box.min.y, i & 4 ? box.max.z : box.min.z).applyMatrix4(inv);
+    minx = Math.min(minx, p.x); maxx = Math.max(maxx, p.x); miny = Math.min(miny, p.y); maxy = Math.max(maxy, p.y);
+  }
+  const h = Math.max(maxx - minx, maxy - miny) / 2 * 1.1 + 1e-3;
+  const cx = (minx + maxx) / 2, cy = (miny + maxy) / 2;
+  cam.left = cx - h; cam.right = cx + h; cam.top = cy + h; cam.bottom = cy - h; cam.updateProjectionMatrix();
+  return box;
+}
+
+function disposeObj(obj) {
+  obj.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => m.dispose()); } });
+}
+
+// items: [{id,url,tex,rig}], opts: {cell,cols,ss,view,animUrl}
+window.renderSheet = async (items, opts) => {
+  const cell = opts.cell || 96, cols = opts.cols || 16, ss = opts.ss || 2, view = opts.view || 'iso';
+  const rows = Math.ceil(items.length / cols);
+  const sheet = document.createElement('canvas'); sheet.width = cols * cell; sheet.height = rows * cell;
+  const ctx = sheet.getContext('2d'); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+  renderer.setSize(cell * ss, cell * ss, false);
+  let clips = null;
+  if (opts.animUrl) { const a = await loader.loadAsync(opts.animUrl); clips = a.animations; }
+  const info = [];
+  for (let i = 0; i < items.length; i++) {
+    const it = items[i];
+    try {
+      const { gltf, obj } = await loadModel(it);
+      if (it.rotY) obj.rotation.y = it.rotY;
+      scene.add(obj);
+      let mixer = null;
+      if (it.rig && clips) {
+        mixer = new THREE.AnimationMixer(obj);
+        const clip = clips.find((c) => c.name === (it.pose || 'idle'));
+        mixer.clipAction(clip).play(); mixer.setTime(it.poseTime || 0);
+        obj.traverse((o) => { if (o.isSkinnedMesh) o.skeleton.update(); });
+      } else if (it.clip && gltf.animations.length) {
+        mixer = new THREE.AnimationMixer(obj);
+        const clip = gltf.animations.find((c) => c.name === it.clip);
+        if (clip) { mixer.clipAction(clip).play(); mixer.setTime(0); }
+      }
+      const box = fit(obj, view);
+      renderer.render(scene, cam);
+      ctx.clearRect((i % cols) * cell, Math.floor(i / cols) * cell, cell, cell);
+      ctx.drawImage(renderer.domElement, (i % cols) * cell, Math.floor(i / cols) * cell, cell, cell);
+      info.push({ id: it.id, size: [box.max.x - box.min.x, box.max.y - box.min.y, box.max.z - box.min.z], min: [box.min.x, box.min.y, box.min.z], max: [box.max.x, box.max.y, box.max.z] });
+      scene.remove(obj); disposeObj(obj);
+    } catch (e) { info.push({ id: it.id, error: String(e) }); }
+  }
+  return { png: sheet.toDataURL('image/png'), info, w: sheet.width, h: sheet.height };
+};
+window.ready = true;
+</script>

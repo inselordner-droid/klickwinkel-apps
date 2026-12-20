@@ -4,6 +4,7 @@ Apps direkt im Browser starten. Nach dem ersten Öffnen laufen sie auch offline.
 
 | App | Version |
 |---|---|
+| [3D WELTENBAUER](weltenbauer/) | v1 |
 | [BEATLAB](beatlab/) | v4 |
 | [ELTERNKOMPASS](elternkompass/) | v3.2 |
 | [FIGURENTHEATER](figurentheater/) | v5.1 |

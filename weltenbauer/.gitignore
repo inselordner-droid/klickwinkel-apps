@@ -1,0 +1,6 @@
+node_modules
+tests/out/
+tests/import/out/
+tools/assets/_work/log-*
+tools/assets/_work/bounds-*
+.DS_Store

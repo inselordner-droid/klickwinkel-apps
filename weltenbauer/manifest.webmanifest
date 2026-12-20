@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "3D WELTENBAUER – klickwinkel apps",
+  "short_name": "Weltenbauer",
+  "description": "Eigene 3D-Spielwelten bauen, mit Blöcken programmieren, spielen und teilen. Offline, ohne Konto, ohne Tracking.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF8EC",
+  "theme_color": "#FFFDF7",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable" }
+  ]
+}
