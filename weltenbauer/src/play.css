@@ -34,3 +34,6 @@ h1,h2,h3{font-family:var(--head);margin:0;line-height:1.1;font-weight:800}
 .pm{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--paper);gap:6px;text-align:center;padding:20px}.pm .lg{width:min(30vmin,150px)}.pm small{color:var(--mintd);font-family:var(--head);font-weight:800;font-size:18px}.pm h1{font-size:clamp(32px,8vw,64px);text-wrap:balance}.pm p{margin:0 0 18px;color:var(--ink2)}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
 @media(max-width:480px){.rt-pad .pr{flex-direction:row-reverse;flex-wrap:wrap-reverse;max-width:160px}.rt-pad .pr .big{order:-1}.m-car .pl .pb{width:66px}}
+/* kein Doppeltipp-Zoom; im Spiel gar keine Browser-Gesten; Eingabefelder ab 16 px, sonst zoomt Safari beim Antippen */
+html{touch-action:manipulation}body[data-scr=play],body[data-scr=play] *{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+@media(pointer:coarse){input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{font-size:16px!important}}

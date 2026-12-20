@@ -3,6 +3,7 @@ import { GENRES, SKIES, GROUNDS, MUSIC, HARD_MAX, STEP, newWorld, limits, pinHas
 import { Store, Settings, exportWelt, importWelt, download, fileName } from './store.js';
 import { Cat, KATS, loadCatalog, search, thumbStyle, addOwn, dropOwn, forget } from './models.js';
 import { ic, LOGO } from './icons.js';
+import { noZoom } from './nozoom.js';
 import { BEH, BEHX, GROUPS } from './behaviors.js';
 import { DEF, params, heads, addStacks, KEYS } from './blockdefs.js';
 import { Editor } from './editor.js';
@@ -170,7 +171,7 @@ function renameRefs(o, n) { if (o.name === n || S.W.objs.some(q => q !== o && q.
 addEventListener('dragover', e => { if (S.scr !== 'play' && e.dataTransfer && [...e.dataTransfer.types].includes('Files')) e.preventDefault(); });
 addEventListener('drop', e => { const f = e.dataTransfer && [...e.dataTransfer.files]; if (!f || !f.length) return; e.preventDefault(); if (f[0].name.endsWith('.welt')) openFile(f[0]); else if (S.scr === 'edit') takeFiles(f); });
 addEventListener('pagehide', () => { if (S.scr === 'edit') { if (S.blk) S.blk.flush(); if (saveT) saveNow(); } }); document.addEventListener('visibilitychange', () => { if (document.hidden && S.scr === 'edit') { if (S.blk) S.blk.flush(); if (saveT) saveNow(); } });
-addEventListener('gesturestart', e => e.preventDefault());
+noZoom(() => S.scr === 'play' || S.scr === 'edit');
 
 (async function boot() {
   $('#splash .logo').innerHTML = LOGO; const t0 = performance.now(); await Promise.all([Store.open(), loadCatalog()]); await home(); const sp = $('#splash'), out = () => { sp.classList.add('out'); setTimeout(() => sp.remove(), 500); }; setTimeout(out, Math.max(0, 1300 - (performance.now() - t0))); sp.addEventListener('click', out, { once: true });
