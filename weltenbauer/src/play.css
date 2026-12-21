@@ -37,3 +37,9 @@ h1,h2,h3{font-family:var(--head);margin:0;line-height:1.1;font-weight:800}
 /* kein Doppeltipp-Zoom; im Spiel gar keine Browser-Gesten; Eingabefelder ab 16 px, sonst zoomt Safari beim Antippen */
 html{touch-action:manipulation}body[data-scr=play],body[data-scr=play] *{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media(pointer:coarse){input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{font-size:16px!important}}
+/* Pappbrille */
+.rt-vrb{display:none}@media(pointer:coarse){.rt-vrb{display:grid}}
+.rt-ui.vr .rt-top,.rt-ui.vr .rt-pad,.rt-ui.vr .rt-title,.rt-ui.vr .rt-says,.rt-ui.vr .rt-cross,.rt-ui.vr .rt-menu,.rt-ui.vr .rt-flash{display:none!important}
+.rt-vr{position:absolute;inset:0;pointer-events:auto;touch-action:none}.rt-vrx{position:absolute;top:calc(6px + var(--st));left:50%;transform:translateX(-50%);pointer-events:auto;background:rgba(43,38,89,.7);color:#fff;border-radius:12px;padding:8px 14px;font-weight:800}
+.rt-vrc{position:absolute;inset:0;display:none;place-items:center;align-content:center;gap:8px;background:rgba(43,38,89,.6);text-align:center}.rt-vrc.on{display:grid}.rt-vrc b{font-size:96px;line-height:1}.rt-vrc span{font-size:20px;padding:0 20px}
+.rt-box .vri{align-self:center;font-weight:800}.rt-box .vrh{font-size:15px;color:var(--ink2);margin:0}
