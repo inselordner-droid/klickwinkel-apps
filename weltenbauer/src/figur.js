@@ -48,15 +48,17 @@ const flat = new Map(), plain = c => { if (!flat.has(c)) flat.set(c, new THREE.M
 const H = [0, .43, 0], R = .5, ball = (r, x, y, z, sx = 1, sy = 1, sz = 1) => { const g = new THREE.IcosahedronGeometry(r, 2); g.scale(sx, sy, sz); g.translate(x, y, z); return g; };
 const cap = (r, th = Math.PI * .5, tilt = -.35) => { const g = new THREE.SphereGeometry(r, 20, 10, 0, Math.PI * 2, 0, th); g.rotateX(tilt); { const a = g.attributes.position; for (let i = 0; i < a.count; i++) { const x = a.getX(i) / r, y = a.getY(i) / r, z = a.getZ(i) / r, k = r / (Math.abs(x) ** 3 + Math.abs(y) ** 3 + Math.abs(z) ** 3) ** (1 / 3); a.setXYZ(i, x * k, y * k * 1.03, z * k); } g.computeVertexNormals(); } /* Kopf ist eher ein runder Würfel */ g.translate(...H); return g; };
 const HAIR = {
-  zopf: () => [cap(R * 1.09), ball(.13, 0, .72, -.5), ball(.17, 0, .5, -.66, .8, 1.5, .8), ball(.11, 0, .22, -.68, .8, 1.5, .8)],
-  zoepfe: () => [cap(R * 1.09), ...[-1, 1].flatMap(s => [ball(.15, s * .55, .5, -.14), ball(.13, s * .64, .27, -.12, .9, 1.4, .9), ball(.09, s * .66, .05, -.1, .9, 1.4, .9)])],
-  dutt: () => [cap(R * 1.09), ball(.22, 0, 1.06, -.2)],
+  zopf: r => [cap(r), ball(.13, 0, .72, -.5), ball(.17, 0, .5, -.66, .8, 1.5, .8), ball(.11, 0, .22, -.68, .8, 1.5, .8)],
+  zoepfe: r => [cap(r), ...[-1, 1].flatMap(s => [ball(.15, s * .55, .5, -.14), ball(.13, s * .64, .27, -.12, .9, 1.4, .9), ball(.09, s * .66, .05, -.1, .9, 1.4, .9)])],
+  dutt: r => [cap(r), ball(.22, 0, 1.06, -.2)],
   locken: () => { const o = [cap(R * 1.05)]; for (let i = 0; i < 34; i++) { const a = i * 2.4, y = 1 - i / 34 * 1.05, r = Math.sqrt(Math.max(0, 1 - y * y)), p = new THREE.Vector3(Math.cos(a) * r, y, Math.sin(a) * r).applyAxisAngle(new THREE.Vector3(1, 0, 0), -.45).multiplyScalar(R * 1.1); o.push(ball(.15, p.x, p.y + H[1], p.z)); } return o; },
   iro: () => Array.from({ length: 8 }, (_, i) => { const a = -1.0 + i * .37, g = new THREE.ConeGeometry(.12, .36, 6); g.scale(.6, 1, 1.2); g.translate(0, R + .12, 0); g.rotateX(-a - .1); g.translate(...H); return g; }),
-  glatze: () => [], kurz: () => [cap(R * 1.09)], bart: () => [cap(R * 1.09)]
+  glatze: () => [], kurz: r => [cap(r)], bart: r => [cap(r)]
 };
+/* Kopfhaut und Augenbrauen: beides steckt sonst im Haar-Teil des Kopfes */
+const SKIN = () => { const g = cap(R * .985, Math.PI * .63, -.84), a = g.attributes.position; for (let i = 0; i < a.count; i++) { const y = a.getY(i); if (y < .42) { const k = Math.max(.6, 1 - (.42 - y) * .75); a.setX(i, a.getX(i) * k); a.setZ(i, a.getZ(i) * k); } } g.computeVertexNormals(); return [g]; }, BROW = () => [-1, 1].map(s => { const b = new THREE.BoxGeometry(.15, .035, .05); b.rotateZ(s * -.12); b.translate(s * .17, .56, .475); return b; });
 const HATS = {
-  krone: () => { const o = [new THREE.CylinderGeometry(.36, .34, .16, 18, 1, true)]; for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2, g = new THREE.ConeGeometry(.09, .2, 4); g.translate(Math.sin(a) * .35, .17, Math.cos(a) * .35); o.push(g); } o.forEach(g => g.translate(0, 1.03, 0)); return o; },
+  krone: () => { const o = [new THREE.CylinderGeometry(.36, .34, .16, 18, 1, true)]; for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2, g = new THREE.ConeGeometry(.09, .2, 4); g.translate(Math.sin(a) * .35, .17, Math.cos(a) * .35); o.push(g); } o.forEach(g => g.translate(0, .95, 0)); return o; },
   kappe: () => { const v = new THREE.CylinderGeometry(.34, .34, .05, 20, 1, false, -Math.PI / 2, Math.PI); v.scale(1, 1, 1.05); v.rotateX(.12); v.translate(0, .6, .42); return [cap(R * 1.16, Math.PI * .44, -.12), v, ball(.05, 0, 1.04, -.05)]; }
 };
 const glasses = () => [-1, 1].flatMap(s => { const t = new THREE.TorusGeometry(.13, .025, 8, 20); t.translate(s * .17, .38, .53); const b = new THREE.BoxGeometry(.02, .025, .42); b.translate(s * .43, .4, .33); return [t, b]; }).concat((() => { const b = new THREE.BoxGeometry(.1, .025, .025); b.translate(0, .4, .54); return b; })());
@@ -73,18 +75,18 @@ export async function buildFigur(load, urlOf) {
   return root;
 }
 const bald = new WeakMap();
-/* Kopf ohne Haare: Dreiecke im Haar-Feld der Textur weglassen */
-function noHair(g) { if (!bald.has(g)) { const n = g.clone(), u = g.attributes.uv, ix = g.index, o = []; for (let i = 0; i < ix.count; i += 3) { const a = ix.getX(i); if (!(Math.floor(u.getX(a) * 8) === 1 && Math.floor(u.getY(a) * 4) === 0)) o.push(a, ix.getX(i + 1), ix.getX(i + 2)); } n.setIndex(o); bald.set(g, n); } return bald.get(g); }
+/* Kopf ohne Haare: Dreiecke im Haar-Feld der Textur weglassen; top = nur oben, wo sonst Haare durch den Hut stechen */
+function noHair(g, top) { const key = top ? 'top' : 'all', C = bald.get(g) || bald.set(g, {}).get(g); if (!C[key]) { g.computeBoundingBox(); const y0 = g.boundingBox.min.y, lim = top ? y0 + (g.boundingBox.max.y - y0) * .74 : -1e9, n = g.clone(), u = g.attributes.uv, P = g.attributes.position, ix = g.index, o = []; for (let i = 0; i < ix.count; i += 3) { const a = ix.getX(i), b = ix.getX(i + 1), c = ix.getX(i + 2); if (!(Math.floor(u.getX(a) * 8) === 1 && Math.floor(u.getY(a) * 4) === 0 && Math.max(P.getY(a), P.getY(b), P.getY(c)) > lim)) o.push(a, b, c); } n.setIndex(o); C[key] = n; } return C[key]; }
 /* Geklonte Vorlage nach f anziehen: überflüssige Teile entfernen, Farben setzen, Frisur an den Kopfknochen hängen */
 export function dress(root, fig) {
-  const f = cleanFig(fig), C = f.col, HM = { kurz: 'Knight_Head', wild: 'Rogue_Head', lang: 'Mage_Head', kapuze: 'Rogue_Head_Hooded' }, own = !HM[f.h] || (f.m && f.h === 'kurz'), hd = own ? 'Barbarian_Head' : HM[f.h], hood = f.h === 'kapuze', out = []; let head = null;
+  const f = cleanFig(fig), C = f.col, HM = { kurz: 'Knight_Head', wild: 'Rogue_Head', lang: 'Mage_Head', kapuze: 'Rogue_Head_Hooded' }, own = !HM[f.h] || (f.m && f.h === 'kurz'), hd = own ? (f.h === 'bart' ? 'Barbarian_Head' : 'Knight_Head') : HM[f.h], hood = f.h === 'kapuze', eng = f.m && !HATS[f.m] /* Helm und Mützen sitzen eng: darunter das eigene Haar des Kopfes statt einer Frisur */, kahl = f.h === 'glatze' || f.h === 'iro', out = []; let head = null;
   const cap = f => ({ rogue: 'Rogue', mage: 'Mage', barbarian: 'Barbarian', knight: 'Knight' })[f], B = cap(f.b), L = cap(f.l);
   root.traverse(o => { if (o.isBone && o.name === 'head') head = o; if (!o.isMesh) return; const n = o.name, mod = MODEL[n.split('_')[0]]; let r = null;
     if (n === hd) r = hood ? HOOD : HEAD; else if (n === B + '_Body' || n === B + '_ArmLeft' || n === B + '_ArmRight') r = BODY[f.b]; else if (n === L + '_LegLeft' || n === L + '_LegRight') r = LEGS[f.l]; else if (n === B + '_Cape' && f.c) r = CAPE; else if (n === f.m && !hood) r = HAT[n]; else if (n && (n === f.r || n === f.s)) r = {};
-    if (!r) { out.push(o); return; } if (n === hd && own && f.h !== 'bart') o.geometry = noHair(o.geometry);
+    if (!r) { out.push(o); return; } if (n === hd && own && f.h !== 'bart') o.geometry = noHair(o.geometry, eng && !kahl);
     const src = mod || { '1H_Sword': 'knight', Round_Shield: 'knight', '1H_Axe': 'barbarian', '2H_Staff': 'mage', '1H_Crossbow': 'rogue' }[n]; o.material = paint(src, r, C); });
   for (const o of out) o.removeFromParent();
   const add = (k, fn, c) => { for (const g of geos(k, fn)) { const m = new THREE.Mesh(g, plain(c)); m.castShadow = true; head.add(m); } };
-  if (head) { if (own) { const k = !f.m ? f.h : f.h === 'iro' ? 'glatze' : f.h === 'dutt' || f.h === 'locken' ? 'kurz' : f.h; add('h' + k, HAIR[k], C.haar || (f.h === 'bart' ? '#9B948C' : '#8E5A33')); } if (HATS[f.m] && !hood) add('m' + f.m, HATS[f.m], C.hut || (f.m === 'krone' ? '#F7C948' : '#E2654F')); if (f.g) add('brille', glasses, '#2B2659'); }
+  if (head) { /* unter jeder eigenen Frisur eine Kopfhaut: ohne Haar-Dreiecke ist der Kopf oben offen */ if (own && f.h !== 'bart' && (!eng || kahl)) { if (!eng) add('haut', SKIN, C.haut || '#F7C3A0'); add('braue', BROW, C.haar || '#5A3825'); } if (own) { const k = !f.m ? f.h : f.h === 'iro' ? 'glatze' : f.h === 'dutt' || f.h === 'locken' ? 'kurz' : f.h; add('h' + k + (eng ? '-' : ''), () => eng ? HAIR[k](R).filter(g => { g.computeBoundingBox(); return g.boundingBox.max.y < .75; }) : HAIR[k](R * 1.09), C.haar || (f.h === 'bart' ? '#9B948C' : '#8E5A33')); } if (HATS[f.m] && !hood) add('m' + f.m, HATS[f.m], C.hut || (f.m === 'krone' ? '#F7C948' : '#E2654F')); if (f.g) add('brille', glasses, '#2B2659'); }
   return root;
 }

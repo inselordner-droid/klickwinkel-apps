@@ -86,7 +86,7 @@ export async function worldUSDZ(ed, { real = false, size = .7 } = {}) {
   const { USDZExporter } = await import('three/addons/exporters/USDZExporter.js');
   const root = new THREE.Group(), inner = new THREE.Group(); root.name = 'Welt'; root.add(inner);
   const take = top => { if (!top) return; top.updateMatrixWorld(true); top.traverse(m => { if (m.isMesh && shown(m, top)) addMesh(inner, m); }); };
-  take(ed.view.terrain && ed.view.terrain.group); take(ed.view.water);
+  take(ed.view.terrain && ed.view.terrain.solid()); { const w = ed.view.water; if (w) { const a = w.userData.area, m = new THREE.Mesh(new THREE.PlaneGeometry(a.w, a.d).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: w.material.color, emissive: w.material.emissive, transparent: true, opacity: w.material.opacity, roughness: .25 })); m.position.set(a.x0 + a.w / 2, w.position.y, a.z0 + a.d / 2); take(m); } }
   for (const n of ed.nodes.values()) { const o = n.o; if (!n.node || n.dead || o.tpl || (/^sys\//.test(o.m) && o.m !== 'sys/text')) continue; take(n.node); }
   if (!inner.children.length) throw new Error('Die Welt ist noch leer.');
   inner.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(inner), sz = b.getSize(new THREE.Vector3()), c = b.getCenter(new THREE.Vector3());

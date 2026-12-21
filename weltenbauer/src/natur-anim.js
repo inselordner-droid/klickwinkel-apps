@@ -1,9 +1,7 @@
-/* Natürliche Bewegung beim Spielen: Pflanzen wiegen sich im Wind (Vertex-Shader), Wasser hat Wellen (siehe view.js).
-   Nur im Spiel aktiv – im Editor bleiben alle Materialien unverändert. */
+/* Natürliche Bewegung im Vertex-Shader: Pflanzen wiegen sich im Wind, Fahnen und Banner wehen; Wasser siehe view.js.
+   Gesteuert von leben.js: wind, flag, wave = 0 schaltet aus, ohne dass Materialien neu übersetzt werden. */
 import * as THREE from 'three';
-export const NATUR = { time: { value: 0 } };
-/** Jedes Bild beim Spielen: Zeit in Sekunden */
-export function natureTick(t) { NATUR.time.value = t; }
+export const NATUR = { time: { value: 0 }, wave: { value: 1 }, wind: { value: 1 }, flag: { value: 1 } };
 
 /* Welche Natur-Objekte sich bewegen und wie stark: amp = Auslenkung an der Spitze (Anteil der Höhe), fl = Flattern der Blätter/Spitzen */
 const PROF = {
@@ -25,7 +23,7 @@ export function windProfile(it) {
 }
 
 const VERT_DECL = `
-uniform float uTime; uniform mat4 uRel; uniform mat3 uRelI; uniform float uH, uY0, uAmp, uFl, uSp;
+uniform float uTime; uniform mat4 uRel; uniform mat3 uRelI; uniform float uH, uY0, uAmp, uFl, uSp, uOn; uniform vec3 uSp2;
 `;
 const VERT_MAIN = `
 {
@@ -46,30 +44,54 @@ const VERT_MAIN = `
   float fp = dot(rp.xyz, vec3(7.1, 5.3, 6.2));
   vec3 fl = vec3(sin(uTime * uSp + fp), 0.35 * sin(uTime * uSp * 1.3 + fp * 1.7), cos(uTime * uSp * 0.9 + fp * 1.3)) * uFl * uH * hn * (0.45 + 0.55 * gust);
   vec3 d = vec3(lean.x, -0.5 * dot(lean, lean) / max(uH * max(hn, 0.25), 0.01), lean.y) + fl;
-  transformed += uRelI * d;
+  transformed += uRelI * d * uOn;
 }
 `;
+/* Fahne an der Stange: je weiter weg von der Stange, desto stärker, quer zum Tuch. Banner: hängt oben fest, schwingt unten. */
+const VERT_FLAG = `
+{
+  vec4 rp = uRel * vec4(position, 1.0);
+  #ifdef USE_INSTANCING
+    vec3 org = (modelMatrix * instanceMatrix)[3].xyz;
+  #else
+    vec3 org = modelMatrix[3].xyz;
+  #endif
+  float o = org.x * 0.7 + org.z * 0.9; vec3 d;
+  if (uFl > 0.5) { float w = clamp((uY0 + uH - rp.y) / uH, 0.0, 1.0); d = vec3(0.0, 0.0, (0.6 * sin(uTime * 1.7 + o + rp.y / uH * 2.5) + 0.4 * sin(uTime * 2.9 + o + rp.x * 5.0)) * uAmp * uH * w * w); }
+  else { vec2 q = rp.xz - uSp2.xy; float r = length(q), k = smoothstep(0.12, 1.0, r / uSp2.z) * step(uY0 + uH * 0.35, rp.y); vec2 n = r > 0.001 ? vec2(-q.y, q.x) / r : vec2(0.0); float s = (sin(uTime * 5.2 - r / uSp2.z * 5.0 + o) + 0.35 * sin(uTime * 8.3 - r / uSp2.z * 8.0 + rp.y * 3.0)) * uAmp * uSp2.z * k; d = vec3(n.x * s, abs(s) * -0.18, n.y * s); }
+  transformed += uRelI * d * uOn;
+}
+`;
+export function flagKind(it) { const s = it.id; return /\/banner_/.test(s) ? 'banner' : /mittelalter\/flag_|plattform\/flag$|proc\/(checkpoint|ziel)-fahne/.test(s) ? 'fahne' : null; }
 const cache = new Map();
-function windMat(src, mesh, rel, rinv3, H, Y0, p, prof) {
-  const k = src.uuid + '|' + mesh.geometry.uuid + '|' + prof;
+function shaderMat(src, mesh, rel, rinv3, key, U, on, main, art) {
+  const k = src.uuid + '|' + mesh.geometry.uuid + '|' + key;
   let m = cache.get(k); if (m) return m;
-  m = src.clone(); m.userData = { ...m.userData, wind: prof };
+  m = src.clone(); m.userData = { ...m.userData, wind: key };
   m.onBeforeCompile = sh => {
-    Object.assign(sh.uniforms, { uTime: NATUR.time, uRel: { value: rel }, uRelI: { value: rinv3 }, uH: { value: H }, uY0: { value: Y0 }, uAmp: { value: p.amp }, uFl: { value: p.fl }, uSp: { value: p.sp } });
-    sh.vertexShader = VERT_DECL + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n' + VERT_MAIN);
+    Object.assign(sh.uniforms, { uTime: NATUR.time, uOn: on, uRel: { value: rel }, uRelI: { value: rinv3 } }, U);
+    sh.vertexShader = VERT_DECL + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n' + main);
   };
-  m.customProgramCacheKey = () => 'natur-wind-1';
+  m.customProgramCacheKey = () => 'natur-' + art + '-2';
   cache.set(k, m); return m;
+}
+const val = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, { value: v }]));
+/* Alle Netze eines Objekts mit ihrer Lage im Objekt und der gemeinsamen Box */
+function parts(root) {
+  root.updateMatrixWorld(true); const inv = new THREE.Matrix4().copy(root.matrixWorld).invert(), meshes = [], box = new THREE.Box3(), b = new THREE.Box3();
+  root.traverse(x => { if (!x.isMesh || x.isSkinnedMesh || x.isInstancedMesh || !x.geometry) return; if (!x.geometry.boundingBox) x.geometry.computeBoundingBox(); const rel = new THREE.Matrix4().multiplyMatrices(inv, x.matrixWorld); b.copy(x.geometry.boundingBox).applyMatrix4(rel); box.union(b); meshes.push([x, rel]); });
+  return !meshes.length || box.isEmpty() ? null : { meshes, box, H: Math.max(.05, box.max.y - box.min.y) };
+}
+function each(P, f) { for (const [x, rel] of P.meshes) { const r3 = new THREE.Matrix3().setFromMatrix4(new THREE.Matrix4().copy(rel).invert()), one = m => m.isShaderMaterial || m.isRawShaderMaterial || m.isPointsMaterial || m.isLineBasicMaterial ? m : f(m, x, rel, r3); x.material = Array.isArray(x.material) ? x.material.map(one) : one(x.material); } }
+/** Lässt Fahnen und Banner wehen */
+export function flagify(root, it) {
+  const kind = flagKind(it), P = kind && parts(root); if (!P) return; const Y0 = P.box.min.y, H = P.H, v = new THREE.Vector3(); let px = 0, pz = 0, n = 0, R = .1;
+  /* Stange = dort, wo das Modell am höchsten ist */
+  if (kind === 'fahne') for (const go of [0, 1]) { for (const [x, rel] of P.meshes) { const a = x.geometry.attributes.position; for (let i = 0; i < a.count; i++) { v.fromBufferAttribute(a, i).applyMatrix4(rel); if (!go) { if (v.y > Y0 + H * .985) { px += v.x; pz += v.z; n++; } } else if (v.y > Y0 + H * .4) R = Math.max(R, Math.hypot(v.x - px, v.z - pz)); } } if (!go && n) { px /= n; pz /= n; } }
+  each(P, (m, x, rel, r3) => shaderMat(m, x, rel, r3, kind, val({ uH: H, uY0: Y0, uAmp: kind === 'banner' ? .05 : .13, uFl: kind === 'banner' ? 1 : 0, uSp: 1, uSp2: new THREE.Vector3(px, pz, R) }), NATUR.flag, VERT_FLAG, 'fahne'));
 }
 /** Gibt Pflanzen (Bäume, Büsche, Gras, Blumen …) Wind-Materialien. root: Objekt-Knoten, it: Katalog-Eintrag */
 export function windify(root, it) {
-  const prof = windProfile(it); if (!prof) return; const p = PROF[prof];
-  root.updateMatrixWorld(true); const inv = new THREE.Matrix4().copy(root.matrixWorld).invert(), meshes = [], box = new THREE.Box3(), b = new THREE.Box3();
-  root.traverse(x => { if (!x.isMesh || x.isSkinnedMesh || x.isInstancedMesh || !x.geometry) return; if (!x.geometry.boundingBox) x.geometry.computeBoundingBox(); const rel = new THREE.Matrix4().multiplyMatrices(inv, x.matrixWorld); b.copy(x.geometry.boundingBox).applyMatrix4(rel); box.union(b); meshes.push([x, rel]); });
-  if (!meshes.length || box.isEmpty()) return; const H = Math.max(.05, box.max.y - box.min.y), Y0 = box.min.y;
-  for (const [x, rel] of meshes) {
-    const rinv3 = new THREE.Matrix3().setFromMatrix4(new THREE.Matrix4().copy(rel).invert());
-    const one = m => m.isShaderMaterial || m.isRawShaderMaterial || m.isPointsMaterial || m.isLineBasicMaterial ? m : windMat(m, x, rel, rinv3, H, Y0, p, prof + '|' + H.toFixed(2));
-    x.material = Array.isArray(x.material) ? x.material.map(one) : one(x.material);
-  }
+  const prof = windProfile(it), P = prof && parts(root); if (!P) return; const p = PROF[prof];
+  each(P, (m, x, rel, r3) => shaderMat(m, x, rel, r3, prof + '|' + P.H.toFixed(2), val({ uH: P.H, uY0: P.box.min.y, uAmp: p.amp, uFl: p.fl, uSp: p.sp, uSp2: new THREE.Vector3() }), NATUR.wind, VERT_MAIN, 'wind'));
 }

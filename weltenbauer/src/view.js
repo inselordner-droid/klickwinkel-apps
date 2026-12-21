@@ -4,21 +4,25 @@ import { SKIES } from './world.js';
 import { Terrain } from './terrain.js';
 import { Settings } from './store.js';
 import { NATUR } from './natur-anim.js';
-/* Wellen beim Spielen: drei Sinuswellen (Welt-Koordinaten, daher nahtlos), Normalen analytisch; Lava langsamer mit glühendem Pulsieren */
-function waveMat(m, lava) {
-  const sp = lava ? .35 : 1, amp = lava ? .6 : 1;
+/* Wasser: rund um den Betrachter liegt ein feines Netz mit echten Wellen, weiter weg bleibt die Fläche glatt und nur das Licht spielt
+   (Normalen je Bildpunkt aus denselben drei Sinuswellen, in Welt-Koordinaten und daher nahtlos). So bleibt es bei jeder Weltgröße gleich schnell.
+   NATUR.wave = 0 schaltet die Wellen aus, ohne neu zu übersetzen. Lava ist langsamer und glüht. */
+const FEIN = 56;
+function waterGeo() { const L = [-2000]; for (let i = -FEIN; i <= FEIN; i++) L.push(i); L.push(2000); const n = L.length, p = new Float32Array(n * n * 3), ix = []; let k = 0; for (const z of L) for (const x of L) { p[k] = x; p[k + 2] = z; k += 3; } for (let z = 0; z < n - 1; z++) for (let x = 0; x < n - 1; x++) { const a = z * n + x; ix.push(a, a + n, a + 1, a + 1, a + n, a + n + 1); } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(n * n * 3).fill(1).map((_, i) => i % 3 === 1 ? 1 : 0), 3)); g.setIndex(ix); return g; }
+const WAVES = `uniform float uTime, uSp, uAmp, uWave;
+vec3 wave(vec2 d, float k, float a, float o, vec2 p) { float ph = dot(d, p) * k - sqrt(9.8 * k) * .6 * uSp * uTime + o; return vec3(a * sin(ph), d * (a * k * cos(ph))); }
+vec3 waves(vec2 p) { return (wave(normalize(vec2(1., .3)), .70, .045, 0., p) + wave(normalize(vec2(-.4, 1.)), 1.14, .03, 1.7, p) + wave(normalize(vec2(.7, .7)), 2.4, .017, 4.1, p)) * uAmp * uWave; }
+`;
+function waveMat(m, lava, U) {
   m.onBeforeCompile = sh => {
-    sh.uniforms.uTime = NATUR.time; sh.uniforms.uSp = { value: sp }; sh.uniforms.uAmp = { value: amp }; sh.uniforms.uLava = { value: lava ? 1 : 0 };
-    sh.vertexShader = `uniform float uTime, uSp, uAmp; varying float vWh;
-vec3 wave(vec2 d, float k, float a, float o, vec2 p, float t) { float ph = dot(d, p) * k - sqrt(9.8 * k) * .6 * uSp * t + o; return vec3(a * uAmp * sin(ph), d * (a * uAmp * k * cos(ph))); }
-vec3 waves(vec2 p, float t) { return wave(normalize(vec2(1., .3)), .70, .045, 0., p, t) + wave(normalize(vec2(-.4, 1.)), 1.14, .03, 1.7, p, t) + wave(normalize(vec2(.7, .7)), 2.4, .017, 4.1, p, t); }
-` + sh.vertexShader.replace('#include <beginnormal_vertex>', `#include <beginnormal_vertex>
-vec3 wv = waves((modelMatrix * vec4(position, 1.)).xz, uTime); vWh = wv.x; objectNormal = normalize(vec3(-wv.y, 1., -wv.z));`).replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed.y += wv.x;');
-    sh.fragmentShader = 'uniform float uTime, uLava; varying float vWh;\n' + sh.fragmentShader.replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
-totalEmissiveRadiance *= 1. + uLava * (.3 * sin(uTime * 1.3) + .12 * sin(uTime * 2.9 + 1.) + .1 * sin(uTime * .7 + vWh * 20.));
-diffuseColor.rgb *= 1. + vWh * 1.2;`);
+    Object.assign(sh.uniforms, U, { uTime: NATUR.time, uWave: NATUR.wave, uSp: { value: lava ? .35 : 1 }, uAmp: { value: lava ? .6 : 1 }, uLava: { value: lava ? 1 : 0 } });
+    sh.vertexShader = WAVES + 'uniform vec2 uC; uniform vec4 uArea; varying vec2 vWp;\n' + sh.vertexShader.replace('#include <begin_vertex>', `vec3 transformed = position; vWp = clamp(uC + position.xz, uArea.xy, uArea.zw); transformed.xz = vWp; transformed.y = waves(vWp).x * (1. - smoothstep(${(FEIN * .6).toFixed(1)}, ${(FEIN - 2).toFixed(1)}, length(vWp - uC)));`);
+    sh.fragmentShader = WAVES + 'uniform float uLava; varying vec2 vWp; vec3 wv; float wNah;\n' + sh.fragmentShader.replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
+wv = waves(vWp); wNah = 1. - smoothstep(60., 260., vViewPosition.z); normal = normalize((viewMatrix * vec4(-wv.y * wNah, 1., -wv.z * wNah, 0.)).xyz);`).replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+totalEmissiveRadiance *= 1. + uLava * uWave * (.3 * sin(uTime * 1.3) + .12 * sin(uTime * 2.9 + 1.) + .1 * sin(uTime * .7 + wv.x * 20.));
+diffuseColor.rgb *= 1. + wv.x * (1. + 2.2 * wNah);`);
   };
-  m.customProgramCacheKey = () => 'natur-wasser-1';
+  m.customProgramCacheKey = () => 'natur-wasser-2';
 }
 export class View {
   constructor(host) {
@@ -42,13 +46,13 @@ export class View {
   env(W, play) {
     const e = W.env, s = SKIES[e.sky] || SKIES.tag, u = this.sky.material.uniforms; u.a.value.set(s.top); u.b.value.set(s.bot); u.s.value = s.stars ? 1 : 0;
     this.sun.color.set(s.sun); this.sun.intensity = s.si; this.hemi.color.set(s.bot).lerp(new THREE.Color('#fff'), .5); this.hemi.groundColor.set(s.stars ? '#3a3a55' : '#9b8a78'); this.hemi.intensity = s.hi;
-    const far = e.fog ? (play ? 130 / e.fog : 420) : 2000; this.scene.fog = new THREE.Fog(s.fog, far * .35, far); this.dirty = true;
+    const big = Math.max(W.area.w, W.area.d), far = e.fog ? (play ? 130 / e.fog : Math.max(420, big * 3.2)) : 3000; this.cam.far = play ? (e.fog ? Math.min(900, Math.max(180, far * 1.3)) : 900) : Math.max(900, big * 3.2); this.cam.updateProjectionMatrix(); this.play = !!play; this.scene.fog = new THREE.Fog(s.fog, far * .35, far); this.dirty = true;
     if (this.water) { this.scene.remove(this.water); this.water.geometry.dispose(); this.water.material.dispose(); this.water = null; }
-    if (e.water != null) { const a = W.area, lava = e.waterKill === true; const mat = new THREE.MeshStandardMaterial({ color: lava ? '#F0592B' : '#3FA9E0', emissive: lava ? '#C23A10' : '#000', transparent: true, opacity: lava ? .95 : .68, roughness: .25, depthWrite: false }); if (play) waveMat(mat, lava); this.water = new THREE.Mesh(play ? new THREE.PlaneGeometry(a.w, a.d, Math.max(1, Math.min(128, Math.ceil(a.w))), Math.max(1, Math.min(128, Math.ceil(a.d)))).rotateX(-Math.PI / 2) : new THREE.PlaneGeometry(a.w, a.d).rotateX(-Math.PI / 2), mat); this.water.position.set(a.x0 + a.w / 2, e.water, a.z0 + a.d / 2); this.water.name = 'water'; this.scene.add(this.water); }
+    if (e.water != null) { const a = W.area, lava = e.waterKill === true; const mat = new THREE.MeshStandardMaterial({ color: lava ? '#F0592B' : '#3FA9E0', emissive: lava ? '#C23A10' : '#000', transparent: true, opacity: lava ? .95 : .68, roughness: .25, depthWrite: false }); this.waterU = { uC: { value: new THREE.Vector2() }, uArea: { value: new THREE.Vector4(a.x0, a.z0, a.x0 + a.w, a.z0 + a.d) } }; waveMat(mat, lava, this.waterU); this.water = new THREE.Mesh(waterGeo(), mat); this.water.frustumCulled = false; this.water.raycast = () => { }; this.water.position.y = e.water; this.water.userData.area = a; this.water.name = 'water'; this.scene.add(this.water); }
   }
   ground(W) { if (!this.terrain) { this.terrain = new Terrain(W); this.scene.add(this.terrain.group); } else this.terrain.rebuild(W); this.dirty = true; }
   sunAt(p, r = 30) { const s = this.sun, c = s.shadow.camera; s.target.position.copy(p); s.position.set(p.x + 26, p.y + 48, p.z + 20); if (c.right !== r) { c.left = -r; c.right = r; c.top = r; c.bottom = -r; c.near = 1; c.far = 140; c.updateProjectionMatrix(); } }
-  render() { this.sky.position.copy(this.cam.position); this.r.render(this.scene, this.cam); this.dirty = false; }
+  render() { this.sky.position.copy(this.cam.position); this.sky.scale.setScalar(Math.min(1, this.cam.far / 800)); if (this.water) { const p = this.look || this.cam.position; this.waterU.uC.value.set(Math.round(p.x), Math.round(p.z)); } this.r.render(this.scene, this.cam); this.dirty = false; }
   shot(w = 480, h = 320) { this.render(); const c = document.createElement('canvas'); c.width = w; c.height = h; const s = this.r.domElement, k = Math.max(w / s.width, h / s.height); c.getContext('2d').drawImage(s, (w - s.width * k) / 2, (h - s.height * k) / 2, s.width * k, s.height * k); return c.toDataURL('image/jpeg', .72); }
   dispose() { this.ro.disconnect(); this.terrain && this.terrain.dispose(); this.sky.geometry.dispose(); this.sky.material.dispose(); this.r.dispose(); this.r.forceContextLoss(); this.r.domElement.remove(); this.off = true; }
 }

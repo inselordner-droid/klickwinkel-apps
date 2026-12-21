@@ -123,8 +123,9 @@ export function at(p, r, s, fn) {
 }
 // Spiegelt alles, was fn() erzeugt, an der YZ-Ebene (x → -x) und fügt die Kopie hinzu
 export function mir(fn) {
-  const a = M.p.length; fn(); const b = M.p.length;
+  const a = M.p.length, np = (M.parts || []).length; fn(); const b = M.p.length;
   for (let i = a; i < b; i += 9) for (const k of [0, 6, 3]) { M.p.push(-M.p[i + k], M.p[i + k + 1], M.p[i + k + 2]); M.c.push(M.c[i + k], M.c[i + k + 1], M.c[i + k + 2]); }
+  for (const q of (M.parts || []).slice(np)) M.parts.push({ ...q, a: q.a + (b - a) / 3, b: q.b + (b - a) / 3, pivot: q.pivot && [-q.pivot[0], q.pivot[1], q.pivot[2]] }); /* drehbare Teile mitspiegeln */
 }
 // n Kopien um die Y-Achse: fn(i) baut Teil i, jede Kopie wird um 2π·i/n gedreht
 export function rad(n, fn, a0 = 0) { for (let i = 0; i < n; i++) at([0, 0, 0], [0, a0 + TAU * i / n, 0], 1, () => fn(i)); }

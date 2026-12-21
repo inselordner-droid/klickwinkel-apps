@@ -21,6 +21,10 @@ Jump’n’Run, Ego-Shooter, Rennspiel, Strategiespiel und neu:
 
 Physik (Fertiges Verhalten „Physik“ und eigene Block-Kategorie „Physik“): Bälle und Kisten aus Holz, Gummi, Eis, Stein, Metall oder Ballon, Wippe, Pendel (Abrissbirne), Drehkreuz mit Motor, Dominosteine, Förderband, Wind, Mond-Schwerkraft, Auftrieb im Wasser, explosive Fässer, Druckplatten.
 
+Lebendige Welt (Bereich „Welt“): Bäume und Pflanzen im Wind, wehende Fahnen, Wellen und Brunnen, schaukelnde Boote, rauchende Schornsteine, flackerndes Feuer, drehende Mühlen und Windräder, rollende Autoreifen. Jede Bewegung hat einen eigenen Schalter je Welt; ein einzelnes Objekt lässt sich unter „Auswahl“ anhalten. „Bewegung auch beim Bauen zeigen“ gilt nur für das eigene Gerät.
+
+Die Baufläche wächst bis 600 × 600 m.
+
 ## Einfach, Profi und Hilfe bei Fehlern
 
 - **Einfach/Profi:** Bei den Blöcken sind am Anfang nur 21 wichtige zu sehen. „Profi“ zeigt alle. Schon gebaute Blöcke bleiben in beiden Ansichten erhalten.
@@ -59,6 +63,8 @@ Braucht Google Chrome.
 | `node tests/spiel.mjs` | spielt alle vier Vorlagen bis zum Ende | 2 min |
 | `node tests/neu.mjs` | Abenteuer, Parcours, Tower Defense, Flug-Parcours und Physik Station für Station | 1 min |
 | `node tests/werkzeug.mjs` | Einfach/Profi, Hinweise, leuchtende Blöcke, Levelwechsel, eigene Figuren und Klänge | 1 min |
+| `node tests/gross.mjs` | größte Baufläche (600 × 600 m): wachsen, malen, speichern, spielen | 30 s |
+| `node tests/leben.mjs` | Bewegungen und ihre Schalter; Teile `bauen`, `spielen`, `export` einzeln startbar | 1,5 min |
 | `node tests/layout.mjs` | alle Ansichten in allen Größen: nichts abgeschnitten oder verdeckt | 2 min |
 | `node tests/import/run.mjs` | 52 Importfälle | 10 s |
 | `node tests/bilder.mjs` | Bilder aller Ansichten in fünf Größen nach `tests/out/` | 1 min |

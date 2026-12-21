@@ -9,7 +9,7 @@ q=(w,h,d,...a)=>bx(w,h,d,0,...a),
 // Seitenprofil [[z,y],…]
 sd=(P,w,x,c,y=0)=>pf(P,w,x,y,0,c,{r:[0,-Q,0]}),
 // Rad, n Stollen
-wh=(r,w,x,z,c,n)=>{n?sd(star(r,r*.88,n).map(p=>[p[0]+z,p[1]+r]),w,x,B):xc(r,w,x,r,z,B);xc(r*.58,w+.06,x,r,z,c,7);xc(r*.2,w+.14,x,r,z,T,4)},
+wh=(r,w,x,z,c,n)=>part('rad','x',()=>{n?sd(star(r,r*.88,n).map(p=>[p[0]+z,p[1]+r]),w,x,B):xc(r,w,x,r,z,B);xc(r*.58,w+.06,x,r,z,c,7);xc(r*.2,w+.14,x,r,z,T,4)},[x,r,z]),
 // Stange von p nach q
 rod=(p,q,r,c)=>{const a=q[0]-p[0],b=q[1]-p[1],d=q[2]-p[2],l=Math.hypot(a,b,d);cy(r,l,...p,c,{sg:4,r:[Math.acos(b/l),Math.atan2(a,d),0]})},
 li=(r,x,y,z,b=E)=>{b&&zc(r*1.25,.1,x,y,z-.04,b,1,6);zc(r,.12,x,y,z,0xfff3b0,.7,6)},

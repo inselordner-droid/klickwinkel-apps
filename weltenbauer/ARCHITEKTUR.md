@@ -10,7 +10,9 @@ Statische PWA ohne Server. Quelltext in `src/` (ES-Module), `npm run build` bün
 | `src/models.js` | Katalog laden, Modelle laden und vervielfältigen |
 | `src/proc.js` | selbst gebaute Modelle (reiner Code) |
 | `src/importer.js` | eigene 3D-Modelle einlesen, alles wird zu GLB |
-| `src/terrain.js` | formbares Gelände |
+| `src/terrain.js` | formbares Gelände in Kacheln zu 40 m; Treffer und Physik rechnen direkt mit dem Höhenfeld |
+| `src/leben.js` | Rauch, Feuer, Drehteile, Räder, Boote für Editor und Spiel; Schalter in `W.env.leben` (fehlt = an, 0 = aus), je Objekt `o.still = 1`; Tabellen für Schornsteine und Drehteile je Modell |
+| `src/natur-anim.js` | Wind und Fahnen im Shader; `NATUR.wind/flag/wave` = 0 schaltet ohne Neuübersetzen aus |
 | `src/editor.js`, `src/ui.js` | Bauen |
 | `src/blocks.js` | Block-Programmierung (Blockly, Zelos-Optik) |
 | `src/interp.js` | führt Block-JSON direkt aus (Generatoren, kein eval) |

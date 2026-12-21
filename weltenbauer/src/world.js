@@ -1,5 +1,5 @@
 /* Weltformat, Baufläche und Admin-Begrenzung */
-export const HARD_MAX = 200;           // größte Kantenlänge in Metern (Leistung)
+export const HARD_MAX = 600;           // größte Kantenlänge in Metern (Leistung)
 export const STEP = 10;                // Erweitern in 10-Meter-Schritten
 export const START = 40;
 /* Welten auf diesem Gerät (für Auswahllisten): [{ id, name }] */
@@ -45,7 +45,8 @@ export function limits(W) { const l = W.limit; return { maxW: Math.min(HARD_MAX,
 /* side: 'x-','x+','z-','z+'; delta in Metern (negativ = verkleinern). Gibt false zurück, wenn die Grenze erreicht ist. */
 export function resize(W, side, delta) {
   const a = W.area, t = W.terrain, L = limits(W), ax = side[0] === 'x';
-  const now = ax ? a.w : a.d, want = now + delta; if (want < STEP || (delta > 0 && want > (ax ? L.maxW : L.maxD))) return false;
+  const now = ax ? a.w : a.d, up = delta > 0; /* große Schritte an der Grenze kürzen */ if (delta > 0) delta = Math.min(delta, (ax ? L.maxW : L.maxD) - now); else delta = Math.max(delta, STEP - now);
+  const want = now + delta; if (up ? delta <= 0 : delta >= 0) return false;
   const neg = side[1] === '-', nw = ax ? want : a.w, nd = ax ? a.d : want, ox = ax && neg ? delta : 0, oz = !ax && neg ? delta : 0;
   const n = newTerrain(nw, nd);
   for (let z = 0; z <= nd; z++) for (let x = 0; x <= nw; x++) {

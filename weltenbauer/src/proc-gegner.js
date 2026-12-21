@@ -1,5 +1,5 @@
 // Gegner, Figuren, Gruselwesen und Tower-Defense-Gebäude (prozedural, low-poly)
-import { D,K,bx,cy,bl,hs,to,rb,lt,ex,pf,at,mir,rad,sh,PI } from './proc-core.js';
+import { D,K,bx,cy,bl,hs,to,rb,lt,ex,pf,at,mir,rad,part,sh,PI } from './proc-core.js';
 const W = 0xffffff,B = 0x16161e,Z = { v: 0 };
 const eye = (x,y,z,r,c = B) => mir(() => { bl(r,r * 1.1,r,x,y,z,W,Z); bl(r * .55,r * .65,r * .4,x,y,z + r * .7,c,Z); });
 const slime = c => { hs(.7,.65,.7,0,0,0,c,{ sg: 10,rg: 4,j: .05,k: 1,c2: sh(c,1.25) }); bl(.14,.08,.1,-.28,.62,.3,W,{ v: 0,r: [0,0,.6] });
@@ -88,4 +88,4 @@ D('haus','Haus','gebaeude','haus holzhaus fachwerk wohnhaus house hütte',() => 
 D('windmuehle','Windmühle','gebaeude','windmühle mühle windmill flügel mehl',() => {
   cy(1.6,.3,0,0,0,S2,{ sg: 10 }); cy(1.4,3.6,0,.3,0,S,{ t: .72,sg: 10,c2: 0xe8e0d0 }); door(1.35); mir(() => win(.7,2.4,.8,.25,.45));
   cy(1.1,.3,0,3.9,0,K.wood2,{ t: 1.05,sg: 10 }); hs(1.0,.9,1.0,0,4.2,0,R,{ sg: 10 }); bl(.25,.25,.5,0,4.9,1.1,K.wood2);
-  for (let i = 0; i < 4; i++) at([0,4.9,1.45],[0,0,i * PI / 2 + .4],1,() => { bx(.14,2.6,.12,0,0,0,K.wood2); bx(.65,2.0,.05,.4,.5,.05,0xfff4dc,{ v: .05 }); bx(.12,.08,.1,.4,.5,.08,K.wood2); }); },{ g: .15 });
+  part('fluegel','z',() => { for (let i = 0; i < 4; i++) at([0,4.9,1.45],[0,0,i * PI / 2 + .4],1,() => { bx(.14,2.6,.12,0,0,0,K.wood2); bx(.65,2.0,.05,.4,.5,.05,0xfff4dc,{ v: .05 }); bx(.12,.08,.1,.4,.5,.08,K.wood2); }); },[0,4.9,1.45]); },{ g: .15 });
