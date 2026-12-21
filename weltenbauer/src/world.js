@@ -2,6 +2,8 @@
 export const HARD_MAX = 200;           // größte Kantenlänge in Metern (Leistung)
 export const STEP = 10;                // Erweitern in 10-Meter-Schritten
 export const START = 40;
+/* Welten auf diesem Gerät (für Auswahllisten): [{ id, name }] */
+export const REG = { worlds: [] };
 export const uid = (p = '') => p + Date.now().toString(36).slice(-5) + Math.random().toString(36).slice(2, 7);
 export const clone = o => typeof structuredClone === 'function' ? structuredClone(o) : JSON.parse(JSON.stringify(o));
 
@@ -36,7 +38,7 @@ export function newWorld(name, genre = 'leer', limit = null) {
   return { v: 1, id: uid('w'), name, genre, created: Date.now(), updated: Date.now(), thumb: '',
     area: { x0: -s / 2, z0: -s / 2, w: s, d: s }, terrain: newTerrain(s, s), limit: limit ? { ...limit } : null,
     env: { sky: 'tag', fog: 1, water: null, waterKill: false, gravity: 1, music: '' },
-    game: { lives: 3, time: 0, goal: '', next: '' }, vars: [], objs: [], bl: null, own: [] };
+    game: { lives: 3, time: 0, goal: '', next: '' }, vars: [], objs: [], bl: null, own: [], sounds: [] };
 }
 /* ---- Baufläche ---- */
 export function limits(W) { const l = W.limit; return { maxW: Math.min(HARD_MAX, l ? l.maxW : HARD_MAX), maxD: Math.min(HARD_MAX, l ? l.maxD : HARD_MAX), maxObj: l && l.maxObj ? l.maxObj : 3000 }; }
@@ -76,7 +78,15 @@ export function unpack(P) {
   const q = new Int16Array(bytes.buffer), h = new Float32Array(n); for (let i = 0; i < n; i++) { h[i] = q[i] / 100; if (c[i] >= GROUNDS.length) c[i] = 0; }
   const num = (v, f) => Number.isFinite(+v) ? +v : f, v3 = (a, f) => [0, 1, 2].map(i => num(a && a[i], f));
   const base = newWorld(String(P.name || 'Welt').slice(0, 60), GENRES[P.genre] ? P.genre : 'leer');
-  return { ...base, ...P, name: base.name, genre: base.genre, env: { ...base.env, ...P.env }, game: { ...base.game, ...P.game }, vars: Array.isArray(P.vars) ? P.vars.map(String) : [], own: Array.isArray(P.own) ? P.own : [],
+  return { ...base, ...P, name: base.name, genre: base.genre, env: { ...base.env, ...P.env }, game: { ...base.game, ...P.game }, vars: Array.isArray(P.vars) ? P.vars.map(String) : [], own: Array.isArray(P.own) ? P.own : [], sounds: (Array.isArray(P.sounds) ? P.sounds : []).filter(s => s && /^snd\/[a-z0-9]+$/i.test(s.id)).map(s => ({ id: s.id, n: String(s.n || 'Klang').slice(0, 30), d: +s.d || 0 })),
     terrain: { w, d, h, c }, objs: P.objs.filter(o => o && typeof o.m === 'string').map(o => ({ ...o, id: String(o.id || uid('o')), name: String(o.name || 'Objekt').slice(0, 40), p: v3(o.p, 0), r: v3(o.r, 0), s: v3(o.s, 1).map(x => Math.max(.02, Math.min(100, Math.abs(x)))) })) };
 }
 export const newObj = (m, name, x, y, z, extra) => ({ id: uid('o'), m, name, p: [x, y, z], r: [0, 0, 0], s: [1, 1, 1], ...extra });
+
+/* ---- Levels: wohin führen Tore und „nach dem Gewinnen weiter mit“? ---- */
+const blk = function* (x) { for (; x && typeof x === 'object'; x = x.next && x.next.block) { yield x; for (const k in x.inputs || {}) yield* blk(x.inputs[k].block); } };
+function* gates(W) { for (const o of [W, ...W.objs]) for (const h of o.bl && o.bl.blocks && Array.isArray(o.bl.blocks.blocks) ? o.bl.blocks.blocks : []) for (const b of blk(h)) if (b.type === 'g_level' && b.fields) yield b; }
+export const linksOf = W => [...new Set([W.game.next, ...[...gates(W)].map(b => b.fields.W)].filter(Boolean))];
+export function relink(W, map) { if (W.game.next) W.game.next = map[W.game.next] || ''; for (const b of gates(W)) if (b.fields.W) b.fields.W = map[b.fields.W] || ''; }
+/* W und alle Welten, die man von dort erreicht (höchstens 20); get(id) liefert eine Welt oder null */
+export async function chainOf(W, get) { const L = [W], seen = new Set([W.id]); for (let i = 0; i < L.length && L.length < 20; i++) for (const id of linksOf(L[i])) if (!seen.has(id) && L.length < 20) { seen.add(id); const X = await get(id); if (X) L.push(X); } return L; }

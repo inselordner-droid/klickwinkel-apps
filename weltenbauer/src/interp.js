@@ -17,7 +17,7 @@ export class Interp {
     const L = this.threads; for (let i = 0; i < L.length; i++) { const t = L[i]; if (t.done) continue; if (t.wait > 0) { t.wait -= dt; if (t.wait > 0) continue; } try { const r = t.g.next(); if (r.done) t.done = true; else if (typeof r.value === 'number') t.wait = r.value; } catch (e) { t.done = true; console.warn('Skript angehalten', e); } }
     if (L.length) this.threads = L.filter(t => !t.done);
   }
-  *seq(b, ent, th) { for (; b; b = b.next && b.next.block) { const f = X[b.type]; if (f) { const r = yield* f.call(this, b, ent, th); if (r === 'stop') return 'stop'; } if (ent.dead && !ent.lastWords) return 'stop'; } }
+  *seq(b, ent, th) { for (; b; b = b.next && b.next.block) { const f = X[b.type]; if (f) { th.cur = b.id; if (this.trace) this.trace(b, ent); const r = yield* f.call(this, b, ent, th); if (r === 'stop') return 'stop'; } if (ent.dead && !ent.lastWords) return 'stop'; } }
   num(b, n, ent) { const x = inp(b, n); return x ? toNum(this.val(x, ent)) : 0; }
   txt(b, n, ent) { const x = inp(b, n); if (!x) return ''; const v = this.val(x, ent); return typeof v === 'number' ? String(Math.round(v * 100) / 100).replace('.', ',') : String(v); }
   bool(b, n, ent) { const x = inp(b, n); return x ? !!this.val(x, ent) : false; }
@@ -68,7 +68,8 @@ const X = {
   *l_show(b, e) { this.rt.show(e, fld(b, 'A') === '1'); }, *l_col(b, e) { this.rt.color(e, fld(b, 'C')); },
   *l_size(b, e) { const a = e.size, z = Math.max(.02, Math.min(50, this.num(b, 'P', e) / 100)); yield* tween(this.rt, this.num(b, 'S', e), k => this.rt.setSize(e, a + (z - a) * k)); },
   *l_anim(b, e) { this.rt.anim(e, fld(b, 'A'), true); }, *l_fx(b, e) { this.rt.fx(fld(b, 'A'), e); },
-  *s_play(b) { this.rt.sound(fld(b, 'A')); }, *s_music(b) { this.rt.music(fld(b, 'A')); },
+  *s_play(b) { this.rt.sound(fld(b, 'A')); }, *s_own(b) { const k = fld(b, 'A'); if (k) this.rt.sound(k); }, *g_level(b) { this.rt.goLevel(fld(b, 'W')); return 'stop'; },
+  *s_music(b) { this.rt.music(fld(b, 'A')); },
   *g_score(b, e) { this.rt.score += this.num(b, 'N', e); this.rt.hud(); }, *g_gold(b, e) { this.rt.gold += this.num(b, 'N', e); this.rt.hud(); },
   *g_live(b, e) { this.rt.addLives(this.num(b, 'N', e)); }, *g_hurt(b, e) { for (const t of this.rt.find(fld(b, 'O'), e)) this.rt.hurt(t, this.num(b, 'N', e), e); },
   *g_hp(b, e) { e.hp = e.maxHp = Math.max(1, this.num(b, 'N', e)); }, *g_check(b, e) { this.rt.checkpoint(e); },

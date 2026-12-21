@@ -78,6 +78,8 @@ export function makeSpiel(R) {
     /* ---- Abenteuer ---- */
     take(n, k = 1) { n = String(n).trim() || 'Ding'; S.bag.set(n, (S.bag.get(n) || 0) + k); R.hud(); },
     give(n, k) { n = String(n).trim(); const h = S.bag.get(n) || 0, g = k > 0 ? Math.min(h, k) : h; if (h - g > 0) S.bag.set(n, h - g); else S.bag.delete(n); R.hud(); return g; },
+    packBag() { return { bag: [...S.bag], score: R.score, gold: R.gold }; },
+    unpackBag(c) { S.bag = new Map(c.bag); R.score = c.score || 0; R.gold = c.gold || 0; R.hud(); },
     has(n) { return S.bag.get(String(n).trim()) || 0; },
     /* Frage mit Antworten oder Tastenfeld: hält das Spiel an, bis geantwortet ist */
     open(html, keys) { if (R.vr) R.vr.close(); /* Pappbrille aus, sonst sieht man die Frage nicht */ const s = { done: false, v: 0 }; S.box = s; R.input.release(); R.state = 'pause'; R.ask = s; if (R.tt) R.tt.classList.remove('on'); const m = R.menu; m.innerHTML = html; m.classList.add('on', 'ask'); const b = m.querySelector('button'); b && b.focus({ preventScroll: true });

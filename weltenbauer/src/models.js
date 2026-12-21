@@ -4,6 +4,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneSkinned } from 'three/addons/utils/SkeletonUtils.js';
 import { PROC, PROC_PACK } from './proc.js';
 import { Store } from './store.js';
+import { FIG, buildFigur, dress } from './figur.js';
 
 export const KATS = { alle: 'Alle', figuren: 'Figuren', tiere: 'Tiere', natur: 'Natur', plattformen: 'Plattformen', gebaeude: 'Gebäude', burg: 'Burg', stadt: 'Stadt', strasse: 'Straße', fahrzeuge: 'Fahrzeuge', gegenstaende: 'Sachen', moebel: 'Möbel', essen: 'Essen', waffen: 'Waffen', weltraum: 'Weltraum', grusel: 'Grusel', formen: 'Formen', effekte: 'Effekte', system: 'Spezial', eigene: 'Eigene' };
 export const SYS = [
@@ -11,7 +12,8 @@ export const SYS = [
   { id: 'sys/zone', n: 'Unsichtbare Zone', k: 'system', t: 'zone bereich auslöser trigger unsichtbar', s: [2, 2, 2] },
   { id: 'sys/wand', n: 'Unsichtbare Wand', k: 'system', t: 'wand unsichtbar grenze wall', s: [4, 3, .4] },
   { id: 'sys/text', n: 'Textschild', k: 'system', t: 'text schrift schild wort label', s: [3, 1.5, .1] },
-  { id: 'sys/licht', n: 'Lampe', k: 'system', t: 'licht lampe leuchte light', s: [.6, .6, .6] }];
+  { id: 'sys/licht', n: 'Lampe', k: 'system', t: 'licht lampe leuchte light', s: [.6, .6, .6] },
+  { id: FIG, n: 'Eigene Figur', k: 'figuren', t: 'eigene figur mensch kind held selbst gestalten kleidung haare avatar charakter person', s: [.9, 1.8, .8], rig: 'held' }];
 export const Cat = { items: [], packs: {}, by: {} };
 const norm = s => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
 export const BASE = globalThis.WELT_BASE || '';
@@ -48,6 +50,7 @@ const box = r => { r.updateMatrixWorld(true); const b = new THREE.Box3().setFrom
 async function build(id) {
   const it = Cat.by[id], root = new THREE.Group(); let clips = [], skinned = false;
   if (id.startsWith('sys/')) sysModel(id, root);
+  else if (id === FIG) { root.add(await buildFigur(load, url)); clips = await rigClips('held'); skinned = true; }
   else if (id.startsWith('proc/')) { if (!it) throw new Error('Unbekanntes Modell ' + id); const g = it.build(THREE); if (!g.attributes.normal) g.computeVertexNormals(); if (g.userData.parts) splitParts(root, g, procMat(it)); else root.add(new THREE.Mesh(g, procMat(it))); }
   else {
     let data; if (id.startsWith('own/')) { const m = embedded && embedded[id] ? { glb: await (await fetch(embedded[id])).arrayBuffer() } : await Store.getModel(id); if (!m) throw new Error('Eigenes Modell fehlt'); data = m.glb; }
@@ -62,7 +65,7 @@ async function build(id) {
 async function rigClips(rig) { if (!animC.has(rig)) animC.set(rig, fetch(url('assets/figuren/anim-' + rig + '.glb')).then(r => r.arrayBuffer()).then(d => gl.parseAsync(d, '')).then(g => g.animations).catch(() => [])); return animC.get(rig); }
 export function load(id) { if (!tplC.has(id)) tplC.set(id, build(id).catch(e => { console.warn(id, e.message); tplC.delete(id); const r = new THREE.Group(), m = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1).translate(0, .5, 0), new THREE.MeshStandardMaterial({ color: '#E2654F', wireframe: true })); r.add(m); return { id, root: r, clips: [], box: box(r), size: new THREE.Vector3(1, 1, 1), missing: true, it: Cat.by[id] }; })); return tplC.get(id); }
 export const forget = id => tplC.delete(id);
-export function instance(tpl, col) { const r = tpl.skinned ? cloneSkinned(tpl.root) : tpl.root.clone(true); if (col) tint(r, col); return r; }
+export function instance(tpl, col, fig) { const r = tpl.skinned ? cloneSkinned(tpl.root) : tpl.root.clone(true); if (tpl.id === FIG) dress(r, fig); if (col) tint(r, col); return r; }
 const tintC = new Map();
 export function tintMat(m, col) { const k = m.uuid + col; if (!tintC.has(k)) { const n = m.clone(); n.color = m.color.clone().multiply(new THREE.Color(col)); tintC.set(k, n); } return tintC.get(k); }
 export function tint(root, col) { root.traverse(o => { if (o.isMesh) { o.userData.m0 ??= o.material; const f = m => col ? tintMat(m, col) : m; o.material = Array.isArray(o.userData.m0) ? o.userData.m0.map(f) : f(o.userData.m0); } }); }

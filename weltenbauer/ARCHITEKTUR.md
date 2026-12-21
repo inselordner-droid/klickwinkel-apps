@@ -15,6 +15,10 @@ Statische PWA ohne Server. Quelltext in `src/` (ES-Module), `npm run build` bün
 | `src/blocks.js` | Block-Programmierung (Blockly, Zelos-Optik) |
 | `src/interp.js` | führt Block-JSON direkt aus (Generatoren, kein eval) |
 | `src/runtime.js` | Spielen: Physik (Rapier), Steuerung, HUD |
+| `src/pruef.js` | sucht typische Fehler in einer Welt (Hinweise) |
+| `src/live.js` | Blöcke beim Spielen, laufender Block leuchtet |
+| `src/figur.js`, `src/figur-ui.js` | eigene Figuren: Teile mischen und färben, Fenster dazu |
+| `src/klang.js` | eigene Klänge aufnehmen |
 | `src/behaviors.js` | fertige Verhalten = fertige Blockstapel |
 | `src/templates.js` | Vorlagen der Spielarten |
 

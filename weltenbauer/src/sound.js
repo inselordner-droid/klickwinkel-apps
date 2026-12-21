@@ -1,15 +1,20 @@
 /* Klänge: kurze Aufnahmen, sonst selbst erzeugt; Musik kommt aus einem kleinen Tonfolgen-Spieler */
 import { BASE, embedded } from './models.js';
-import { Settings } from './store.js';
+import { Settings, Store } from './store.js';
 const FILES = { coin: 'coin', jump: 'jump', break: 'break', shoot: 'blaster', hit: 'enemy_hurt', boom: 'boom', cheer: 'cheer', door: 'door', power: 'power', splash: 'splash', warp: 'warp', boost: 'boost' };
 let ac = null, out, mus, buf = {}, song = null, timer = 0, eng = null; export const Snd = { on: Settings.get('ton', true), musOn: Settings.get('musik', true) };
 export function wake() { if (!ac) { const A = window.AudioContext || window.webkitAudioContext; if (!A) return; ac = new A(); out = ac.createGain(); out.gain.value = .8; const c = ac.createDynamicsCompressor(); out.connect(c); c.connect(ac.destination); mus = ac.createGain(); mus.gain.value = .5; mus.connect(out); for (const k in FILES) { const p = 'assets/klang/' + FILES[k] + '.mp3'; fetch(embedded && embedded[p] || BASE + p).then(r => r.ok ? r.arrayBuffer() : Promise.reject()).then(b => new Promise((y, n) => ac.decodeAudioData(b, y, n))).then(b => { buf[k] = b; }).catch(() => { }); } } if (ac.state === 'suspended') ac.resume(); }
 const tone = (f, t, d, v = .2, type = 'triangle', to = null, dest = out) => { const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d); g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(v, t + .012); g.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(g); g.connect(dest); o.start(t); o.stop(t + d + .02); };
 let noiseB; const noise = (t, d, v = .2, f = 1200, dest = out) => { if (!noiseB) { noiseB = ac.createBuffer(1, ac.sampleRate, ac.sampleRate); const a = noiseB.getChannelData(0); for (let i = 0; i < a.length; i++) a[i] = Math.random() * 2 - 1; } const s = ac.createBufferSource(), g = ac.createGain(), q = ac.createBiquadFilter(); s.buffer = noiseB; q.type = 'lowpass'; q.frequency.value = f; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0001, t + d); s.connect(q); q.connect(g); g.connect(dest); s.start(t); s.stop(t + d); };
+/* Eigene Aufnahmen: liegen als WAV nur auf diesem Gerät */
+export const ctx = () => { wake(); return ac; };
+export async function loadOwn(id, force) { if (buf[id] && !force) return true; const m = await Store.getModel(id).catch(() => null); if (!m || !m.wav || !ctx()) { if (force) delete buf[id]; return false; } try { buf[id] = await new Promise((y, n) => ac.decodeAudioData(m.wav.slice(0), y, n)); return true; } catch (e) { return false; } }
+export const dropOwnSound = id => { delete buf[id]; };
 const last = {};
 export function play(k, vol = 1) {
   if (!ac || !Snd.on) return; const t = ac.currentTime; if (last[k] && t - last[k] < .05) return; last[k] = t;
-  if (buf[k]) { const s = ac.createBufferSource(), g = ac.createGain(); s.buffer = buf[k]; g.gain.value = .55 * vol; s.connect(g); g.connect(out); s.start(); return; }
+  if (buf[k]) { const s = ac.createBufferSource(), g = ac.createGain(); s.buffer = buf[k]; g.gain.value = (k.startsWith('snd/') ? 1 : .55) * vol; s.connect(g); g.connect(out); s.start(); return; }
+  if (k.startsWith('snd/')) return;   /* Aufnahme liegt nicht auf diesem Gerät: still bleiben */
   const S = { coin: () => { tone(988, t, .08); tone(1319, t + .08, .3); }, jump: () => tone(280, t, .2, .2, 'square', 620), hit: () => { tone(220, t, .18, .25, 'sawtooth', 70); noise(t, .12); }, boom: () => { noise(t, .6, .5, 500); tone(110, t, .5, .4, 'sine', 35); }, power: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, t + i * .07, .2)), cheer: () => [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, t + i * .11, .4)), door: () => { noise(t, .3, .3, 400); tone(160, t, .3, .2, 'sine', 90); }, shoot: () => { tone(760, t, .13, .18, 'square', 150); noise(t, .06, .2, 3000); }, break: () => noise(t, .3, .4, 2600), splash: () => noise(t, .5, .3, 900), warp: () => tone(200, t, .6, .2, 'sine', 1500), click: () => tone(700, t, .05, .15, 'square'), lose: () => [392, 330, 262].forEach((f, i) => tone(f, t + i * .18, .35)), gong: () => { tone(196, t, 1.6, .3, 'sine'); tone(392, t, 1.1, .12, 'sine'); }, step: () => noise(t, .05, .07, 700), boost: () => { noise(t, .5, .25, 1800); tone(180, t, .5, .2, 'sawtooth', 600); } }; (S[k] || S.click)();
 }
 /* Musik: Grundton, Tempo, Melodie (Stufen), Bass */

@@ -69,6 +69,7 @@ export const DEFS = [
   { t: 'l_fx', c: 'lo', s: 'st', m: ['Effekt %1'], a: [D('A', [['Funkeln', 'spark'], ['Explosion', 'boom'], ['Rauch', 'smoke'], ['Konfetti', 'konfetti']], 'Effekt')] },
   /* Klang */
   { t: 's_play', c: 'so', s: 'st', m: ['spiele Klang %1'], a: [D('A', SOUNDS, 'Klang')] },
+  { t: 's_own', c: 'so', s: 'st', m: ['🎤 spiele meine Aufnahme %1'], a: [{ k: 'snd', n: 'A', v: '', l: 'Aufnahme' }], tip: 'Aufnehmen kannst du unter „Welt“ bei „Eigene Klänge“.' },
   { t: 's_music', c: 'so', s: 'st', m: ['Musik %1'], a: [D('A', [['aus', ''], ['Heiter', 'heiter'], ['Abenteuer', 'abenteuer'], ['Tempo', 'tempo'], ['Geheimnis', 'geheim']], 'Musik')] },
   /* Steuerung */
   { t: 'c_wait', c: 'co', s: 'st', m: ['warte %1 Sekunden'], a: [N('S', 1, 'Sekunden')] },
@@ -103,6 +104,7 @@ export const DEFS = [
   { t: 'g_lap', c: 'ga', s: 'st', m: ['Start und Ziel: %1 Runden'], a: [F('N', 3, 1, 99, 'Runden', 1)], tip: 'Unter „Wenn das Spiel startet“ an das Zieltor hängen. Es zählt nur, wenn alle Kontrollpunkte durchfahren wurden.' },
   { t: 'g_cp', c: 'ga', s: 'st', m: ['ich bin ein Runden-Kontrollpunkt'] },
   { t: 'g_ammo', c: 'ga', s: 'st', m: ['gib %1 Schuss Munition'], a: [N('N', 12, 'Munition')] },
+  { t: 'g_level', c: 'ga', s: 'end', m: ['🚪 gehe ins Level %1'], a: [{ k: 'welt', n: 'W', v: '', l: 'Level' }], tip: 'Gepäck, Punkte und Gold kommen mit.' },
   { t: 'g_win', c: 'ga', s: 'end', m: ['🏆 gewonnen!'] },
   { t: 'g_lose', c: 'ga', s: 'end', m: ['💔 verloren'] },
   /* Fühlen */
@@ -130,6 +132,8 @@ export const DEFS = [
   { t: 'v_get', c: 'va', s: 'num', m: ['%1'], a: [V('V', 'Variable')] },
   { t: 'v_show', c: 'va', s: 'st', m: ['%2 %1 auf dem Bildschirm'], a: [V('V', 'Variable'), D('A', [['zeige', '1'], ['verstecke', '0']], 'Anzeige')] }
 ];
+/* Einfach-Modus: diese Blöcke sind am Anfang zu sehen, der Rest im Profi-Modus */
+export const EASY = new Set(['e_start', 'e_touch', 'e_click', 'e_key', 'p_jump', 'b_enemy', 'm_move', 'm_turn', 'm_jump', 'm_spin', 'l_say', 'l_show', 'l_col', 's_play', 's_own', 'c_wait', 'c_rep', 'c_ever', 'g_score', 'g_live', 'g_win']);
 export const DEF = Object.fromEntries(DEFS.map(d => [d.t, d]));
 export const catColor = c => CATS.find(x => x[0] === c)[2];
 
@@ -157,4 +161,4 @@ export function* walk(b) { for (let x = b; x; x = x.next && x.next.block) { yiel
 /* einstellbare Werte eines Stapels für das schnelle Ändern ohne Block-Editor */
 export function params(stackHead) { const out = []; for (const b of walk(stackHead)) { const d = DEF[b.type]; if (!d) continue; for (const a of d.a || []) { if (!a.l) continue;
   if (a.k === 'num' || a.k === 'txt') { const i = b.inputs && b.inputs[a.n]; if (!i || i.block || !i.shadow) continue; const f = a.k === 'num' ? 'NUM' : 'TEXT'; out.push({ b, a, get: () => i.shadow.fields[f], set: v => { i.shadow.fields[f] = v; } }); }
-  else if (['fnum', 'dd', 'ftxt', 'obj', 'var', 'weg', 'col'].includes(a.k)) out.push({ b, a, get: () => (b.fields || {})[a.n], set: v => { (b.fields ??= {})[a.n] = v; } }); } } return out; }
+  else if (['fnum', 'dd', 'ftxt', 'obj', 'var', 'weg', 'col', 'snd', 'welt'].includes(a.k)) out.push({ b, a, get: () => (b.fields || {})[a.n], set: v => { (b.fields ??= {})[a.n] = v; } }); } } return out; }
