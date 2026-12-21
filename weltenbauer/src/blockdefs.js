@@ -3,7 +3,7 @@
 const N = (n, v, l) => ({ k: 'num', n, v, l }), T = (n, v, l) => ({ k: 'txt', n, v, l }), B = n => ({ k: 'bool', n }), S = n => ({ k: 'st', n });
 const F = (n, v, min, max, l, p = 0) => ({ k: 'fnum', n, v, min, max, l, p }), D = (n, o, l) => ({ k: 'dd', n, o, l }), O = (n, v, l, w = '') => ({ k: 'obj', n, v, l, w }), V = (n, l) => ({ k: 'var', n, l }), X = (n, v, l) => ({ k: 'ftxt', n, v, l }), C = n => ({ k: 'col', n, l: 'Farbe' }), W = n => ({ k: 'weg', n, l: 'Weg' });
 export const CATS = [
-  ['ev', 'Ereignisse', '#E9A62C'], ['sp', 'Spielart', '#E2654F'], ['mo', 'Bewegung', '#4C8FE0'], ['lo', 'Aussehen', '#9B6FD0'], ['so', 'Klang', '#CF63CF'],
+  ['ev', 'Ereignisse', '#E9A62C'], ['sp', 'Spielart', '#E2654F'], ['mo', 'Bewegung', '#4C8FE0'], ['ph', 'Physik', '#3F6FD1'], ['lo', 'Aussehen', '#9B6FD0'], ['so', 'Klang', '#CF63CF'],
   ['co', 'Steuerung', '#E98A2C'], ['ga', 'Spiel', '#2DA68D'], ['se', 'Fühlen', '#3FA9C9'], ['op', 'Rechnen', '#5FB14B'], ['va', 'Variablen', '#E5762E']];
 const AXIS = [['nach vorne', 'f'], ['nach hinten', 'b'], ['nach links', 'l'], ['nach rechts', 'r'], ['nach oben', 'u'], ['nach unten', 'd']];
 export const KEYS = [['Leertaste', ' '], ['Pfeil hoch', 'ArrowUp'], ['Pfeil runter', 'ArrowDown'], ['Pfeil links', 'ArrowLeft'], ['Pfeil rechts', 'ArrowRight'], ['Aktion (E)', 'e'], ['F', 'f'], ['Q', 'q'], ['R', 'r'], ['1', '1'], ['2', '2'], ['3', '3']];
@@ -31,10 +31,11 @@ export const DEFS = [
   { t: 'p_strat', c: 'sp', s: 'st', m: ['🏰 Strategie-Ansicht von oben', 'Höhe %1 Startgold %2'], a: [F('H', 24, 8, 80, 'Kamerahöhe', 1), F('G', 100, 0, 99999, 'Startgold', 10)], tip: 'Kamera verschieben und zoomen, Bauplätze antippen, Einheiten auswählen und losschicken.' },
   { t: 'b_enemy', c: 'sp', s: 'end', m: ['👾 Ich bin ein Gegner: %1', 'Tempo %2 sieht %3 m weit', 'Leben %4 Schaden %5'], a: [D('A', [['läuft hin und her', 'p'], ['jagt den Spieler', 'j'], ['schießt auf den Spieler', 's'], ['fliegt und schießt', 'f']], 'Verhalten'), F('V', 2.5, 0, 30, 'Tempo', .5), F('S', 12, 1, 100, 'Sichtweite', 1), F('H', 1, 1, 9999, 'Leben', 1), F('D', 1, 0, 99, 'Schaden', 1)] },
   { t: 'b_racer', c: 'sp', s: 'end', m: ['🏁 Ich fahre selbst auf Weg %1', 'Tempo %2'], a: [W('W'), F('V', 17, 1, 80, 'Tempo', .5)] },
-  { t: 'b_tower', c: 'sp', s: 'end', m: ['🗼 Ich bin ein Turm', 'Reichweite %1 Schaden %2', 'Schüsse pro Sekunde %3 Art %4'], a: [F('R', 10, 1, 60, 'Reichweite', 1), F('D', 1, 0, 999, 'Schaden', 1), F('T', 1, .1, 20, 'Schüsse pro Sekunde', .1), D('A', [['Pfeil', 'p'], ['Kanonenkugel', 'k'], ['Zauber (bremst)', 'z']], 'Art')] },
+  { t: 'b_tower', c: 'sp', s: 'end', m: ['🗼 Ich bin ein Turm', 'Reichweite %1 Schaden %2', 'Schüsse pro Sekunde %3 Art %4', 'Ziel %5'], a: [F('R', 10, 1, 60, 'Reichweite', 1), F('D', 1, 0, 999, 'Schaden', 1), F('T', 1, .1, 20, 'Schüsse pro Sekunde', .1), D('A', [['Pfeil', 'p'], ['Kanonenkugel', 'k'], ['Zauber (bremst)', 'z']], 'Art'), D('Z', [['vorderster', 'f'], ['stärkster', 's'], ['nächster', 'n']], 'Ziel')], tip: 'Kanonenkugeln treffen keine fliegenden Gegner. Gebaute Türme antippen: verbessern, Ziel wählen, verkaufen.' },
   { t: 'b_unit', c: 'sp', s: 'end', m: ['🛡 Ich bin eine Einheit zum Befehlen', 'Tempo %1 Schaden %2 Leben %3'], a: [F('V', 4, .5, 20, 'Tempo', .5), F('D', 1, 0, 99, 'Schaden', 1), F('H', 5, 1, 999, 'Leben', 1)] },
   { t: 'b_site', c: 'sp', s: 'st', m: ['🔨 Bauplatz: %1 für %2 Gold', 'oder %3 für %4 Gold', 'oder %5 für %6 Gold'], a: [O('O1', '', 'Bauwerk 1', 'none'), F('G1', 50, 0, 99999, 'Preis 1', 5), O('O2', '', 'Bauwerk 2', 'none'), F('G2', 80, 0, 99999, 'Preis 2', 5), O('O3', '', 'Bauwerk 3', 'none'), F('G3', 120, 0, 99999, 'Preis 3', 5)], tip: 'Die Bauwerke sind Vorlagen-Objekte irgendwo in der Welt. Am besten dort „als Vorlage verstecken“.' },
-  { t: 'b_wave', c: 'sp', s: 'st', m: ['🌊 Welle: %1 × %2 auf Weg %3', 'alle %4 Sekunden, Tempo %5'], a: [F('N', 5, 1, 200, 'Anzahl', 1), O('O', '', 'Gegner', 'none'), W('W'), F('T', 1.5, .1, 60, 'Abstand in Sekunden', .1), F('V', 2, .2, 30, 'Tempo', .1)] },
+  { t: 'b_wave', c: 'sp', s: 'st', m: ['🌊 Welle: %1 × %2 auf Weg %3', 'alle %4 Sekunden, Tempo %5', 'Flughöhe %6'], a: [F('N', 5, 1, 200, 'Anzahl', 1), O('O', '', 'Gegner', 'none'), W('W'), F('T', 1.5, .1, 60, 'Abstand in Sekunden', .1), F('V', 2, .2, 30, 'Tempo', .1), F('H', 0, 0, 40, 'Flughöhe (0 = läuft)', .5)] },
+  { t: 'b_next', c: 'sp', s: 'st', m: ['⏭ warte auf die nächste Welle', 'höchstens %1 Sekunden'], a: [F('S', 15, 1, 600, 'Wartezeit', 1)], tip: 'Zeigt den Knopf „Nächste Welle“ mit Countdown und zählt die Wellen. Wer früher startet, bekommt die übrige Zeit als Gold.' },
   { t: 'b_path', c: 'sp', s: 'st', m: ['gehe den Weg %1 entlang, Tempo %2', '%3 Höhe %4 Kurven %5'], a: [W('W'), F('V', 3, .1, 60, 'Tempo', .5), D('L', [['einmal', 'o'], ['im Kreis', 'r'], ['hin und zurück', 'h']], 'Ablauf'), D('H', [['am Boden', 'b'], ['wie die Wegpunkte', 'h']], 'Höhe'), D('R', [['eckig', 'e'], ['weich', 'w']], 'Kurven')], tip: 'Wegpunkte setzt du mit dem Objekt „Wegpunkt“ (System). Mit „Anheben“ bekommt ein Wegpunkt Höhe.' },
   /* Bewegung */
   { t: 'm_move', c: 'mo', s: 'st', m: ['bewege mich %1 m %2 in %3 s'], a: [N('M', 2, 'Meter'), D('D', AXIS, 'Richtung'), N('S', 1, 'Sekunden')] },
@@ -51,8 +52,14 @@ export const DEFS = [
   { t: 'm_fly', c: 'mo', s: 'st', m: ['fliege dauernd vorwärts mit Tempo %1'], a: [N('V', 8, 'Tempo')], tip: 'Fliegt in die Richtung, in die meine Nase zeigt, auch schräg nach oben oder unten. Tempo 0 hält an.' },
   { t: 'm_tilt', c: 'mo', s: 'st', m: ['neige mich %1 um %2 ° in %3 s'], a: [D('D', [['Nase hoch', 'u'], ['Nase runter', 'd'], ['nach links', 'l'], ['nach rechts', 'r'], ['wieder gerade', '0']], 'Richtung'), N('G', 20, 'Grad'), N('S', .5, 'Sekunden')] },
   { t: 'm_solid', c: 'mo', s: 'st', m: ['mache mich %1'], a: [D('A', [['fest', 'fest'], ['durchlässig', 'durch'], ['umwerfbar', 'dyn']], 'Art')] },
+  { t: 'm_phys', c: 'ph', s: 'st', m: ['Physik: %1 aus %2'], a: [D('A', [['rolle wie ein Ball', 'ball'], ['kippe und rutsche', 'box']], 'Form'), D('M', [['Holz', 'holz'], ['Gummi (springt)', 'gummi'], ['Eis (rutscht)', 'eis'], ['Stein (schwer)', 'stein'], ['Metall (sehr schwer)', 'metall'], ['Ballon (steigt)', 'ballon']], 'Material')], tip: 'Macht das Objekt umwerfbar. Holz und Gummi schwimmen im Wasser, Stein und Metall gehen unter.' },
+  { t: 'm_joint', c: 'ph', s: 'st', m: ['Gelenk: %1 Schwung %2'], a: [D('A', [['Wippe', 'w'], ['Pendel (hängt oben)', 'p'], ['Drehkreuz mit Motor', 'r']], 'Gelenk'), F('S', 60, -720, 720, 'Schwung', 5)] },
+  { t: 'm_zone', c: 'ph', s: 'st', m: ['Zone: %1 Stärke %2'], a: [D('A', [['Förderband', 'b'], ['Wind nach oben', 'u'], ['Wind nach vorne', 'f'], ['Mond-Schwerkraft', 'm'], ['schwerelos', 'z']], 'Zone'), F('S', 4, 0, 40, 'Stärke', .5)], tip: 'Förderband und Wind schieben in meine Richtung. Die Zone ist so groß wie ich.' },
+  { t: 'm_zip', c: 'ph', s: 'st', m: ['Seilrutsche %1', 'Weg %2 Tempo %3'], a: [O('O', '@player', 'Wer'), W('W'), F('V', 10, 1, 60, 'Tempo', .5)], tip: 'Das Seil hängt an den Wegpunkten. Mit Springen kann man früher loslassen.' },
   /* Aussehen */
   { t: 'l_say', c: 'lo', s: 'st', m: ['sage %1 für %2 s'], a: [T('T', 'Hallo!', 'Text'), N('S', 2, 'Sekunden')] },
+  { t: 'l_ask', c: 'lo', s: 'st', m: ['frage %1', '1: %2', '2: %3', '3: %4'], a: [T('T', 'Alles klar?', 'Frage'), T('A', 'ja', 'Antwort 1'), T('B', 'nein', 'Antwort 2'), T('C', '', 'Antwort 3')], tip: 'Das Spiel wartet, bis eine Antwort angetippt ist. Die Nummer steht dann in „Antwort“ (Fühlen).' },
+  { t: 'l_code', c: 'lo', s: 'c', m: ['🔢 Zahlenschloss: Code %1', 'wenn richtig %2'], a: [X('C', '1234', 'Code'), S('DO')] },
   { t: 'l_title', c: 'lo', s: 'st', m: ['zeige groß %1 für %2 s'], a: [T('T', 'Los geht’s!', 'Text'), N('S', 2, 'Sekunden')] },
   { t: 'l_show', c: 'lo', s: 'st', m: ['%1'], a: [D('A', [['verstecke mich', '0'], ['zeige mich', '1']], 'Sichtbar')] },
   { t: 'l_col', c: 'lo', s: 'st', m: ['färbe mich %1'], a: [C('C')] },
@@ -72,6 +79,7 @@ export const DEFS = [
   { t: 'c_until', c: 'co', s: 'c', m: ['wiederhole bis %1', '%2'], a: [B('C'), S('DO')] },
   { t: 'c_waitu', c: 'co', s: 'st', m: ['warte bis %1'], a: [B('C')] },
   { t: 'c_stop', c: 'co', s: 'end', m: ['stoppe %1'], a: [D('A', [['dieses Skript', 'me'], ['alle meine Skripte', 'all']], 'Was')] },
+  { t: 'c_halt', c: 'co', s: 'end', m: ['fertig – nicht noch einmal starten'] },
   { t: 'c_clone', c: 'co', s: 'st', m: ['erzeuge Kopie von %1 bei mir'], a: [O('O', '@me', 'Objekt')] },
   { t: 'c_del', c: 'co', s: 'end', m: ['lösche mich'] },
   { t: 'c_delo', c: 'co', s: 'st', m: ['lösche %1'], a: [O('O', '', 'Objekt', 'none')] },
@@ -82,6 +90,15 @@ export const DEFS = [
   { t: 'g_hurt', c: 'ga', s: 'st', m: ['füge %1 Schaden zu: %2'], a: [O('O', '@player', 'Wem'), N('N', 1, 'Schaden')] },
   { t: 'g_hp', c: 'ga', s: 'st', m: ['ich habe %1 Leben'], a: [N('N', 3, 'Leben')] },
   { t: 'g_check', c: 'ga', s: 'st', m: ['merke diesen Ort als Startpunkt'] },
+  { t: 'g_take', c: 'ga', s: 'st', m: ['nimm %1 ins Gepäck'], a: [T('T', 'Apfel', 'Gegenstand')] },
+  { t: 'g_give', c: 'ga', s: 'st', m: ['gib %1 aus dem Gepäck ab, Anzahl %2'], a: [T('T', 'Apfel', 'Gegenstand'), F('N', 1, 0, 99, 'Anzahl (0 = alle)', 1)] },
+  { t: 'g_quest', c: 'ga', s: 'st', m: ['📜 neue Aufgabe: %1'], a: [T('T', 'Finde den Schatz', 'Aufgabe')] },
+  { t: 'g_qdone', c: 'ga', s: 'st', m: ['Aufgabe erledigt'] },
+  { t: 'g_watch', c: 'ga', s: 'st', m: ['⏱ Stoppuhr %1'], a: [D('A', [['starten', 's'], ['anhalten, Bestzeit merken', 'z']], 'Stoppuhr')] },
+  { t: 'g_part', c: 'ga', s: 'st', m: ['ich zähle zum Sammelziel %1'], a: [V('V', 'Variable')], tip: 'Zeigt oben „gesammelt / alle“. Sind alle gesammelt, kommt die Nachricht „alle …“.' },
+  { t: 'g_ring', c: 'ga', s: 'st', m: ['⭕ ich bin Ring Nummer %1'], a: [F('N', 0, 0, 999, 'Nummer (0 = wie gebaut)', 1)], tip: 'Ringe müssen der Reihe nach durchflogen werden. Danach kommt die Nachricht „alle Ringe“.' },
+  { t: 'g_land', c: 'ga', s: 'st', m: ['🛬 Landeplatz: %1'], a: [D('A', [['landen = gewonnen', 'w'], ['erst alle Ringe, dann gewonnen', 'r'], ['erst alle Ringe und alle Personen gerettet', 'a'], ['nur Nachricht „gelandet“', 'm']], 'Landen')] },
+  { t: 'm_blast', c: 'ph', s: 'st', m: ['💥 Explosion: Kraft %1 Radius %2'], a: [F('F', 14, 0, 80, 'Kraft', 1), F('R', 5, .5, 30, 'Radius', .5)] },
   { t: 'g_shoot', c: 'ga', s: 'st', m: ['schieße auf %1 Schaden %2'], a: [O('O', '@player', 'Ziel'), N('D', 1, 'Schaden')] },
   { t: 'g_lap', c: 'ga', s: 'st', m: ['Start und Ziel: %1 Runden'], a: [F('N', 3, 1, 99, 'Runden', 1)], tip: 'Unter „Wenn das Spiel startet“ an das Zieltor hängen. Es zählt nur, wenn alle Kontrollpunkte durchfahren wurden.' },
   { t: 'g_cp', c: 'ga', s: 'st', m: ['ich bin ein Runden-Kontrollpunkt'] },
@@ -95,6 +112,10 @@ export const DEFS = [
   { t: 'f_pos', c: 'se', s: 'num', m: ['%1 von %2'], a: [D('A', [['x', 'x'], ['Höhe', 'y'], ['z', 'z'], ['Drehung', 'r'], ['Leben', 'hp']], 'Was'), O('O', '@me', 'Wem')] },
   { t: 'f_game', c: 'se', s: 'num', m: ['%1'], a: [D('A', [['Punkte', 'score'], ['Gold', 'gold'], ['Herzen', 'lives'], ['Spielzeit', 'time'], ['Runde', 'lap']], 'Was')] },
   { t: 'f_count', c: 'se', s: 'num', m: ['Anzahl von %1'], a: [O('O', '', 'Objekt', 'foes')] },
+  { t: 'f_speed', c: 'se', s: 'num', m: ['Tempo von %1'], a: [O('O', '@me', 'Wessen')] },
+  { t: 'f_answer', c: 'se', s: 'num', m: ['Antwort'] },
+  { t: 'f_has', c: 'se', s: 'bool', m: ['habe %1 im Gepäck'], a: [T('T', 'Apfel', 'Gegenstand')] },
+  { t: 'f_bag', c: 'se', s: 'num', m: ['Anzahl %1 im Gepäck'], a: [T('T', 'Apfel', 'Gegenstand')] },
   /* Rechnen */
   { t: 'o_calc', c: 'op', s: 'num', m: ['%1 %2 %3'], a: [N('A', 1), D('O', [['+', '+'], ['−', '-'], ['×', '*'], ['÷', '/']]), N('B', 1)] },
   { t: 'o_rand', c: 'op', s: 'num', m: ['Zufallszahl von %1 bis %2'], a: [N('A', 1), N('B', 10)] },

@@ -10,6 +10,17 @@ Die App braucht keinen Server mit Programm dahinter, nur eine Webadresse (Doppel
 npm start
 ```
 
+## Vorlagen
+
+Jump’n’Run, Ego-Shooter, Rennspiel, Strategiespiel und neu:
+
+- **Abenteuer:** Gepäck (aufheben, abgeben), Figuren mit Fragen und Antworten, Zahlenschloss, Hebel, die zusammen ein Tor öffnen, Aufgaben mit Belohnung.
+- **Parcours:** Stoppuhr mit Bestzeit, Sammelstücke mit Zähler, Förderband, Gebläse, Sprungschanze, Seilrutsche.
+- **Tower Defense:** Türme verbessern und verkaufen, Ziel wählen (vorderster, stärkster, nächster), Knopf „Nächste Welle“ mit Countdown, Wellen-Zähler, fliegende Gegner.
+- **Flug-Parcours:** Ringe der Reihe nach, Landeplatz, Leute retten.
+
+Physik (Fertiges Verhalten „Physik“ und eigene Block-Kategorie „Physik“): Bälle und Kisten aus Holz, Gummi, Eis, Stein, Metall oder Ballon, Wippe, Pendel (Abrissbirne), Drehkreuz mit Motor, Dominosteine, Förderband, Wind, Mond-Schwerkraft, Auftrieb im Wasser, explosive Fässer, Druckplatten.
+
 ## Gemeinsam bauen
 
 Ein Gerät öffnet seine Welt und tippt auf **Gemeinsam** (Personen-Symbol) → **Gerät einladen**. Das andere Gerät tippt auf der Startseite auf **Mitbauen** und scannt den QR-Code. Es zeigt dann selbst einen Code, den das Gastgeber-Gerät mit seiner Kamera liest. Danach sehen alle jede Änderung sofort. Die Geräte verbinden sich direkt im selben WLAN (WebRTC), ohne Server und ohne Internet. Manche Schul- und Gäste-WLANs sperren Verbindungen zwischen Geräten; dann hilft ein eigener Hotspot. Gespielt wird auf jedem Gerät für sich; beim gemeinsamen Bauen ist Rückgängig aus.
@@ -34,9 +45,11 @@ Braucht Google Chrome.
 |---|---|---|
 | `npm test` | Bedienung, Admin-Grenze, Blöcke, Import, Speichern, Weitergabe, Touch, Laufen und Wände, Offline | 45 s |
 | `node tests/spiel.mjs` | spielt alle vier Vorlagen bis zum Ende | 2 min |
+| `node tests/neu.mjs` | Abenteuer, Parcours, Tower Defense, Flug-Parcours und Physik Station für Station | 1 min |
+| `node tests/layout.mjs` | alle Ansichten in allen Größen: nichts abgeschnitten oder verdeckt | 2 min |
 | `node tests/import/run.mjs` | 52 Importfälle | 10 s |
 | `node tests/bilder.mjs` | Bilder aller Ansichten in fünf Größen nach `tests/out/` | 1 min |
-| `node tests/tempo.mjs` | Leistung mit gebremster CPU | 40 s |
+| `node tests/tempo.mjs` | Leistung mit gebremster CPU, alle acht Vorlagen (Auswahl: `node tests/tempo.mjs td,flug`) | 80 s |
 
 ## Modelle importieren
 

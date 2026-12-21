@@ -10,7 +10,11 @@ export const GENRES = {
   jump: { n: 'Jump’n’Run', d: 'Laufen, springen, Münzen sammeln', ic: 'jump' },
   shooter: { n: 'Ego-Shooter', d: 'Aus den Augen der Figur, Gegner treffen', ic: 'target' },
   race: { n: 'Rennspiel', d: 'Runden fahren gegen andere Autos', ic: 'flag' },
-  strat: { n: 'Strategiespiel', d: 'Türme bauen, Einheiten befehlen, Burg schützen', ic: 'tower' }
+  strat: { n: 'Strategiespiel', d: 'Türme bauen, Einheiten befehlen, Burg schützen', ic: 'tower' },
+  abenteuer: { n: 'Abenteuer', d: 'Rätsel lösen, Hebel, Zahlenschloss, Schatz finden', ic: 'puzzle' },
+  parcours: { n: 'Parcours', d: 'Gegen die Uhr, mit Schanze, Wind und Seilrutsche', ic: 'stopwatch' },
+  td: { n: 'Tower Defense', d: 'Türme bauen und verbessern, Wellen aufhalten', ic: 'tower' },
+  flug: { n: 'Flug-Parcours', d: 'Durch Ringe fliegen, Leute retten, landen', ic: 'heli' }
 };
 export const SKIES = {
   tag: { n: 'Tag', top: '#4FA8E8', bot: '#DDF1FB', sun: '#FFF3D6', si: 2.6, hi: 1.5, fog: '#CFE8F5' },

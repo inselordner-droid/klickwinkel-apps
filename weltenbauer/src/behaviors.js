@@ -1,7 +1,8 @@
 /* Fertige Verhalten: jeder Eintrag erzeugt ganz normale Blockstapel, die man danach frei ändern kann */
 import { J, stack } from './blockdefs.js';
 const st = (...l) => stack(J('e_start'), ...l), touch = (...l) => stack(J('e_touch', { O: '@player' }), ...l);
-export const GROUPS = { figur: 'Spielfigur', sammeln: 'Sammeln', gegner: 'Gegner & Gefahren', plattform: 'Bewegliche Teile', welt: 'Welt & Geschichte', rennen: 'Rennen', strategie: 'Strategie' };
+export const GROUPS = { figur: 'Spielfigur', sammeln: 'Sammeln', gegner: 'Gegner & Gefahren', plattform: 'Bewegliche Teile', welt: 'Welt & Geschichte', rennen: 'Rennen', strategie: 'Strategie', physik: 'Physik', abenteuer: 'Abenteuer & Rätsel', parcours: 'Parcours', flug: 'Fliegen' };
+const near = (d, ...l) => stack(J('e_near', { O: '@player', D: d }), ...l), msg = (m, ...l) => stack(J('e_msg', { M: m }), ...l), has = t => J('f_has', { T: t }), eq = (a, b) => J('o_cmp', { A: a, O: '=', B: b });
 export const BEH = [
   { id: 'jump', g: 'figur', n: 'Jump’n’Run-Figur', ic: 'jump', d: 'Laufen und springen, Kamera von hinten', solo: 1, mk: () => [st(J('p_jump'))] },
   { id: 'held', g: 'figur', n: 'Abenteuer-Held', ic: 'sword', d: 'Wie Jump’n’Run, dazu Nahkampf', solo: 1, mk: () => [st(J('p_jump', { V: 5, J: 8, N: 1, A: 'm' }))] },
@@ -47,6 +48,44 @@ export const BEH = [
   { id: 'unit', g: 'strategie', n: 'Einheit', ic: 'shield', d: 'Antippen, dann Ziel antippen', mk: () => [st(J('b_unit'))] },
   { id: 'base', g: 'strategie', n: 'Meine Basis', ic: 'home', d: 'Gegner, die ankommen, kosten ein Herz', mk: () => [stack(J('e_touch', { O: '@foe' }), J('g_live', { N: -1 }), J('s_play', { A: 'hit' }), J('l_fx', { A: 'boom' }))] },
   { id: 'mine', g: 'strategie', n: 'Goldmine', ic: 'coin', d: 'Bringt regelmäßig Gold', mk: () => [stack(J('e_every', { S: 4 }), J('g_gold', { N: 10 }), J('l_fx', { A: 'spark' }))] },
-  { id: 'waves', g: 'strategie', n: 'Gegner-Wellen', ic: 'ghost', d: 'Schickt Gegner auf Weg A', mk: () => [st(J('c_wait', { S: 5 }), J('b_wave', { N: 5 }), J('c_wait', { S: 10 }), J('b_wave', { N: 10, T: 1 }), J('c_waitu', { C: J('o_cmp', { A: J('f_count', { O: '@foe' }), O: '=', B: 0 }) }), J('g_win'))] }
+  { id: 'waves', g: 'strategie', n: 'Gegner-Wellen', ic: 'ghost', d: 'Schickt Gegner auf Weg A', mk: () => [st(J('c_wait', { S: 5 }), J('b_wave', { N: 5 }), J('c_wait', { S: 10 }), J('b_wave', { N: 10, T: 1 }), J('c_waitu', { C: J('o_cmp', { A: J('f_count', { O: '@foe' }), O: '=', B: 0 }) }), J('g_win'))] },
+  { id: 'wavesn', g: 'strategie', n: 'Wellen mit Startknopf', ic: 'ghost', d: 'Countdown, Knopf „Nächste Welle“, Wellen-Zähler', mk: () => [st(J('b_next', { S: 15 }), J('b_wave', { N: 6 }), J('b_next', { S: 20 }), J('b_wave', { N: 10, T: 1 }), J('b_next', { S: 20 }), J('b_wave', { N: 6, H: 3 }), J('c_waitu', { C: eq(J('f_count', { O: '@foe' }), 0) }), J('g_win'))] },
+  /* Physik */
+  { id: 'ball', g: 'physik', n: 'Ball (Gummi)', ic: 'coin', d: 'Rollt und springt, schwimmt im Wasser', mk: () => [st(J('m_phys', { A: 'ball', M: 'gummi' }))] },
+  { id: 'kugel', g: 'physik', n: 'Schwere Kugel', ic: 'coin', d: 'Rollt aus Stein, geht im Wasser unter', mk: () => [st(J('m_phys', { A: 'ball', M: 'stein' }))] },
+  { id: 'eis', g: 'physik', n: 'Eisblock', ic: 'box', d: 'Rutscht weit, wenn man ihn schiebt', mk: () => [st(J('m_phys', { A: 'box', M: 'eis' }))] },
+  { id: 'holz', g: 'physik', n: 'Holzkiste', ic: 'box', d: 'Umwerfbar, schwimmt im Wasser', mk: () => [st(J('m_phys', { A: 'box', M: 'holz' }))] },
+  { id: 'domino', g: 'physik', n: 'Dominostein', ic: 'fall', d: 'Fällt um und stößt den nächsten an', mk: () => [st(J('m_phys', { A: 'box', M: 'holz' }))] },
+  { id: 'wippe', g: 'physik', n: 'Wippe', ic: 'move', d: 'Kippt, wenn etwas auf einer Seite liegt', mk: () => [st(J('m_joint', { A: 'w', S: 0 }))] },
+  { id: 'pendel', g: 'physik', n: 'Abrissbirne', ic: 'rot', d: 'Pendelt und stößt dich weg', mk: () => [st(J('m_joint', { A: 'p', S: 7 })), touch(J('m_boost', { O: '@player', D: 'a', J: 14 }), J('m_boost', { O: '@player', D: 'u', J: 6 }), J('s_play', { A: 'hit' }))] },
+  { id: 'kreuz', g: 'physik', n: 'Drehkreuz mit Motor', ic: 'rot', d: 'Dreht sich und schiebt alles weg', mk: () => [st(J('m_joint', { A: 'r', S: 60 }))] },
+  { id: 'band', g: 'physik', n: 'Förderband', ic: 'move', d: 'Trägt dich und Kisten in meine Richtung', mk: () => [st(J('m_zone', { A: 'b', S: 3 }))] },
+  { id: 'wind', g: 'physik', n: 'Gebläse', ic: 'cloud', d: 'Wind nach oben, trägt dich und Bälle', mk: () => [st(J('m_zone', { A: 'u', S: 8 }), J('l_rotor', { U: 9 }))] },
+  { id: 'windf', g: 'physik', n: 'Wind nach vorne', ic: 'cloud', d: 'Schiebt alles in meine Richtung', mk: () => [st(J('m_zone', { A: 'f', S: 5 }))] },
+  { id: 'mond', g: 'physik', n: 'Mond-Zone', ic: 'star', d: 'Hier ist die Schwerkraft viel kleiner', mk: () => [st(J('m_zone', { A: 'm', S: 1 }))] },
+  { id: 'fass', g: 'physik', n: 'Explosives Fass', ic: 'boom', d: 'Explodiert bei Treffer und schleudert alles weg', mk: () => [st(J('m_phys', { A: 'box', M: 'holz' }), J('g_hp', { N: 1 })), stack(J('e_dead'), J('m_blast', { F: 14, R: 5 }))] },
+  { id: 'druck', g: 'physik', n: 'Druckplatte', ic: 'switch', d: 'Sendet „auf“, wenn irgendetwas darauf liegt', mk: () => [stack(J('e_touch', { O: '@any' }), J('s_play', { A: 'click' }), J('l_col', { C: '#5FB14B' }), J('co_msg', { M: 'auf' }))] },
+  { id: 'ballon', g: 'physik', n: 'Steigt wie ein Ballon', ic: 'cloud', d: 'Leichter als Luft', mk: () => [st(J('m_phys', { A: 'ball', M: 'ballon' }))] },
+  /* Abenteuer */
+  { id: 'item', g: 'abenteuer', n: 'Gegenstand zum Aufheben', ic: 'key', d: 'Kommt ins Gepäck', mk: () => [st(J('m_solid', { A: 'durch' }), J('m_bob', { M: .15 })), touch(J('g_take', { T: 'Apfel' }), J('s_play', { A: 'power' }), J('l_fx', { A: 'spark' }), J('c_del'))] },
+  { id: 'wish', g: 'abenteuer', n: 'Figur wünscht sich etwas', ic: 'talk', d: 'Bringst du den Gegenstand, gibt es eine Belohnung', mk: () => [near(3.5, J('m_face', { O: '@player' }), J('c_else', { C: has('Apfel'), DO: [J('g_give', { T: 'Apfel', N: 1 }), J('l_say', { T: 'Danke! Hier, für dich.', S: 2.5 }), J('g_gold', { N: 20 }), J('s_play', { A: 'cheer' }), J('co_msg', { M: 'geschenkt' }), J('c_halt')], EL: [J('l_say', { T: 'Bringst du mir einen Apfel?', S: 3 })] }))] },
+  { id: 'quiz', g: 'abenteuer', n: 'Rätsel-Figur', ic: 'talk', d: 'Stellt eine Frage mit Antworten', mk: () => [near(3, J('m_face', { O: '@player' }), J('l_ask', { T: 'Wie viele Beine hat eine Spinne?', A: '6', B: '8', C: '10' }), J('c_else', { C: eq(J('f_answer'), 2), DO: [J('l_say', { T: 'Richtig! Der Weg ist frei.', S: 2.5 }), J('g_score', { N: 10 }), J('s_play', { A: 'cheer' }), J('co_msg', { M: 'richtig' }), J('c_halt')], EL: [J('l_say', { T: 'Leider falsch. Komm wieder!', S: 2.5 }), J('s_play', { A: 'lose' }), J('c_wait', { S: 3 })] }))] },
+  { id: 'lock', g: 'abenteuer', n: 'Zahlenschloss', ic: 'key', d: 'Richtiger Code sendet „offen“', mk: () => [near(2.2, J('l_code', { C: '1234', DO: [J('l_col', { C: '#5FB14B' }), J('co_msg', { M: 'offen' }), J('c_halt')] }), J('c_wait', { S: 2 }))] },
+  { id: 'lockdoor', g: 'abenteuer', n: 'Tür zum Zahlenschloss', ic: 'door', d: 'Geht bei Nachricht „offen“ auf', mk: () => [msg('offen', J('s_play', { A: 'door' }), J('m_move', { M: 4, D: 'u', S: 1.5 }))] },
+  { id: 'lever', g: 'abenteuer', n: 'Hebel', ic: 'switch', d: 'Einmal umlegen, zählt „Hebel“ hoch', v: ['Hebel'], mk: () => [touch(J('s_play', { A: 'click' }), J('m_tilt', { D: 'l', G: 35, S: .3 }), J('l_col', { C: '#5FB14B' }), J('v_add', { V: 'Hebel', N: 1 }), J('c_halt'))] },
+  { id: 'leverdoor', g: 'abenteuer', n: 'Tor zu 3 Hebeln', ic: 'door', d: 'Öffnet sich, wenn alle 3 Hebel umgelegt sind', v: ['Hebel'], mk: () => [st(J('v_show', { V: 'Hebel', A: '1' }), J('c_waitu', { C: eq(J('v_get', { V: 'Hebel' }), 3) }), J('s_play', { A: 'door' }), J('m_move', { M: 4, D: 'u', S: 2 }))] },
+  { id: 'quest', g: 'abenteuer', n: 'Auftraggeber', ic: 'talk', d: 'Gibt eine Aufgabe und belohnt dich', mk: () => [near(3.5, J('m_face', { O: '@player' }), J('c_else', { C: has('Schatz'), DO: [J('g_give', { T: 'Schatz', N: 1 }), J('g_qdone'), J('l_say', { T: 'Du hast ihn gefunden! Danke!', S: 3 }), J('g_score', { N: 50 }), J('c_wait', { S: 2 }), J('g_win')], EL: [J('l_say', { T: 'Bitte finde meinen Schatz!', S: 3 }), J('g_quest', { T: 'Finde den Schatz' }), J('c_wait', { S: 4 })] }))] },
+  /* Parcours */
+  { id: 'swstart', g: 'parcours', n: 'Start mit Stoppuhr', ic: 'flag', d: 'Startet die Uhr', mk: () => [st(J('m_solid', { A: 'durch' })), touch(J('g_watch', { A: 's' }), J('s_play', { A: 'gong' }))] },
+  { id: 'swgoal', g: 'parcours', n: 'Ziel mit Bestzeit', ic: 'trophy', d: 'Hält die Uhr an, merkt die Bestzeit, gewonnen', mk: () => [st(J('m_solid', { A: 'durch' })), touch(J('g_watch', { A: 'z' }), J('l_fx', { A: 'konfetti' }), J('c_wait', { S: .6 }), J('g_win'))] },
+  { id: 'gem', g: 'parcours', n: 'Sammelstück mit Zähler', ic: 'star', d: 'Zeigt „gesammelt / alle“', v: ['Kristalle'], mk: () => [st(J('m_solid', { A: 'durch' }), J('m_spin', { G: 90 }), J('g_part', { V: 'Kristalle' })), touch(J('v_add', { V: 'Kristalle', N: 1 }), J('s_play', { A: 'coin' }), J('l_fx', { A: 'spark' }), J('c_del'))] },
+  { id: 'schanze', g: 'parcours', n: 'Sprungschanze', ic: 'jump', d: 'Schleudert dich weit nach vorne', mk: () => [touch(J('m_boost', { O: '@player', D: 'f', J: 9 }), J('m_boost', { O: '@player', D: 'u', J: 13 }), J('s_play', { A: 'jump' }))] },
+  { id: 'zip', g: 'parcours', n: 'Seilrutsche', ic: 'move', d: 'Berühren und am Seil Weg B entlangrutschen', mk: () => [st(J('m_solid', { A: 'durch' })), touch(J('m_zip', { O: '@player', W: 'B', V: 10 }))] },
+  /* Fliegen */
+  { id: 'ring', g: 'flug', n: 'Ring zum Durchfliegen', ic: 'portal', d: 'Der Reihe nach durchfliegen', mk: () => [st(J('m_solid', { A: 'durch' }), J('g_ring', { N: 0 }))] },
+  { id: 'land', g: 'flug', n: 'Landeplatz', ic: 'flag', d: 'Erst alle Ringe, dann landen = gewonnen', mk: () => [st(J('g_land', { A: 'r' }))] },
+  { id: 'rescue', g: 'flug', n: 'Person zum Retten', ic: 'heart', d: 'Lande in der Nähe, dann steigt sie ein', mk: () => [st(J('m_solid', { A: 'durch' })), near(4, J('g_take', { T: 'Person' }), J('s_play', { A: 'power' }), J('l_fx', { A: 'spark' }), J('c_del'))] },
+  { id: 'hospital', g: 'flug', n: 'Rettungsziel', ic: 'home', d: 'Hier steigen die Geretteten aus', v: ['Gerettet'], mk: () => [st(J('v_show', { V: 'Gerettet', A: '1' })), near(6, J('c_rep', { N: J('f_bag', { T: 'Person' }), DO: [J('g_give', { T: 'Person', N: 1 }), J('v_add', { V: 'Gerettet', N: 1 }), J('g_score', { N: 10 })] }), J('s_play', { A: 'cheer' }))] },
+  { id: 'balloon', g: 'flug', n: 'Ballon zum Treffen', ic: 'cloud', d: 'Schwebt und platzt bei Treffer', mk: () => [st(J('m_solid', { A: 'durch' }), J('m_bob', { M: .4 }), J('g_hp', { N: 1 })), stack(J('e_dead'), J('l_fx', { A: 'konfetti' }), J('g_score', { N: 5 }))] }
 ];
 export const BEHX = Object.fromEntries(BEH.map(b => [b.id, b]));

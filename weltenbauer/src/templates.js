@@ -3,8 +3,8 @@
 import { newWorld, newTerrain, newObj, heightAt, limits, uid } from './world.js';
 import { J, stack, ws } from './blockdefs.js';
 import { BEHX } from './behaviors.js';
-const WANT = { leer: [40, 40], jump: [40, 110], shooter: [50, 50], race: [100, 80], strat: [50, 50] };
-export const TMIN = { leer: [10, 10], jump: [20, 50], shooter: [40, 40], race: [60, 50], strat: [40, 40] };
+const WANT = { leer: [40, 40], jump: [40, 110], shooter: [50, 50], race: [100, 80], strat: [50, 50], abenteuer: [40, 70], parcours: [30, 100], td: [50, 50], flug: [100, 100] };
+export const TMIN = { leer: [10, 10], jump: [20, 50], shooter: [40, 40], race: [60, 50], strat: [40, 40], abenteuer: [40, 60], parcours: [30, 90], td: [40, 40], flug: [80, 80] };
 const st = (...l) => stack(J('e_start'), ...l), P = '@player';
 /* Blöcke eines fertigen Verhaltens, so beschriftet, dass die Schnell-Einstellungen sie wiedererkennen */
 const beh = (id, stacks) => { const l = stacks || BEHX[id].mk(); l.forEach(s => { s.data = 'beh:' + id; }); return l; };
@@ -107,21 +107,26 @@ function race(name, limit) {
 }
 
 /* ---- Strategie: Türme bauen und den Kristall schützen ---- */
-function strat(name, limit) {
-  const B = start('strat', name, limit, 0), { W, w, d } = B, a = (w - 6) / 44, b = (d - 6) / 44;
+function strat(name, limit, td) {
+  const B = start(td ? 'td' : 'strat', name, limit, 0), { W, w, d } = B, a = (w - 6) / 44, b = (d - 6) / 44;
   Object.assign(W.env, { sky: 'tag', music: 'abenteuer', fog: .3 }); W.game.lives = 10; W.game.goal = 'Baue Türme und schütze den Kristall!';
   const pts = [[-21, -14], [-8, -14], [-2, -10], [-3, -2], [-12, 1], [-15, 8], [-9, 14], [2, 13], [8, 6], [10, -2], [17, -3], [18, 6], [17, 14]].map(p => [p[0] * a, p[1] * b]);
   B.ter((x, z) => { const [k] = toLine(pts, x, z), e = Math.max(Math.abs(x) - (w / 2 - 3), Math.abs(z) - (d / 2 - 3)), hill = Math.max(0, k - 6) * .16 * (1 + Math.sin(x * .5) * Math.cos(z * .4)); return [k < 1.7 ? 0 : Math.max(0, e) * .7 * (k > 3 ? 1 : 0) + hill, k < 1.6 ? 5 : k > 9 ? 8 : 0]; });
   B.weg(pts); const E = pts.at(-1);
-  B.put('sys/zone', 'Spielleitung', 2 * a, 0, 3 * b, { b: [...beh('strat', [st(J('p_strat', { H: 26, G: 150 }))]), ...beh('waves', [st(
+  if (td) { W.game.lives = 12; W.game.goal = 'Baue Türme, verbessere sie und halte alle Wellen auf! Kanonen treffen keine Geister.'; }
+  if (td) B.put('sys/zone', 'Spielleitung', 2 * a, 0, 3 * b, { b: [...beh('strat', [st(J('p_strat', { H: 26, G: 170 }))]), ...beh('wavesn', [st(
+    J('b_next', { S: 15 }), J('b_wave', { N: 6, O: 'Vorlage Schleim', W: 'A', T: 1.6, V: 2 }), J('b_next', { S: 18 }), J('b_wave', { N: 8, O: 'Vorlage Skelett', W: 'A', T: 1.4, V: 2.2 }),
+    J('b_next', { S: 18 }), J('b_wave', { N: 6, O: 'Vorlage Geist', W: 'A', T: 1.3, V: 2.4, H: 3 }), J('b_wave', { N: 8, O: 'Vorlage Schleim', W: 'A', T: .9, V: 2.6 }),
+    J('b_next', { S: 20 }), J('b_wave', { N: 10, O: 'Vorlage Geist', W: 'A', T: .9, V: 2.6, H: 3 }), J('b_wave', { N: 1, O: 'Vorlage Boss', W: 'A', T: 1, V: 1.4 }), J('c_waitu', { C: J('o_cmp', { A: J('f_count', { O: '@foe' }), O: '=', B: 0 }) }), J('g_win'))])] });
+  else B.put('sys/zone', 'Spielleitung', 2 * a, 0, 3 * b, { b: [...beh('strat', [st(J('p_strat', { H: 26, G: 150 }))]), ...beh('waves', [st(
     J('c_wait', { S: 8 }), J('l_title', { T: 'Welle 1', S: 1.5 }), J('b_wave', { N: 6, O: 'Vorlage Schleim', W: 'A', T: 1.6, V: 2 }), J('c_wait', { S: 10 }),
     J('l_title', { T: 'Welle 2', S: 1.5 }), J('b_wave', { N: 8, O: 'Vorlage Skelett', W: 'A', T: 1.4, V: 2.2 }), J('c_wait', { S: 12 }),
     J('l_title', { T: 'Welle 3', S: 1.5 }), J('b_wave', { N: 14, O: 'Vorlage Schleim', W: 'A', T: .8, V: 2.6 }), J('b_wave', { N: 6, O: 'Vorlage Skelett', W: 'A', T: 1.2, V: 2.2 }), J('c_wait', { S: 10 }),
     J('l_title', { T: 'Der Boss kommt!', S: 2 }), J('b_wave', { N: 1, O: 'Vorlage Boss', W: 'A', T: 1, V: 1.4 }), J('c_waitu', { C: J('o_cmp', { A: J('f_count', { O: '@foe' }), O: '=', B: 0 }) }), J('g_win'))])] });
   /* Vorlagen: stehen am Rand bereit und werden im Spiel kopiert */
   const tpl = (m, n, i, bl, s = 1) => B.put(m, n, -w / 2 + 3 + i * 3.6, 0, d / 2 - 2.5, { tpl: true, s, b: bl }), foe = (H, g, D = 1) => [st(J('b_enemy', { A: 'p', H, D })), stack(J('e_dead'), J('g_gold', { N: g }), J('g_score', { N: g }))];
-  tpl('proc/turm-pfeil', 'Pfeilturm', 1, beh('tower', [st(J('b_tower', { R: 9, D: 1, T: 1.6, A: 'p' }))]), .75); tpl('proc/turm-kanone', 'Kanonenturm', 2, beh('tower', [st(J('b_tower', { R: 8, D: 3, T: .6, A: 'k' }))]), .75); tpl('proc/turm-zauber', 'Zauberturm', 3, beh('tower', [st(J('b_tower', { R: 10, D: 1, T: 1, A: 'z' }))]), .75);
-  tpl('proc/schleim-lila', 'Vorlage Schleim', 4, foe(3, 8)); tpl('skelette/skeleton_minion', 'Vorlage Skelett', 5, foe(6, 12)); tpl('proc/boss-monster', 'Vorlage Boss', 6, foe(60, 100), .8);
+  tpl('proc/turm-pfeil', 'Pfeilturm', 1, beh('tower', [st(J('b_tower', { R: 9, D: 1, T: 1.6, A: 'p', Z: 'f' }))]), .75); tpl('proc/turm-kanone', 'Kanonenturm', 2, beh('tower', [st(J('b_tower', { R: 8, D: 3, T: .6, A: 'k', Z: 's' }))]), .75); tpl('proc/turm-zauber', 'Zauberturm', 3, beh('tower', [st(J('b_tower', { R: 10, D: 1, T: 1, A: 'z', Z: 'f' }))]), .75);
+  tpl('proc/schleim-lila', 'Vorlage Schleim', 4, foe(3, 8)); if (td) tpl('proc/geist', 'Vorlage Geist', 7, foe(4, 10), .6); tpl('skelette/skeleton_minion', 'Vorlage Skelett', 5, foe(6, 12)); tpl('proc/boss-monster', 'Vorlage Boss', 6, foe(60, 100), .8);
   /* Bauplätze neben dem Weg */
   const site = { O1: 'Pfeilturm', G1: 50, O2: 'Kanonenturm', G2: 90, O3: 'Zauberturm', G3: 70 };
   [[-13, -10.4], [-6, -17.4], [1.8, -9], [-7, -4], [-11, 5], [-12.5, 17], [-3.5, 9.6], [5.4, 14.5], [4.4, 3], [13, 1.4], [13.6, -7]].forEach(([x, z], i) => { const X = x * a, Z = z * b; let [k, at] = toLine(pts, X, Z), px = X, pz = Z; if (k < 2.9) { const p = pts[at], q = pts[at + 1] || p, l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1, nx = -(q[1] - p[1]) / l, nz = (q[0] - p[0]) / l, s = (X - p[0]) * nx + (Z - p[1]) * nz >= 0 ? 1 : -1; px += nx * s * (2.9 - k); pz += nz * s * (2.9 - k); } B.put('proc/platte-rund', 'Bauplatz ' + (i + 1), px, heightAt(W, px, pz) - .05, pz, { s: [.62, .5, .62], col: '#E8C27A', b: beh('site', [st(J('b_site', site))]) }); });
@@ -132,8 +137,86 @@ function strat(name, limit) {
   return B.done();
 }
 
+/* ---- Abenteuer: Tal mit vier Toren ---- */
+function abenteuer(name, limit) {
+  const B = start('abenteuer', name, limit, 0), { W, d } = B, z0 = -d / 2;
+  Object.assign(W.env, { sky: 'tag', music: 'abenteuer', fog: .4 }); W.game.lives = 5; W.game.goal = 'Finde den Schatz der Zauberin! Löse dafür die Rätsel an den Toren.';
+  B.ter((x, z) => { const e = Math.abs(x) - 8; return e > 0 ? [Math.min(7, e * 3) + Math.sin(z * .4) * .3 * Math.min(1, e), 8] : [0, Math.abs(x) < 1.6 ? 5 : 0]; });
+  const gate = (z, n, bl) => { for (const x of [-6, 6]) B.put('proc/wand', 'Mauer', x, 0, z); for (const x of [-2, 2]) B.put('proc/wand', n, x, 0, z, { b: bl() }); B.put('proc/fackel', 'Fackel', -4.2, 0, z - .6, { c: 1 }); B.put('proc/fackel', 'Fackel', 4.2, 0, z - .6, { c: 1 }); };
+  const open = m => beh('gate', [stack(J('e_msg', { M: m }), J('s_play', { A: 'door' }), J('m_move', { M: 3.4, D: 'u', S: 1.6 }))]);
+  /* Start */
+  B.put('figuren/knight', 'Held', 0, 0, z0 + 3, { b: beh('held') });
+  B.put('figuren/mage', 'Zauberin', 2.2, 0, z0 + 5, { r: 200, b: beh('quest') });
+  B.put('proc/wegweiser', 'Wegweiser', -2.6, 0, z0 + 6, { r: 180, b: beh('talk', [stack(J('e_near', { O: P, D: 3 }), J('l_say', { T: 'Leertaste = springen, F = Schwert. Sprich mit allen!', S: 4 }))]) });
+  /* 1: Apfel für den Bauern */
+  B.put('figuren/barbarian', 'Bauer', -2.5, 0, z0 + 13, { r: 160, b: beh('wish') }); B.put('proc/apfel', 'Apfel', 6, 0, z0 + 10, { b: beh('item') }); B.deko('proc/baum-kirsche', 6.4, z0 + 12); B.deko('proc/busch-beeren', 5, z0 + 8);
+  gate(z0 + 16, 'Tor 1', () => open('geschenkt'));
+  /* 2: Rätsel */
+  B.put('figuren/rogue', 'Rätselwächter', 3, 0, z0 + 25, { r: 200, b: beh('quiz') }); B.put('proc/schleim-gruen', 'Schleim', -3, 0, z0 + 22, { r: 90, b: beh('patrol') });
+  gate(z0 + 28, 'Tor 2', () => open('richtig'));
+  /* 3: drei Hebel */
+  [[-6.5, z0 + 31], [6.5, z0 + 34], [-6.5, z0 + 37]].forEach(([x, z], i) => B.put('proc/hebel', 'Hebel ' + (i + 1), x, 0, z, { r: x < 0 ? 90 : -90, b: beh('lever') }));
+  B.text('Code: 7 3 1', 0, 1.6, z0 + 36.5, { s: .8 }); B.put('proc/schleim-rot', 'Roter Schleim', 2, 0, z0 + 33, { b: beh('chase', [st(J('b_enemy', { A: 'j', V: 2.2, S: 6 })), stack(J('e_dead'), J('g_score', { N: 10 }))]) });
+  gate(z0 + 40, 'Tor 3', () => beh('leverdoor'));
+  /* 4: Zahlenschloss */
+  B.put('proc/zahlenschloss', 'Zahlenschloss', -3.6, 0, z0 + 50.6, { b: beh('lock', [stack(J('e_near', { O: P, D: 2.2 }), J('l_code', { C: '731', DO: [J('l_col', { C: '#5FB14B' }), J('co_msg', { M: 'offen' }), J('c_halt')] }), J('c_wait', { S: 2 }))]) });
+  B.put('proc/herz-rot', 'Herz', 4, .4, z0 + 46, { b: beh('heart') });
+  gate(z0 + 52, 'Tor 4', () => beh('lockdoor'));
+  /* Schatz */
+  B.put('proc/schatztruhe', 'Schatz', 0, 0, z0 + 57, { r: 180, b: beh('item', [st(J('m_solid', { A: 'durch' })), stack(J('e_touch', { O: P }), J('g_take', { T: 'Schatz' }), J('s_play', { A: 'cheer' }), J('l_fx', { A: 'konfetti' }), J('l_title', { T: 'Bring den Schatz zur Zauberin!', S: 3 }), J('c_del'))]) });
+  for (const [x, z] of [[-5, z0 + 58], [5, z0 + 58]]) B.put('proc/kristall-blau', 'Deko', x, 0, z, { c: 1 });
+  for (let i = 0; i < 18; i++) { const s = i % 2 ? 1 : -1, z = z0 + 3 + i * (d - 6) / 17; B.deko(['proc/tanne-gross', 'proc/fels-gross', 'proc/baum-rund', 'proc/tanne-klein'][i % 4], s * (9.5 + rnd(4)), z); }
+  return B.done();
+}
+
+/* ---- Parcours auf Zeit ---- */
+function parcours(name, limit) {
+  const B = start('parcours', name, limit, 2), { W, d } = B, z0 = -d / 2;
+  Object.assign(W.env, { sky: 'tag', water: -1, waterKill: 'w', music: 'tempo', fog: .5 }); W.game.lives = 5; W.game.goal = 'Lauf durchs Starttor und so schnell du kannst ins Ziel!';
+  B.ter((x, z) => [-4 + Math.sin(x * .3) * .4 + Math.cos(z * .2) * .5, 2]);
+  const tile = (art, x, top, z, s = 8) => B.put(`proc/kachel-${art}-${s}`, 'Plattform', x, top - 1, z), gem = (x, y, z) => B.put('proc/edelstein-blau', 'Kristall', x, y + .6, z, { b: beh('gem') });
+  let z = z0 + 4;
+  tile('gras', 0, 0, z); B.put('figuren/rogue', 'Läuferin', 0, 0, z - 2, { b: beh('jump', [st(J('p_jump', { V: 7, J: 9.5, N: 2 }))]) });
+  B.put('proc/zielbogen', 'Starttor', 0, 0, z + 2.5, { b: beh('swstart') });
+  /* Förderband */
+  z += 8; tile('stein', 0, 0, z); B.put('proc/foerderband', 'Förderband', 0, 0, z, { s: [1.6, 1, 1.8], b: beh('band') }); gem(0, .6, z - 1.5); gem(0, .6, z + 1.5); gem(2.8, 0, z);
+  /* Trampolin hoch */
+  z += 8; tile('gras', 0, 0, z); B.put('proc/trampolin', 'Trampolin', 0, 0, z + 2, { b: beh('tramp', [stack(J('e_touch', { O: P }), J('m_boost', { O: P, D: 'u', J: 14 }), J('s_play', { A: 'jump' }))]) }); gem(-2.5, 0, z);
+  z += 7; tile('stein', 0, 4, z, 4); gem(0, 4, z);
+  /* Gebläse */
+  z += 4; tile('stein', 0, 4, z, 4); B.put('proc/ventilator', 'Gebläse', 0, 4, z + .4, { b: beh('wind') });
+  z += 5; tile('schnee', 0, 9, z, 4); gem(0, 9, z); B.put('proc/checkpoint-fahne', 'Speicherpunkt', 1.4, 9, z - 1, { b: beh('check') });
+  /* Schanze über die Lücke */
+  z += 3; tile('schnee', 0, 9, z + 1, 4); B.put('proc/schanze', 'Schanze', 0, 9, z + 1, { b: beh('schanze') });
+  z += 12; tile('sand', 0, 6, z); gem(-2, 6, z); gem(2, 6, z);
+  /* Seilrutsche nach unten */
+  B.put('proc/saeule', 'Seilrutsche', 0, 6, z + 3, { s: [.5, 1, .5], b: beh('zip') });
+  const zb = z + 3.2; [[0, 6 + 3.4, zb], [0, 3.4, zb + 20]].forEach((p, i) => B.put('sys/weg', 'Weg B ' + (i + 1), p[0], p[1], p[2], { weg: 'B', nr: i + 1 }));
+  z = zb + 22; tile('gras', 0, 0, z); tile('gras', 0, 0, z + 8);
+  /* Physik-Ecke: Dominos, Ball, Wippe */
+  for (let i = 0; i < 7; i++) B.put('proc/domino', 'Dominostein', -2.5, 0, z - 3 + i * .8, { b: beh('domino') });
+  B.put('proc/ball', 'Ball', 2.4, 0, z - 2.6, { b: beh('ball') }); B.put('proc/bock', 'Bock', 2.5, 0, z + 2); B.put('proc/wippe', 'Wippe', 2.5, .9, z + 2, { r: 90, b: beh('wippe') });
+  gem(0, 0, z + 4); B.put('proc/zielbogen', 'Ziel', 0, 0, z + 9, { b: beh('swgoal') });
+  for (let i = 0; i < 10; i++) { const s = i % 2 ? 1 : -1, q = z0 + 6 + (d - 12) * i / 9; B.put(['proc/insel', 'proc/wolke', 'proc/fels-gross'][i % 3], 'Deko', s * rnd(7, 12), i % 3 === 1 ? rnd(8, 12) : -3, q, { r: rnd(360), c: 1 }); }
+  return B.done();
+}
+
+/* ---- Flug-Parcours: Ringe, Rettung, Landung ---- */
+function flug(name, limit) {
+  const B = start('flug', name, limit, 0), { W, w, d } = B, R = Math.min(w, d) * .36;
+  Object.assign(W.env, { sky: 'tag', water: -.6, music: 'heiter', fog: .3 }); W.game.lives = 3; W.game.goal = 'Flieg durch alle Ringe, rette die Leute und lande wieder auf dem Landeplatz!';
+  B.ter((x, z) => { const r = Math.hypot(x, z) / R, lake = Math.hypot(x - R * .25, z - R * .1) < R * .32; return [lake ? -2 : Math.max(0, Math.sin(x * .09) * Math.cos(z * .08) * 6 * Math.min(1, r) + (r > 1.15 ? (r - 1.15) * 14 : 0)), lake ? 6 : r > 1.2 ? 8 : 0]; });
+  const pz = -R - 4; B.put('proc/landeplatz', 'Landeplatz', 0, 0, pz, { b: [...beh('land', [st(J('g_land', { A: 'a' }))]), ...beh('hospital')] });
+  B.put('proc/hubschrauber', 'Hubschrauber', 0, .4, pz, { b: beh('heli') });
+  for (let i = 0; i < 8; i++) { const a = -Math.PI / 2 + (i + .6) / 8.6 * Math.PI * 2, x = Math.cos(a) * R, z = Math.sin(a) * R, h = 7 + (i % 3) * 4 + heightAt(W, x, z), dir = Math.atan2(-Math.sin(a), Math.cos(a)) * 180 / Math.PI; B.put('proc/flugring', 'Ring ' + (i + 1), +x.toFixed(2), h - 2.55, +z.toFixed(2), { r: dir, b: beh('ring', [st(J('m_solid', { A: 'durch' }), J('g_ring', { N: i + 1 }))]) }); }
+  [['figuren/barbarian', R * .55, R * .5], ['figuren/mage', -R * .6, R * .3], ['figuren/rogue', R * .25, R * .1]].forEach(([m, x, z], i) => { const y = Math.max(-.6, heightAt(W, x, z)); if (i === 2) B.put('proc/insel', 'Insel', x, -2.5, z, { s: .8 }); B.put(m, 'Person', x, i === 2 ? y + 2.1 : y, z, { r: rnd(360), b: beh('rescue') }); B.put('proc/fackel', 'Signal', x + 1.2, i === 2 ? y + 2.1 : y, z, { c: 1 }); });
+  for (let i = 0; i < 40; i++) { const x = rnd(-w / 2 + 3, w / 2 - 3), z = rnd(-d / 2 + 3, d / 2 - 3); if (Math.hypot(x, z - pz) < 9 || heightAt(W, x, z) < 0) continue; B.deko(['proc/tanne-gross', 'proc/baum-rund', 'proc/tanne-klein', 'proc/fels-mittel'][i % 4], x, z, { s: rnd(.8, 1.3) }); }
+  for (let i = 0; i < 6; i++) B.put('proc/wolke', 'Deko', rnd(-w / 2, w / 2), rnd(22, 30), rnd(-d / 2, d / 2), { r: rnd(360), c: 1 });
+  return B.done();
+}
+
 export function makeTemplate(genre, name, limit) {
-  const W = { jump, shooter, race, strat }[genre]?.(name, limit) || newWorld(name, 'leer', limit); W.id = uid('w');
+  const W = { jump, shooter, race, strat, abenteuer, parcours, flug, td: (n, l) => strat(n, l, true) }[genre]?.(name, limit) || newWorld(name, 'leer', limit); W.id = uid('w');
   for (const o of W.objs) if (o.bl) for (const b of o.bl.blocks.blocks) for (const f of vars(b)) if (!W.vars.includes(f)) W.vars.push(f);
   return W;
 }

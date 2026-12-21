@@ -18,6 +18,8 @@
 .hb{display:flex;align-items:center;gap:6px}.brand{display:flex;align-items:center;gap:13px}.brand .lg{width:50px;display:block}.brand svg{display:block}.brand small{display:block;font-family:var(--head);font-weight:800;color:var(--mintd);font-size:15px;line-height:1}.brand b{font-family:var(--head);font-weight:800;font-size:24px;line-height:1.1}
 .hero{padding:clamp(22px,4vw,48px) 0 clamp(18px,3vw,32px)}.hero h1{font-size:clamp(36px,6vw,68px);letter-spacing:-.015em}.hero p{font-size:18px;max-width:36em;margin:14px 0 18px;color:var(--ink2)}
 .gen{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.gc{grid-column:span 2;position:relative;border-radius:22px;overflow:hidden;text-align:left;background:var(--bg,#8FCDF2);aspect-ratio:16/10;display:flex;align-items:flex-end;box-shadow:inset 0 0 0 3px rgba(43,38,89,.12)}.gc:nth-child(-n+2){grid-column:span 3;aspect-ratio:2/1}
+/* Raster für beliebig viele Karten: die ersten zwei groß, der Rest zu dritt; eine einzelne Restkarte füllt die Zeile, zwei Restkarten teilen sie */
+.gc:nth-child(3n):last-child{grid-column:1/-1;aspect-ratio:3/1}.gc:nth-child(3n+1):last-child,.gc:nth-child(3n):nth-last-child(2){grid-column:span 3;aspect-ratio:2/1}.gc:nth-child(1):last-child{grid-column:1/-1}
 .gc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .25s}.gc:hover img{transform:scale(1.04)}.gc>span{position:relative;margin:10px;background:var(--card);border-radius:14px;padding:9px 15px 11px;max-width:calc(100% - 20px)}.gc b{display:block;font-family:var(--head);font-weight:800;font-size:21px;line-height:1.15}.gc small{font-size:14.5px;color:var(--ink2);display:block;line-height:1.25}
 .g-leer{background:linear-gradient(#9AD2F3 0 58%,#79BE5B 58%)}.g-shooter{--bg:#6d7ba0}.g-race{--bg:#79BE5B}.g-strat{--bg:#a5cf7a}
 .mine{margin-top:36px}.mine h2{font-size:30px}.note{background:#FFF0CF;border-radius:12px;padding:10px 14px}
@@ -56,8 +58,8 @@ footer{margin-top:40px;color:var(--ink2);font-size:14.5px;text-align:center}
 #busy{position:fixed;inset:0;z-index:65;display:none;align-items:center;justify-content:center;gap:16px;background:rgba(246,241,230,.82);font-family:var(--head);font-size:20px}#busy.on{display:flex}
 /* Tablet und Handy */
 @media(max-width:1000px){.pane.open{width:286px}.sg button span{display:none}.sg button{padding:0 11px}.grid{--th:calc((100cqw - 14px)/3 - 12px)}}
-@media(max-width:760px),(max-height:560px){.bar{padding-block:calc(4px + env(safe-area-inset-top)) 4px;gap:0}.ttl b{font-size:17px;max-width:30vw}.playb{margin-left:4px;padding-inline:14px}#toast{top:calc(62px + env(safe-area-inset-top))}.camb .ib:not(:first-child){display:none}.tb{padding:4px;gap:1px;border-radius:16px}.tb .sp{margin:0 2px}.stb{bottom:8px}.hero h1{font-size:36px}.hero{padding:18px 0}.gen{gap:10px}.gc,.gc:nth-child(-n+2){grid-column:span 3;aspect-ratio:1/1}.gc:last-child{grid-column:1/-1;aspect-ratio:5/2}.gc>span{margin:6px;padding:7px 11px 8px}.gc b{font-size:17px}.gc small{font-size:13px}.dbox{padding:18px 16px 26px}}
-@media(max-height:560px) and (orientation:landscape){.rail{width:70px;padding:2px 5px;gap:1px;overflow:auto}.rail button{min-height:52px;font-size:12.5px;gap:0}.rail .ic{width:22px;height:22px}.pane.open{width:min(310px,38vw)}.gc,.gc:nth-child(-n+2),.gc:last-child{grid-column:span 2;aspect-ratio:8/5}.bar .btn{min-height:44px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ph{padding-top:3px}.srch{margin-bottom:5px}.chips{padding-bottom:5px}.placing .pane{display:none}}
+@media(max-width:760px),(max-height:560px){.bar{padding-block:calc(4px + env(safe-area-inset-top)) 4px;gap:0}.ttl b{font-size:17px;max-width:30vw}.playb{margin-left:4px;padding-inline:14px}#toast{top:calc(62px + env(safe-area-inset-top))}.camb .ib:not(:first-child){display:none}.tb{padding:4px;gap:1px;border-radius:16px}.tb .sp{margin:0 2px}.stb{bottom:8px}.hero h1{font-size:36px}.hero{padding:18px 0}.gen{gap:10px}.gc,.gc:nth-child(-n+2),.gc:nth-child(n):last-child,.gc:nth-child(n):nth-last-child(2){grid-column:span 3;aspect-ratio:1/1}.gc:nth-child(odd):last-child{grid-column:1/-1;aspect-ratio:5/2}.gc>span{margin:6px;padding:7px 11px 8px}.gc b{font-size:17px}.gc small{font-size:13px}.dbox{padding:18px 16px 26px}}
+@media(max-height:560px) and (orientation:landscape){.rail{width:70px;padding:2px 5px;gap:1px;overflow:auto}.rail button{min-height:52px;font-size:12.5px;gap:0}.rail .ic{width:22px;height:22px}.pane.open{width:min(310px,38vw)}.gc,.gc:nth-child(n),.gc:nth-child(n):last-child,.gc:nth-child(n):nth-last-child(2){grid-column:span 2;aspect-ratio:8/5}.gc:nth-child(3n+1):last-child{grid-column:1/-1;aspect-ratio:3/1}.gc:nth-child(3n+2):last-child,.gc:nth-child(3n+1):nth-last-child(2){grid-column:span 3;aspect-ratio:2/1}.bar .btn{min-height:44px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ph{padding-top:3px}.srch{margin-bottom:5px}.chips{padding-bottom:5px}.placing .pane{display:none}}
 @media(max-width:760px) and (orientation:portrait){#edit{grid-template:"bar" auto "stage" minmax(0,1fr) "pane" auto "rail" auto/minmax(0,1fr)}.rail{flex-direction:row;width:auto;padding:4px 6px calc(4px + env(safe-area-inset-bottom));gap:3px}.rail button{flex:1;min-height:54px;font-size:13px}.rail .ic{width:24px;height:24px}.stage{border-radius:0}.pane.open{width:auto;height:min(43dvh,390px);border:0}.bar .opt:last-of-type{display:none}.grid{grid-template-columns:repeat(4,minmax(0,1fr));--th:calc((100cqw - 21px)/4 - 12px)}.it span{font-size:12.5px}.placing .pane{display:none}.prog .blkv{grid-area:stage;grid-column:1}.prog .pane{display:none}.bh{padding:6px 8px}.bh .btn span{display:none}.bh .btn{padding-inline:11px}.ttl b{max-width:24vw}.tb .ib{width:44px}.tb .sg{margin-right:0}.sg button{padding:0 9px}.ib.tx{min-width:44px;padding:0 5px}}
 @media(max-width:400px){.tb .ib{width:40px}.sg button{padding:0 7px}.tb .sp{display:none}.ib.tx small{display:none}}
 @media(max-width:430px){.ttl{display:none}.bar .lgb{margin-right:auto}}
@@ -74,3 +76,18 @@ a.btn{text-decoration:none}a.btn *{text-decoration:none}a.btn.pri small{color:in
 .rd .row{gap:6px}.rd-in{flex:1;min-width:0}.rd-say{min-height:1.4em;text-align:center}
 .rail button.on:hover:not(:disabled),.rail button.on:active{background:var(--ink);color:var(--card)}
 @media (hover:none){.rail button:hover:not(:disabled):not(.on){background:none}}
+/* Obere Leiste: auf schmalen Geräten Weitergeben/Hilfe ins „Mehr“-Menü, Spielen nur als Symbol */
+.bar>*{min-width:0}.bar .more{display:none}
+@media(max-width:480px){.bar .opt{display:none}.bar .more{display:inline-grid}.bar .ib{width:42px;min-width:42px;flex:none}.playb span{display:none}.playb{padding-inline:12px;margin-left:2px}.bar{padding-inline:6px}}
+
+/* Blockeditor liegt über dem Feld: dessen Werkzeuge ausblenden, sonst unerreichbar verdeckt */
+.prog .hud{display:none}
+/* Kopf des Bereichs: Zusatzknopf (z. B. „Eigenes Modell“) rutscht auf schmalen Feldern in eine eigene Zeile, damit „Schließen“ sichtbar bleibt */
+.ph{min-width:0}.ph h2{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:1000px){.ph{flex-wrap:wrap}.ph .btn:not(.pc){order:3;flex:1 0 100%;margin:0 6px 2px 0}.ph .pc{margin-left:auto}}
+/* Werkzeugleiste unten im Feld darf umbrechen, statt am Rand abgeschnitten zu werden */
+.tb{flex-wrap:wrap;justify-content:center}
+
+/* „Meine Welten“-Kopf: Knöpfe rutschen auf schmalen Handys in eine eigene Zeile statt an den Rand */
+.mine .row{flex-wrap:wrap;row-gap:10px}
+@media(max-width:440px){.mine .row .grow{flex:1 0 100%;height:0}.mine .row .btn{flex:1}}

@@ -1,6 +1,7 @@
 /* Führt das Block-JSON direkt aus. Jeder Kopfblock bekommt einen eigenen Faden (Generator), der einmal pro Bild weiterläuft.
    Kein eval: geteilte Dateien können nur tun, was die Blöcke erlauben. */
 import { heads } from './blockdefs.js';
+import { XS, valS } from './spiel.js';
 const inp = (b, n) => { const i = b.inputs && b.inputs[n]; return i && (i.block || i.shadow) || null; };
 const fld = (b, n, d = '') => b.fields && b.fields[n] != null ? b.fields[n] : d;
 const toNum = v => { const n = typeof v === 'number' ? v : parseFloat(String(v).replace(',', '.')); return Number.isFinite(n) ? n : 0; };
@@ -31,7 +32,7 @@ export class Interp {
       case 'f_touch': return R.touching(ent, fld(b, 'O')); case 'f_key': return R.key(fld(b, 'K')); case 'f_dist': return R.dist(ent, fld(b, 'O'));
       case 'f_pos': { const e = R.one(fld(b, 'O'), ent); if (!e) return 0; const a = fld(b, 'A'); return a === 'r' ? ((e.yaw * 180 / Math.PI) % 360 + 360) % 360 : a === 'hp' ? (e === R.player ? R.lives : e.hp || 0) : e.pos[a]; }
       case 'f_game': return R[fld(b, 'A')] || 0; case 'f_count': return R.find(fld(b, 'O'), ent).length; case 'v_get': return R.vars[fld(b, 'V')] ?? 0;
-    } return 0;
+    } return valS(this, b, ent) ?? 0;
   }
 }
 
@@ -80,4 +81,5 @@ const X = {
   *b_enemy(b, e) { yield* this.rt.ai.enemy(e, b); }, *b_racer(b, e) { yield* this.rt.ai.racer(e, b); }, *b_tower(b, e) { yield* this.rt.ai.tower(e, b); }, *b_unit(b, e) { yield* this.rt.ai.unit(e, b); },
   *b_site(b, e) { this.rt.site(e, b); }, *b_wave(b, e) { yield* this.rt.ai.wave(e, b); }, *b_path(b, e) { const L = fld(b, 'L', 'o'), H = fld(b, 'H', 'b'), R = fld(b, 'R', 'e'); if (L === 'o' && H === 'b' && R === 'e') yield* this.rt.ai.path(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3)); else yield* this.rt.ai.follow(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3), L, H, R); }
 };
+Object.assign(X, XS);
 
