@@ -10,6 +10,10 @@ Die App braucht keinen Server mit Programm dahinter, nur eine Webadresse (Doppel
 npm start
 ```
 
+## Gemeinsam bauen
+
+Ein Gerät öffnet seine Welt und tippt auf **Gemeinsam** (Personen-Symbol) → **Gerät einladen**. Das andere Gerät tippt auf der Startseite auf **Mitbauen** und scannt den QR-Code. Es zeigt dann selbst einen Code, den das Gastgeber-Gerät mit seiner Kamera liest. Danach sehen alle jede Änderung sofort. Die Geräte verbinden sich direkt im selben WLAN (WebRTC), ohne Server und ohne Internet. Manche Schul- und Gäste-WLANs sperren Verbindungen zwischen Geräten; dann hilft ein eigener Hotspot. Gespielt wird auf jedem Gerät für sich; beim gemeinsamen Bauen ist Rückgängig aus.
+
 ## Weiterentwickeln
 
 ```bash

@@ -125,9 +125,49 @@ const T = {
       const rot = await R(`()=>R.ents.find(x=>x.name==='Flieger').parts.length`); ok('Weg-Flieger dreht Rotoren', rot === 2, rot);
     }
   },
+  async mit(p, _, br) {
+    await open(p, 'jump'); await helpOff(p);
+    const invite = async () => { await A(p, 'mit'); await sleep(250); await D(p, 'inv'); await p.waitForSelector('.cbx .inp', { timeout: 10000 }); return p.$eval('.cbx .inp', e => e.value); };
+    const guest = async (size, name) => { const g = await page(br, size, srv.url); const code = await invite(); await A(g, 'join'); await g.waitForSelector('.rd-in'); await g.evaluate(n => { document.querySelector('[name=nm]').value = n; }, name); await g.type('.rd-in', code); await g.click('.rd-go'); await g.waitForSelector('.cbx .inp', { timeout: 10000 }); const ans = await g.$eval('.cbx .inp', e => e.value); await p.type('.rd-in', ans); await p.click('.rd-go'); await g.waitForFunction(() => WB.S.scr === 'edit' && WB.S.ed && WB.S.net, { timeout: 20000 }); await sleep(600); return g; };
+    await invite(); const qr = await p.evaluate(async () => { await new Promise((r, x) => { const s = document.createElement('script'); s.src = '/node_modules/jsqr/dist/jsQR.js'; s.onload = r; s.onerror = x; document.head.append(s); }); const svg = document.querySelector('.dlg .qr').outerHTML.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" '), img = new Image(); img.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg); await img.decode(); const c = document.createElement('canvas'); c.width = c.height = 500; const x = c.getContext('2d'); x.drawImage(img, 0, 0); const r = globalThis.jsQR(x.getImageData(0, 0, 500, 500).data, 500, 500); return r && r.data === location.origin + location.pathname + '#mit=' + encodeURIComponent(document.querySelector('.cbx .inp').value); }).catch(e => 'err ' + e.message); ok('QR-Code der Einladung lässt sich lesen', qr === true, qr); await D(p, 'x'); await sleep(200);
+    await W(p, '()=>{W.objs[0].p[0]+=1;E.commit()}'); ok('Abgebrochene Einladung lässt Rückgängig an', await W(p, '()=>!S.net&&E.un.length>0&&!document.querySelector("[data-a=undo]").disabled'));
+    const g1 = await guest('tabq', 'Mia'), g2 = await guest('handyq', 'Ben'); await sleep(500);
+    const ids = q => W(q, '()=>W.objs.map(o=>o.id).sort().join()'), badge = q => q.$eval('.mitb .cnt', e => e.textContent);
+    ok('Gäste bekommen die ganze Welt', (await ids(g1)) === (await ids(p)) && (await ids(g2)) === (await ids(p)), [await W(g1, '()=>W.objs.length'), await W(p, '()=>W.objs.length')]);
+    ok('Alle sehen: 3 Geräte dabei', (await badge(p)) === '3' && (await badge(g1)) === '3' && (await badge(g2)) === '3', [await badge(p), await badge(g1), await badge(g2)]);
+    ok('Gast-Welt heißt „… (gemeinsam)“ und ist gespeichert', await W(g1, '()=>WB.Store.get(W.id).then(x=>!!x&&/gemeinsam/.test(x.name))'));
+    await W(g1, `()=>{const o=E.add(WB.Cat.by['proc/hubschrauber'],3,0,3);o.name='VonMia';E.commit()}`); await sleep(600);
+    const seen = async (q, f) => W(q, `()=>{const o=W.objs.find(o=>o.name==='VonMia');return (${f})(o, o&&E.nodes.get(o.id))}`);
+    ok('Gast baut → Gastgeber und anderer Gast sehen es', await seen(p, '(o,n)=>!!(o&&n&&n.node)') && await seen(g2, '(o,n)=>!!(o&&n&&n.node)'));
+    await W(p, `()=>{const o=W.objs.find(o=>o.name==='VonMia');o.p[1]=4;o.col='#E2654F';E.sync(o);E.commit()}`); await sleep(700);
+    ok('Gastgeber ändert → Gäste sehen Höhe und Farbe', await seen(g1, '(o,n)=>o.p[1]===4&&o.col==="#E2654F"&&Math.abs(n.node.position.y-4)<.01') && await seen(g2, '(o)=>o.p[1]===4'));
+    await W(g2, `()=>{const o=W.objs.find(o=>o.name==='VonMia');E.select([o.id]);E.del()}`); await sleep(600);
+    ok('Gast löscht → bei allen weg', !(await seen(p, '(o)=>!!o')) && !(await seen(g1, '(o)=>!!o')));
+    await W(p, '()=>{W.env.sky="abend";E.commit()}'); await W(g1, '()=>{const t=W.terrain;for(let i=0;i<30;i++)t.h[i]=2.5;E.terrDirty=true;E.commit()}'); await sleep(800);
+    ok('Himmel und Gelände kommen überall an', await W(g2, '()=>W.env.sky==="abend"&&Math.abs(W.terrain.h[5]-2.5)<.02') && await W(p, '()=>Math.abs(W.terrain.h[5]-2.5)<.02'), await W(g2, '()=>[W.env.sky,W.terrain.h[5]]'));
+    /* gleichzeitig: dasselbe Objekt umfärben, an verschiedenen Stellen Gelände malen */
+    const X = await W(p, '()=>W.objs.find(o=>!o.m.startsWith("sys/")).id'), N = await W(p, '()=>W.terrain.h.length');
+    await Promise.all([W(p, `()=>{const o=W.objs.find(o=>o.id==='${X}');o.col='#111111';o.p[0]+=1;E.sync(o);E.commit()}`), W(g1, `()=>{const o=W.objs.find(o=>o.id==='${X}');o.col='#222222';E.sync(o);E.commit()}`), W(g1, `()=>{W.terrain.h[40]=1.5;W.terrain.c[40]=3;E.terrDirty=true;E.commit()}`), W(g2, `()=>{W.terrain.h[${N - 40}]=-1.25;E.terrDirty=true;E.commit()}`)]); await sleep(1200);
+    const st = q => W(q, '()=>JSON.stringify([W.objs,[...W.terrain.h].map(v=>Math.round(v*100)),[...W.terrain.c],W.env])'), s0 = await st(p);
+    ok('Gleichzeitig ändern: alle drei Geräte haben danach dieselbe Welt', s0 === await st(g1) && s0 === await st(g2));
+    ok('Gleichzeitig malen: beide Gelände-Striche bleiben erhalten', await W(g2, `()=>Math.abs(W.terrain.h[40]-1.5)<.02&&Math.abs(W.terrain.h[${N - 40}]+1.25)<.02&&W.terrain.c[40]===3`), await W(g2, `()=>[W.terrain.h[40],W.terrain.h[${N - 40}]]`));
+    ok('Rückgängig ist beim gemeinsamen Bauen aus', await g1.$eval('[data-a=undo]', b => b.disabled));
+    /* eigenes Modell vom Gast */
+    await W(g2, `async()=>{const b=await (await fetch('/tests/import/files/haus.glb')).arrayBuffer(),it={id:'own/testhaus',n:'Testhaus',s:[2,2,2],tri:100};await WB.Store.putModel({...it,glb:b});W.own.push(it);WB.addOwn([it]);const o=E.add(WB.Cat.by[it.id],-4,0,4);o.name='Haus';E.commit()}`); await sleep(2500);
+    const haus = q => W(q, `async()=>{const o=W.objs.find(o=>o.name==='Haus');const m=await WB.Store.getModel('own/testhaus');const n=o&&E.nodes.get(o.id);return !!(o&&m&&m.glb.byteLength>1000&&n&&n.node&&W.own.some(x=>x.id==='own/testhaus'))}`);
+    ok('Eigenes Modell wird zu allen übertragen', await haus(p) && await haus(g1), [await haus(p), await haus(g1)]);
+    /* Grenze */
+    await W(p, '()=>{W.limit={maxObj:W.objs.length+1};E.commit()}'); await W(g1, `()=>{for(let i=0;i<3;i++){const o=E.add(WB.Cat.by['proc/hubschrauber'],i*2,0,8);if(o)o.name='Zuviel';}E.commit()}`); await sleep(800);
+    const zv = q => W(q, '()=>W.objs.filter(o=>o.name==="Zuviel").length'); ok('Gastgeber hält die Objekt-Grenze ein', (await zv(p)) <= 1 && (await zv(g1)) === (await zv(p)) && (await zv(g2)) === (await zv(p)), [await zv(p), await zv(g1), await zv(g2)]);
+    /* Trennen */
+    await g2.close(); await sleep(1500); ok('Gastgeber merkt, wenn ein Gast weg ist', (await badge(p)) === '2', await badge(p));
+    await A(p, 'mit'); await sleep(250); await D(p, 'end'); await sleep(1500);
+    ok('Gast bekommt Bescheid und behält seine Kopie', await g1.evaluate(() => !WB.S.net && [...document.querySelectorAll('.dlg')].some(d => /getrennt/.test(d.textContent)) && WB.S.W.objs.length > 10), await g1.evaluate(() => [!!WB.S.net, document.querySelectorAll('.dlg').length, (document.querySelector('.dlg') || {}).textContent, WB.S.W.objs.length]).then(x => JSON.stringify(x)));
+    ok('Keine Fehler beim gemeinsamen Bauen', !g1.errs.length && !p.errs.filter(e => !/getUserMedia|Kamera/.test(e)).length, [g1.errs, p.errs]); await g1.close();
+  },
   async offline(p) {
     await p.evaluate(() => navigator.serviceWorker && navigator.serviceWorker.ready.then(() => 1)); await sleep(2500); await p.setOfflineMode(true); const w = await p.reload().then(() => p.waitForFunction(() => globalThis.WB && document.querySelector('[data-a=new]'), { timeout: 9000 })).then(() => 1).catch(() => 0); ok('Startet ohne Internet', w); await sleep(2300); await open(p, 'jump'); ok('Vorlage ohne Internet vollständig', await W(p, '()=>[...E.nodes.values()].every(n=>n.tpl&&!n.tpl.missing)')); p.errs.length = 0;
   } };
-const G = [['bauen', 'pc'], ['flaeche', 'pc'], ['bloecke', 'pc'], ['bloecke', 'tabh', true], ['bloecke', 'handyh', true], ['import', 'pc'], ['datei', 'pc'], ['laufen', 'pc'], ['touch', 'handyh'], ['touch', 'tabq'], ['zoom', 'handyh'], ['zoom', 'tabq'], ['zoom', 'handyq'], ['ar', 'pc', 'jump'], ['ar', 'pc', 'shooter'], ['ar', 'pc', 'race'], ['ar', 'tabq', 'strat'], ['vr', 'handyq', 'jump'], ['vr', 'handyq', 'shooter'], ['vr', 'handyq', 'race'], ['vr', 'handyq', 'strat'], ['flug', 'pc', 'plane'], ['flug', 'pc', 'heli'], ['flug', 'pc', 'weg'], ['offline', 'pc']].filter(g => !only || g[0] === only);
+const G = [['bauen', 'pc'], ['flaeche', 'pc'], ['bloecke', 'pc'], ['bloecke', 'tabh', true], ['bloecke', 'handyh', true], ['import', 'pc'], ['datei', 'pc'], ['laufen', 'pc'], ['touch', 'handyh'], ['touch', 'tabq'], ['zoom', 'handyh'], ['zoom', 'tabq'], ['zoom', 'handyq'], ['ar', 'pc', 'jump'], ['ar', 'pc', 'shooter'], ['ar', 'pc', 'race'], ['ar', 'tabq', 'strat'], ['vr', 'handyq', 'jump'], ['vr', 'handyq', 'shooter'], ['vr', 'handyq', 'race'], ['vr', 'handyq', 'strat'], ['flug', 'pc', 'plane'], ['flug', 'pc', 'heli'], ['flug', 'pc', 'weg'], ['mit', 'pc'], ['offline', 'pc']].filter(g => !only || g[0] === only);
 const Q = [...G], run = async () => { const br = await launch(); for (let g; (g = Q.shift());) { const p = await page(br, g[1], srv.url); try { await p.bringToFront(); await T[g[0]](p, g[2], br); } catch (e) { ok(`${g[0]} (${g[1]}) lief durch`, false, e.message.slice(0, 300)); await shot(p, 'abbruch-' + g[0] + g[1]).catch(() => { }); } p.errs = p.errs.filter(e => !/^warn: (THREE\.|GLTFExporter)/.test(e)); if (p.errs.length) ok(`${g[0]} (${g[1]}): keine Fehlermeldungen`, false, [...new Set(p.errs)].slice(0, 5)); await p.close(); } await br.close(); };
 await Promise.all(Array.from({ length: Math.min(3, G.length) }, run)); srv.close(); console.log(`${res.filter(Boolean).length} von ${res.length} Prüfungen bestanden`); process.exit(res.every(Boolean) ? 0 : 1);

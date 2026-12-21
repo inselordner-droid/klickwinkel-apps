@@ -44,6 +44,8 @@ Gabarito und Atkinson Hyperlegible, SIL Open Font License 1.1.
 | Blockly | 13.5.1 | Apache 2.0 |
 | Rapier (`rapier3d-compat`) | 0.21.0 | Apache 2.0 |
 | fflate | 0.8.4 | MIT |
+| jsQR (QR-Codes lesen, gemeinsames Bauen) | 1.4.0 | Apache 2.0 |
+| qrcode-generator (QR-Codes zeigen) | 2.0.4 | MIT |
 
 Die Lizenztexte liegen in `lizenzen/`.
 

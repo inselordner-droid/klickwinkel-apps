@@ -65,3 +65,10 @@ footer{margin-top:40px;color:var(--ink2);font-size:14.5px;text-align:center}
 .area .btn{white-space:nowrap;font-size:13.5px;padding-inline:7px}.ph .btn{white-space:nowrap}@media(max-width:430px){.brand{gap:9px}.brand .lg{width:44px}.brand b{font-size:20px;white-space:nowrap}}
 .arimg{width:46px;height:46px;border-radius:12px;object-fit:cover;flex:none;background:var(--sand)}
 a.btn{text-decoration:none}a.btn *{text-decoration:none}a.btn.pri small{color:inherit;opacity:.9}
+/* Gemeinsam bauen */
+.mitb{position:relative}.mitb.on{background:#2DB49B;color:#fff}.mitb .cnt{position:absolute;right:-3px;top:-3px;min-width:17px;height:17px;border-radius:9px;background:#2B2659;color:#fff;font:700 11px/17px system-ui;font-style:normal;padding:0 4px}.mitb .cnt:empty{display:none}
+.qrbox{background:#fff;border-radius:12px;padding:6px;max-width:300px;margin:8px auto}.qrbox .qr{display:block;width:100%;height:auto;image-rendering:pixelated}
+.cbx{gap:6px;margin-top:6px}.cbx .inp{flex:1;min-width:0;font:12px ui-monospace,monospace}
+.mit2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mit2 h3,.jn h3{margin:.2em 0}@media (max-width:700px){.mit2{grid-template-columns:1fr}}
+.rd-cam{position:relative;background:#1d1a3a;border-radius:12px;overflow:hidden;aspect-ratio:4/3;max-width:360px;margin:8px auto;display:grid;place-items:center}.rd-cam video{width:100%;height:100%;object-fit:cover}.rd-cam .note{color:#fff;padding:12px;text-align:center}
+.rd .row{gap:6px}.rd-in{flex:1;min-width:0}.rd-say{min-height:1.4em;text-align:center}

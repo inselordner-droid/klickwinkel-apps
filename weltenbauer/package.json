@@ -12,7 +12,9 @@
     "blockly": "^13.5.1",
     "esbuild": "^0.28.2",
     "fflate": "^0.8.4",
+    "jsqr": "^1.4.0",
     "puppeteer-core": "^26.3.0",
+    "qrcode-generator": "^2.0.4",
     "three": "^0.187.0"
   }
 }
