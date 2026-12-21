@@ -26,6 +26,8 @@ export const DEFS = [
   { t: 'p_jump', c: 'sp', s: 'st', m: ['🏃 Ich bin die Jump’n’Run-Figur', 'Tempo %1 Sprungkraft %2', 'Sprünge %3 Angriff %4'], a: [F('V', 6, 1, 30, 'Tempo', .5), F('J', 9, 1, 40, 'Sprungkraft', .5), F('N', 2, 1, 5, 'Sprünge in der Luft', 1), D('A', [['keiner', '0'], ['Nahkampf', 'm'], ['Schuss', 's']], 'Angriff')], tip: 'Kamera von hinten, Laufen und Springen. Auf Gegner springen besiegt sie.' },
   { t: 'p_fps', c: 'sp', s: 'st', m: ['🎯 Ich-Ansicht wie im Ego-Shooter', 'Tempo %1 Sprungkraft %2', 'Schaden %3 Schüsse pro Sekunde %4', 'Magazin %5 Waffe %6'], a: [F('V', 6, 1, 30, 'Tempo', .5), F('J', 7, 0, 40, 'Sprungkraft', .5), F('D', 1, 0, 100, 'Schaden', 1), F('R', 4, .5, 20, 'Schüsse pro Sekunde', .5), F('M', 12, 0, 999, 'Magazin (0 = endlos)', 1), D('W', [['Blaster', 'blaster'], ['Schnellfeuer', 'repeater'], ['keine', '']], 'Waffe')] },
   { t: 'p_car', c: 'sp', s: 'st', m: ['🏎 Ich bin das Rennauto', 'Höchsttempo %1 Beschleunigung %2', 'Lenkung %3 Gas %4'], a: [F('V', 24, 2, 80, 'Höchsttempo', 1), F('A', 14, 1, 60, 'Beschleunigung', 1), F('L', 2.4, .5, 6, 'Lenkung', .1), D('G', [['selbst geben', 'm'], ['automatisch', 'a']], 'Gas')] },
+  { t: 'p_plane', c: 'sp', s: 'st', m: ['✈️ Ich bin das Flugzeug', 'Tempo %1 Wendigkeit %2', 'Waffe %3 Schaden %4', 'Hoch/runter %5'], a: [F('V', 20, 4, 80, 'Tempo', 1), F('L', 1.6, .3, 5, 'Wendigkeit', .1), D('S', [['keine', '0'], ['Kanone', 'k'], ['Raketen', 'r']], 'Waffe'), F('D', 1, 0, 100, 'Schaden', 1), D('I', [['wie beim Laufen', 'n'], ['wie ein Pilot (umgekehrt)', 'i']], 'Steuerung')], tip: 'Fliegt immer vorwärts. Links/rechts lenkt in die Kurve, hoch/runter steigt und sinkt. Auf dem Boden rollt es an und hebt ab.' },
+  { t: 'p_heli', c: 'sp', s: 'st', m: ['🚁 Ich bin der Hubschrauber', 'Tempo %1 Steigen %2', 'Waffe %3 Schaden %4'], a: [F('V', 10, 1, 50, 'Tempo', .5), F('U', 6, 1, 30, 'Steigen', .5), D('S', [['keine', '0'], ['Kanone', 'k'], ['Raketen', 'r']], 'Waffe'), F('D', 1, 0, 100, 'Schaden', 1)], tip: 'Schwebt auf der Stelle. Steuerkreuz fliegt, Leertaste steigt, Umschalt oder C sinkt.' },
   { t: 'p_strat', c: 'sp', s: 'st', m: ['🏰 Strategie-Ansicht von oben', 'Höhe %1 Startgold %2'], a: [F('H', 24, 8, 80, 'Kamerahöhe', 1), F('G', 100, 0, 99999, 'Startgold', 10)], tip: 'Kamera verschieben und zoomen, Bauplätze antippen, Einheiten auswählen und losschicken.' },
   { t: 'b_enemy', c: 'sp', s: 'end', m: ['👾 Ich bin ein Gegner: %1', 'Tempo %2 sieht %3 m weit', 'Leben %4 Schaden %5'], a: [D('A', [['läuft hin und her', 'p'], ['jagt den Spieler', 'j'], ['schießt auf den Spieler', 's'], ['fliegt und schießt', 'f']], 'Verhalten'), F('V', 2.5, 0, 30, 'Tempo', .5), F('S', 12, 1, 100, 'Sichtweite', 1), F('H', 1, 1, 9999, 'Leben', 1), F('D', 1, 0, 99, 'Schaden', 1)] },
   { t: 'b_racer', c: 'sp', s: 'end', m: ['🏁 Ich fahre selbst auf Weg %1', 'Tempo %2'], a: [W('W'), F('V', 17, 1, 80, 'Tempo', .5)] },
@@ -33,7 +35,7 @@ export const DEFS = [
   { t: 'b_unit', c: 'sp', s: 'end', m: ['🛡 Ich bin eine Einheit zum Befehlen', 'Tempo %1 Schaden %2 Leben %3'], a: [F('V', 4, .5, 20, 'Tempo', .5), F('D', 1, 0, 99, 'Schaden', 1), F('H', 5, 1, 999, 'Leben', 1)] },
   { t: 'b_site', c: 'sp', s: 'st', m: ['🔨 Bauplatz: %1 für %2 Gold', 'oder %3 für %4 Gold', 'oder %5 für %6 Gold'], a: [O('O1', '', 'Bauwerk 1', 'none'), F('G1', 50, 0, 99999, 'Preis 1', 5), O('O2', '', 'Bauwerk 2', 'none'), F('G2', 80, 0, 99999, 'Preis 2', 5), O('O3', '', 'Bauwerk 3', 'none'), F('G3', 120, 0, 99999, 'Preis 3', 5)], tip: 'Die Bauwerke sind Vorlagen-Objekte irgendwo in der Welt. Am besten dort „als Vorlage verstecken“.' },
   { t: 'b_wave', c: 'sp', s: 'st', m: ['🌊 Welle: %1 × %2 auf Weg %3', 'alle %4 Sekunden, Tempo %5'], a: [F('N', 5, 1, 200, 'Anzahl', 1), O('O', '', 'Gegner', 'none'), W('W'), F('T', 1.5, .1, 60, 'Abstand in Sekunden', .1), F('V', 2, .2, 30, 'Tempo', .1)] },
-  { t: 'b_path', c: 'sp', s: 'st', m: ['gehe den Weg %1 entlang, Tempo %2'], a: [W('W'), F('V', 3, .1, 60, 'Tempo', .5)] },
+  { t: 'b_path', c: 'sp', s: 'st', m: ['gehe den Weg %1 entlang, Tempo %2', '%3 Höhe %4 Kurven %5'], a: [W('W'), F('V', 3, .1, 60, 'Tempo', .5), D('L', [['einmal', 'o'], ['im Kreis', 'r'], ['hin und zurück', 'h']], 'Ablauf'), D('H', [['am Boden', 'b'], ['wie die Wegpunkte', 'h']], 'Höhe'), D('R', [['eckig', 'e'], ['weich', 'w']], 'Kurven')], tip: 'Wegpunkte setzt du mit dem Objekt „Wegpunkt“ (System). Mit „Anheben“ bekommt ein Wegpunkt Höhe.' },
   /* Bewegung */
   { t: 'm_move', c: 'mo', s: 'st', m: ['bewege mich %1 m %2 in %3 s'], a: [N('M', 2, 'Meter'), D('D', AXIS, 'Richtung'), N('S', 1, 'Sekunden')] },
   { t: 'm_turn', c: 'mo', s: 'st', m: ['drehe mich um %1 ° nach %2 in %3 s'], a: [N('G', 90, 'Grad'), D('D', [['links', 'l'], ['rechts', 'r']], 'Richtung'), N('S', .5, 'Sekunden')] },
@@ -46,6 +48,8 @@ export const DEFS = [
   { t: 'm_boost', c: 'mo', s: 'st', m: ['schleudere %1 %2 mit Kraft %3'], a: [O('O', '@player', 'Wen'), D('D', [['nach oben', 'u'], ['in meine Richtung', 'f'], ['in Fahrtrichtung', 'v'], ['von mir weg', 'a']], 'Richtung'), N('J', 14, 'Kraft')] },
   { t: 'm_spin', c: 'mo', s: 'st', m: ['drehe mich dauernd mit %1 ° pro Sekunde'], a: [N('G', 90, 'Grad pro Sekunde')] },
   { t: 'm_bob', c: 'mo', s: 'st', m: ['schwebe dauernd %1 m auf und ab'], a: [N('M', .25, 'Meter')] },
+  { t: 'm_fly', c: 'mo', s: 'st', m: ['fliege dauernd vorwärts mit Tempo %1'], a: [N('V', 8, 'Tempo')], tip: 'Fliegt in die Richtung, in die meine Nase zeigt, auch schräg nach oben oder unten. Tempo 0 hält an.' },
+  { t: 'm_tilt', c: 'mo', s: 'st', m: ['neige mich %1 um %2 ° in %3 s'], a: [D('D', [['Nase hoch', 'u'], ['Nase runter', 'd'], ['nach links', 'l'], ['nach rechts', 'r'], ['wieder gerade', '0']], 'Richtung'), N('G', 20, 'Grad'), N('S', .5, 'Sekunden')] },
   { t: 'm_solid', c: 'mo', s: 'st', m: ['mache mich %1'], a: [D('A', [['fest', 'fest'], ['durchlässig', 'durch'], ['umwerfbar', 'dyn']], 'Art')] },
   /* Aussehen */
   { t: 'l_say', c: 'lo', s: 'st', m: ['sage %1 für %2 s'], a: [T('T', 'Hallo!', 'Text'), N('S', 2, 'Sekunden')] },
@@ -54,6 +58,7 @@ export const DEFS = [
   { t: 'l_col', c: 'lo', s: 'st', m: ['färbe mich %1'], a: [C('C')] },
   { t: 'l_size', c: 'lo', s: 'st', m: ['setze meine Größe auf %1 %% in %2 s'], a: [N('P', 150, 'Prozent'), N('S', .3, 'Sekunden')] },
   { t: 'l_anim', c: 'lo', s: 'st', m: ['spiele Bewegung %1'], a: [D('A', ANIM, 'Bewegung')] },
+  { t: 'l_rotor', c: 'lo', s: 'st', m: ['drehe Propeller und Rotoren mit %1 Umdrehungen pro Sekunde'], a: [N('U', 6, 'Umdrehungen pro Sekunde')], tip: 'Für Flugzeug, Hubschrauber und Modelle mit Teilen namens „rotor“ oder „prop“.' },
   { t: 'l_fx', c: 'lo', s: 'st', m: ['Effekt %1'], a: [D('A', [['Funkeln', 'spark'], ['Explosion', 'boom'], ['Rauch', 'smoke'], ['Konfetti', 'konfetti']], 'Effekt')] },
   /* Klang */
   { t: 's_play', c: 'so', s: 'st', m: ['spiele Klang %1'], a: [D('A', SOUNDS, 'Klang')] },

@@ -59,6 +59,7 @@ const X = {
   *m_pos(b, e) { const R = this.rt, p = e.pos.clone(), x = this.num(b, 'X', e), y = this.num(b, 'Y', e), z = this.num(b, 'Z', e); yield* tween(R, this.num(b, 'S', e), k => R.place(e, p.x + (x - p.x) * k, p.y + (y - p.y) * k, p.z + (z - p.z) * k, true)); },
   *m_jump(b, e) { this.rt.jump(e, this.num(b, 'J', e)); },
   *m_boost(b, e) { for (const t of this.rt.find(fld(b, 'O'), e)) this.rt.boost(t, e, fld(b, 'D'), this.num(b, 'J', e)); },
+  *m_fly(b, e) { e.cruise = this.num(b, 'V', e); if (!e.cruise) e.cruise = 0; }, *m_tilt(b, e) { const k = fld(b, 'D'), g = this.num(b, 'G', e) * Math.PI / 180, rx0 = e.rx, rz0 = e.rz, rx1 = k === 'u' ? rx0 - g : k === 'd' ? rx0 + g : k === '0' ? 0 : rx0, rz1 = k === 'l' ? rz0 - g : k === 'r' ? rz0 + g : k === '0' ? 0 : rz0; yield* tween(this.rt, this.num(b, 'S', e), k2 => { e.rx = rx0 + (rx1 - rx0) * k2; e.rz = rz0 + (rz1 - rz0) * k2; e.moved = true; }); }, *l_rotor(b, e) { e.rotorV = this.num(b, 'U', e); },
   *m_spin(b, e) { e.spin = this.num(b, 'G', e) * Math.PI / 180; }, *m_bob(b, e) { e.bob = this.num(b, 'M', e); },
   *m_solid(b, e) { this.rt.setSolid(e, fld(b, 'A')); },
   *l_say(b, e) { const s = Math.max(.1, this.num(b, 'S', e)); this.rt.say(e, this.txt(b, 'T', e), s); yield s; },
@@ -75,8 +76,8 @@ const X = {
   *g_win() { this.rt.end(true); return 'stop'; }, *g_lose() { this.rt.end(false); return 'stop'; },
   *v_set(b, e) { const x = inp(b, 'N'); this.rt.vars[fld(b, 'V')] = x ? this.val(x, e) : 0; this.rt.hud(); }, *v_add(b, e) { const k = fld(b, 'V'); this.rt.vars[k] = toNum(this.rt.vars[k] ?? 0) + this.num(b, 'N', e); this.rt.hud(); },
   *v_show(b) { const k = fld(b, 'V'); if (fld(b, 'A') === '0') this.rt.shown.delete(k); else this.rt.shown.add(k); this.rt.hud(); },
-  *p_jump(b, e) { this.rt.control(e, 'jump', b); }, *p_fps(b, e) { this.rt.control(e, 'fps', b); }, *p_car(b, e) { this.rt.control(e, 'car', b); }, *p_strat(b, e) { this.rt.control(e, 'strat', b); },
+  *p_jump(b, e) { this.rt.control(e, 'jump', b); }, *p_fps(b, e) { this.rt.control(e, 'fps', b); }, *p_car(b, e) { this.rt.control(e, 'car', b); }, *p_plane(b, e) { this.rt.control(e, 'plane', b); }, *p_heli(b, e) { this.rt.control(e, 'heli', b); }, *p_strat(b, e) { this.rt.control(e, 'strat', b); },
   *b_enemy(b, e) { yield* this.rt.ai.enemy(e, b); }, *b_racer(b, e) { yield* this.rt.ai.racer(e, b); }, *b_tower(b, e) { yield* this.rt.ai.tower(e, b); }, *b_unit(b, e) { yield* this.rt.ai.unit(e, b); },
-  *b_site(b, e) { this.rt.site(e, b); }, *b_wave(b, e) { yield* this.rt.ai.wave(e, b); }, *b_path(b, e) { yield* this.rt.ai.path(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3)); }
+  *b_site(b, e) { this.rt.site(e, b); }, *b_wave(b, e) { yield* this.rt.ai.wave(e, b); }, *b_path(b, e) { const L = fld(b, 'L', 'o'), H = fld(b, 'H', 'b'), R = fld(b, 'R', 'e'); if (L === 'o' && H === 'b' && R === 'e') yield* this.rt.ai.path(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3)); else yield* this.rt.ai.follow(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3), L, H, R); }
 };
 

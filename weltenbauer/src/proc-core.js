@@ -129,6 +129,10 @@ export function mir(fn) {
 // n Kopien um die Y-Achse: fn(i) baut Teil i, jede Kopie wird um 2π·i/n gedreht
 export function rad(n, fn, a0 = 0) { for (let i = 0; i < n; i++) at([0, 0, 0], [0, a0 + TAU * i / n, 0], 1, () => fn(i)); }
 
+// Drehbares Teil (Propeller, Rotor): alles aus fn() wird ein eigenes Teil, das sich beim Spielen um axis ('x'|'y'|'z') dreht.
+// pivot: Drehpunkt; ohne Angabe die Mitte der Teil-Box.
+export function part(name, axis, fn, pivot) { const a = M.p.length; fn(); (M.parts ??= []).push({ name, axis, a: a / 3, b: M.p.length / 3, pivot }); }
+
 // Modell registrieren. f: {fx:1 (nicht neu zentrieren), g: Verlauf (0.28), emissive, opacity, double}
 export function D(id, n, k, t, fn, f = {}) {
   L.push({ id: 'proc/' + id, n, k, t, i: L.length, s: SZ['proc/' + id] || [1, 1, 1], ...(f.emissive ? { emissive: true } : {}), ...(f.opacity ? { opacity: f.opacity } : {}), ...(f.double ? { double: true } : {}),
@@ -138,6 +142,8 @@ export function D(id, n, k, t, fn, f = {}) {
       for (let i = 0; i < N; i++) for (let a = 0; a < 3; a++) { mn[a] = Math.min(mn[a], p[i * 3 + a]); mx[a] = Math.max(mx[a], p[i * 3 + a]); }
       const dx = f.fx ? 0 : -(mn[0] + mx[0]) / 2, dy = f.fx ? 0 : -mn[1], dz = f.fx ? 0 : -(mn[2] + mx[2]) / 2, g = f.g == null ? .28 : f.g, hh = mx[1] - mn[1] || 1;
       for (let i = 0; i < N; i++) { p[i * 3] += dx; p[i * 3 + 1] += dy; p[i * 3 + 2] += dz; const t = (p[i * 3 + 1] - (mn[1] + dy)) / hh, q = 1 - g * (1 - t) ** 1.3; col[i * 3] *= q; col[i * 3 + 1] *= q; col[i * 3 + 2] *= q; }
-      const geo = new T.BufferGeometry(); geo.setAttribute('position', new T.Float32BufferAttribute(p, 3)); geo.setAttribute('color', new T.Float32BufferAttribute(col, 3)); geo.computeVertexNormals(); return geo;
+      const geo = new T.BufferGeometry(); geo.setAttribute('position', new T.Float32BufferAttribute(p, 3)); geo.setAttribute('color', new T.Float32BufferAttribute(col, 3)); geo.computeVertexNormals();
+      if (M.parts) geo.userData.parts = M.parts.map(q => { let pv = q.pivot ? [q.pivot[0] + dx, q.pivot[1] + dy, q.pivot[2] + dz] : null; if (!pv) { const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (let i = q.a; i < q.b; i++) for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], p[i * 3 + k]); hi[k] = Math.max(hi[k], p[i * 3 + k]); } pv = lo.map((v, k) => (v + hi[k]) / 2); } return { ...q, pivot: pv }; });
+      return geo;
     } });
 }

@@ -38,11 +38,17 @@ export const Assets = { onTexture() { } };
 export const matProc = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .82, metalness: 0 });
 const matC = new Map();
 function procMat(it) { const k = [it.emissive, it.opacity, it.double].join(); if (k === ',,') return matProc; if (!matC.has(k)) { const m = it.emissive ? new THREE.MeshBasicMaterial({ vertexColors: true }) : matProc.clone(); if (it.opacity) { m.transparent = true; m.opacity = it.opacity; m.depthWrite = it.opacity > .7; } if (it.double) m.side = THREE.DoubleSide; matC.set(k, m); } return matC.get(k); }
+/* Drehbare Teile (Propeller, Rotor) als eigene Kinder am Drehpunkt; Name = Teilname, userData.axis = Drehachse */
+function splitParts(root, g, mat) {
+  const P = g.userData.parts, keep = [], A = g.attributes, pick = (ranges, off) => { const out = new THREE.BufferGeometry(); for (const k of ['position', 'color', 'normal']) { const a = A[k], d = []; for (const [x, y] of ranges) for (let i = x; i < y; i++) for (let c = 0; c < 3; c++) d.push(a.array[i * 3 + c] - (k === 'position' && off ? off[c] : 0)); out.setAttribute(k, new THREE.Float32BufferAttribute(d, 3)); } return out; };
+  let c = 0; for (const q of [...P].sort((u, v) => u.a - v.a)) { if (q.a > c) keep.push([c, q.a]); c = q.b; } if (c < A.position.count) keep.push([c, A.position.count]);
+  root.add(new THREE.Mesh(pick(keep), mat)); for (const q of P) { const m = new THREE.Mesh(pick([[q.a, q.b]], q.pivot), mat); m.name = q.name; m.position.set(...q.pivot); m.userData.axis = q.axis; root.add(m); }
+}
 const box = r => { r.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(r); return b; };
 async function build(id) {
   const it = Cat.by[id], root = new THREE.Group(); let clips = [], skinned = false;
   if (id.startsWith('sys/')) sysModel(id, root);
-  else if (id.startsWith('proc/')) { if (!it) throw new Error('Unbekanntes Modell ' + id); const g = it.build(THREE); if (!g.attributes.normal) g.computeVertexNormals(); root.add(new THREE.Mesh(g, procMat(it))); }
+  else if (id.startsWith('proc/')) { if (!it) throw new Error('Unbekanntes Modell ' + id); const g = it.build(THREE); if (!g.attributes.normal) g.computeVertexNormals(); if (g.userData.parts) splitParts(root, g, procMat(it)); else root.add(new THREE.Mesh(g, procMat(it))); }
   else {
     let data; if (id.startsWith('own/')) { const m = embedded && embedded[id] ? { glb: await (await fetch(embedded[id])).arrayBuffer() } : await Store.getModel(id); if (!m) throw new Error('Eigenes Modell fehlt'); data = m.glb; }
     else { if (!it) throw new Error('Unbekanntes Modell ' + id); const r = await fetch(url(it.f)); if (!r.ok) throw new Error('Modell nicht gefunden: ' + it.f); data = await r.arrayBuffer(); }

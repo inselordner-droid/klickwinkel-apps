@@ -10,7 +10,7 @@ import { Editor } from './editor.js';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const S = { W: null, ed: null, rt: null, pane: 'lib', kat: 'alle', q: '', scr: 'home' };
-globalThis.WB = { S, Store, Cat };
+globalThis.WB = { S, Store, Cat, BEHX, addStacks };
 const de = n => String(Math.round(n * 100) / 100).replace('.', ','), num = v => { const n = parseFloat(String(v).replace(',', '.')); return Number.isFinite(n) ? n : null; };
 let tT; export function toast(t, ms = 2600) { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(tT); tT = setTimeout(() => e.classList.remove('on'), ms); }
 
@@ -140,7 +140,7 @@ async function play(W, back) {
   catch (e) { console.error(e); toast('Das Spiel konnte nicht starten: ' + e.message, 5000); if (S.rt) { S.rt.dispose(); S.rt = null; } if (back === 'edit') { S.scr = 'edit'; document.body.dataset.scr = 'edit'; S.ed.paused = false; } else home(); } finally { busy(); }
 }
 const clone2 = W => ({ ...clone({ ...W, terrain: null }), terrain: W.terrain });
-async function test() { if (S.pane === 'prog') S.blk && S.blk.flush(); await saveNow(); if (small() && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => { }); const any = S.W.objs.some(o => /"p_(jump|fps|car|strat)"/.test(JSON.stringify(o.bl || ''))); await play(S.W, 'edit'); if (!any) toast('Es gibt noch keine Spielfigur. Wähle beim Bauen ein Objekt und gib ihm ein Verhalten aus „Spielfigur“.', 5500); }
+async function test() { if (S.pane === 'prog') S.blk && S.blk.flush(); await saveNow(); if (small() && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => { }); const any = S.W.objs.some(o => /"p_(jump|fps|car|strat|plane|heli)"/.test(JSON.stringify(o.bl || ''))); await play(S.W, 'edit'); if (!any) toast('Es gibt noch keine Spielfigur. Wähle beim Bauen ein Objekt und gib ihm ein Verhalten aus „Spielfigur“.', 5500); }
 async function shareDlg() { await saveNow(); const k = await dlg(`<h2>${ic('share')} Weitergeben</h2><div class="list"><button class="btn tall" data-d="ar">${ic('ar')}<span><b>In AR ansehen</b><small>Deine Welt steht durch die Kamera auf dem Tisch oder im Raum.</small></span></button><button class="btn tall" data-d="html">${ic('play')}<span><b>Als fertiges Spiel</b><small>Eine HTML-Datei. Läuft in jedem Browser, auch ohne Internet.</small></span></button><button class="btn tall" data-d="welt">${ic('file')}<span><b>Als Bau-Datei (.welt)</b><small>Andere können damit im Weltenbauer weiterbauen.</small></span></button></div>`); if (k === 'html') saveGame(S.W); if (k === 'welt') saveFile(S.W); if (k === 'ar') arDlg(); }
 async function arDlg() {
   const k = await dlg(`<h2>${ic('ar')} In AR ansehen</h2><p>Wie groß soll deine Welt im Raum sein?</p><div class="list"><button class="btn tall" data-d="tisch">${ic('cube')}<span><b>Als Modell auf dem Tisch</b><small>Etwa 70 cm groß. Mit zwei Fingern größer oder kleiner ziehen.</small></span></button><button class="btn tall" data-d="echt">${ic('hill')}<span><b>In echter Größe</b><small>1 Meter in der Welt ist 1 Meter im Raum. Am besten draußen oder in der Turnhalle.</small></span></button></div><p class="hint">In AR siehst du die Welt nur an. Spielen geht dort nicht.</p>`);

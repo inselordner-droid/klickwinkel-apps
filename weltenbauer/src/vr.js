@@ -56,7 +56,7 @@ export class VR {
   action() {
     const R = this.R, I = R.input, c = R.view.r.domElement.getBoundingClientRect(), hit = R.tap(c.width / 2, c.height / 2);
     if (hit && hit.hats && hit.hats.some(h => h.type === 'e_click')) return;
-    if (R.mode === 'fps') this.press('fire', .12); else if (R.mode === 'jump') this.press('jump', .25); else if (R.mode === 'car') this.press('jump', .5);
+    if (R.mode === 'fps' || R.mode === 'plane' || R.mode === 'heli') this.press('fire', .12); else if (R.mode === 'jump') this.press('jump', .25); else if (R.mode === 'car') this.press('jump', .5);
     void I;
   }
   press(b, t) { const I = this.R.input; I.tap.add(b); I.btn[b] = true; clearTimeout(this['t' + b]); this['t' + b] = setTimeout(() => { I.btn[b] = false; }, t * 1000); }
@@ -67,11 +67,12 @@ export class VR {
     /* Laufen */
     if (this.taste) { if (this.down && !this.down.drag && performance.now() - this.down.t > 250) this.hold = 1; else if (!this.down) this.hold = 0; this.after = Math.max(0, this.after - dt); }
     else if (R.state === 'play' && !this.wait) { if (pitch < -.6) { if ((this.lookT += dt) > .8 && !this.lookLock) { this.walk = !this.walk; this.lookLock = true; R.sound && R.sound('click'); } } else { this.lookT = 0; if (pitch > -.4) this.lookLock = false; } if (pitch > .45) { if ((this.upT += dt) > .25 && !this.upLock) { this.upLock = true; this.action(); } } else { this.upT = 0; if (pitch < .3) this.upLock = false; } }
-    const go = R.state === 'play' && (this.taste ? (this.hold || this.after > 0) : this.walk); I.joy.y = go ? 1 : 0; I.joy.x = 0;
-    if (R.mode === 'car' && e) { I.joy.x = go ? -clamp(rel / .55, -1, 1) : 0; c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), e.yaw + Math.PI).multiply(h); c.position.set(e.pos.x, e.pos.y + e.half.y * 2 * e.size + .35, e.pos.z); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; }
+    const go = R.state === 'play' && (this.taste ? (this.hold || this.after > 0) : this.walk); I.joy.y = go ? 1 : 0; I.joy.x = 0; R.vrAim = { rel, pitch, go };
+    if (R.mode === 'plane' && e) { c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), e.yaw + Math.PI).multiply(h); c.position.set(e.pos.x, e.pos.y + e.half.y * 2 * e.size * .95, e.pos.z); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; }
+    else if (R.mode === 'car' && e) { I.joy.x = go ? -clamp(rel / .55, -1, 1) : 0; c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), e.yaw + Math.PI).multiply(h); c.position.set(e.pos.x, e.pos.y + e.half.y * 2 * e.size + .35, e.pos.z); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; }
     else {
       c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), this.base).multiply(h); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; R.camPitch = eu.x;
-      if (e && R.mode !== 'strat' && R.mode !== 'none') { const eh = e.half.y * 2 * e.size * .9; c.position.set(e.pos.x, e.pos.y + eh, e.pos.z); }
+      if (e && R.mode !== 'strat' && R.mode !== 'none') { const eh = e.half.y * 2 * e.size * (R.mode === 'heli' ? 1 : .9); c.position.set(e.pos.x, e.pos.y + eh, e.pos.z); }
       else { /* Besucher in Welten ohne Spielfigur */ const a = R.W.area; if (!this.vpos) { const L = R.look || new V3(a.x0 + a.w / 2, 0, a.z0 + a.d / 2); this.vpos = new V3(L.x, 0, L.z); } if (go) { this.vpos.x -= Math.sin(R.camYaw) * 4 * dt; this.vpos.z -= Math.cos(R.camYaw) * 4 * dt; } this.vpos.x = clamp(this.vpos.x, a.x0, a.x0 + a.w); this.vpos.z = clamp(this.vpos.z, a.z0, a.z0 + a.d); I.joy.y = 0; c.position.set(this.vpos.x, heightAt(R.W, this.vpos.x, this.vpos.z) + 1.6, this.vpos.z); }
     }
     if (e && R.hidden === e && e.node) e.node.visible = false; R.view.sunAt(c.position, 32);
