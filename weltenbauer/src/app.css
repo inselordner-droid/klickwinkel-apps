@@ -72,3 +72,5 @@ a.btn{text-decoration:none}a.btn *{text-decoration:none}a.btn.pri small{color:in
 .mit2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mit2 h3,.jn h3{margin:.2em 0}@media (max-width:700px){.mit2{grid-template-columns:1fr}}
 .rd-cam{position:relative;background:#1d1a3a;border-radius:12px;overflow:hidden;aspect-ratio:4/3;max-width:360px;margin:8px auto;display:grid;place-items:center}.rd-cam video{width:100%;height:100%;object-fit:cover}.rd-cam .note{color:#fff;padding:12px;text-align:center}
 .rd .row{gap:6px}.rd-in{flex:1;min-width:0}.rd-say{min-height:1.4em;text-align:center}
+.rail button.on:hover:not(:disabled),.rail button.on:active{background:var(--ink);color:var(--card)}
+@media (hover:none){.rail button:hover:not(:disabled):not(.on){background:none}}
