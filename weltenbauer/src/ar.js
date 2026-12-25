@@ -2,6 +2,7 @@
 // Apple zeigt keine Vertex-Farben an, sobald ein Material gebunden ist. Darum wird jede bunt bemalte Form nach Farben
 // aufgeteilt; jede Farbe bekommt ein eigenes Material. Helfer (Zonen, Wände, Wege, Lichter) und Baupläne fehlen in AR.
 import * as THREE from 'three';
+import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const Q = 24, C = new THREE.Color(), stdC = new Map(), tintC = new Map(), splitC = new Map(), rangeC = new Map(), flipC = new Map();
 
@@ -33,9 +34,11 @@ function pick(g, tris) {
 }
 const flat = g => g.index ? g.toNonIndexed() : g;
 
+/* Teile ohne Textur (bild) brauchen keine Bildkoordinaten; gleiche Ecken nur einmal speichern (die Datei wird sonst mehrfach so groß) */
+const knapp = (g, bild) => { if (!bild) g.deleteAttribute('uv'); return mergeVertices(g, 1e-4); };
 /* Bunte Geometrie nach Farbe der Dreiecke aufteilen: [{ g, key, c }] */
-function split(geo) {
-  let r = splitC.get(geo.uuid); if (r) return r;
+function split(geo, bild) {
+  const id = geo.uuid + (bild ? 'b' : ''); let r = splitC.get(id); if (r) return r;
   const g = flat(geo), col = g.attributes.color, n = g.attributes.position.count / 3, groups = new Map();
   for (let t = 0; t < n; t++) {
     let a = 0, b = 0, c = 0; for (let v = t * 3; v < t * 3 + 3; v++) { a += col.getX(v); b += col.getY(v); c += col.getZ(v); }
@@ -43,8 +46,8 @@ function split(geo) {
     const key = [s.r, s.g, s.b].map(x => Math.round(Math.min(1, Math.max(0, x)) * Q)).join(',');
     (groups.get(key) || groups.set(key, []).get(key)).push(t);
   }
-  r = [...groups].map(([key, tris]) => { const [x, y, z] = key.split(',').map(v => v / Q); return { g: pick(g, tris), key, c: new THREE.Color().setRGB(x, y, z, THREE.SRGBColorSpace) }; });
-  splitC.set(geo.uuid, r); return r;
+  r = [...groups].map(([key, tris]) => { const [x, y, z] = key.split(',').map(v => v / Q); return { g: knapp(pick(g, tris), bild), key, c: new THREE.Color().setRGB(x, y, z, THREE.SRGBColorSpace) }; });
+  splitC.set(id, r); return r;
 }
 /* Teilstück einer Geometrie mit mehreren Materialien */
 function range(geo, gr, i) {
@@ -73,7 +76,7 @@ function addMesh(out, m) {
   const parts = Array.isArray(m.material) && geo.groups.length ? geo.groups.map((gr, i) => [range(geo, gr, i), mats[gr.materialIndex ?? 0]]) : [[geo, mats[0]]];
   for (const [g, mat] of parts) {
     if (!mat || mat.visible === false || (mat.transparent && mat.opacity < .08) || !g.attributes.position) continue;
-    const base = std(mat), list = mat.vertexColors && g.attributes.color ? split(g).map(s => [s.g, tinted(base, s.key, s.c)]) : [[g, base]];
+    const base = std(mat), list = mat.vertexColors && g.attributes.color ? split(g, !!base.map).map(s => [s.g, tinted(base, s.key, s.c)]) : [[g, base]];
     for (const [gg, mm] of list) for (const f of mat.side === THREE.DoubleSide ? [gg, flip(gg)] : [gg]) {
       const x = new THREE.Mesh(f, mm); x.matrixAutoUpdate = false; x.matrix.copy(m.matrixWorld); x.name = (m.name || 'Teil').slice(0, 30); out.add(x);
     }

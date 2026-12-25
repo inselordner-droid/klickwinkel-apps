@@ -1,0 +1,382 @@
+{
+ "copper_bar": [
+  "Kupferbarren",
+  "gegenstaende",
+  "kupfer barren metall erz rohstoff"
+ ],
+ "copper_bars": [
+  "Kupferbarren Haufen mit Band",
+  "gegenstaende",
+  "kupfer barren haufen metall rohstoff"
+ ],
+ "copper_bars_stack_large": [
+  "Kupferbarren Stapel groß",
+  "gegenstaende",
+  "kupfer barren stapel metall groß"
+ ],
+ "copper_bars_stack_medium": [
+  "Kupferbarren Stapel hoch",
+  "gegenstaende",
+  "kupfer barren stapel metall hoch"
+ ],
+ "copper_bars_stack_small": [
+  "Kupferbarren Stapel klein",
+  "gegenstaende",
+  "kupfer barren stapel metall klein"
+ ],
+ "copper_nugget_large": [
+  "Kupferklumpen groß",
+  "gegenstaende",
+  "kupfer klumpen erz stein nugget"
+ ],
+ "copper_nugget_medium": [
+  "Kupferklumpen mittel",
+  "gegenstaende",
+  "kupfer klumpen erz stein nugget"
+ ],
+ "copper_nugget_small": [
+  "Kupferklumpen klein",
+  "gegenstaende",
+  "kupfer klumpen erz stein nugget"
+ ],
+ "copper_nuggets": [
+  "Kupfererz Haufen",
+  "gegenstaende",
+  "kupfer erz klumpen haufen stein"
+ ],
+ "fuel_a_barrel": [
+  "Rotes Fass",
+  "gegenstaende",
+  "fass tonne rot treibstoff öl"
+ ],
+ "fuel_a_barrel_dirty": [
+  "Rotes Fass mit Ölfleck",
+  "gegenstaende",
+  "fass tonne rot öl schmutzig"
+ ],
+ "fuel_a_barrels": [
+  "Rote Fässer gebündelt",
+  "gegenstaende",
+  "fässer tonnen rot treibstoff bündel"
+ ],
+ "fuel_a_jerrycan": [
+  "Roter Kanister",
+  "gegenstaende",
+  "kanister benzin treibstoff rot"
+ ],
+ "fuel_b_barrel": [
+  "Gelbes Fass",
+  "gegenstaende",
+  "fass tonne gelb treibstoff öl"
+ ],
+ "fuel_b_barrel_dirty": [
+  "Gelbes Fass mit Ölfleck",
+  "gegenstaende",
+  "fass tonne gelb öl schmutzig"
+ ],
+ "fuel_b_barrels": [
+  "Gelbe Fässer gebündelt",
+  "gegenstaende",
+  "fässer tonnen gelb treibstoff bündel"
+ ],
+ "fuel_b_jerrycan": [
+  "Gelber Kanister",
+  "gegenstaende",
+  "kanister benzin treibstoff gelb"
+ ],
+ "fuel_c_barrel": [
+  "Blaues Fass",
+  "gegenstaende",
+  "fass tonne blau treibstoff wasser"
+ ],
+ "fuel_c_barrel_dirty": [
+  "Blaues Fass mit Schleim",
+  "gegenstaende",
+  "fass tonne blau schleim grün"
+ ],
+ "fuel_c_barrels": [
+  "Blaue Fässer gebündelt",
+  "gegenstaende",
+  "fässer tonnen blau schleim bündel"
+ ],
+ "fuel_c_jerrycan": [
+  "Blauer Kanister",
+  "gegenstaende",
+  "kanister treibstoff blau wasser"
+ ],
+ "gold_bar": [
+  "Goldbarren",
+  "gegenstaende",
+  "gold barren schatz gelb rohstoff"
+ ],
+ "gold_bars": [
+  "Goldbarren Haufen mit Band",
+  "gegenstaende",
+  "gold barren haufen schatz"
+ ],
+ "gold_bars_stack_large": [
+  "Goldbarren Stapel groß",
+  "gegenstaende",
+  "gold barren stapel schatz groß"
+ ],
+ "gold_bars_stack_medium": [
+  "Goldbarren Stapel hoch",
+  "gegenstaende",
+  "gold barren stapel schatz hoch"
+ ],
+ "gold_bars_stack_small": [
+  "Goldbarren Stapel klein",
+  "gegenstaende",
+  "gold barren stapel schatz klein"
+ ],
+ "gold_nugget_large": [
+  "Goldklumpen groß",
+  "gegenstaende",
+  "gold klumpen nugget erz schatz"
+ ],
+ "gold_nugget_medium": [
+  "Goldklumpen mittel",
+  "gegenstaende",
+  "gold klumpen nugget erz schatz"
+ ],
+ "gold_nugget_small": [
+  "Goldklumpen klein",
+  "gegenstaende",
+  "gold klumpen nugget erz schatz"
+ ],
+ "gold_nuggets": [
+  "Golderz Haufen",
+  "gegenstaende",
+  "gold erz klumpen haufen schatz"
+ ],
+ "iron_bar": [
+  "Eisenbarren",
+  "gegenstaende",
+  "eisen barren metall grau rohstoff"
+ ],
+ "iron_bars": [
+  "Eisenbarren Haufen mit Band",
+  "gegenstaende",
+  "eisen barren haufen metall"
+ ],
+ "iron_bars_stack_large": [
+  "Eisenbarren Stapel groß",
+  "gegenstaende",
+  "eisen barren stapel metall groß"
+ ],
+ "iron_bars_stack_medium": [
+  "Eisenbarren Stapel hoch",
+  "gegenstaende",
+  "eisen barren stapel metall hoch"
+ ],
+ "iron_bars_stack_small": [
+  "Eisenbarren Stapel klein",
+  "gegenstaende",
+  "eisen barren stapel metall klein"
+ ],
+ "iron_nugget_large": [
+  "Eisenklumpen groß",
+  "gegenstaende",
+  "eisen klumpen erz stein nugget"
+ ],
+ "iron_nugget_medium": [
+  "Eisenklumpen mittel",
+  "gegenstaende",
+  "eisen klumpen erz stein nugget"
+ ],
+ "iron_nugget_small": [
+  "Eisenklumpen klein",
+  "gegenstaende",
+  "eisen klumpen erz stein nugget"
+ ],
+ "iron_nuggets": [
+  "Eisenerz Haufen",
+  "gegenstaende",
+  "eisen erz klumpen haufen stein"
+ ],
+ "pallet_wood": [
+  "Holzpalette",
+  "gegenstaende",
+  "palette holz brett transport lager"
+ ],
+ "pallet_wood_covered_a": [
+  "Palette mit hellem Tuch",
+  "gegenstaende",
+  "palette holz tuch decke lager"
+ ],
+ "pallet_wood_covered_b": [
+  "Palette mit braunem Tuch",
+  "gegenstaende",
+  "palette holz tuch decke lager"
+ ],
+ "parts_cog": [
+  "Zahnrad",
+  "gegenstaende",
+  "zahnrad rad metall maschine teil"
+ ],
+ "parts_pile_large": [
+  "Altmetall Haufen groß",
+  "gegenstaende",
+  "schrott altmetall teile haufen zahnräder"
+ ],
+ "parts_pile_medium": [
+  "Kiste mit Schrott",
+  "gegenstaende",
+  "schrott kiste karton teile zahnräder"
+ ],
+ "parts_pile_small": [
+  "Zahnräder Haufen klein",
+  "gegenstaende",
+  "zahnräder schrott teile schrauben"
+ ],
+ "silver_bar": [
+  "Silberbarren",
+  "gegenstaende",
+  "silber barren metall rohstoff"
+ ],
+ "silver_bars": [
+  "Silberbarren Haufen mit Band",
+  "gegenstaende",
+  "silber barren haufen metall"
+ ],
+ "silver_bars_stack_large": [
+  "Silberbarren Stapel groß",
+  "gegenstaende",
+  "silber barren stapel metall groß"
+ ],
+ "silver_bars_stack_medium": [
+  "Silberbarren Stapel hoch",
+  "gegenstaende",
+  "silber barren stapel metall hoch"
+ ],
+ "silver_bars_stack_small": [
+  "Silberbarren Stapel klein",
+  "gegenstaende",
+  "silber barren stapel metall klein"
+ ],
+ "silver_nugget_large": [
+  "Silberklumpen groß",
+  "gegenstaende",
+  "silber klumpen erz stein nugget"
+ ],
+ "silver_nugget_medium": [
+  "Silberklumpen mittel",
+  "gegenstaende",
+  "silber klumpen erz stein nugget"
+ ],
+ "silver_nugget_small": [
+  "Silberklumpen klein",
+  "gegenstaende",
+  "silber klumpen erz stein nugget"
+ ],
+ "silver_nuggets": [
+  "Silbererz Haufen",
+  "gegenstaende",
+  "silber erz klumpen haufen stein"
+ ],
+ "stone_brick": [
+  "Steinblock",
+  "gegenstaende",
+  "stein block ziegel baustein grau"
+ ],
+ "stone_bricks_stack_large": [
+  "Steinblöcke Stapel groß",
+  "gegenstaende",
+  "steine blöcke stapel baustein groß"
+ ],
+ "stone_bricks_stack_medium": [
+  "Steinblöcke Stapel mittel",
+  "gegenstaende",
+  "steine blöcke stapel baustein"
+ ],
+ "stone_bricks_stack_small": [
+  "Steinblöcke Stapel klein",
+  "gegenstaende",
+  "steine blöcke stapel baustein klein"
+ ],
+ "stone_chunks_large": [
+  "Steinhaufen groß",
+  "gegenstaende",
+  "steine haufen brocken felsen geröll"
+ ],
+ "stone_chunks_small": [
+  "Steinhaufen klein",
+  "gegenstaende",
+  "steine haufen brocken geröll klein"
+ ],
+ "textiles_a": [
+  "Roter Stoffballen",
+  "gegenstaende",
+  "stoff ballen tuch rot stoffe"
+ ],
+ "textiles_b": [
+  "Heller Stoffsack-Stapel",
+  "gegenstaende",
+  "stoff säcke stapel tuch hell"
+ ],
+ "textiles_c": [
+  "Stoffrolle mit Band",
+  "gegenstaende",
+  "stoff rolle tuch band rot"
+ ],
+ "textiles_stack_large": [
+  "Stoffe auf Palette",
+  "gegenstaende",
+  "stoff stapel palette tuch ballen"
+ ],
+ "textiles_stack_large_colored": [
+  "Bunte Stoffe auf Palette",
+  "gegenstaende",
+  "stoff stapel palette bunt tuch"
+ ],
+ "textiles_stack_small": [
+  "Stoffe Stapel klein",
+  "gegenstaende",
+  "stoff stapel tuch ballen klein"
+ ],
+ "wood_log_a": [
+  "Baumstamm mit Ast",
+  "gegenstaende",
+  "baumstamm holz stamm ast rohstoff"
+ ],
+ "wood_log_b": [
+  "Baumstamm dick",
+  "gegenstaende",
+  "baumstamm holz stamm dick rohstoff"
+ ],
+ "wood_log_stack": [
+  "Baumstämme Stapel",
+  "gegenstaende",
+  "baumstämme holz stapel holzstapel"
+ ],
+ "wood_plank_a": [
+  "Holzbrett glatt",
+  "gegenstaende",
+  "holz brett planke bauholz"
+ ],
+ "wood_plank_b": [
+  "Holzbrett mit Kerbe",
+  "gegenstaende",
+  "holz brett planke kerbe bauholz"
+ ],
+ "wood_plank_c": [
+  "Holzbrett mit Ecke",
+  "gegenstaende",
+  "holz brett planke bauholz schräg"
+ ],
+ "wood_planks_stack_large": [
+  "Bretterstapel groß",
+  "gegenstaende",
+  "bretter holz stapel planken groß"
+ ],
+ "wood_planks_stack_medium": [
+  "Bretterstapel mittel",
+  "gegenstaende",
+  "bretter holz stapel planken"
+ ],
+ "wood_planks_stack_small": [
+  "Bretterstapel klein",
+  "gegenstaende",
+  "bretter holz stapel planken klein"
+ ]
+}

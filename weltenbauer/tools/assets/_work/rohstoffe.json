@@ -1,0 +1,1687 @@
+{
+ "pack": "rohstoffe",
+ "items": [
+  {
+   "base": "copper_bar",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.4,
+    0.25,
+    0.8
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.4
+   ],
+   "bytes": 3496,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_bars",
+   "kind": "static",
+   "tri": 936,
+   "s": [
+    1.27,
+    0.79,
+    0.91
+   ],
+   "min": [
+    -0.634,
+    -0.014,
+    -0.441
+   ],
+   "bytes": 21416,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_bars_stack_large",
+   "kind": "static",
+   "tri": 5184,
+   "s": [
+    1.66,
+    1.5,
+    1.68
+   ],
+   "min": [
+    -0.823,
+    0,
+    -0.855
+   ],
+   "bytes": 109228,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_bars_stack_medium",
+   "kind": "static",
+   "tri": 1296,
+   "s": [
+    0.8,
+    1.5,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 28296,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_bars_stack_small",
+   "kind": "static",
+   "tri": 648,
+   "s": [
+    0.8,
+    0.75,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 14804,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_nugget_large",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    0.43,
+    0.47,
+    0.4
+   ],
+   "min": [
+    -0.204,
+    -0.23,
+    -0.19
+   ],
+   "bytes": 5184,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_nugget_medium",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.26,
+    0.28,
+    0.28
+   ],
+   "min": [
+    -0.147,
+    -0.139,
+    -0.148
+   ],
+   "bytes": 2876,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_nugget_small",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.14,
+    0.12,
+    0.15
+   ],
+   "min": [
+    -0.057,
+    -0.058,
+    -0.08
+   ],
+   "bytes": 2876,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "copper_nuggets",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    0.93,
+    0.47,
+    0.85
+   ],
+   "min": [
+    -0.387,
+    -0.032,
+    -0.448
+   ],
+   "bytes": 15428,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_a_barrel",
+   "kind": "static",
+   "tri": 868,
+   "s": [
+    0.75,
+    1.01,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 19208,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_a_barrel_dirty",
+   "kind": "static",
+   "tri": 1140,
+   "s": [
+    0.75,
+    1.01,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 23860,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_a_barrels",
+   "kind": "static",
+   "tri": 4400,
+   "s": [
+    1.51,
+    1.01,
+    1.51
+   ],
+   "min": [
+    -0.757,
+    0,
+    -0.757
+   ],
+   "bytes": 92348,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_a_jerrycan",
+   "kind": "static",
+   "tri": 640,
+   "s": [
+    0.4,
+    0.78,
+    0.72
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.325
+   ],
+   "bytes": 16296,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_b_barrel",
+   "kind": "static",
+   "tri": 868,
+   "s": [
+    0.75,
+    1.01,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 19208,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_b_barrel_dirty",
+   "kind": "static",
+   "tri": 1140,
+   "s": [
+    0.75,
+    1.01,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 23860,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_b_barrels",
+   "kind": "static",
+   "tri": 4400,
+   "s": [
+    1.51,
+    1.01,
+    1.51
+   ],
+   "min": [
+    -0.757,
+    0,
+    -0.757
+   ],
+   "bytes": 92348,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_b_jerrycan",
+   "kind": "static",
+   "tri": 640,
+   "s": [
+    0.4,
+    0.78,
+    0.72
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.325
+   ],
+   "bytes": 16360,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_c_barrel",
+   "kind": "static",
+   "tri": 868,
+   "s": [
+    0.75,
+    1.01,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 19208,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_c_barrel_dirty",
+   "kind": "static",
+   "tri": 1140,
+   "s": [
+    0.75,
+    1.01,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 23860,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_c_barrels",
+   "kind": "static",
+   "tri": 4400,
+   "s": [
+    1.51,
+    1.01,
+    1.51
+   ],
+   "min": [
+    -0.757,
+    0,
+    -0.757
+   ],
+   "bytes": 92348,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "fuel_c_jerrycan",
+   "kind": "static",
+   "tri": 640,
+   "s": [
+    0.4,
+    0.78,
+    0.72
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.325
+   ],
+   "bytes": 16360,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_bar",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.4,
+    0.25,
+    0.8
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.4
+   ],
+   "bytes": 3492,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_bars",
+   "kind": "static",
+   "tri": 936,
+   "s": [
+    1.27,
+    0.79,
+    0.91
+   ],
+   "min": [
+    -0.634,
+    -0.014,
+    -0.441
+   ],
+   "bytes": 21412,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_bars_stack_large",
+   "kind": "static",
+   "tri": 5184,
+   "s": [
+    1.66,
+    1.5,
+    1.68
+   ],
+   "min": [
+    -0.823,
+    0,
+    -0.855
+   ],
+   "bytes": 109224,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_bars_stack_medium",
+   "kind": "static",
+   "tri": 1296,
+   "s": [
+    0.8,
+    1.5,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 28292,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_bars_stack_small",
+   "kind": "static",
+   "tri": 648,
+   "s": [
+    0.8,
+    0.75,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 14800,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_nugget_large",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    0.43,
+    0.47,
+    0.4
+   ],
+   "min": [
+    -0.204,
+    -0.23,
+    -0.19
+   ],
+   "bytes": 5228,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_nugget_medium",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.26,
+    0.28,
+    0.28
+   ],
+   "min": [
+    -0.147,
+    -0.139,
+    -0.148
+   ],
+   "bytes": 2904,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_nugget_small",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.14,
+    0.12,
+    0.15
+   ],
+   "min": [
+    -0.057,
+    -0.058,
+    -0.08
+   ],
+   "bytes": 2904,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "gold_nuggets",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    0.93,
+    0.47,
+    0.85
+   ],
+   "min": [
+    -0.387,
+    -0.032,
+    -0.448
+   ],
+   "bytes": 15648,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_bar",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.4,
+    0.25,
+    0.8
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.4
+   ],
+   "bytes": 3492,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_bars",
+   "kind": "static",
+   "tri": 936,
+   "s": [
+    1.27,
+    0.79,
+    0.91
+   ],
+   "min": [
+    -0.634,
+    -0.014,
+    -0.441
+   ],
+   "bytes": 21412,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_bars_stack_large",
+   "kind": "static",
+   "tri": 5184,
+   "s": [
+    1.66,
+    1.5,
+    1.68
+   ],
+   "min": [
+    -0.823,
+    0,
+    -0.855
+   ],
+   "bytes": 109224,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_bars_stack_medium",
+   "kind": "static",
+   "tri": 1296,
+   "s": [
+    0.8,
+    1.5,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 28292,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_bars_stack_small",
+   "kind": "static",
+   "tri": 648,
+   "s": [
+    0.8,
+    0.75,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 14800,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_nugget_large",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    0.43,
+    0.47,
+    0.4
+   ],
+   "min": [
+    -0.204,
+    -0.23,
+    -0.19
+   ],
+   "bytes": 5196,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_nugget_medium",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.26,
+    0.28,
+    0.28
+   ],
+   "min": [
+    -0.147,
+    -0.139,
+    -0.148
+   ],
+   "bytes": 2888,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_nugget_small",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.14,
+    0.12,
+    0.15
+   ],
+   "min": [
+    -0.057,
+    -0.058,
+    -0.08
+   ],
+   "bytes": 2888,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "iron_nuggets",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    0.93,
+    0.47,
+    0.85
+   ],
+   "min": [
+    -0.387,
+    -0.032,
+    -0.448
+   ],
+   "bytes": 15520,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pallet_wood",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    1.55,
+    0.3,
+    1.5
+   ],
+   "min": [
+    -0.776,
+    0,
+    -0.751
+   ],
+   "bytes": 8488,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pallet_wood_covered_a",
+   "kind": "static",
+   "tri": 366,
+   "s": [
+    1.72,
+    0.3,
+    1.72
+   ],
+   "min": [
+    -0.862,
+    0,
+    -0.862
+   ],
+   "bytes": 10380,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pallet_wood_covered_b",
+   "kind": "static",
+   "tri": 366,
+   "s": [
+    1.72,
+    0.3,
+    1.72
+   ],
+   "min": [
+    -0.862,
+    0,
+    -0.862
+   ],
+   "bytes": 10380,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "parts_cog",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    0.37,
+    0.4,
+    0.15
+   ],
+   "min": [
+    -0.187,
+    -0.2,
+    -0.075
+   ],
+   "bytes": 6204,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "parts_pile_large",
+   "kind": "static",
+   "tri": 2736,
+   "s": [
+    1.74,
+    0.72,
+    1.56
+   ],
+   "min": [
+    -0.852,
+    -0.016,
+    -0.826
+   ],
+   "bytes": 72924,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "parts_pile_medium",
+   "kind": "static",
+   "tri": 1556,
+   "s": [
+    1.01,
+    1.47,
+    0.87
+   ],
+   "min": [
+    -0.527,
+    0,
+    -0.42
+   ],
+   "bytes": 47236,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "parts_pile_small",
+   "kind": "static",
+   "tri": 1148,
+   "s": [
+    1.16,
+    0.33,
+    0.99
+   ],
+   "min": [
+    -0.532,
+    -0.013,
+    -0.52
+   ],
+   "bytes": 30204,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_bar",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.4,
+    0.25,
+    0.8
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.4
+   ],
+   "bytes": 3496,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_bars",
+   "kind": "static",
+   "tri": 936,
+   "s": [
+    1.27,
+    0.79,
+    0.91
+   ],
+   "min": [
+    -0.634,
+    -0.014,
+    -0.441
+   ],
+   "bytes": 21416,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_bars_stack_large",
+   "kind": "static",
+   "tri": 5184,
+   "s": [
+    1.66,
+    1.5,
+    1.68
+   ],
+   "min": [
+    -0.823,
+    0,
+    -0.855
+   ],
+   "bytes": 109228,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_bars_stack_medium",
+   "kind": "static",
+   "tri": 1296,
+   "s": [
+    0.8,
+    1.5,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 28296,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_bars_stack_small",
+   "kind": "static",
+   "tri": 648,
+   "s": [
+    0.8,
+    0.75,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    0,
+    -0.4
+   ],
+   "bytes": 14804,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_nugget_large",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    0.43,
+    0.47,
+    0.4
+   ],
+   "min": [
+    -0.204,
+    -0.23,
+    -0.19
+   ],
+   "bytes": 5200,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_nugget_medium",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.26,
+    0.28,
+    0.28
+   ],
+   "min": [
+    -0.147,
+    -0.139,
+    -0.148
+   ],
+   "bytes": 2892,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_nugget_small",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.14,
+    0.12,
+    0.15
+   ],
+   "min": [
+    -0.057,
+    -0.058,
+    -0.08
+   ],
+   "bytes": 2892,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "silver_nuggets",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    0.93,
+    0.47,
+    0.85
+   ],
+   "min": [
+    -0.387,
+    -0.032,
+    -0.448
+   ],
+   "bytes": 15524,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stone_brick",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.45,
+    0.3,
+    0.75
+   ],
+   "min": [
+    -0.225,
+    0,
+    -0.375
+   ],
+   "bytes": 2624,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stone_bricks_stack_large",
+   "kind": "static",
+   "tri": 1444,
+   "s": [
+    1.51,
+    1.23,
+    1.63
+   ],
+   "min": [
+    -0.758,
+    -0.007,
+    -0.821
+   ],
+   "bytes": 46532,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stone_bricks_stack_medium",
+   "kind": "static",
+   "tri": 768,
+   "s": [
+    1.51,
+    0.63,
+    1.59
+   ],
+   "min": [
+    -0.758,
+    -0.007,
+    -0.804
+   ],
+   "bytes": 25036,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stone_bricks_stack_small",
+   "kind": "static",
+   "tri": 282,
+   "s": [
+    1.04,
+    0.63,
+    0.82
+   ],
+   "min": [
+    -0.528,
+    -0.007,
+    -0.415
+   ],
+   "bytes": 9952,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stone_chunks_large",
+   "kind": "static",
+   "tri": 1578,
+   "s": [
+    1.5,
+    1.08,
+    1.35
+   ],
+   "min": [
+    -0.764,
+    -0.037,
+    -0.672
+   ],
+   "bytes": 51036,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "stone_chunks_small",
+   "kind": "static",
+   "tri": 554,
+   "s": [
+    1.12,
+    0.58,
+    0.79
+   ],
+   "min": [
+    -0.622,
+    -0.014,
+    -0.401
+   ],
+   "bytes": 19060,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "textiles_a",
+   "kind": "static",
+   "tri": 424,
+   "s": [
+    0.75,
+    0.44,
+    0.95
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.475
+   ],
+   "bytes": 10292,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "textiles_b",
+   "kind": "static",
+   "tri": 828,
+   "s": [
+    0.82,
+    0.93,
+    0.8
+   ],
+   "min": [
+    -0.41,
+    -0.042,
+    -0.4
+   ],
+   "bytes": 20600,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "textiles_c",
+   "kind": "static",
+   "tri": 840,
+   "s": [
+    0.61,
+    0.52,
+    1.55
+   ],
+   "min": [
+    -0.307,
+    -0.018,
+    -0.775
+   ],
+   "bytes": 17928,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "textiles_stack_large",
+   "kind": "static",
+   "tri": 1676,
+   "s": [
+    1.64,
+    0.96,
+    1.67
+   ],
+   "min": [
+    -0.808,
+    -0.042,
+    -0.851
+   ],
+   "bytes": 40908,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "textiles_stack_large_colored",
+   "kind": "static",
+   "tri": 1916,
+   "s": [
+    1.64,
+    0.96,
+    1.67
+   ],
+   "min": [
+    -0.808,
+    -0.042,
+    -0.851
+   ],
+   "bytes": 47868,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "textiles_stack_small",
+   "kind": "static",
+   "tri": 1668,
+   "s": [
+    1.66,
+    0.93,
+    1.58
+   ],
+   "min": [
+    -0.86,
+    -0.042,
+    -0.855
+   ],
+   "bytes": 39020,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_log_a",
+   "kind": "static",
+   "tri": 756,
+   "s": [
+    0.72,
+    0.73,
+    1.35
+   ],
+   "min": [
+    -0.356,
+    -0.276,
+    -0.675
+   ],
+   "bytes": 23716,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_log_b",
+   "kind": "static",
+   "tri": 580,
+   "s": [
+    0.55,
+    0.55,
+    1.35
+   ],
+   "min": [
+    -0.275,
+    -0.276,
+    -0.675
+   ],
+   "bytes": 18536,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_log_stack",
+   "kind": "static",
+   "tri": 3576,
+   "s": [
+    1.68,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.843,
+    -0.006,
+    -0.743
+   ],
+   "bytes": 107816,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_plank_a",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    0.4,
+    0.15,
+    1.5
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.75
+   ],
+   "bytes": 2264,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_plank_b",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    0.4,
+    0.15,
+    1.5
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.75
+   ],
+   "bytes": 3116,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_plank_c",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.4,
+    0.15,
+    1.5
+   ],
+   "min": [
+    -0.2,
+    0,
+    -0.75
+   ],
+   "bytes": 4060,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_planks_stack_large",
+   "kind": "static",
+   "tri": 1176,
+   "s": [
+    1.67,
+    1.22,
+    1.61
+   ],
+   "min": [
+    -0.833,
+    -0.007,
+    -0.811
+   ],
+   "bytes": 44708,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_planks_stack_medium",
+   "kind": "static",
+   "tri": 704,
+   "s": [
+    1.67,
+    0.62,
+    1.61
+   ],
+   "min": [
+    -0.833,
+    -0.007,
+    -0.811
+   ],
+   "bytes": 26872,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wood_planks_stack_small",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    0.85,
+    0.32,
+    1.6
+   ],
+   "min": [
+    -0.423,
+    -0.007,
+    -0.8
+   ],
+   "bytes": 9724,
+   "texNames": [
+    "resource"
+   ],
+   "scale": 1,
+   "dir": "Assets/gltf",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "resource": {
+   "file": "assets/rohstoffe/resource.webp",
+   "bytes": 20218,
+   "lossless": true,
+   "px": 1024
+  }
+ },
+ "log": [],
+ "errors": []
+}

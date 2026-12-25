@@ -1,0 +1,177 @@
+{
+ "pack": "autos2",
+ "items": [
+  {
+   "base": "pickup",
+   "kind": "static",
+   "tri": 6432,
+   "s": [
+    1.9,
+    1.52,
+    4.25
+   ],
+   "min": [
+    -0.948,
+    0,
+    -2.124
+   ],
+   "bytes": 154276,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.82,
+   "dir": ".",
+   "parts": 3
+  },
+  {
+   "base": "pickup_armored",
+   "kind": "static",
+   "tri": 9389,
+   "s": [
+    2.12,
+    1.6,
+    4.4
+   ],
+   "min": [
+    -1.06,
+    0,
+    -2.202
+   ],
+   "bytes": 263372,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.8,
+   "dir": ".",
+   "parts": 3
+  },
+  {
+   "base": "police",
+   "kind": "static",
+   "tri": 3232,
+   "s": [
+    2.01,
+    1.4,
+    4.21
+   ],
+   "min": [
+    -1.004,
+    0,
+    -2.108
+   ],
+   "bytes": 105876,
+   "texNames": [],
+   "scale": 1.13,
+   "dir": ".",
+   "parts": 3
+  },
+  {
+   "base": "sports",
+   "kind": "static",
+   "tri": 5802,
+   "s": [
+    2.03,
+    1.42,
+    4.3
+   ],
+   "min": [
+    -1.015,
+    0,
+    -2.149
+   ],
+   "bytes": 143536,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.76,
+   "dir": ".",
+   "parts": 3
+  },
+  {
+   "base": "sports_armored",
+   "kind": "static",
+   "tri": 8994,
+   "s": [
+    2.25,
+    1.42,
+    4.3
+   ],
+   "min": [
+    -1.122,
+    0,
+    -2.149
+   ],
+   "bytes": 236716,
+   "texNames": [
+    "Atlas_2"
+   ],
+   "scale": 0.76,
+   "dir": ".",
+   "parts": 3
+  },
+  {
+   "base": "truck",
+   "kind": "static",
+   "tri": 7474,
+   "s": [
+    2.44,
+    2.6,
+    4.73
+   ],
+   "min": [
+    -1.219,
+    0,
+    -2.365
+   ],
+   "bytes": 187652,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.9,
+   "dir": ".",
+   "parts": 3
+  },
+  {
+   "base": "truck_armored",
+   "kind": "static",
+   "tri": 10186,
+   "s": [
+    2.68,
+    2.6,
+    5.03
+   ],
+   "min": [
+    -1.339,
+    0,
+    -2.514
+   ],
+   "bytes": 296980,
+   "texNames": [
+    "Atlas_2"
+   ],
+   "scale": 0.9,
+   "dir": ".",
+   "parts": 3
+  }
+ ],
+ "textures": {
+  "Atlas": {
+   "file": "assets/autos2/atlas.webp",
+   "bytes": 720,
+   "lossless": true,
+   "px": 512
+  },
+  "Atlas_2": {
+   "file": "assets/autos2/atlas-2.webp",
+   "bytes": 720,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [
+  "pickup_armored: 13160 → 9389 Dreiecke",
+  "sports_armored: 10030 → 8994 Dreiecke",
+  "truck_armored: 16134 → 10186 Dreiecke"
+ ],
+ "errors": []
+}

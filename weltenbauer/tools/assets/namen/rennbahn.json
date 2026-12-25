@@ -1,0 +1,562 @@
+{
+ "bannertowergreen": [
+  "Fahnenturm grün",
+  "stadt",
+  "turm banner fahne grün rennen gerüst"
+ ],
+ "bannertowerred": [
+  "Fahnenturm rot",
+  "stadt",
+  "turm banner fahne rot rennen gerüst"
+ ],
+ "barrierred": [
+  "Rote Leitplanke",
+  "bauteile",
+  "barriere absperrung leitplanke rot rennen mauer"
+ ],
+ "barrierwall": [
+  "Rot-weiße Schranke",
+  "bauteile",
+  "schranke absperrung barriere rot weiß streifen"
+ ],
+ "barrierwhite": [
+  "Weiße Leitplanke",
+  "bauteile",
+  "barriere absperrung leitplanke weiß rennen mauer"
+ ],
+ "billboard": [
+  "Werbetafel mit Gestell",
+  "stadt",
+  "werbetafel werbung schild plakat reklame"
+ ],
+ "billboarddouble_exclusive": [
+  "Werbetafel mit Dach",
+  "stadt",
+  "werbetafel werbung schild plakat reklame"
+ ],
+ "billboardlow": [
+  "Werbetafel niedrig",
+  "stadt",
+  "werbetafel werbung schild plakat reklame"
+ ],
+ "billboardlower": [
+  "Werbetafel flach",
+  "stadt",
+  "werbetafel werbung schild plakat reklame"
+ ],
+ "camera_exclusive": [
+  "Kamera auf Stativ",
+  "gegenstaende",
+  "kamera stativ filmen fernsehen foto"
+ ],
+ "fencecurved": [
+  "Gitterzaun gebogen",
+  "bauteile",
+  "zaun gitter kurve rund absperrung"
+ ],
+ "fencestraight": [
+  "Gitterzaun gerade",
+  "bauteile",
+  "zaun gitter absperrung netz"
+ ],
+ "flagcheckers": [
+  "Zielflagge hoch",
+  "stadt",
+  "flagge fahne ziel karo rennen"
+ ],
+ "flagcheckerssmall": [
+  "Zielflagge klein",
+  "stadt",
+  "flagge fahne ziel karo rennen"
+ ],
+ "flaggreen": [
+  "Grüne Fahne",
+  "stadt",
+  "flagge fahne grün start rennen"
+ ],
+ "flagred": [
+  "Rote Fahne",
+  "stadt",
+  "flagge fahne rot rennen"
+ ],
+ "flagtankco": [
+  "Schwarze Werbefahne",
+  "stadt",
+  "flagge fahne werbung schwarz rennen"
+ ],
+ "grandstand": [
+  "Tribüne",
+  "gebaeude",
+  "tribüne zuschauer sitze stadion rennbahn"
+ ],
+ "grandstandawning": [
+  "Tribüne mit Sonnensegel",
+  "gebaeude",
+  "tribüne zuschauer sitze segel stadion"
+ ],
+ "grandstandcovered": [
+  "Tribüne mit Dach",
+  "gebaeude",
+  "tribüne zuschauer sitze dach stadion"
+ ],
+ "grandstandcoveredround": [
+  "Tribüne rund mit Dach",
+  "gebaeude",
+  "tribüne zuschauer sitze dach rund stadion"
+ ],
+ "grandstandround": [
+  "Tribüne rund",
+  "gebaeude",
+  "tribüne zuschauer sitze rund stadion"
+ ],
+ "grass": [
+  "Rasenfläche",
+  "natur",
+  "gras wiese rasen boden fläche"
+ ],
+ "lightcolored": [
+  "Ampel einfach",
+  "stadt",
+  "ampel signal licht rennen start"
+ ],
+ "lightpost_exclusive": [
+  "Flutlicht zwei Lampen",
+  "stadt",
+  "flutlicht lampe licht scheinwerfer mast"
+ ],
+ "lightpostlarge": [
+  "Flutlicht drei Lampen",
+  "stadt",
+  "flutlicht lampe licht scheinwerfer mast"
+ ],
+ "lightpostmodern": [
+  "Straßenlaterne schlank",
+  "stadt",
+  "laterne lampe licht mast straße"
+ ],
+ "lightred": [
+  "Ampel rot",
+  "stadt",
+  "ampel signal licht rot rennen"
+ ],
+ "lightreddouble": [
+  "Startampel mit Lichtern",
+  "stadt",
+  "ampel startampel signal licht rennen"
+ ],
+ "overhead": [
+  "Torbogen weiß",
+  "bauteile",
+  "torbogen bogen tor brücke zielbogen"
+ ],
+ "overheadlights": [
+  "Torbogen mit Ampel",
+  "bauteile",
+  "torbogen bogen tor ampel startbogen"
+ ],
+ "overheadround": [
+  "Torbogen rund grau",
+  "bauteile",
+  "torbogen bogen rund tor grau"
+ ],
+ "overheadroundcolored": [
+  "Torbogen rund rot-weiß",
+  "bauteile",
+  "torbogen bogen rund tor rot weiß"
+ ],
+ "pitsgarage": [
+  "Boxengarage offen",
+  "gebaeude",
+  "box garage werkstatt rennen haus"
+ ],
+ "pitsgarageclosed": [
+  "Boxengarage geschlossen",
+  "gebaeude",
+  "box garage werkstatt rennen tore"
+ ],
+ "pitsgaragecorner": [
+  "Boxengarage Ecke",
+  "gebaeude",
+  "box garage werkstatt ecke rennen"
+ ],
+ "pitsoffice": [
+  "Rennbüro",
+  "gebaeude",
+  "büro haus fenster rennen leitung"
+ ],
+ "pitsofficecorner": [
+  "Rennbüro Ecke",
+  "gebaeude",
+  "büro haus fenster ecke rennen"
+ ],
+ "pitsofficeroof": [
+  "Rennbüro mit Dach",
+  "gebaeude",
+  "büro haus fenster dach rennen"
+ ],
+ "pylon": [
+  "Pylone gelb",
+  "gegenstaende",
+  "pylone kegel leitkegel hütchen verkehr"
+ ],
+ "racecargreen": [
+  "Rennwagen grün",
+  "fahrzeuge",
+  "rennwagen auto formel rennen grün"
+ ],
+ "racecarorange": [
+  "Rennwagen gelb",
+  "fahrzeuge",
+  "rennwagen auto formel rennen gelb"
+ ],
+ "racecarred": [
+  "Rennwagen rot",
+  "fahrzeuge",
+  "rennwagen auto formel rennen rot"
+ ],
+ "racecarwhite": [
+  "Rennwagen weiß",
+  "fahrzeuge",
+  "rennwagen auto formel rennen weiß"
+ ],
+ "radarequipment": [
+  "Radarschüssel",
+  "gegenstaende",
+  "radar antenne schüssel messen technik"
+ ],
+ "rail": [
+  "Leitplanke einfach",
+  "bauteile",
+  "leitplanke geländer absperrung straße"
+ ],
+ "raildouble": [
+  "Leitplanke doppelt",
+  "bauteile",
+  "leitplanke geländer absperrung straße"
+ ],
+ "ramp": [
+  "Rampe gelb",
+  "plattformen",
+  "rampe sprung schräge hüpfen"
+ ],
+ "roadbump": [
+  "Rennstrecke mit Welle",
+  "strasse",
+  "rennstrecke straße welle hügel kurve"
+ ],
+ "roadcornerbridgelarge": [
+  "Brückenkurve groß",
+  "strasse",
+  "brücke kurve rennstrecke straße"
+ ],
+ "roadcornerbridgelarger": [
+  "Brückenkurve sehr groß",
+  "strasse",
+  "brücke kurve rennstrecke straße"
+ ],
+ "roadcornerbridgesmall": [
+  "Brückenkurve klein",
+  "strasse",
+  "brücke kurve rennstrecke straße"
+ ],
+ "roadcornerlarge": [
+  "Rennkurve groß",
+  "strasse",
+  "kurve rennstrecke straße rennen"
+ ],
+ "roadcornerlargeborder": [
+  "Kurvenrand groß rot-weiß",
+  "strasse",
+  "kurve rand randstein rot weiß rennen"
+ ],
+ "roadcornerlargeborderinner": [
+  "Kurvenrand groß innen",
+  "strasse",
+  "kurve rand randstein rot weiß innen"
+ ],
+ "roadcornerlarger": [
+  "Rennkurve sehr groß",
+  "strasse",
+  "kurve rennstrecke straße rennen"
+ ],
+ "roadcornerlargerborder": [
+  "Kurvenrand sehr groß",
+  "strasse",
+  "kurve rand randstein rot weiß rennen"
+ ],
+ "roadcornerlargerborderinner": [
+  "Kurvenrand sehr groß innen",
+  "strasse",
+  "kurve rand randstein rot weiß innen"
+ ],
+ "roadcornerlargersand": [
+  "Sandfläche Kurve sehr groß",
+  "strasse",
+  "sand kurve auslauf strand gelb"
+ ],
+ "roadcornerlargersandinner": [
+  "Sandkurve sehr groß innen",
+  "strasse",
+  "sand kurve auslauf innen gelb"
+ ],
+ "roadcornerlargerwall": [
+  "Kurvenmauer sehr groß",
+  "strasse",
+  "kurve mauer rand rot weiß barriere"
+ ],
+ "roadcornerlargerwallinner": [
+  "Kurvenmauer sehr groß innen",
+  "strasse",
+  "kurve mauer rand innen rot weiß"
+ ],
+ "roadcornerlargesand": [
+  "Sandfläche Kurve groß",
+  "strasse",
+  "sand kurve auslauf gelb"
+ ],
+ "roadcornerlargesandinner": [
+  "Sandfläche Kurve groß innen",
+  "strasse",
+  "sand kurve auslauf innen gelb"
+ ],
+ "roadcornerlargewall": [
+  "Kurvenmauer groß",
+  "strasse",
+  "kurve mauer rand rot weiß barriere"
+ ],
+ "roadcornerlargewallinner": [
+  "Kurvenmauer groß innen",
+  "strasse",
+  "kurve mauer rand innen rot weiß"
+ ],
+ "roadcornersmall": [
+  "Rennkurve klein",
+  "strasse",
+  "kurve rennstrecke straße rennen"
+ ],
+ "roadcornersmallborder": [
+  "Kurvenrand klein rot-weiß",
+  "strasse",
+  "kurve rand randstein rot weiß rennen"
+ ],
+ "roadcornersmallsand": [
+  "Sandfläche Kurve klein",
+  "strasse",
+  "sand kurve auslauf gelb"
+ ],
+ "roadcornersmallsquare": [
+  "Rennkurve klein eckig",
+  "strasse",
+  "kurve ecke rennstrecke straße rennen"
+ ],
+ "roadcornersmallwall": [
+  "Kurvenmauer klein",
+  "strasse",
+  "kurve mauer rand rot weiß barriere"
+ ],
+ "roadcrossing": [
+  "Rennstrecke Kreuzung",
+  "strasse",
+  "kreuzung straße rennstrecke abbiegen"
+ ],
+ "roadcurved": [
+  "Rennstrecke Schlangenlinie",
+  "strasse",
+  "kurve schlange rennstrecke straße"
+ ],
+ "roadcurvedsplit": [
+  "Rennstrecke Kurve mit Abzweig",
+  "strasse",
+  "abzweigung gabelung kurve rennstrecke straße"
+ ],
+ "roadend": [
+  "Rennstrecke Ende rund",
+  "strasse",
+  "ende wendeplatz rennstrecke straße"
+ ],
+ "roadpitentry": [
+  "Boxeneinfahrt",
+  "strasse",
+  "boxengasse einfahrt abzweigung rennstrecke"
+ ],
+ "roadpitgarage": [
+  "Boxengasse Garageneinfahrt",
+  "strasse",
+  "boxengasse garage einfahrt rennstrecke"
+ ],
+ "roadpitstraight": [
+  "Boxengasse gerade",
+  "strasse",
+  "boxengasse gerade straße rennstrecke"
+ ],
+ "roadpitstraightlong": [
+  "Boxengasse gerade lang",
+  "strasse",
+  "boxengasse gerade lang straße rennstrecke"
+ ],
+ "roadramp": [
+  "Rennstrecke Auffahrt kurz",
+  "strasse",
+  "rampe auffahrt hoch straße rennstrecke"
+ ],
+ "roadramplong": [
+  "Rennstrecke Auffahrt lang",
+  "strasse",
+  "rampe auffahrt hoch straße rennstrecke"
+ ],
+ "roadramplongcurved": [
+  "Rennstrecke Auffahrt Kurve",
+  "strasse",
+  "rampe auffahrt kurve straße rennstrecke"
+ ],
+ "roadramplongcurvedwall": [
+  "Auffahrt Kurve mit Mauer",
+  "strasse",
+  "rampe auffahrt kurve mauer straße"
+ ],
+ "roadramplongwall": [
+  "Auffahrt lang mit Mauer",
+  "strasse",
+  "rampe auffahrt mauer straße rennstrecke"
+ ],
+ "roadrampwall": [
+  "Auffahrt kurz mit Mauer",
+  "strasse",
+  "rampe auffahrt mauer straße rennstrecke"
+ ],
+ "roadside": [
+  "Rennstrecke mit Parkbucht",
+  "strasse",
+  "seitenstreifen parkbucht straße rennstrecke"
+ ],
+ "roadsplit": [
+  "Rennstrecke Gabelung eng",
+  "strasse",
+  "gabelung abzweigung straße rennstrecke"
+ ],
+ "roadsplitlarge": [
+  "Rennstrecke Gabelung",
+  "strasse",
+  "gabelung abzweigung straße rennstrecke"
+ ],
+ "roadsplitlarger": [
+  "Rennstrecke Gabelung weit",
+  "strasse",
+  "gabelung abzweigung straße rennstrecke"
+ ],
+ "roadsplitround": [
+  "Rennstrecke Gabelung rund",
+  "strasse",
+  "gabelung abzweigung rund straße rennstrecke"
+ ],
+ "roadsplitroundlarge": [
+  "Gabelung rund sehr groß",
+  "strasse",
+  "gabelung abzweigung rund straße rennstrecke"
+ ],
+ "roadsplitsmall": [
+  "Rennstrecke mit Einmündung",
+  "strasse",
+  "einmündung abzweigung straße rennstrecke"
+ ],
+ "roadstart": [
+  "Startgerade mit Torbogen",
+  "strasse",
+  "start ziel torbogen straße rennstrecke"
+ ],
+ "roadstartpositions": [
+  "Startaufstellung",
+  "strasse",
+  "start aufstellung startplätze straße rennstrecke"
+ ],
+ "roadstraight": [
+  "Rennstrecke gerade kurz",
+  "strasse",
+  "gerade straße rennstrecke rennen"
+ ],
+ "roadstraightarrow": [
+  "Rennstrecke mit Pfeil",
+  "strasse",
+  "pfeil richtung gerade straße rennstrecke"
+ ],
+ "roadstraightbridge": [
+  "Brücke hoch",
+  "strasse",
+  "brücke hoch straße rennstrecke"
+ ],
+ "roadstraightbridgemid": [
+  "Brücke niedrig",
+  "strasse",
+  "brücke niedrig straße rennstrecke"
+ ],
+ "roadstraightbridgestart": [
+  "Brückenanfang",
+  "strasse",
+  "brücke anfang rampe straße rennstrecke"
+ ],
+ "roadstraightlong": [
+  "Rennstrecke gerade lang",
+  "strasse",
+  "gerade lang straße rennstrecke rennen"
+ ],
+ "roadstraightlongbump": [
+  "Rennstrecke mit Hügel",
+  "strasse",
+  "hügel bucklig welle straße rennstrecke"
+ ],
+ "roadstraightlongbumpround": [
+  "Rennstrecke mit Delle",
+  "strasse",
+  "delle kuhle bucklig straße rennstrecke"
+ ],
+ "roadstraightlongmid": [
+  "Rennstrecke mit Schlitz",
+  "strasse",
+  "schlitz mitte gerade straße rennstrecke"
+ ],
+ "roadstraightskew": [
+  "Rennstrecke schmal schräg",
+  "strasse",
+  "schräg schmal gerade straße rennstrecke"
+ ],
+ "tent": [
+  "Zeltdach rot",
+  "gebaeude",
+  "zelt dach rot pavillon markt"
+ ],
+ "tentclosed": [
+  "Zelt grün mit Wänden",
+  "gebaeude",
+  "zelt pavillon grün wände"
+ ],
+ "tentclosedlong": [
+  "Zelt grün lang mit Wänden",
+  "gebaeude",
+  "zelt pavillon grün lang wände"
+ ],
+ "tentlong": [
+  "Zeltdach rot lang",
+  "gebaeude",
+  "zelt dach rot lang pavillon"
+ ],
+ "tentroof": [
+  "Zeltdach grün spitz",
+  "gebaeude",
+  "zelt dach grün pavillon spitz"
+ ],
+ "tentroofdouble": [
+  "Zeltdach grün doppelt",
+  "gebaeude",
+  "zelt dach grün doppelt pavillon"
+ ],
+ "treelarge": [
+  "Spitzbaum groß",
+  "natur",
+  "baum groß spitz pappel wald"
+ ],
+ "treesmall": [
+  "Spitzbaum klein",
+  "natur",
+  "baum klein spitz pappel wald"
+ ]
+}

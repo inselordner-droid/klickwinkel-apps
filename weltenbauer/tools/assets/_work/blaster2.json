@@ -1,0 +1,895 @@
+{
+ "pack": "blaster2",
+ "items": [
+  {
+   "base": "blaster-a",
+   "kind": "static",
+   "tri": 470,
+   "s": [
+    0.18,
+    0.46,
+    0.8
+   ],
+   "min": [
+    -0.092,
+    0,
+    -0.37
+   ],
+   "bytes": 13868,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-b",
+   "kind": "static",
+   "tri": 368,
+   "s": [
+    0.15,
+    0.31,
+    0.42
+   ],
+   "min": [
+    -0.077,
+    -0.197,
+    -0.26
+   ],
+   "bytes": 11280,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-c",
+   "kind": "static",
+   "tri": 388,
+   "s": [
+    0.17,
+    0.34,
+    0.47
+   ],
+   "min": [
+    -0.082,
+    -0.167,
+    -0.238
+   ],
+   "bytes": 11704,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-d",
+   "kind": "static",
+   "tri": 486,
+   "s": [
+    0.17,
+    0.37,
+    0.91
+   ],
+   "min": [
+    -0.083,
+    -0.186,
+    -0.454
+   ],
+   "bytes": 14392,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-e",
+   "kind": "static",
+   "tri": 802,
+   "s": [
+    0.17,
+    0.41,
+    1.39
+   ],
+   "min": [
+    -0.128,
+    -0.215,
+    0
+   ],
+   "bytes": 21900,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-f",
+   "kind": "static",
+   "tri": 768,
+   "s": [
+    0.17,
+    0.45,
+    1.31
+   ],
+   "min": [
+    -0.085,
+    -0.222,
+    -0.655
+   ],
+   "bytes": 21776,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-g",
+   "kind": "static",
+   "tri": 618,
+   "s": [
+    0.2,
+    0.36,
+    0.79
+   ],
+   "min": [
+    -0.1,
+    -0.179,
+    -0.348
+   ],
+   "bytes": 17708,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-h",
+   "kind": "static",
+   "tri": 296,
+   "s": [
+    0.17,
+    0.28,
+    0.65
+   ],
+   "min": [
+    -0.083,
+    -0.137,
+    -0.324
+   ],
+   "bytes": 9312,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-i",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    0.17,
+    0.32,
+    0.52
+   ],
+   "min": [
+    -0.082,
+    -0.16,
+    -0.26
+   ],
+   "bytes": 12596,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-j",
+   "kind": "static",
+   "tri": 548,
+   "s": [
+    0.15,
+    0.36,
+    0.61
+   ],
+   "min": [
+    -0.077,
+    -0.178,
+    -0.305
+   ],
+   "bytes": 15464,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-k",
+   "kind": "static",
+   "tri": 392,
+   "s": [
+    0.15,
+    0.33,
+    0.46
+   ],
+   "min": [
+    -0.078,
+    -0.167,
+    -0.23
+   ],
+   "bytes": 11748,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-l",
+   "kind": "static",
+   "tri": 450,
+   "s": [
+    0.24,
+    0.33,
+    0.55
+   ],
+   "min": [
+    -0.122,
+    -0.164,
+    -0.275
+   ],
+   "bytes": 13280,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-m",
+   "kind": "static",
+   "tri": 440,
+   "s": [
+    0.17,
+    0.34,
+    0.62
+   ],
+   "min": [
+    -0.083,
+    -0.169,
+    -0.31
+   ],
+   "bytes": 13060,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-n",
+   "kind": "static",
+   "tri": 410,
+   "s": [
+    0.17,
+    0.33,
+    0.64
+   ],
+   "min": [
+    -0.085,
+    -0.165,
+    -0.32
+   ],
+   "bytes": 12556,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-o",
+   "kind": "static",
+   "tri": 664,
+   "s": [
+    0.24,
+    0.33,
+    0.48
+   ],
+   "min": [
+    -0.123,
+    -0.153,
+    -0.195
+   ],
+   "bytes": 18624,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-p",
+   "kind": "static",
+   "tri": 882,
+   "s": [
+    0.16,
+    0.37,
+    0.86
+   ],
+   "min": [
+    -0.08,
+    -0.185,
+    -0.431
+   ],
+   "bytes": 23808,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-q",
+   "kind": "static",
+   "tri": 602,
+   "s": [
+    0.17,
+    0.32,
+    0.71
+   ],
+   "min": [
+    -0.085,
+    -0.162,
+    -0.355
+   ],
+   "bytes": 16752,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blaster-r",
+   "kind": "static",
+   "tri": 524,
+   "s": [
+    0.18,
+    0.4,
+    0.68
+   ],
+   "min": [
+    -0.09,
+    -0.163,
+    -0.42
+   ],
+   "bytes": 15272,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bullet-foam",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    0.02,
+    0.05,
+    0.02
+   ],
+   "min": [
+    -0.01,
+    0,
+    -0.01
+   ],
+   "bytes": 1952,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bullet-foam-thick",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    0.03,
+    0.05,
+    0.03
+   ],
+   "min": [
+    -0.015,
+    0,
+    -0.015
+   ],
+   "bytes": 1972,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bullet-foam-tip",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.02,
+    0.06,
+    0.02
+   ],
+   "min": [
+    -0.01,
+    0,
+    -0.01
+   ],
+   "bytes": 2324,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bullet-foam-tip-thick",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.03,
+    0.05,
+    0.03
+   ],
+   "min": [
+    -0.015,
+    0,
+    -0.015
+   ],
+   "bytes": 2336,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "clip-large",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.06,
+    0.26,
+    0.15
+   ],
+   "min": [
+    -0.03,
+    0,
+    -0.075
+   ],
+   "bytes": 3264,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "clip-small",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.06,
+    0.16,
+    0.15
+   ],
+   "min": [
+    -0.03,
+    0,
+    -0.075
+   ],
+   "bytes": 3264,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "crate-medium",
+   "kind": "static",
+   "tri": 628,
+   "s": [
+    0.55,
+    0.37,
+    1
+   ],
+   "min": [
+    -0.28,
+    -0.02,
+    -0.5
+   ],
+   "bytes": 16548,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "crate-small",
+   "kind": "static",
+   "tri": 628,
+   "s": [
+    0.55,
+    0.37,
+    0.8
+   ],
+   "min": [
+    -0.279,
+    -0.02,
+    -0.4
+   ],
+   "bytes": 16588,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "crate-wide",
+   "kind": "static",
+   "tri": 628,
+   "s": [
+    0.55,
+    0.37,
+    1.2
+   ],
+   "min": [
+    -0.28,
+    -0.02,
+    -0.6
+   ],
+   "bytes": 16588,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grenade-a",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    0.17,
+    0.24,
+    0.16
+   ],
+   "min": [
+    -0.099,
+    0,
+    -0.09
+   ],
+   "bytes": 6228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grenade-b",
+   "kind": "static",
+   "tri": 154,
+   "s": [
+    0.18,
+    0.21,
+    0.2
+   ],
+   "min": [
+    -0.09,
+    0,
+    -0.113
+   ],
+   "bytes": 4680,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "scope-large-a",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    0.11,
+    0.11,
+    0.44
+   ],
+   "min": [
+    -0.05,
+    0,
+    -0.22
+   ],
+   "bytes": 5932,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "scope-large-b",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    0.11,
+    0.11,
+    0.44
+   ],
+   "min": [
+    -0.05,
+    0,
+    -0.22
+   ],
+   "bytes": 6612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "scope-small",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    0.11,
+    0.11,
+    0.28
+   ],
+   "min": [
+    -0.05,
+    0,
+    -0.22
+   ],
+   "bytes": 5976,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "silencer-larger",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    0.12,
+    0.12,
+    0.28
+   ],
+   "min": [
+    -0.057,
+    -0.057,
+    -0.283
+   ],
+   "bytes": 4080,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "silencer-small",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    0.1,
+    0.1,
+    0.24
+   ],
+   "min": [
+    -0.051,
+    -0.051,
+    -0.244
+   ],
+   "bytes": 3376,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "smoke",
+   "kind": "static",
+   "tri": 380,
+   "s": [
+    0.28,
+    0.17,
+    0.28
+   ],
+   "min": [
+    -0.139,
+    -0.085,
+    -0.139
+   ],
+   "bytes": 6704,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "target-detail",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    0.13,
+    0.36,
+    0.36
+   ],
+   "min": [
+    -0.13,
+    0,
+    0
+   ],
+   "bytes": 5508,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "target-fragment-large",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.05,
+    0.17,
+    0.12
+   ],
+   "min": [
+    -0.025,
+    -0.085,
+    -0.06
+   ],
+   "bytes": 2320,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "target-fragment-small",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.05,
+    0.05,
+    0.06
+   ],
+   "min": [
+    -0.025,
+    -0.027,
+    -0.03
+   ],
+   "bytes": 1684,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "target-large",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    0.1,
+    0.34,
+    0.34
+   ],
+   "min": [
+    -0.05,
+    -0.17,
+    -0.17
+   ],
+   "bytes": 3148,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "target-small",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.1,
+    0.2,
+    0.2
+   ],
+   "min": [
+    -0.05,
+    -0.1,
+    -0.1
+   ],
+   "bytes": 2976,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1,
+   "dir": "Models/GLB format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/blaster2/colormap.webp",
+   "bytes": 2402,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

@@ -1,0 +1,527 @@
+{
+ "bush_1_a_color1": [
+  "Busch rund winzig",
+  "natur",
+  "busch büsche grün garten pflanze rund klein"
+ ],
+ "bush_1_b_color1": [
+  "Busch rund klein",
+  "natur",
+  "busch büsche grün garten pflanze rund"
+ ],
+ "bush_1_c_color1": [
+  "Busch rund mittel",
+  "natur",
+  "busch büsche grün garten pflanze rund"
+ ],
+ "bush_1_d_color1": [
+  "Busch rund groß",
+  "natur",
+  "busch büsche grün garten pflanze rund groß"
+ ],
+ "bush_1_e_color1": [
+  "Rundbusch-Gruppe klein",
+  "natur",
+  "busch büsche grün garten pflanze gruppe rund"
+ ],
+ "bush_1_f_color1": [
+  "Rundbusch-Gruppe mittel",
+  "natur",
+  "busch büsche grün garten pflanze gruppe rund"
+ ],
+ "bush_1_g_color1": [
+  "Rundbusch-Gruppe lang",
+  "natur",
+  "busch büsche grün garten pflanze gruppe hecke lang"
+ ],
+ "bush_2_a_color1": [
+  "Würfelbusch winzig",
+  "natur",
+  "busch büsche grün garten pflanze würfel eckig"
+ ],
+ "bush_2_b_color1": [
+  "Würfelbusch klein",
+  "natur",
+  "busch büsche grün garten pflanze würfel eckig"
+ ],
+ "bush_2_c_color1": [
+  "Würfelbusch mittel",
+  "natur",
+  "busch büsche grün garten pflanze würfel eckig"
+ ],
+ "bush_2_d_color1": [
+  "Würfelbusch-Gruppe klein",
+  "natur",
+  "busch büsche grün garten pflanze würfel gruppe"
+ ],
+ "bush_2_e_color1": [
+  "Würfelbusch-Gruppe mittel",
+  "natur",
+  "busch büsche grün garten pflanze würfel gruppe"
+ ],
+ "bush_2_f_color1": [
+  "Würfelbusch-Gruppe hoch",
+  "natur",
+  "busch büsche grün garten pflanze würfel gruppe hoch"
+ ],
+ "bush_3_a_color1": [
+  "Flacher Busch klein",
+  "natur",
+  "busch büsche grün garten pflanze flach hügel"
+ ],
+ "bush_3_b_color1": [
+  "Flacher Busch mittel",
+  "natur",
+  "busch büsche grün garten pflanze flach hügel"
+ ],
+ "bush_3_c_color1": [
+  "Flacher Busch groß",
+  "natur",
+  "busch büsche grün garten pflanze flach hügel groß"
+ ],
+ "bush_4_a_color1": [
+  "Spitzbusch klein",
+  "natur",
+  "busch büsche grün garten pflanze spitz pyramide"
+ ],
+ "bush_4_b_color1": [
+  "Spitzbusch mittel",
+  "natur",
+  "busch büsche grün garten pflanze spitz pyramide"
+ ],
+ "bush_4_c_color1": [
+  "Spitzbusch groß",
+  "natur",
+  "busch büsche grün garten pflanze spitz pyramide groß"
+ ],
+ "bush_4_d_color1": [
+  "Spitzbusch-Gruppe klein",
+  "natur",
+  "busch büsche grün garten pflanze spitz gruppe"
+ ],
+ "bush_4_e_color1": [
+  "Spitzbusch-Gruppe mittel",
+  "natur",
+  "busch büsche grün garten pflanze spitz gruppe"
+ ],
+ "bush_4_f_color1": [
+  "Spitzbusch-Gruppe groß",
+  "natur",
+  "busch büsche grün garten pflanze spitz gruppe groß"
+ ],
+ "grass_1_a_color1": [
+  "Breites Gras Blatt",
+  "natur",
+  "gras halm wiese pflanze blatt breit"
+ ],
+ "grass_1_a_singlesided_color1": [
+  "Breites Gras Blatt flach",
+  "natur",
+  "gras halm wiese pflanze blatt breit flach"
+ ],
+ "grass_1_b_color1": [
+  "Breites Gras klein",
+  "natur",
+  "gras halm wiese pflanze breit büschel"
+ ],
+ "grass_1_b_singlesided_color1": [
+  "Breites Gras klein flach",
+  "natur",
+  "gras halm wiese pflanze breit büschel flach"
+ ],
+ "grass_1_c_color1": [
+  "Breites Gras mittel",
+  "natur",
+  "gras halm wiese pflanze breit büschel"
+ ],
+ "grass_1_c_singlesided_color1": [
+  "Breites Gras mittel flach",
+  "natur",
+  "gras halm wiese pflanze breit büschel flach"
+ ],
+ "grass_1_d_color1": [
+  "Breites Gras groß",
+  "natur",
+  "gras halm wiese pflanze breit büschel groß"
+ ],
+ "grass_1_d_singlesided_color1": [
+  "Breites Gras groß flach",
+  "natur",
+  "gras halm wiese pflanze breit büschel groß flach"
+ ],
+ "grass_1_mesh": [
+  "Grasblatt beige",
+  "natur",
+  "gras halm wiese pflanze beige blatt"
+ ],
+ "grass_1_singlesided_mesh": [
+  "Grasblatt beige flach",
+  "natur",
+  "gras halm wiese pflanze beige blatt flach"
+ ],
+ "grass_2_a_color1": [
+  "Grashalm einzeln",
+  "natur",
+  "gras halm wiese pflanze einzeln"
+ ],
+ "grass_2_a_singlesided_color1": [
+  "Grashalm einzeln flach",
+  "natur",
+  "gras halm wiese pflanze einzeln flach"
+ ],
+ "grass_2_b_color1": [
+  "Grashalm Paar",
+  "natur",
+  "gras halm wiese pflanze paar"
+ ],
+ "grass_2_b_singlesided_color1": [
+  "Grashalm Paar flach",
+  "natur",
+  "gras halm wiese pflanze paar flach"
+ ],
+ "grass_2_c_color1": [
+  "Hohes Gras mittel",
+  "natur",
+  "gras halm wiese pflanze hoch büschel"
+ ],
+ "grass_2_c_singlesided_color1": [
+  "Hohes Gras mittel flach",
+  "natur",
+  "gras halm wiese pflanze hoch büschel flach"
+ ],
+ "grass_2_d_color1": [
+  "Hohes Gras groß",
+  "natur",
+  "gras halm wiese pflanze hoch büschel groß"
+ ],
+ "grass_2_d_singlesided_color1": [
+  "Hohes Gras groß flach",
+  "natur",
+  "gras halm wiese pflanze hoch büschel groß flach"
+ ],
+ "grass_2_mesh": [
+  "Grashalm beige",
+  "natur",
+  "gras halm wiese pflanze beige blatt"
+ ],
+ "grass_2_singlesided_mesh": [
+  "Grashalm beige flach",
+  "natur",
+  "gras halm wiese pflanze beige blatt flach"
+ ],
+ "rock_1_a_color1": [
+  "Stufenfels winzig breit",
+  "natur",
+  "stein fels felsen brocken stufen säule"
+ ],
+ "rock_1_b_color1": [
+  "Stufenfels winzig schief",
+  "natur",
+  "stein fels felsen brocken stufen säule"
+ ],
+ "rock_1_c_color1": [
+  "Stufenfels winzig eckig",
+  "natur",
+  "stein fels felsen brocken stufen säule"
+ ],
+ "rock_1_d_color1": [
+  "Stufenfels klein schmal",
+  "natur",
+  "stein fels felsen brocken stufen säule"
+ ],
+ "rock_1_e_color1": [
+  "Stufenfels klein breit",
+  "natur",
+  "stein fels felsen brocken stufen säule"
+ ],
+ "rock_1_f_color1": [
+  "Stufenfels klein dünn",
+  "natur",
+  "stein fels felsen brocken stufen säule"
+ ],
+ "rock_1_g_color1": [
+  "Felssäule mittel",
+  "natur",
+  "stein fels felsen brocken säule hoch"
+ ],
+ "rock_1_h_color1": [
+  "Felssäule mittel schmal",
+  "natur",
+  "stein fels felsen brocken säule hoch"
+ ],
+ "rock_1_i_color1": [
+  "Felssäule mittel breit",
+  "natur",
+  "stein fels felsen brocken säule hoch"
+ ],
+ "rock_1_j_color1": [
+  "Felshaufen groß",
+  "natur",
+  "stein fels felsen brocken haufen berg groß"
+ ],
+ "rock_1_k_color1": [
+  "Felshaufen groß schmal",
+  "natur",
+  "stein fels felsen brocken haufen berg groß"
+ ],
+ "rock_1_l_color1": [
+  "Felshaufen groß schief",
+  "natur",
+  "stein fels felsen brocken haufen berg groß"
+ ],
+ "rock_1_m_color1": [
+  "Felshaufen groß breit",
+  "natur",
+  "stein fels felsen brocken haufen berg groß"
+ ],
+ "rock_1_n_color1": [
+  "Felsturm schmal",
+  "natur",
+  "stein fels felsen brocken turm spitz hoch"
+ ],
+ "rock_1_o_color1": [
+  "Felsturm spitz",
+  "natur",
+  "stein fels felsen brocken turm spitz hoch"
+ ],
+ "rock_1_p_color1": [
+  "Felsturm dick",
+  "natur",
+  "stein fels felsen brocken turm hoch"
+ ],
+ "rock_1_q_color1": [
+  "Felsturm schief",
+  "natur",
+  "stein fels felsen brocken turm hoch"
+ ],
+ "rock_2_a_color1": [
+  "Steinblock winzig kantig",
+  "natur",
+  "stein fels felsen brocken block würfel"
+ ],
+ "rock_2_b_color1": [
+  "Steinblock klein rund",
+  "natur",
+  "stein fels felsen brocken block würfel"
+ ],
+ "rock_2_c_color1": [
+  "Steinblock mittel rund",
+  "natur",
+  "stein fels felsen brocken block würfel"
+ ],
+ "rock_2_d_color1": [
+  "Steinblock groß rund",
+  "natur",
+  "stein fels felsen brocken block würfel groß"
+ ],
+ "rock_2_e_color1": [
+  "Felsklotz mit Brocken",
+  "natur",
+  "stein fels felsen brocken klotz block groß"
+ ],
+ "rock_2_f_color1": [
+  "Felsklotz breit mit Brocken",
+  "natur",
+  "stein fels felsen brocken klotz block breit"
+ ],
+ "rock_2_g_color1": [
+  "Felsklotz hoch mit Brocken",
+  "natur",
+  "stein fels felsen brocken klotz block hoch"
+ ],
+ "rock_2_h_color1": [
+  "Felsklotz groß mit Brocken",
+  "natur",
+  "stein fels felsen brocken klotz block groß"
+ ],
+ "rock_3_a_color1": [
+  "Stein klein rund",
+  "natur",
+  "stein fels felsen brocken kiesel rund klein"
+ ],
+ "rock_3_b_color1": [
+  "Stein klein oval",
+  "natur",
+  "stein fels felsen brocken kiesel oval klein"
+ ],
+ "rock_3_c_color1": [
+  "Stein klein lang",
+  "natur",
+  "stein fels felsen brocken kiesel lang klein"
+ ],
+ "rock_3_d_color1": [
+  "Stein klein eiförmig",
+  "natur",
+  "stein fels felsen brocken kiesel ei klein"
+ ],
+ "rock_3_e_color1": [
+  "Stein klein eckig",
+  "natur",
+  "stein fels felsen brocken kiesel eckig klein"
+ ],
+ "rock_3_f_color1": [
+  "Stein klein kantig",
+  "natur",
+  "stein fels felsen brocken kiesel kantig klein"
+ ],
+ "rock_3_g_color1": [
+  "Findling mittel spitz",
+  "natur",
+  "stein fels felsen brocken findling spitz"
+ ],
+ "rock_3_h_color1": [
+  "Findling mittel rund",
+  "natur",
+  "stein fels felsen brocken findling rund"
+ ],
+ "rock_3_i_color1": [
+  "Findling mittel schief",
+  "natur",
+  "stein fels felsen brocken findling schief"
+ ],
+ "rock_3_j_color1": [
+  "Findling mittel eckig",
+  "natur",
+  "stein fels felsen brocken findling eckig"
+ ],
+ "rock_3_k_color1": [
+  "Findling mittel breit",
+  "natur",
+  "stein fels felsen brocken findling breit"
+ ],
+ "rock_3_l_color1": [
+  "Findling mittel kantig",
+  "natur",
+  "stein fels felsen brocken findling kantig"
+ ],
+ "rock_3_m_color1": [
+  "Felsbrocken groß hoch",
+  "natur",
+  "stein fels felsen brocken findling groß hoch"
+ ],
+ "rock_3_n_color1": [
+  "Felsbrocken groß zerklüftet",
+  "natur",
+  "stein fels felsen brocken findling groß zerklüftet"
+ ],
+ "rock_3_o_color1": [
+  "Felsbrocken groß spitz",
+  "natur",
+  "stein fels felsen brocken findling groß spitz"
+ ],
+ "rock_3_p_color1": [
+  "Felsbrocken groß rund",
+  "natur",
+  "stein fels felsen brocken findling groß rund"
+ ],
+ "rock_3_q_color1": [
+  "Felsbrocken riesig rund",
+  "natur",
+  "stein fels felsen brocken findling riesig groß"
+ ],
+ "rock_3_r_color1": [
+  "Felsbrocken riesig flach",
+  "natur",
+  "stein fels felsen brocken findling riesig groß flach"
+ ],
+ "tree_1_a_color1": [
+  "Laubbaum rund klein",
+  "natur",
+  "baum bäume wald pflanze laubbaum rund krone"
+ ],
+ "tree_1_b_color1": [
+  "Laubbaum rund mittel",
+  "natur",
+  "baum bäume wald pflanze laubbaum rund krone"
+ ],
+ "tree_1_c_color1": [
+  "Laubbaum rund groß",
+  "natur",
+  "baum bäume wald pflanze laubbaum rund krone groß"
+ ],
+ "tree_2_a_color1": [
+  "Würfelbaum klein",
+  "natur",
+  "baum bäume wald pflanze würfel eckig krone"
+ ],
+ "tree_2_b_color1": [
+  "Würfelbaum klein zweiteilig",
+  "natur",
+  "baum bäume wald pflanze würfel eckig krone"
+ ],
+ "tree_2_c_color1": [
+  "Würfelbaum mittel dünn",
+  "natur",
+  "baum bäume wald pflanze würfel eckig krone"
+ ],
+ "tree_2_d_color1": [
+  "Würfelbaum mittel buschig",
+  "natur",
+  "baum bäume wald pflanze würfel eckig buschig"
+ ],
+ "tree_2_e_color1": [
+  "Würfelbaum groß buschig",
+  "natur",
+  "baum bäume wald pflanze würfel eckig buschig groß"
+ ],
+ "tree_3_a_color1": [
+  "Schirmbaum klein",
+  "natur",
+  "baum bäume wald pflanze schirm pilz krone rund"
+ ],
+ "tree_3_b_color1": [
+  "Schirmbaum mittel",
+  "natur",
+  "baum bäume wald pflanze schirm pilz krone rund"
+ ],
+ "tree_3_c_color1": [
+  "Schirmbaum groß flach",
+  "natur",
+  "baum bäume wald pflanze schirm akazie krone flach"
+ ],
+ "tree_4_a_color1": [
+  "Nadelbaum klein",
+  "natur",
+  "baum bäume wald pflanze nadelbaum tanne fichte"
+ ],
+ "tree_4_b_color1": [
+  "Nadelbaum mittel",
+  "natur",
+  "baum bäume wald pflanze nadelbaum tanne fichte"
+ ],
+ "tree_4_c_color1": [
+  "Nadelbaum hoch",
+  "natur",
+  "baum bäume wald pflanze nadelbaum tanne fichte hoch"
+ ],
+ "tree_bare_1_a_color1": [
+  "Kahler Baum dick klein",
+  "natur",
+  "baum bäume wald pflanze kahl tot dick"
+ ],
+ "tree_bare_1_b_color1": [
+  "Kahler Baum dick schief",
+  "natur",
+  "baum bäume wald pflanze kahl tot dick"
+ ],
+ "tree_bare_1_c_color1": [
+  "Kahler Baum dick breit",
+  "natur",
+  "baum bäume wald pflanze kahl tot dick breit"
+ ],
+ "tree_bare_2_a_color1": [
+  "Kahler Baum dünn klein",
+  "natur",
+  "baum bäume wald pflanze kahl tot dünn"
+ ],
+ "tree_bare_2_b_color1": [
+  "Kahler Baum dünn mittel",
+  "natur",
+  "baum bäume wald pflanze kahl tot dünn"
+ ],
+ "tree_bare_2_c_color1": [
+  "Kahler Baum dünn hoch",
+  "natur",
+  "baum bäume wald pflanze kahl tot dünn hoch"
+ ]
+}

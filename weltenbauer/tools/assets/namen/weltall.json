@@ -1,0 +1,767 @@
+{
+ "alien": [
+  "Grüner Außerirdischer",
+  "figuren",
+  "alien außerirdischer monster grün marsmensch"
+ ],
+ "astronauta": [
+  "Astronautin mit braunem Haar",
+  "figuren",
+  "astronaut raumfahrer weltraum mensch"
+ ],
+ "astronautb": [
+  "Astronaut mit dunklem Haar",
+  "figuren",
+  "astronaut raumfahrer weltraum mensch"
+ ],
+ "barrel": [
+  "Raumstation Fass",
+  "gegenstaende",
+  "fass tonne behälter orange"
+ ],
+ "barrels": [
+  "Vier Fässer auf Palette",
+  "gegenstaende",
+  "fässer tonnen palette lager"
+ ],
+ "barrels_rail": [
+  "Vier Fässer mit Geländer",
+  "gegenstaende",
+  "fässer tonnen geländer lager"
+ ],
+ "bones": [
+  "Knochen Hörner",
+  "gegenstaende",
+  "knochen hörner skelett fossil"
+ ],
+ "chimney": [
+  "Schornstein schlank",
+  "bauteile",
+  "schornstein rohr kamin turm"
+ ],
+ "chimney_detailed": [
+  "Schornstein mit schwarzem Band",
+  "bauteile",
+  "schornstein rohr kamin turm"
+ ],
+ "corridor": [
+  "Gang gerade",
+  "bauteile",
+  "gang tunnel raumstation flur"
+ ],
+ "corridor_corner": [
+  "Gang Ecke eckig",
+  "bauteile",
+  "gang tunnel ecke raumstation"
+ ],
+ "corridor_cornerround": [
+  "Gang Ecke rund",
+  "bauteile",
+  "gang tunnel ecke rund raumstation"
+ ],
+ "corridor_cornerroundwindow": [
+  "Gang Ecke rund mit Fenster",
+  "bauteile",
+  "gang tunnel ecke fenster raumstation"
+ ],
+ "corridor_cross": [
+  "Gang Kreuzung",
+  "bauteile",
+  "gang tunnel kreuzung raumstation"
+ ],
+ "corridor_detailed": [
+  "Gang mit Verstärkung",
+  "bauteile",
+  "gang tunnel raumstation flur"
+ ],
+ "corridor_end": [
+  "Gang Ende geschlossen",
+  "bauteile",
+  "gang tunnel ende raumstation"
+ ],
+ "corridor_open": [
+  "Gang offen oben",
+  "bauteile",
+  "gang tunnel offen raumstation"
+ ],
+ "corridor_roof": [
+  "Gang Dach",
+  "bauteile",
+  "gang dach decke raumstation"
+ ],
+ "corridor_split": [
+  "Gang T-Kreuzung",
+  "bauteile",
+  "gang tunnel abzweigung raumstation"
+ ],
+ "corridor_wall": [
+  "Gang Wand",
+  "bauteile",
+  "wand gang raumstation mauer"
+ ],
+ "corridor_wallcorner": [
+  "Gang Wand Ecke rund",
+  "bauteile",
+  "wand ecke gang raumstation"
+ ],
+ "corridor_window": [
+  "Gang mit Fenster offen",
+  "bauteile",
+  "gang fenster tunnel raumstation"
+ ],
+ "corridor_windowclosed": [
+  "Gang mit Fenster geschlossen",
+  "bauteile",
+  "gang fenster tunnel raumstation"
+ ],
+ "craft_cargoa": [
+  "Frachtschiff A",
+  "weltraum",
+  "raumschiff fracht schiff rakete"
+ ],
+ "craft_cargob": [
+  "Frachtschiff B breit",
+  "weltraum",
+  "raumschiff fracht schiff rakete"
+ ],
+ "craft_miner": [
+  "Bergbauschiff",
+  "weltraum",
+  "raumschiff bergbau schiff rakete"
+ ],
+ "craft_racer": [
+  "Rennraumschiff",
+  "weltraum",
+  "raumschiff rennen schiff schnell"
+ ],
+ "craft_speedera": [
+  "Flitzer A",
+  "weltraum",
+  "raumschiff flitzer schiff schnell"
+ ],
+ "craft_speederb": [
+  "Flitzer B",
+  "weltraum",
+  "raumschiff flitzer schiff schnell"
+ ],
+ "craft_speederc": [
+  "Flitzer C lang",
+  "weltraum",
+  "raumschiff flitzer schiff schnell"
+ ],
+ "craft_speederd": [
+  "Flitzer D mit Flügeln",
+  "weltraum",
+  "raumschiff flitzer schiff schnell"
+ ],
+ "crater": [
+  "Krater eckig",
+  "natur",
+  "krater loch mond planet"
+ ],
+ "craterlarge": [
+  "Krater rund groß",
+  "natur",
+  "krater loch mond planet"
+ ],
+ "desk_chair": [
+  "Bürostuhl orange",
+  "moebel",
+  "stuhl sessel sitz büro"
+ ],
+ "desk_chairarms": [
+  "Bürostuhl mit Armlehnen",
+  "moebel",
+  "stuhl sessel sitz büro"
+ ],
+ "desk_chairstool": [
+  "Drehhocker orange",
+  "moebel",
+  "hocker stuhl sitz"
+ ],
+ "desk_computer": [
+  "Schreibtisch lang",
+  "moebel",
+  "tisch schreibtisch computer büro"
+ ],
+ "desk_computercorner": [
+  "Computertisch Ecke",
+  "moebel",
+  "tisch schreibtisch computer bildschirm"
+ ],
+ "desk_computerscreen": [
+  "Schreibtisch mit Bildschirm",
+  "moebel",
+  "tisch schreibtisch computer bildschirm"
+ ],
+ "gate_complex": [
+  "Sprungtor mit Lichtern",
+  "weltraum",
+  "tor portal ring raumstation"
+ ],
+ "gate_simple": [
+  "Sprungtor einfach",
+  "weltraum",
+  "tor portal ring raumstation"
+ ],
+ "hangar_largea": [
+  "Hangar groß A",
+  "gebaeude",
+  "hangar halle raumschiff garage"
+ ],
+ "hangar_largeb": [
+  "Hangar groß mit Band",
+  "gebaeude",
+  "hangar halle raumschiff garage"
+ ],
+ "hangar_rounda": [
+  "Hangar rund hell",
+  "gebaeude",
+  "hangar halle rund kuppel"
+ ],
+ "hangar_roundb": [
+  "Hangar rund hoch",
+  "gebaeude",
+  "hangar halle rund kuppel"
+ ],
+ "hangar_roundglass": [
+  "Hangar rund dunkel",
+  "gebaeude",
+  "hangar halle rund kuppel"
+ ],
+ "hangar_smalla": [
+  "Hangar klein A",
+  "gebaeude",
+  "hangar halle raumschiff garage"
+ ],
+ "hangar_smallb": [
+  "Hangar klein B",
+  "gebaeude",
+  "hangar halle raumschiff garage"
+ ],
+ "machine_barrel": [
+  "Tankmaschine mit Rohren",
+  "weltraum",
+  "maschine tank fass rohr"
+ ],
+ "machine_barrellarge": [
+  "Tankmaschine groß",
+  "weltraum",
+  "maschine tank fass rund"
+ ],
+ "machine_generator": [
+  "Generator klein",
+  "weltraum",
+  "generator maschine strom energie"
+ ],
+ "machine_generatorlarge": [
+  "Generator groß",
+  "weltraum",
+  "generator maschine strom energie"
+ ],
+ "machine_wireless": [
+  "Funkstation mit Antennen",
+  "weltraum",
+  "funk antenne station maschine"
+ ],
+ "machine_wirelesscable": [
+  "Funkstation mit Kabel",
+  "weltraum",
+  "funk antenne station kabel"
+ ],
+ "meteor": [
+  "Meteorit",
+  "natur",
+  "meteor stein asteroid brocken"
+ ],
+ "meteor_detailed": [
+  "Meteorit mit Kerben",
+  "natur",
+  "meteor stein asteroid brocken"
+ ],
+ "meteor_half": [
+  "Meteorit halb",
+  "natur",
+  "meteor stein asteroid brocken"
+ ],
+ "monorail_trackcornerlarge": [
+  "Schiene Kurve weit",
+  "strasse",
+  "schiene gleis kurve bahn"
+ ],
+ "monorail_trackcornersmall": [
+  "Schiene Kurve eng",
+  "strasse",
+  "schiene gleis kurve bahn"
+ ],
+ "monorail_trackslope": [
+  "Schiene Rampe",
+  "strasse",
+  "schiene gleis rampe bahn"
+ ],
+ "monorail_trackstraight": [
+  "Schiene gerade",
+  "strasse",
+  "schiene gleis gerade bahn"
+ ],
+ "monorail_tracksupport": [
+  "Schienenstütze",
+  "strasse",
+  "stütze schiene gleis pfeiler"
+ ],
+ "monorail_tracksupportcorner": [
+  "Schienenstütze Ecke",
+  "strasse",
+  "stütze schiene gleis pfeiler"
+ ],
+ "monorail_trainbox": [
+  "Zugwagen geschlossen",
+  "fahrzeuge",
+  "zug wagen bahn güterwagen"
+ ],
+ "monorail_traincargo": [
+  "Zugwagen offen",
+  "fahrzeuge",
+  "zug wagen bahn kipper"
+ ],
+ "monorail_trainend": [
+  "Zug Ende mit Fenstern",
+  "fahrzeuge",
+  "zug wagen bahn ende"
+ ],
+ "monorail_trainflat": [
+  "Zugwagen flach",
+  "fahrzeuge",
+  "zug wagen bahn plattform"
+ ],
+ "monorail_trainfront": [
+  "Zug Lokomotive",
+  "fahrzeuge",
+  "zug lok lokomotive bahn"
+ ],
+ "monorail_trainpassenger": [
+  "Zug Personenwagen",
+  "fahrzeuge",
+  "zug wagen bahn passagier"
+ ],
+ "pipe_corner": [
+  "Röhre Ecke eckig",
+  "weltraum",
+  "röhre rohr ecke tunnel"
+ ],
+ "pipe_cornerdiagonal": [
+  "Röhre Ecke schräg",
+  "weltraum",
+  "röhre rohr ecke tunnel"
+ ],
+ "pipe_cornerround": [
+  "Röhre Kurve rund",
+  "weltraum",
+  "röhre rohr kurve tunnel"
+ ],
+ "pipe_cornerroundlarge": [
+  "Röhre Kurve weit",
+  "weltraum",
+  "röhre rohr kurve tunnel"
+ ],
+ "pipe_cross": [
+  "Röhre Kreuzung",
+  "weltraum",
+  "röhre rohr kreuzung tunnel"
+ ],
+ "pipe_end": [
+  "Röhre Ende",
+  "weltraum",
+  "röhre rohr ende tunnel"
+ ],
+ "pipe_entrance": [
+  "Röhre Eingang",
+  "weltraum",
+  "röhre rohr eingang tunnel"
+ ],
+ "pipe_open": [
+  "Röhre mit Dachöffnung",
+  "weltraum",
+  "röhre rohr offen tunnel"
+ ],
+ "pipe_ramplarge": [
+  "Röhre Rampe steil",
+  "weltraum",
+  "röhre rohr rampe tunnel"
+ ],
+ "pipe_rampsmall": [
+  "Röhre Rampe flach",
+  "weltraum",
+  "röhre rohr rampe tunnel"
+ ],
+ "pipe_ring": [
+  "Röhre mit Ring",
+  "weltraum",
+  "röhre rohr ring tunnel"
+ ],
+ "pipe_ringhigh": [
+  "Röhre Ring auf Fuß",
+  "weltraum",
+  "röhre rohr ring tunnel"
+ ],
+ "pipe_ringhighend": [
+  "Röhre Ring auf Fuß Ende",
+  "weltraum",
+  "röhre rohr ring ende"
+ ],
+ "pipe_ringsupport": [
+  "Ring auf Fuß",
+  "weltraum",
+  "ring reifen stütze orange"
+ ],
+ "pipe_split": [
+  "Röhre Abzweigung",
+  "weltraum",
+  "röhre rohr abzweigung tunnel"
+ ],
+ "pipe_straight": [
+  "Röhre gerade",
+  "weltraum",
+  "röhre rohr gerade tunnel"
+ ],
+ "pipe_supporthigh": [
+  "Röhrenstütze hoch",
+  "bauteile",
+  "stütze pfeiler säule orange"
+ ],
+ "pipe_supportlow": [
+  "Röhrenstütze niedrig",
+  "bauteile",
+  "stütze pfeiler säule orange"
+ ],
+ "platform_center": [
+  "Plattform flach ohne Rand",
+  "bauteile",
+  "plattform boden platte fläche"
+ ],
+ "platform_corner": [
+  "Plattform Ecke mit Knopf",
+  "bauteile",
+  "plattform boden ecke rand"
+ ],
+ "platform_corneropen": [
+  "Plattform Ecke offen",
+  "bauteile",
+  "plattform boden ecke rand"
+ ],
+ "platform_cornerround": [
+  "Plattform Viertelkreis",
+  "bauteile",
+  "plattform boden rund ecke"
+ ],
+ "platform_end": [
+  "Plattform Ende",
+  "bauteile",
+  "plattform boden ende rand"
+ ],
+ "platform_high": [
+  "Plattform hoch auf Beinen",
+  "bauteile",
+  "plattform tisch hoch boden"
+ ],
+ "platform_large": [
+  "Plattform groß",
+  "bauteile",
+  "plattform boden groß platte"
+ ],
+ "platform_long": [
+  "Plattform lang",
+  "bauteile",
+  "plattform boden lang platte"
+ ],
+ "platform_low": [
+  "Plattform niedrig auf Beinen",
+  "bauteile",
+  "plattform tisch niedrig boden"
+ ],
+ "platform_side": [
+  "Plattform Seite",
+  "bauteile",
+  "plattform boden rand seite"
+ ],
+ "platform_small": [
+  "Plattform klein mit Rand",
+  "bauteile",
+  "plattform boden klein rand"
+ ],
+ "platform_smalldiagonal": [
+  "Plattform Dreieck",
+  "bauteile",
+  "plattform boden dreieck schräg"
+ ],
+ "platform_straight": [
+  "Plattform Gerade",
+  "bauteile",
+  "plattform boden gerade rand"
+ ],
+ "rail": [
+  "Geländer gerade",
+  "bauteile",
+  "geländer reling zaun rail"
+ ],
+ "rail_corner": [
+  "Geländer Ecke",
+  "bauteile",
+  "geländer reling zaun ecke"
+ ],
+ "rail_end": [
+  "Geländer Ende",
+  "bauteile",
+  "geländer reling zaun ende"
+ ],
+ "rail_middle": [
+  "Geländer Mitte",
+  "bauteile",
+  "geländer reling zaun mitte"
+ ],
+ "rock": [
+  "Marsfelsen klein",
+  "natur",
+  "fels stein felsen mars"
+ ],
+ "rock_crystals": [
+  "Marsfelsen mit Kristallen",
+  "natur",
+  "fels kristall stein mars"
+ ],
+ "rock_crystalslargea": [
+  "Kristallfelsen groß A",
+  "natur",
+  "fels kristall stein groß"
+ ],
+ "rock_crystalslargeb": [
+  "Kristallfelsen groß B",
+  "natur",
+  "fels kristall stein groß"
+ ],
+ "rock_largea": [
+  "Marsfelsen groß A",
+  "natur",
+  "fels stein felsen groß"
+ ],
+ "rock_largeb": [
+  "Marsfelsen groß B",
+  "natur",
+  "fels stein felsen groß"
+ ],
+ "rocket_basea": [
+  "Raketenfuß mit Flossen",
+  "weltraum",
+  "rakete fuß flossen triebwerk"
+ ],
+ "rocket_baseb": [
+  "Raketenfuß kurz",
+  "weltraum",
+  "rakete fuß flossen triebwerk"
+ ],
+ "rocket_finsa": [
+  "Raketenteil mit Streben",
+  "weltraum",
+  "rakete teil flossen rumpf"
+ ],
+ "rocket_finsb": [
+  "Raketenteil mit Streben offen",
+  "weltraum",
+  "rakete teil flossen rumpf"
+ ],
+ "rocket_fuela": [
+  "Raketentank offen niedrig",
+  "weltraum",
+  "rakete tank teil rumpf"
+ ],
+ "rocket_fuelb": [
+  "Raketentank offen hoch",
+  "weltraum",
+  "rakete tank teil rumpf"
+ ],
+ "rocket_sidesa": [
+  "Raketenteil mit Fenstern",
+  "weltraum",
+  "rakete teil fenster rumpf"
+ ],
+ "rocket_sidesb": [
+  "Raketenteil orange Mitte",
+  "weltraum",
+  "rakete teil rumpf orange"
+ ],
+ "rocket_topa": [
+  "Raketenspitze",
+  "weltraum",
+  "rakete spitze kegel nase"
+ ],
+ "rocket_topb": [
+  "Raketenspitze mit Stab",
+  "weltraum",
+  "rakete spitze kuppel nase"
+ ],
+ "rocks_smalla": [
+  "Kleine Steine fünf",
+  "natur",
+  "steine kleine felsen mars"
+ ],
+ "rocks_smallb": [
+  "Kleine Steine vier",
+  "natur",
+  "steine kleine felsen mars"
+ ],
+ "rover": [
+  "Mondfahrzeug",
+  "fahrzeuge",
+  "rover mondauto fahrzeug roboter"
+ ],
+ "satellitedish": [
+  "Satellitenschüssel klein",
+  "weltraum",
+  "satellit schüssel antenne funk"
+ ],
+ "satellitedish_detailed": [
+  "Satellitenschüssel mit Streben",
+  "weltraum",
+  "satellit schüssel antenne funk"
+ ],
+ "satellitedish_large": [
+  "Satellitenschüssel groß",
+  "weltraum",
+  "satellit schüssel antenne funk"
+ ],
+ "stairs": [
+  "Treppe lang",
+  "bauteile",
+  "treppe stufen aufgang"
+ ],
+ "stairs_corner": [
+  "Treppe mit Podest",
+  "bauteile",
+  "treppe stufen podest ecke"
+ ],
+ "stairs_short": [
+  "Treppe kurz",
+  "bauteile",
+  "treppe stufen aufgang"
+ ],
+ "structure": [
+  "Gerüstwürfel offen",
+  "bauteile",
+  "gerüst würfel rahmen stützen"
+ ],
+ "structure_closed": [
+  "Gerüstwürfel mit Wand",
+  "bauteile",
+  "gerüst würfel rahmen wand"
+ ],
+ "structure_detailed": [
+  "Gerüstwürfel mit Gitter",
+  "bauteile",
+  "gerüst würfel rahmen gitter"
+ ],
+ "structure_diagonal": [
+  "Gerüstwürfel mit Streben",
+  "bauteile",
+  "gerüst würfel rahmen streben"
+ ],
+ "supports_high": [
+  "Stützgerüst hoch",
+  "bauteile",
+  "gerüst stütze pfeiler hoch"
+ ],
+ "supports_low": [
+  "Stützgerüst niedrig",
+  "bauteile",
+  "gerüst stütze pfeiler niedrig"
+ ],
+ "terrain": [
+  "Marsboden eben",
+  "natur",
+  "boden gelände mars fläche"
+ ],
+ "terrain_ramp": [
+  "Marsboden Rampe",
+  "natur",
+  "boden rampe hang mars"
+ ],
+ "terrain_ramplarge": [
+  "Marsboden Rampe lang",
+  "natur",
+  "boden rampe hang mars"
+ ],
+ "terrain_ramplarge_detailed": [
+  "Marsboden Rampe lang Spitze",
+  "natur",
+  "boden rampe hügel mars"
+ ],
+ "terrain_roadcorner": [
+  "Marsweg Kurve",
+  "strasse",
+  "weg kurve straße mars"
+ ],
+ "terrain_roadcross": [
+  "Marsweg Kreuzung",
+  "strasse",
+  "weg kreuzung straße mars"
+ ],
+ "terrain_roadend": [
+  "Marsweg Ende",
+  "strasse",
+  "weg ende straße mars"
+ ],
+ "terrain_roadsplit": [
+  "Marsweg T-Kreuzung",
+  "strasse",
+  "weg abzweigung straße mars"
+ ],
+ "terrain_roadstraight": [
+  "Marsweg gerade",
+  "strasse",
+  "weg gerade straße mars"
+ ],
+ "terrain_side": [
+  "Marsboden Hang Seite",
+  "natur",
+  "boden hang rand mars"
+ ],
+ "terrain_sidecliff": [
+  "Marsboden Klippe",
+  "natur",
+  "boden klippe hang mars"
+ ],
+ "terrain_sidecorner": [
+  "Marsboden Hang Ecke außen",
+  "natur",
+  "boden hang ecke mars"
+ ],
+ "terrain_sidecornerinner": [
+  "Marsboden Hang Ecke innen",
+  "natur",
+  "boden hang ecke mars"
+ ],
+ "terrain_sideend": [
+  "Marsboden Hang Ende",
+  "natur",
+  "boden hang ende mars"
+ ],
+ "turret_double": [
+  "Doppelturm orange",
+  "waffen",
+  "geschütz turm kanone laser"
+ ],
+ "turret_single": [
+  "Einzelturm orange",
+  "waffen",
+  "geschütz turm kanone laser"
+ ],
+ "weapon_gun": [
+  "Laserpistole",
+  "waffen",
+  "pistole laser blaster waffe"
+ ],
+ "weapon_rifle": [
+  "Lasergewehr",
+  "waffen",
+  "gewehr laser blaster waffe"
+ ]
+}

@@ -1,0 +1,3689 @@
+{
+ "pack": "dorf",
+ "items": [
+  {
+   "base": "balcony-wall",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3344,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "balcony-wall-fence",
+   "kind": "static",
+   "tri": 102,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 4744,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "banner-green",
+   "kind": "static",
+   "tri": 102,
+   "s": [
+    0.15,
+    2.52,
+    1.5
+   ],
+   "min": [
+    1.125,
+    0.482,
+    -0.75
+   ],
+   "bytes": 4236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "banner-red",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    0.15,
+    2.52,
+    1.5
+   ],
+   "min": [
+    1.125,
+    0.482,
+    -0.75
+   ],
+   "bytes": 4144,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "blade",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    0.33,
+    6,
+    1.29
+   ],
+   "min": [
+    -0.167,
+    0,
+    -0.167
+   ],
+   "bytes": 6508,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "cart",
+   "kind": "static",
+   "tri": 608,
+   "s": [
+    2.68,
+    1.61,
+    4.02
+   ],
+   "min": [
+    -1.34,
+    0,
+    -1.935
+   ],
+   "bytes": 17232,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "cart-high",
+   "kind": "static",
+   "tri": 1028,
+   "s": [
+    2.68,
+    2.58,
+    4.17
+   ],
+   "min": [
+    -1.339,
+    0,
+    -1.935
+   ],
+   "bytes": 25756,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "chimney",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.64,
+    3,
+    1.02
+   ],
+   "min": [
+    0.639,
+    0,
+    -0.51
+   ],
+   "bytes": 2236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "chimney-base",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    1.03,
+    3,
+    1.56
+   ],
+   "min": [
+    0.244,
+    0,
+    -0.78
+   ],
+   "bytes": 3656,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "chimney-top",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    0.76,
+    1.88,
+    1.02
+   ],
+   "min": [
+    0.639,
+    0,
+    -0.51
+   ],
+   "bytes": 3180,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    0.23,
+    1.14,
+    3
+   ],
+   "min": [
+    1.275,
+    0,
+    -1.5
+   ],
+   "bytes": 3652,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence-broken",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.76,
+    1.14,
+    3
+   ],
+   "min": [
+    0.736,
+    0,
+    -1.5
+   ],
+   "bytes": 5288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence-curved",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    3,
+    1.14,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 8844,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence-gate",
+   "kind": "static",
+   "tri": 560,
+   "s": [
+    0.23,
+    1.14,
+    3
+   ],
+   "min": [
+    1.275,
+    0,
+    -1.5
+   ],
+   "bytes": 15360,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-center",
+   "kind": "static",
+   "tri": 4,
+   "s": [
+    3,
+    0.42,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1888,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-corner",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    3,
+    0.84,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3888,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-corner-inner",
+   "kind": "static",
+   "tri": 146,
+   "s": [
+    3,
+    0.84,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 5168,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-corner-inner-square",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    3,
+    0.84,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3416,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-curved",
+   "kind": "static",
+   "tri": 266,
+   "s": [
+    3,
+    0.84,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 7936,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-edge",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    3,
+    0.84,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3080,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-round",
+   "kind": "static",
+   "tri": 1002,
+   "s": [
+    6,
+    0.84,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 23692,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-round-detail",
+   "kind": "static",
+   "tri": 1628,
+   "s": [
+    6,
+    1.44,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 36120,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-square",
+   "kind": "static",
+   "tri": 270,
+   "s": [
+    6,
+    1.36,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 9028,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fountain-square-detail",
+   "kind": "static",
+   "tri": 334,
+   "s": [
+    6,
+    1.44,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10780,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "hedge",
+   "kind": "static",
+   "tri": 54,
+   "s": [
+    0.75,
+    0.75,
+    3
+   ],
+   "min": [
+    0.75,
+    0,
+    -1.5
+   ],
+   "bytes": 2480,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "hedge-curved",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    3,
+    0.75,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 6708,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "hedge-gate",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.75,
+    0.75,
+    3
+   ],
+   "min": [
+    0.75,
+    0,
+    -1.5
+   ],
+   "bytes": 3336,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "hedge-large",
+   "kind": "static",
+   "tri": 90,
+   "s": [
+    1.2,
+    1.8,
+    3
+   ],
+   "min": [
+    0.3,
+    0,
+    -1.5
+   ],
+   "bytes": 3388,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "hedge-large-curved",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    3,
+    1.8,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 6252,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "hedge-large-gate",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    1.2,
+    1.8,
+    3
+   ],
+   "min": [
+    0.3,
+    0,
+    -1.5
+   ],
+   "bytes": 5000,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "lantern",
+   "kind": "static",
+   "tri": 158,
+   "s": [
+    0.65,
+    4.67,
+    0.67
+   ],
+   "min": [
+    -0.325,
+    0,
+    -0.336
+   ],
+   "bytes": 5024,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "overhang",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    0.85,
+    0.99,
+    3
+   ],
+   "min": [
+    0.42,
+    2.01,
+    -1.5
+   ],
+   "bytes": 3564,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pillar-stone",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.48,
+    3,
+    0.48
+   ],
+   "min": [
+    -0.24,
+    0,
+    -0.24
+   ],
+   "bytes": 4340,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pillar-wood",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.48,
+    3,
+    0.48
+   ],
+   "min": [
+    -0.24,
+    0,
+    -0.24
+   ],
+   "bytes": 2444,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "planks",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    3,
+    0.18,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 4864,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "planks-half",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    1.5,
+    0.18,
+    3
+   ],
+   "min": [
+    0,
+    0,
+    -1.5
+   ],
+   "bytes": 4504,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "planks-opening",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    3,
+    0.18,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 6712,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "poles",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2208,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "poles-horizontal",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2632,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    0.07,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1656,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-bend",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    9,
+    0.15,
+    9
+   ],
+   "min": [
+    -4.5,
+    0,
+    -4.5
+   ],
+   "bytes": 7608,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-corner",
+   "kind": "static",
+   "tri": 150,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 4736,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-corner-inner",
+   "kind": "static",
+   "tri": 146,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 4668,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-curb",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1672,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-curb-end",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-edge",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2396,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-edge-slope",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    3,
+    0.75,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2412,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "road-slope",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    0.68,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1672,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-large",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    5.01,
+    3.49,
+    4.65
+   ],
+   "min": [
+    -2.613,
+    0,
+    -2.174
+   ],
+   "bytes": 6992,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-small",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    3,
+    3.06,
+    3.98
+   ],
+   "min": [
+    -1.582,
+    0,
+    -2.354
+   ],
+   "bytes": 4928,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-wide",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    3.28,
+    3.06,
+    4.7
+   ],
+   "min": [
+    -1.64,
+    0,
+    -2.351
+   ],
+   "bytes": 5756,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    3.2,
+    1.95,
+    3
+   ],
+   "min": [
+    -1.701,
+    -0.067,
+    -1.5
+   ],
+   "bytes": 3220,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-corner",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    3.2,
+    1.95,
+    3.2
+   ],
+   "min": [
+    -1.701,
+    -0.067,
+    -1.5
+   ],
+   "bytes": 2512,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-corner-inner",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    3,
+    1.88,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2256,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-corner-round",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3.2,
+    1.95,
+    3.2
+   ],
+   "min": [
+    -1.701,
+    -0.067,
+    -1.5
+   ],
+   "bytes": 2644,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-flat",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    3,
+    0.38,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1848,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-gable",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    3.3,
+    1.71,
+    3.21
+   ],
+   "min": [
+    -1.65,
+    0,
+    -1.606
+   ],
+   "bytes": 3592,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-gable-detail",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    3.3,
+    2.03,
+    3.64
+   ],
+   "min": [
+    -1.65,
+    -0.106,
+    -1.818
+   ],
+   "bytes": 5356,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-gable-end",
+   "kind": "static",
+   "tri": 50,
+   "s": [
+    3.26,
+    1.71,
+    3.21
+   ],
+   "min": [
+    -1.606,
+    0,
+    -1.606
+   ],
+   "bytes": 2972,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-gable-top",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    3,
+    1.13,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3076,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    3.21,
+    3.53,
+    3
+   ],
+   "min": [
+    -1.712,
+    -0.106,
+    -1.5
+   ],
+   "bytes": 3236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-corner",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    3.21,
+    3.53,
+    3.21
+   ],
+   "min": [
+    -1.712,
+    -0.106,
+    -1.5
+   ],
+   "bytes": 2532,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-corner-round",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    3.21,
+    3.53,
+    3.21
+   ],
+   "min": [
+    -1.712,
+    -0.106,
+    -1.5
+   ],
+   "bytes": 2720,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-cornerinner",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    3,
+    3.42,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2312,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-flat",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    3,
+    0.42,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 1864,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-gable",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    3.3,
+    3.47,
+    3.4
+   ],
+   "min": [
+    -1.65,
+    -0.134,
+    -1.701
+   ],
+   "bytes": 3544,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-gable-detail",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    3.3,
+    3.94,
+    3.81
+   ],
+   "min": [
+    -1.8,
+    -0.268,
+    -1.902
+   ],
+   "bytes": 5720,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-gable-end",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3.35,
+    3.47,
+    3.4
+   ],
+   "min": [
+    -1.703,
+    -0.134,
+    -1.701
+   ],
+   "bytes": 3068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-gable-top",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    3,
+    1.92,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3092,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-left",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    3.42,
+    3.78,
+    3
+   ],
+   "min": [
+    -1.924,
+    -0.212,
+    -1.5
+   ],
+   "bytes": 3872,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-point",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3.3,
+    3,
+    3.3
+   ],
+   "min": [
+    -1.65,
+    0,
+    -1.65
+   ],
+   "bytes": 2300,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-right",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    3.42,
+    3.78,
+    3
+   ],
+   "min": [
+    -1.924,
+    -0.212,
+    -1.5
+   ],
+   "bytes": 3876,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-high-window",
+   "kind": "static",
+   "tri": 258,
+   "s": [
+    3.21,
+    3.53,
+    3
+   ],
+   "min": [
+    -1.712,
+    -0.106,
+    -1.5
+   ],
+   "bytes": 8588,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-left",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    3.4,
+    2.16,
+    3
+   ],
+   "min": [
+    -1.902,
+    -0.134,
+    -1.5
+   ],
+   "bytes": 3856,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-point",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3.3,
+    1.5,
+    3.3
+   ],
+   "min": [
+    -1.65,
+    0,
+    -1.65
+   ],
+   "bytes": 2288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-right",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    3.4,
+    2.16,
+    3
+   ],
+   "min": [
+    -1.902,
+    -0.134,
+    -1.5
+   ],
+   "bytes": 3876,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "roof-window",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    3.2,
+    1.95,
+    3
+   ],
+   "min": [
+    -1.701,
+    -0.067,
+    -1.5
+   ],
+   "bytes": 6572,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-full",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    3.06,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.56,
+    0,
+    -1.5
+   ],
+   "bytes": 3288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-full-corner-inner",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3680,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-full-corner-outer",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    3.06,
+    1.5,
+    3.06
+   ],
+   "min": [
+    -1.56,
+    0,
+    -1.56
+   ],
+   "bytes": 4148,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-stone",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    3.06,
+    3,
+    1.5
+   ],
+   "min": [
+    -1.56,
+    0,
+    -0.75
+   ],
+   "bytes": 5172,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-stone-corner",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    3.06,
+    3,
+    3
+   ],
+   "min": [
+    -1.56,
+    0,
+    -1.5
+   ],
+   "bytes": 5464,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-stone-handrail",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    3.06,
+    4.33,
+    1.5
+   ],
+   "min": [
+    -1.56,
+    0,
+    -0.75
+   ],
+   "bytes": 9360,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-stone-round",
+   "kind": "static",
+   "tri": 154,
+   "s": [
+    2.58,
+    3,
+    1.48
+   ],
+   "min": [
+    -1.293,
+    0,
+    -0.166
+   ],
+   "bytes": 6584,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-wide-stone",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    3.06,
+    3,
+    3
+   ],
+   "min": [
+    -1.56,
+    0,
+    -1.5
+   ],
+   "bytes": 5220,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-wide-stone-handrail",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    3.06,
+    4.33,
+    3
+   ],
+   "min": [
+    -1.56,
+    0,
+    -1.5
+   ],
+   "bytes": 9408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-wide-wood",
+   "kind": "static",
+   "tri": 424,
+   "s": [
+    3.06,
+    3,
+    3
+   ],
+   "min": [
+    -1.56,
+    0,
+    -1.5
+   ],
+   "bytes": 13188,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-wide-wood-handrail",
+   "kind": "static",
+   "tri": 560,
+   "s": [
+    3.06,
+    4.33,
+    3
+   ],
+   "min": [
+    -1.56,
+    0,
+    -1.5
+   ],
+   "bytes": 17376,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-wood",
+   "kind": "static",
+   "tri": 432,
+   "s": [
+    3.06,
+    3,
+    1.5
+   ],
+   "min": [
+    -1.56,
+    0,
+    -0.75
+   ],
+   "bytes": 13284,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stairs-wood-handrail",
+   "kind": "static",
+   "tri": 568,
+   "s": [
+    3.06,
+    4.33,
+    1.5
+   ],
+   "min": [
+    -1.56,
+    0,
+    -0.75
+   ],
+   "bytes": 17472,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stall",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    1.95,
+    1.1,
+    3
+   ],
+   "min": [
+    -0.975,
+    0,
+    -1.5
+   ],
+   "bytes": 4760,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stall-bench",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    0.78,
+    0.68,
+    2.82
+   ],
+   "min": [
+    -0.39,
+    0,
+    -1.41
+   ],
+   "bytes": 6064,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stall-green",
+   "kind": "static",
+   "tri": 322,
+   "s": [
+    3,
+    3.71,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 10408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stall-red",
+   "kind": "static",
+   "tri": 270,
+   "s": [
+    3,
+    3.71,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 9132,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stall-stool",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    0.78,
+    0.68,
+    0.78
+   ],
+   "min": [
+    -0.39,
+    0,
+    -0.39
+   ],
+   "bytes": 6072,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    3.07,
+    7.24,
+    3.07
+   ],
+   "min": [
+    -1.534,
+    0,
+    -1.534
+   ],
+   "bytes": 4824,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-crooked",
+   "kind": "static",
+   "tri": 178,
+   "s": [
+    3.07,
+    7.24,
+    3.07
+   ],
+   "min": [
+    -1.534,
+    0,
+    -1.534
+   ],
+   "bytes": 5228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-high",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    3.07,
+    8.92,
+    3.07
+   ],
+   "min": [
+    -1.535,
+    0,
+    -1.535
+   ],
+   "bytes": 5796,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-high-crooked",
+   "kind": "static",
+   "tri": 210,
+   "s": [
+    3.07,
+    8.92,
+    3.07
+   ],
+   "min": [
+    -1.535,
+    0,
+    -1.535
+   ],
+   "bytes": 6200,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-high-round",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    3.06,
+    8.25,
+    3.06
+   ],
+   "min": [
+    -1.528,
+    0,
+    -1.528
+   ],
+   "bytes": 4024,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2420,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-arch",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.3,
+    3,
+    0.9
+   ],
+   "min": [
+    1.2,
+    0,
+    0.6
+   ],
+   "bytes": 2452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-arch-top",
+   "kind": "static",
+   "tri": 146,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 5052,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-arch-top-detail",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.48,
+    3,
+    3
+   ],
+   "min": [
+    1.11,
+    0,
+    -1.5
+   ],
+   "bytes": 6392,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-block",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3912,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-block-half",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3928,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-broken",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    0.35,
+    3,
+    3
+   ],
+   "min": [
+    1.193,
+    0,
+    -1.5
+   ],
+   "bytes": 6964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-corner",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3192,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-corner-detail",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    0.48,
+    3,
+    0.48
+   ],
+   "min": [
+    1.11,
+    0,
+    1.11
+   ],
+   "bytes": 5684,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-corner-diagonal",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2936,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-corner-diagonal-half",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    1.65,
+    3,
+    2.92
+   ],
+   "min": [
+    -0.15,
+    0,
+    -1.5
+   ],
+   "bytes": 2484,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-corner-edge",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2684,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-curved",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 4428,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-detail-cross",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-detail-diagonal",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3252,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-detail-horizontal",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3008,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-diagonal",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2600,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-door",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 10492,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-doorway-base",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3680,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-doorway-round",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 5484,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-doorway-square",
+   "kind": "static",
+   "tri": 70,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3660,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-doorway-square-wide",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2888,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-doorway-square-wide-curved",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 5488,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-half",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.3,
+    1.5,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2436,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-rounded",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 4724,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-side",
+   "kind": "static",
+   "tri": 22,
+   "s": [
+    0.3,
+    3,
+    0.78
+   ],
+   "min": [
+    1.2,
+    0,
+    0.72
+   ],
+   "bytes": 2068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-slope",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2440,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-window-glass",
+   "kind": "static",
+   "tri": 178,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 6384,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-window-round",
+   "kind": "static",
+   "tri": 278,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 8008,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-window-shutters",
+   "kind": "static",
+   "tri": 286,
+   "s": [
+    0.53,
+    3,
+    3
+   ],
+   "min": [
+    0.975,
+    0,
+    -1.5
+   ],
+   "bytes": 9536,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-window-small",
+   "kind": "static",
+   "tri": 102,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 4324,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-window-stone",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    0.45,
+    3,
+    3
+   ],
+   "min": [
+    1.125,
+    0,
+    -1.5
+   ],
+   "bytes": 5288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2436,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-arch",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.3,
+    3,
+    0.9
+   ],
+   "min": [
+    1.2,
+    0,
+    0.6
+   ],
+   "bytes": 2464,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-arch-top",
+   "kind": "static",
+   "tri": 146,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 5068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-arch-top-detail",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    0.48,
+    3,
+    3
+   ],
+   "min": [
+    1.11,
+    0,
+    -1.5
+   ],
+   "bytes": 6408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-block",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3924,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-block-half",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3940,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-broken",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    0.34,
+    3,
+    3
+   ],
+   "min": [
+    1.19,
+    0,
+    -1.5
+   ],
+   "bytes": 6784,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-corner",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 3208,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-corner-diagonal",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2952,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-corner-diagonal-half",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    1.65,
+    3,
+    2.92
+   ],
+   "min": [
+    -0.15,
+    0,
+    -1.5
+   ],
+   "bytes": 2500,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-corner-edge",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2700,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-curved",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 4444,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-detail-cross",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3980,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-detail-diagonal",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3268,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-detail-horizontal",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3024,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-diagonal",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 2612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-door",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 10380,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-doorway-base",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3696,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-doorway-round",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 5900,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-doorway-square",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3872,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-doorway-square-wide",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2900,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-doorway-square-wide-curved",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 5500,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-half",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.3,
+    1.5,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 2452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-rounded",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    0,
+    -1.5
+   ],
+   "bytes": 4736,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-side",
+   "kind": "static",
+   "tri": 22,
+   "s": [
+    0.3,
+    3,
+    0.78
+   ],
+   "min": [
+    1.2,
+    0,
+    0.72
+   ],
+   "bytes": 2084,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-slope",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 3604,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-window-glass",
+   "kind": "static",
+   "tri": 122,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 4780,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-window-round",
+   "kind": "static",
+   "tri": 294,
+   "s": [
+    0.6,
+    3,
+    3
+   ],
+   "min": [
+    1.05,
+    0,
+    -1.5
+   ],
+   "bytes": 8500,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-window-shutters",
+   "kind": "static",
+   "tri": 122,
+   "s": [
+    0.3,
+    3,
+    3
+   ],
+   "min": [
+    1.2,
+    0,
+    -1.5
+   ],
+   "bytes": 4852,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-window-small",
+   "kind": "static",
+   "tri": 134,
+   "s": [
+    0.6,
+    3,
+    3
+   ],
+   "min": [
+    1.05,
+    0,
+    -1.5
+   ],
+   "bytes": 5300,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wall-wood-window-stone",
+   "kind": "static",
+   "tri": 202,
+   "s": [
+    0.45,
+    3,
+    3
+   ],
+   "min": [
+    1.125,
+    0,
+    -1.5
+   ],
+   "bytes": 6860,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "watermill",
+   "kind": "static",
+   "tri": 600,
+   "s": [
+    2.55,
+    5.4,
+    5.4
+   ],
+   "min": [
+    -1.275,
+    0,
+    -2.699
+   ],
+   "bytes": 16648,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "watermill-wide",
+   "kind": "static",
+   "tri": 600,
+   "s": [
+    3.15,
+    5.4,
+    5.4
+   ],
+   "min": [
+    -1.575,
+    0,
+    -2.699
+   ],
+   "bytes": 16660,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "wheel",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    0.71,
+    1.45,
+    1.4
+   ],
+   "min": [
+    0.597,
+    0,
+    -0.702
+   ],
+   "bytes": 5884,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "windmill",
+   "kind": "static",
+   "tri": 732,
+   "s": [
+    1.41,
+    9.34,
+    9.34
+   ],
+   "min": [
+    -0.706,
+    0,
+    -4.67
+   ],
+   "bytes": 22940,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/dorf/colormap.webp",
+   "bytes": 2970,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

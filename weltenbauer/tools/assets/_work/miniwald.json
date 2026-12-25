@@ -1,0 +1,499 @@
+{
+ "pack": "miniwald",
+ "items": [
+  {
+   "base": "bridge",
+   "kind": "static",
+   "tri": 372,
+   "s": [
+    2.29,
+    1.04,
+    1.76
+   ],
+   "min": [
+    -1.145,
+    0,
+    -0.882
+   ],
+   "bytes": 8920,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-platform",
+   "kind": "static",
+   "tri": 508,
+   "s": [
+    2.86,
+    1.1,
+    2.86
+   ],
+   "min": [
+    -1.43,
+    0,
+    -1.43
+   ],
+   "bytes": 12280,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-roof",
+   "kind": "static",
+   "tri": 324,
+   "s": [
+    2.95,
+    2.31,
+    2.56
+   ],
+   "min": [
+    -1.475,
+    0,
+    -1.282
+   ],
+   "bytes": 8028,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-structure",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "bytes": 6764,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "character-archer",
+   "kind": "static",
+   "tri": 574,
+   "s": [
+    1.72,
+    1.81,
+    1.03
+   ],
+   "min": [
+    -0.859,
+    0,
+    -0.489
+   ],
+   "bytes": 16760,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence",
+   "kind": "static",
+   "tri": 330,
+   "s": [
+    2.41,
+    0.88,
+    0.54
+   ],
+   "min": [
+    -1.205,
+    0,
+    -0.27
+   ],
+   "bytes": 7604,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "flag",
+   "kind": "static",
+   "tri": 162,
+   "s": [
+    0.95,
+    1.65,
+    0.34
+   ],
+   "min": [
+    -0.172,
+    0,
+    -0.172
+   ],
+   "bytes": 5248,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ladder",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    1.11,
+    2.2,
+    0.3
+   ],
+   "min": [
+    -0.555,
+    0,
+    -0.11
+   ],
+   "bytes": 5900,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "patch-dirt",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    2.2,
+    0.22,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "bytes": 3964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "patch-grass",
+   "kind": "static",
+   "tri": 295,
+   "s": [
+    2.2,
+    0.38,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "bytes": 5828,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "plant",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    0.87,
+    0.42,
+    0.95
+   ],
+   "min": [
+    -0.325,
+    -0.037,
+    -0.474
+   ],
+   "bytes": 4728,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "platform",
+   "kind": "static",
+   "tri": 651,
+   "s": [
+    2.2,
+    1.03,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "bytes": 10984,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rocks-high",
+   "kind": "static",
+   "tri": 342,
+   "s": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "bytes": 11260,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rocks-low",
+   "kind": "static",
+   "tri": 342,
+   "s": [
+    2.2,
+    1.15,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "bytes": 11708,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rocks-ramp",
+   "kind": "static",
+   "tri": 234,
+   "s": [
+    2.2,
+    1.1,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "bytes": 8372,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "stones",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    1.99,
+    1,
+    1.88
+   ],
+   "min": [
+    -1,
+    0,
+    -0.885
+   ],
+   "bytes": 7100,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "target",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    1.21,
+    1.28,
+    1.04
+   ],
+   "min": [
+    -0.605,
+    0,
+    -0.625
+   ],
+   "bytes": 6056,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tent",
+   "kind": "static",
+   "tri": 847,
+   "s": [
+    2.78,
+    2.2,
+    2.36
+   ],
+   "min": [
+    -1.388,
+    0,
+    -1.182
+   ],
+   "bytes": 17384,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree",
+   "kind": "static",
+   "tri": 182,
+   "s": [
+    2.04,
+    3.71,
+    1.94
+   ],
+   "min": [
+    -1.02,
+    0,
+    -0.971
+   ],
+   "bytes": 4828,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-high",
+   "kind": "static",
+   "tri": 266,
+   "s": [
+    2.04,
+    5.03,
+    1.94
+   ],
+   "min": [
+    -1.02,
+    0,
+    -0.971
+   ],
+   "bytes": 6528,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "weapon-arrow",
+   "kind": "static",
+   "tri": 58,
+   "s": [
+    0.26,
+    0.26,
+    1
+   ],
+   "min": [
+    -0.131,
+    -0.131,
+    -0.502
+   ],
+   "bytes": 2892,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "weapon-bow",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    0.26,
+    1.05,
+    0.46
+   ],
+   "min": [
+    -0.215,
+    0,
+    0
+   ],
+   "bytes": 3484,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.2,
+   "dir": "Models/GLB format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/miniwald/colormap.webp",
+   "bytes": 2554,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

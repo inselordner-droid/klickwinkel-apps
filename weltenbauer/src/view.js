@@ -4,6 +4,8 @@ import { SKIES } from './world.js';
 import { Terrain } from './terrain.js';
 import { Settings } from './store.js';
 import { NATUR } from './natur-anim.js';
+import { lavaWasser, lavaTextur } from './boden.js';
+import { Unterwasser } from './unterwasser.js';
 /* Wasser: rund um den Betrachter liegt ein feines Netz mit echten Wellen, weiter weg bleibt die Fläche glatt und nur das Licht spielt
    (Normalen je Bildpunkt aus denselben drei Sinuswellen, in Welt-Koordinaten und daher nahtlos). So bleibt es bei jeder Weltgröße gleich schnell.
    NATUR.wave = 0 schaltet die Wellen aus, ohne neu zu übersetzen. Lava ist langsamer und glüht. */
@@ -14,15 +16,17 @@ vec3 wave(vec2 d, float k, float a, float o, vec2 p) { float ph = dot(d, p) * k 
 vec3 waves(vec2 p) { return (wave(normalize(vec2(1., .3)), .70, .045, 0., p) + wave(normalize(vec2(-.4, 1.)), 1.14, .03, 1.7, p) + wave(normalize(vec2(.7, .7)), 2.4, .017, 4.1, p)) * uAmp * uWave; }
 `;
 function waveMat(m, lava, U) {
+  if (lava) { const t = lavaTextur(); m.userData.lav = t; m.addEventListener('dispose', () => t.dispose()); }
   m.onBeforeCompile = sh => {
-    Object.assign(sh.uniforms, U, { uTime: NATUR.time, uWave: NATUR.wave, uSp: { value: lava ? .35 : 1 }, uAmp: { value: lava ? .6 : 1 }, uLava: { value: lava ? 1 : 0 } });
+    Object.assign(sh.uniforms, U, { uTime: lava ? NATUR.lava : NATUR.time, uWave: lava ? { value: 1 } : NATUR.wave, uSp: { value: lava ? .35 : 1 }, uAmp: { value: lava ? .6 : 1 }, uLava: { value: lava ? 1 : 0 } });
     sh.vertexShader = WAVES + 'uniform vec2 uC; uniform vec4 uArea; varying vec2 vWp;\n' + sh.vertexShader.replace('#include <begin_vertex>', `vec3 transformed = position; vWp = clamp(uC + position.xz, uArea.xy, uArea.zw); transformed.xz = vWp; transformed.y = waves(vWp).x * (1. - smoothstep(${(FEIN * .6).toFixed(1)}, ${(FEIN - 2).toFixed(1)}, length(vWp - uC)));`);
     sh.fragmentShader = WAVES + 'uniform float uLava; varying vec2 vWp; vec3 wv; float wNah;\n' + sh.fragmentShader.replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
 wv = waves(vWp); wNah = 1. - smoothstep(60., 260., vViewPosition.z); normal = normalize((viewMatrix * vec4(-wv.y * wNah, 1., -wv.z * wNah, 0.)).xyz);`).replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
 totalEmissiveRadiance *= 1. + uLava * uWave * (.3 * sin(uTime * 1.3) + .12 * sin(uTime * 2.9 + 1.) + .1 * sin(uTime * .7 + wv.x * 20.));
 diffuseColor.rgb *= 1. + wv.x * (1. + 2.2 * wNah);`);
+    if (lava) lavaWasser(sh, m.userData.lav);
   };
-  m.customProgramCacheKey = () => 'natur-wasser-2';
+  m.customProgramCacheKey = () => lava ? 'natur-lava-3' : 'natur-wasser-2';
 }
 export class View {
   constructor(host) {
@@ -37,9 +41,10 @@ export class View {
         #include <colorspace_fragment>
         }` })); this.sky.frustumCulled = false; this.sky.renderOrder = -10; this.scene.add(this.sky);
     this.terrain = null; this.water = null; this.level = Settings.get('quali', 'auto'); this.auto = this.level === 'auto'; this.q = this.level === 'niedrig' ? 0 : this.level === 'hoch' ? 3 : (matchMedia('(pointer:coarse)').matches ? 2 : 3); this.applyQ(); this.ft = []; this.off = false;
+    this.uw = new Unterwasser(this, WAVES, FEIN);
     this.ro = new ResizeObserver(() => this.resize()); this.ro.observe(host); this.resize();
   }
-  applyQ() { const q = this.q, pr = Math.min(devicePixelRatio || 1, [.75, 1, 1.5, 2][q]); this.r.setPixelRatio(pr); const sh = q >= 2; if (this.r.shadowMap.enabled !== sh) { this.r.shadowMap.enabled = sh; this.sun.castShadow = sh; this.scene.traverse(o => { if (o.material) for (const m of [].concat(o.material)) m.needsUpdate = true; }); } this.sun.castShadow = sh; const s = q >= 3 ? 2048 : 1024; if (this.sun.shadow.mapSize.x !== s) { this.sun.shadow.mapSize.set(s, s); if (this.sun.shadow.map) { this.sun.shadow.map.dispose(); this.sun.shadow.map = null; } } this.resize(); }
+  applyQ() { if (this.terrain) this.terrain.setQ(this.q); const q = this.q, pr = Math.min(devicePixelRatio || 1, [.75, 1, 1.5, 2][q]); this.r.setPixelRatio(pr); const sh = q >= 2; if (this.r.shadowMap.enabled !== sh) { this.r.shadowMap.enabled = sh; this.sun.castShadow = sh; this.scene.traverse(o => { if (o.material) for (const m of [].concat(o.material)) m.needsUpdate = true; }); } this.sun.castShadow = sh; const s = q >= 3 ? 2048 : 1024; if (this.sun.shadow.mapSize.x !== s) { this.sun.shadow.mapSize.set(s, s); if (this.sun.shadow.map) { this.sun.shadow.map.dispose(); this.sun.shadow.map = null; } } this.resize(); }
   /* schwache Geräte: automatisch eine Stufe herunter, wenn es dauerhaft ruckelt */
   tune(dt) { if (!this.auto || this.q === 0 || dt > .25) return; this.ft.push(dt); if (this.ft.length < 90) return; const a = this.ft.slice().sort((x, y) => x - y)[60]; this.ft = []; if (a > 1 / 34) { this.q--; this.applyQ(); } }
   resize() { const w = Math.max(1, this.host.clientWidth), h = Math.max(1, this.host.clientHeight); if (!w || !h) return; this.w = w; this.h = h; this.r.setSize(w, h, false); this.cam.aspect = w / h; this.cam.updateProjectionMatrix(); this.dirty = true; }
@@ -49,10 +54,11 @@ export class View {
     const big = Math.max(W.area.w, W.area.d), far = e.fog ? (play ? 130 / e.fog : Math.max(420, big * 3.2)) : 3000; this.cam.far = play ? (e.fog ? Math.min(900, Math.max(180, far * 1.3)) : 900) : Math.max(900, big * 3.2); this.cam.updateProjectionMatrix(); this.play = !!play; this.scene.fog = new THREE.Fog(s.fog, far * .35, far); this.dirty = true;
     if (this.water) { this.scene.remove(this.water); this.water.geometry.dispose(); this.water.material.dispose(); this.water = null; }
     if (e.water != null) { const a = W.area, lava = e.waterKill === true; const mat = new THREE.MeshStandardMaterial({ color: lava ? '#F0592B' : '#3FA9E0', emissive: lava ? '#C23A10' : '#000', transparent: true, opacity: lava ? .95 : .68, roughness: .25, depthWrite: false }); this.waterU = { uC: { value: new THREE.Vector2() }, uArea: { value: new THREE.Vector4(a.x0, a.z0, a.x0 + a.w, a.z0 + a.d) } }; waveMat(mat, lava, this.waterU); this.water = new THREE.Mesh(waterGeo(), mat); this.water.frustumCulled = false; this.water.raycast = () => { }; this.water.position.y = e.water; this.water.userData.area = a; this.water.name = 'water'; this.scene.add(this.water); }
+    this.uw.env(W);
   }
-  ground(W) { if (!this.terrain) { this.terrain = new Terrain(W); this.scene.add(this.terrain.group); } else this.terrain.rebuild(W); this.dirty = true; }
+  ground(W) { if (!this.terrain) { this.terrain = new Terrain(W); this.scene.add(this.terrain.group); } else this.terrain.rebuild(W); this.terrain.setQ(this.q); this.dirty = true; }
   sunAt(p, r = 30) { const s = this.sun, c = s.shadow.camera; s.target.position.copy(p); s.position.set(p.x + 26, p.y + 48, p.z + 20); if (c.right !== r) { c.left = -r; c.right = r; c.top = r; c.bottom = -r; c.near = 1; c.far = 140; c.updateProjectionMatrix(); } }
-  render() { this.sky.position.copy(this.cam.position); this.sky.scale.setScalar(Math.min(1, this.cam.far / 800)); if (this.water) { const p = this.look || this.cam.position; this.waterU.uC.value.set(Math.round(p.x), Math.round(p.z)); } this.r.render(this.scene, this.cam); this.dirty = false; }
+  render() { this.sky.position.copy(this.cam.position); this.sky.scale.setScalar(Math.min(1, this.cam.far / 800)); if (this.water) { const p = this.look || this.cam.position; this.waterU.uC.value.set(Math.round(p.x), Math.round(p.z)); } this.uw.frame(this.cam); this.r.render(this.scene, this.cam); this.dirty = false; }
   shot(w = 480, h = 320) { this.render(); const c = document.createElement('canvas'); c.width = w; c.height = h; const s = this.r.domElement, k = Math.max(w / s.width, h / s.height); c.getContext('2d').drawImage(s, (w - s.width * k) / 2, (h - s.height * k) / 2, s.width * k, s.height * k); return c.toDataURL('image/jpeg', .72); }
-  dispose() { this.ro.disconnect(); this.terrain && this.terrain.dispose(); this.sky.geometry.dispose(); this.sky.material.dispose(); this.r.dispose(); this.r.forceContextLoss(); this.r.domElement.remove(); this.off = true; }
+  dispose() { this.ro.disconnect(); this.uw.dispose(); this.terrain && this.terrain.dispose(); this.sky.geometry.dispose(); this.sky.material.dispose(); this.r.dispose(); this.r.forceContextLoss(); this.r.domElement.remove(); this.off = true; }
 }

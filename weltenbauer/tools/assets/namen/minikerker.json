@@ -1,0 +1,152 @@
+{
+ "banner": [
+  "Rote Fahne",
+  "gegenstaende",
+  "fahne banner flagge rot deko"
+ ],
+ "barrel": [
+  "Holzfass",
+  "gegenstaende",
+  "fass tonne holz kerker"
+ ],
+ "chair": [
+  "Holzstuhl",
+  "moebel",
+  "stuhl sitz holz"
+ ],
+ "character-human": [
+  "Kerker-Mensch",
+  "figuren",
+  "mensch figur held abenteurer kerker"
+ ],
+ "character-orc": [
+  "Kerker-Ork",
+  "figuren",
+  "ork monster grün figur kerker"
+ ],
+ "chest": [
+  "Schatztruhe",
+  "gegenstaende",
+  "truhe schatz kiste gold"
+ ],
+ "coin": [
+  "Goldmünze",
+  "gegenstaende",
+  "münze geld gold schatz"
+ ],
+ "column": [
+  "Steinsäule",
+  "bauteile",
+  "säule pfeiler stein kerker"
+ ],
+ "dirt": [
+  "Erdblock",
+  "natur",
+  "erde block boden dunkel"
+ ],
+ "floor": [
+  "Bodenplatte glatt",
+  "bauteile",
+  "boden platte stein kerker"
+ ],
+ "floor-detail": [
+  "Bodenplatte mit Steinen",
+  "bauteile",
+  "boden platte steine kerker"
+ ],
+ "gate": [
+  "Kerkertor",
+  "bauteile",
+  "tor tür kerker gitter"
+ ],
+ "key": [
+  "Goldener Schlüssel",
+  "gegenstaende",
+  "schlüssel gold schloss"
+ ],
+ "pot": [
+  "Tonkrug",
+  "gegenstaende",
+  "krug topf ton kerker"
+ ],
+ "potion": [
+  "Zaubertrank",
+  "gegenstaende",
+  "trank zaubertrank flasche gift"
+ ],
+ "rocks": [
+  "Felsbrocken",
+  "natur",
+  "felsen steine stein brocken"
+ ],
+ "shield-rectangle": [
+  "Schild eckig",
+  "gegenstaende",
+  "schild rüstung ritter"
+ ],
+ "shield-round": [
+  "Schild rund",
+  "gegenstaende",
+  "schild rüstung ritter"
+ ],
+ "stairs": [
+  "Steintreppe",
+  "bauteile",
+  "treppe stufen stein kerker"
+ ],
+ "stones": [
+  "Steine klein",
+  "natur",
+  "steine kiesel stein geröll"
+ ],
+ "table": [
+  "Holztisch",
+  "moebel",
+  "tisch holz möbel esstisch"
+ ],
+ "trap": [
+  "Stachelfalle",
+  "gegenstaende",
+  "falle stacheln spitzen kerker"
+ ],
+ "wall": [
+  "Kerkerwand",
+  "bauteile",
+  "wand mauer stein kerker"
+ ],
+ "wall-half": [
+  "Kerkerwand mit Erde",
+  "bauteile",
+  "wand mauer erde kerker"
+ ],
+ "wall-narrow": [
+  "Kerkerwand schmal",
+  "bauteile",
+  "wand mauer schmal kerker"
+ ],
+ "wall-opening": [
+  "Kerkerwand Durchgang",
+  "bauteile",
+  "wand mauer durchgang tür kerker"
+ ],
+ "weapon-spear": [
+  "Speer",
+  "waffen",
+  "speer lanze waffe"
+ ],
+ "weapon-sword": [
+  "Schwert",
+  "waffen",
+  "schwert klinge waffe ritter"
+ ],
+ "wood-structure": [
+  "Holzgerüst",
+  "bauteile",
+  "gerüst holz balken stütze"
+ ],
+ "wood-support": [
+  "Holzbogen",
+  "bauteile",
+  "bogen holz balken stütze"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "pack": "haeuser2",
+ "items": [
+  {
+   "base": "house1",
+   "kind": "static",
+   "tri": 8018,
+   "s": [
+    16.93,
+    8.47,
+    5.74
+   ],
+   "min": [
+    -8.464,
+    0,
+    -2.872
+   ],
+   "bytes": 286048,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1.25,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "house2",
+   "kind": "static",
+   "tri": 4958,
+   "s": [
+    4.72,
+    11.72,
+    4.68
+   ],
+   "min": [
+    -2.358,
+    0,
+    -2.339
+   ],
+   "bytes": 149344,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1.25,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "house3",
+   "kind": "static",
+   "tri": 8000,
+   "s": [
+    10.57,
+    13.3,
+    4.72
+   ],
+   "min": [
+    -5.285,
+    0,
+    -2.362
+   ],
+   "bytes": 290444,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1.25,
+   "dir": ".",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "Atlas": {
+   "file": "assets/haeuser2/atlas.webp",
+   "bytes": 3790,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [
+  "house1: 11878 → 8018 Dreiecke",
+  "house3: 9172 → 8000 Dreiecke"
+ ],
+ "errors": []
+}

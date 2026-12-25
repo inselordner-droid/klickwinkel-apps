@@ -1,0 +1,202 @@
+{
+ "building-type-a": [
+  "Haus mit zwei Giebeln",
+  "gebaeude",
+  "haus wohnhaus vorstadt giebel grün dach einfamilienhaus"
+ ],
+ "building-type-b": [
+  "Haus mit Solardach",
+  "gebaeude",
+  "haus wohnhaus vorstadt solar dach fenster"
+ ],
+ "building-type-c": [
+  "Haus mit Dachfenstern",
+  "gebaeude",
+  "haus wohnhaus vorstadt dachfenster gauben grün"
+ ],
+ "building-type-d": [
+  "Haus mit hohem Schornstein",
+  "gebaeude",
+  "haus wohnhaus vorstadt schornstein kamin zwei stockwerke"
+ ],
+ "building-type-e": [
+  "Zweistöckiges Haus mit Erker",
+  "gebaeude",
+  "haus wohnhaus vorstadt erker zwei stockwerke grün"
+ ],
+ "building-type-f": [
+  "Haus mit breitem Walmdach",
+  "gebaeude",
+  "haus wohnhaus vorstadt walmdach grün zwei stockwerke"
+ ],
+ "building-type-g": [
+  "Bungalow mit Büschen",
+  "gebaeude",
+  "haus wohnhaus vorstadt bungalow einstöckig büsche"
+ ],
+ "building-type-h": [
+  "Langes Haus",
+  "gebaeude",
+  "haus wohnhaus vorstadt lang einstöckig bungalow"
+ ],
+ "building-type-i": [
+  "Haus mit kleinem Anbau",
+  "gebaeude",
+  "haus wohnhaus vorstadt anbau einstöckig grün"
+ ],
+ "building-type-j": [
+  "Haus mit Schornstein",
+  "gebaeude",
+  "haus wohnhaus vorstadt schornstein einstöckig grün"
+ ],
+ "building-type-k": [
+  "Schmales hohes Haus",
+  "gebaeude",
+  "haus wohnhaus vorstadt schmal hoch zwei stockwerke"
+ ],
+ "building-type-l": [
+  "Haus mit dunklem Obergeschoss",
+  "gebaeude",
+  "haus wohnhaus vorstadt dunkel obergeschoss büsche"
+ ],
+ "building-type-m": [
+  "Quadratisches Walmdachhaus",
+  "gebaeude",
+  "haus wohnhaus vorstadt walmdach quadratisch einstöckig"
+ ],
+ "building-type-n": [
+  "Haus mit Vordach",
+  "gebaeude",
+  "haus wohnhaus vorstadt vordach anbau garage grün"
+ ],
+ "building-type-o": [
+  "Haus mit Dachterrasse",
+  "gebaeude",
+  "haus wohnhaus vorstadt terrasse balkon dach grün"
+ ],
+ "building-type-p": [
+  "Modernes Haus mit Flachdach",
+  "gebaeude",
+  "haus wohnhaus vorstadt modern flachdach dunkel stützen"
+ ],
+ "building-type-q": [
+  "Modernes Haus mit Carport",
+  "gebaeude",
+  "haus wohnhaus vorstadt modern flachdach carport garage"
+ ],
+ "building-type-r": [
+  "Schmales Haus mit Büschen",
+  "gebaeude",
+  "haus wohnhaus vorstadt schmal giebel büsche zwei stockwerke"
+ ],
+ "building-type-s": [
+  "Haus mit Veranda",
+  "gebaeude",
+  "haus wohnhaus vorstadt veranda vordach grün zwei stockwerke"
+ ],
+ "building-type-t": [
+  "Großes Haus mit Veranda",
+  "gebaeude",
+  "haus wohnhaus vorstadt groß veranda villa grün"
+ ],
+ "building-type-u": [
+  "Haus mit Balkon",
+  "gebaeude",
+  "haus wohnhaus vorstadt balkon zwei stockwerke grün"
+ ],
+ "driveway-long": [
+  "Lange Einfahrt",
+  "strasse",
+  "einfahrt auffahrt garage weg asphalt lang"
+ ],
+ "driveway-short": [
+  "Kurze Einfahrt",
+  "strasse",
+  "einfahrt auffahrt garage weg asphalt kurz"
+ ],
+ "fence": [
+  "Zaunstück",
+  "bauteile",
+  "zaun mauer gartenzaun begrenzung orange"
+ ],
+ "fence-1x2": [
+  "Zaun 1 mal 2",
+  "bauteile",
+  "zaun garten gehege begrenzung orange"
+ ],
+ "fence-1x3": [
+  "Zaun 1 mal 3",
+  "bauteile",
+  "zaun garten gehege begrenzung orange"
+ ],
+ "fence-1x4": [
+  "Zaun 1 mal 4",
+  "bauteile",
+  "zaun garten gehege begrenzung orange"
+ ],
+ "fence-2x2": [
+  "Zaun 2 mal 2",
+  "bauteile",
+  "zaun garten gehege begrenzung orange"
+ ],
+ "fence-2x3": [
+  "Zaun 2 mal 3",
+  "bauteile",
+  "zaun garten gehege begrenzung orange"
+ ],
+ "fence-3x2": [
+  "Zaun 3 mal 2",
+  "bauteile",
+  "zaun garten gehege begrenzung orange"
+ ],
+ "fence-3x3": [
+  "Zaun 3 mal 3",
+  "bauteile",
+  "zaun garten gehege begrenzung orange"
+ ],
+ "fence-low": [
+  "Niedriger Zaun",
+  "bauteile",
+  "zaun garten niedrig begrenzung orange"
+ ],
+ "path-long": [
+  "Langer Gartenweg",
+  "strasse",
+  "weg pfad gehweg garten lang"
+ ],
+ "path-short": [
+  "Kurzer Gartenweg",
+  "strasse",
+  "weg pfad gehweg garten kurz"
+ ],
+ "path-stones-long": [
+  "Langer Plattenweg",
+  "strasse",
+  "weg platten steine pfad garten lang"
+ ],
+ "path-stones-messy": [
+  "Verstreute Trittsteine",
+  "strasse",
+  "weg trittsteine steine pfad garten"
+ ],
+ "path-stones-short": [
+  "Kurzer Plattenweg",
+  "strasse",
+  "weg platten steine pfad garten kurz"
+ ],
+ "planter": [
+  "Pflanzkasten mit Büschen",
+  "stadt",
+  "pflanzkasten beet büsche pflanzen garten"
+ ],
+ "tree-large": [
+  "Großer grüner Baum",
+  "natur",
+  "baum laubbaum grün garten groß"
+ ],
+ "tree-small": [
+  "Kleiner grüner Baum",
+  "natur",
+  "baum laubbaum grün garten klein"
+ ]
+}

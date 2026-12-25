@@ -1,0 +1,325 @@
+{
+ "pack": "astro",
+ "items": [
+  {
+   "base": "astronaut_bee",
+   "kind": "tier",
+   "tri": 6214,
+   "s": [
+    2.21,
+    1.8,
+    0.72
+   ],
+   "min": [
+    -1.105,
+    0,
+    -0.359
+   ],
+   "bytes": 277236,
+   "texNames": [
+    "astronaut_bee_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.6845
+  },
+  {
+   "base": "astronaut_flamingo",
+   "kind": "tier",
+   "tri": 5590,
+   "s": [
+    2.18,
+    1.8,
+    0.76
+   ],
+   "min": [
+    -1.089,
+    0,
+    -0.382
+   ],
+   "bytes": 251872,
+   "texNames": [
+    "astronaut_flamingo_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.6744
+  },
+  {
+   "base": "astronaut_frog",
+   "kind": "tier",
+   "tri": 6258,
+   "s": [
+    2.28,
+    1.8,
+    1.06
+   ],
+   "min": [
+    -1.141,
+    0,
+    -0.528
+   ],
+   "bytes": 269920,
+   "texNames": [
+    "astronaut_frog_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.7068
+  },
+  {
+   "base": "mech_bee",
+   "kind": "tier",
+   "tri": 6756,
+   "s": [
+    2.97,
+    3,
+    2.21
+   ],
+   "min": [
+    -1.483,
+    0,
+    -1.107
+   ],
+   "bytes": 250752,
+   "texNames": [
+    "mech_bee_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 1.0188
+  },
+  {
+   "base": "mech_frog",
+   "kind": "tier",
+   "tri": 5846,
+   "s": [
+    3.35,
+    3,
+    2.12
+   ],
+   "min": [
+    -1.675,
+    0,
+    -1.061
+   ],
+   "bytes": 282156,
+   "texNames": [
+    "mech_frog_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.99
+  },
+  {
+   "base": "mech_flamingo",
+   "kind": "tier",
+   "tri": 4086,
+   "s": [
+    2.55,
+    3.3,
+    2.07
+   ],
+   "min": [
+    -1.273,
+    0,
+    -1.033
+   ],
+   "bytes": 201280,
+   "texNames": [
+    "mech_flamingo_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.9404
+  },
+  {
+   "base": "mech_panda",
+   "kind": "tier",
+   "tri": 4008,
+   "s": [
+    2.66,
+    3,
+    2.01
+   ],
+   "min": [
+    -1.33,
+    0,
+    -1.003
+   ],
+   "bytes": 197244,
+   "texNames": [
+    "mech_panda_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.9826
+  },
+  {
+   "base": "alien_large",
+   "kind": "tier",
+   "tri": 4724,
+   "s": [
+    1.88,
+    2.1,
+    0.77
+   ],
+   "min": [
+    -0.942,
+    0,
+    -0.386
+   ],
+   "bytes": 198636,
+   "texNames": [
+    "alien_large_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.5823
+  },
+  {
+   "base": "alien_flying",
+   "kind": "tier",
+   "tri": 3820,
+   "s": [
+    0.44,
+    1.3,
+    0.43
+   ],
+   "min": [
+    -0.221,
+    0,
+    -0.217
+   ],
+   "bytes": 113244,
+   "texNames": [
+    "alien_flying_GlubMain"
+   ],
+   "anim": [
+    "idle",
+    "fly",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.3509
+  },
+  {
+   "base": "alien_small",
+   "kind": "tier",
+   "tri": 1572,
+   "s": [
+    0.44,
+    0.8,
+    0.44
+   ],
+   "min": [
+    -0.219,
+    0,
+    -0.222
+   ],
+   "bytes": 52064,
+   "texNames": [
+    "alien_small_Atlas"
+   ],
+   "anim": [
+    "idle",
+    "fly",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.4757
+  }
+ ],
+ "textures": {
+  "astronaut_bee_Atlas": {
+   "file": "assets/astro/atlas-441f97d6.webp"
+  },
+  "astronaut_flamingo_Atlas": {
+   "file": "assets/astro/atlas-441f97d6.webp"
+  },
+  "astronaut_frog_Atlas": {
+   "file": "assets/astro/atlas-441f97d6.webp"
+  },
+  "mech_bee_Atlas": {
+   "file": "assets/astro/atlas-af556c52.webp"
+  },
+  "mech_frog_Atlas": {
+   "file": "assets/astro/atlas-68d2bf97.webp"
+  },
+  "mech_flamingo_Atlas": {
+   "file": "assets/astro/atlas-af556c52.webp"
+  },
+  "mech_panda_Atlas": {
+   "file": "assets/astro/atlas-af556c52.webp"
+  },
+  "alien_large_Atlas": {
+   "file": "assets/astro/atlas-441f97d6.webp"
+  },
+  "alien_flying_GlubMain": {
+   "file": "assets/astro/atlas-ddf6402c.webp"
+  },
+  "alien_small_Atlas": {
+   "file": "assets/astro/atlas-ddf6402c.webp"
+  }
+ },
+ "log": [],
+ "errors": []
+}

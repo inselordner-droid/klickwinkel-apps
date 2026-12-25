@@ -56,7 +56,7 @@ export class VR {
   action() {
     const R = this.R, I = R.input, c = R.view.r.domElement.getBoundingClientRect(), hit = R.tap(c.width / 2, c.height / 2);
     if (hit && hit.hats && hit.hats.some(h => h.type === 'e_click')) return;
-    if (R.mode === 'fps' || R.mode === 'plane' || R.mode === 'heli') this.press('fire', .12); else if (R.mode === 'jump') this.press('jump', .25); else if (R.mode === 'car') this.press('jump', .5);
+    if (R.mode === 'fps' || R.mode === 'plane' || R.mode === 'heli' || R.mode === 'ship' || R.mode === 'space') this.press('fire', .12); else if (R.mode === 'jump') this.press('jump', .25); else if (R.mode === 'tier') this.press('fire', .12); else if (R.mode === 'car') this.press('jump', .5);
     void I;
   }
   press(b, t) { const I = this.R.input; I.tap.add(b); I.btn[b] = true; clearTimeout(this['t' + b]); this['t' + b] = setTimeout(() => { I.btn[b] = false; }, t * 1000); }
@@ -68,7 +68,7 @@ export class VR {
     if (this.taste) { if (this.down && !this.down.drag && performance.now() - this.down.t > 250) this.hold = 1; else if (!this.down) this.hold = 0; this.after = Math.max(0, this.after - dt); }
     else if (R.state === 'play' && !this.wait) { if (pitch < -.6) { if ((this.lookT += dt) > .8 && !this.lookLock) { this.walk = !this.walk; this.lookLock = true; R.sound && R.sound('click'); } } else { this.lookT = 0; if (pitch > -.4) this.lookLock = false; } if (pitch > .45) { if ((this.upT += dt) > .25 && !this.upLock) { this.upLock = true; this.action(); } } else { this.upT = 0; if (pitch < .3) this.upLock = false; } }
     const go = R.state === 'play' && (this.taste ? (this.hold || this.after > 0) : this.walk); I.joy.y = go ? 1 : 0; I.joy.x = 0; R.vrAim = { rel, pitch, go };
-    if (R.mode === 'plane' && e) { c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), e.yaw + Math.PI).multiply(h); c.position.set(e.pos.x, e.pos.y + e.half.y * 2 * e.size * .95, e.pos.z); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; }
+    if ((R.mode === 'plane' || R.mode === 'space' || R.mode === 'ship') && e) { c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), e.yaw + Math.PI).multiply(h); c.position.set(e.pos.x, e.pos.y + Math.min(e.half.y * 2 * e.size * .95, R.mode === 'ship' ? 4 : 1e9), e.pos.z); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; }
     else if (R.mode === 'car' && e) { I.joy.x = go ? -clamp(rel / .55, -1, 1) : 0; c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), e.yaw + Math.PI).multiply(h); c.position.set(e.pos.x, e.pos.y + e.half.y * 2 * e.size + .35, e.pos.z); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; }
     else {
       c.quaternion.setFromAxisAngle(tv.set(0, 1, 0), this.base).multiply(h); eu.setFromQuaternion(c.quaternion, 'YXZ'); R.camYaw = eu.y; R.camPitch = eu.x;
@@ -82,7 +82,7 @@ export class VR {
   size() { const v = this.R.view, el = v.r.domElement, w = el.clientWidth, h = el.clientHeight, touch = matchMedia('(pointer:coarse)').matches, d = touch ? Math.min(w / 2, this.ipd * PX_MM) : w / 2; this.vp = { w, h, d, vw: Math.min(d, w - d) }; }
   render() {
     const R = this.R, v = R.view, r = v.r, c = R.cam; if (this.R.state !== 'play' || this.wait) this.camera(0);
-    const { w, h, d, vw } = this.vp; if (!w) return this.size(); c.fov = 80; c.aspect = vw / h; c.updateProjectionMatrix(); c.updateMatrixWorld(true); v.sky.position.copy(c.position); this.hudDraw();
+    const { w, h, d, vw } = this.vp; if (!w) return this.size(); c.fov = 80; c.aspect = vw / h; c.updateProjectionMatrix(); c.updateMatrixWorld(true); v.sky.position.copy(c.position); if (v.water) v.waterU.uC.value.set(Math.round(c.position.x), Math.round(c.position.z)); v.uw.frame(c); this.hudDraw();
     r.shadowMap.needsUpdate = true; r.setScissorTest(true); r.setScissor(0, 0, w, h); r.setViewport(0, 0, w, h); r.setClearColor(0x000000, 1); r.clear();
     for (let i = 0; i < 2; i++) { const E = this.eyes[i], cx = w / 2 + (i ? d / 2 : -d / 2); E.copy(c, false); E.matrixWorld.copy(c.matrixWorld); E.matrixWorld.multiply(new THREE.Matrix4().makeTranslation((i ? 1 : -1) * .032, 0, 0)); E.matrixWorldInverse.copy(E.matrixWorld).invert(); E.matrixAutoUpdate = false; E.matrixWorldAutoUpdate = false; E.projectionMatrix.copy(c.projectionMatrix); E.projectionMatrixInverse.copy(c.projectionMatrixInverse); r.setViewport(cx - vw / 2, 0, vw, h); r.setScissor(cx - vw / 2, 0, vw, h); r.render(v.scene, E); r.shadowMap.needsUpdate = false; }
     r.setScissorTest(false); r.setViewport(0, 0, w, h); v.dirty = false; this.frames = (this.frames || 0) + 1;

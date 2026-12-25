@@ -1,0 +1,202 @@
+{
+ "corridor": [
+  "Höhlengang",
+  "bauteile",
+  "höhle felsen stein gang tunnel"
+ ],
+ "corridor-corner": [
+  "Höhlengang Kurve",
+  "bauteile",
+  "höhle felsen stein gang kurve tunnel"
+ ],
+ "corridor-end": [
+  "Höhlengang Ende",
+  "bauteile",
+  "höhle felsen stein gang sackgasse ende"
+ ],
+ "corridor-intersection": [
+  "Höhlengang Kreuzung",
+  "bauteile",
+  "höhle felsen stein gang kreuzung tunnel"
+ ],
+ "corridor-junction": [
+  "Höhlengang Abzweigung",
+  "bauteile",
+  "höhle felsen stein gang abzweigung tunnel"
+ ],
+ "corridor-transition": [
+  "Höhlengang Übergang breit",
+  "bauteile",
+  "höhle felsen stein gang übergang breit"
+ ],
+ "corridor-wide": [
+  "Breiter Höhlengang",
+  "bauteile",
+  "höhle felsen stein gang breit tunnel"
+ ],
+ "corridor-wide-corner": [
+  "Breiter Höhlengang Kurve",
+  "bauteile",
+  "höhle felsen stein gang breit kurve"
+ ],
+ "corridor-wide-end": [
+  "Breiter Höhlengang Ende",
+  "bauteile",
+  "höhle felsen stein gang breit ende"
+ ],
+ "corridor-wide-intersection": [
+  "Breite Höhlenkreuzung",
+  "bauteile",
+  "höhle felsen stein gang breit kreuzung"
+ ],
+ "corridor-wide-junction": [
+  "Breiter Gang Abzweigung",
+  "bauteile",
+  "höhle felsen stein gang breit abzweigung"
+ ],
+ "gate": [
+  "Steinbogen",
+  "bauteile",
+  "höhle felsen stein bogen tor eingang"
+ ],
+ "gate-metal-bars": [
+  "Steinbogen mit Gitter",
+  "bauteile",
+  "höhle felsen stein bogen tor gitter"
+ ],
+ "gate-overhang": [
+  "Felsplatte Überhang",
+  "bauteile",
+  "höhle felsen stein platte decke überhang"
+ ],
+ "gate-rock": [
+  "Felsentor",
+  "bauteile",
+  "höhle felsen stein tor eingang durchgang"
+ ],
+ "ladder": [
+  "Holzleiter",
+  "bauteile",
+  "höhle felsen stein leiter holz klettern"
+ ],
+ "room-corner": [
+  "Höhlenraum Ecke",
+  "bauteile",
+  "höhle felsen stein raum ecke kammer"
+ ],
+ "room-large": [
+  "Große Höhle",
+  "bauteile",
+  "höhle felsen stein raum kammer groß"
+ ],
+ "room-large-variation": [
+  "Große Höhle eckig",
+  "bauteile",
+  "höhle felsen stein raum kammer groß eckig"
+ ],
+ "room-small": [
+  "Kleine Höhle",
+  "bauteile",
+  "höhle felsen stein raum kammer klein"
+ ],
+ "room-small-variation": [
+  "Kleine Höhle eckig",
+  "bauteile",
+  "höhle felsen stein raum kammer klein eckig"
+ ],
+ "room-wide": [
+  "Lange Höhle",
+  "bauteile",
+  "höhle felsen stein raum kammer lang breit"
+ ],
+ "room-wide-variation": [
+  "Lange Höhle eckig",
+  "bauteile",
+  "höhle felsen stein raum kammer lang eckig"
+ ],
+ "stairs": [
+  "Höhlentreppe",
+  "bauteile",
+  "höhle felsen stein treppe stufen aufwärts"
+ ],
+ "stairs-wide": [
+  "Höhlentreppe breit",
+  "bauteile",
+  "höhle felsen stein treppe stufen breit"
+ ],
+ "template-corner": [
+  "Felswand Kurve",
+  "bauteile",
+  "höhle felsen stein wand kurve rund"
+ ],
+ "template-detail": [
+  "Felsspitze",
+  "natur",
+  "höhle felsen stein stalagmit spitze fels"
+ ],
+ "template-floor": [
+  "Höhlenboden",
+  "bauteile",
+  "höhle felsen stein boden platte fußboden"
+ ],
+ "template-floor-big": [
+  "Höhlenboden mit Felsspitze",
+  "bauteile",
+  "höhle felsen stein boden platte stalagmit"
+ ],
+ "template-floor-detail": [
+  "Höhlenboden mit Steinen",
+  "bauteile",
+  "höhle felsen stein boden platte steine"
+ ],
+ "template-floor-detail-a": [
+  "Höhlenboden mit Platte",
+  "bauteile",
+  "höhle felsen stein boden platte steine"
+ ],
+ "template-floor-layer": [
+  "Holzboden",
+  "bauteile",
+  "höhle holz boden bretter plattform"
+ ],
+ "template-floor-layer-hole": [
+  "Holzgerüst mit Loch",
+  "bauteile",
+  "höhle holz gerüst loch plattform"
+ ],
+ "template-floor-layer-raised": [
+  "Holzgerüst Plattform",
+  "bauteile",
+  "höhle holz gerüst plattform hoch"
+ ],
+ "template-wall": [
+  "Felswand",
+  "bauteile",
+  "höhle felsen stein wand mauer"
+ ],
+ "template-wall-corner": [
+  "Felssäule",
+  "bauteile",
+  "höhle felsen stein säule pfeiler"
+ ],
+ "template-wall-detail-a": [
+  "Felswand mit Nische",
+  "bauteile",
+  "höhle felsen stein wand nische"
+ ],
+ "template-wall-half": [
+  "Felswand halb",
+  "bauteile",
+  "höhle felsen stein wand halb niedrig"
+ ],
+ "template-wall-stairs": [
+  "Felswand Dreieck",
+  "bauteile",
+  "höhle felsen stein wand dreieck treppe"
+ ],
+ "template-wall-top": [
+  "Felswand glatt",
+  "bauteile",
+  "höhle felsen stein wand glatt mauer"
+ ]
+}

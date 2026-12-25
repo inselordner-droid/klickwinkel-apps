@@ -1,0 +1,634 @@
+{
+ "pack": "zoo",
+ "items": [
+  {
+   "base": "alpaca",
+   "kind": "tier",
+   "tri": 2060,
+   "s": [
+    0.4,
+    1.7,
+    1.35
+   ],
+   "min": [
+    -0.199,
+    0,
+    -0.677
+   ],
+   "bytes": 232424,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.315
+  },
+  {
+   "base": "bull",
+   "kind": "tier",
+   "tri": 2418,
+   "s": [
+    1.04,
+    1.9,
+    3.34
+   ],
+   "min": [
+    -0.521,
+    0,
+    -1.671
+   ],
+   "bytes": 263700,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.4142
+  },
+  {
+   "base": "cow",
+   "kind": "tier",
+   "tri": 2450,
+   "s": [
+    0.88,
+    1.75,
+    3.08
+   ],
+   "min": [
+    -0.441,
+    0,
+    -1.539
+   ],
+   "bytes": 265504,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.3815
+  },
+  {
+   "base": "stag",
+   "kind": "tier",
+   "tri": 3670,
+   "s": [
+    1.08,
+    2.3,
+    2.07
+   ],
+   "min": [
+    -0.542,
+    0,
+    -1.034
+   ],
+   "bytes": 280244,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.4276
+  },
+  {
+   "base": "deer",
+   "kind": "tier",
+   "tri": 2098,
+   "s": [
+    0.55,
+    1.6,
+    1.65
+   ],
+   "min": [
+    -0.273,
+    0,
+    -0.823
+   ],
+   "bytes": 253964,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.3743
+  },
+  {
+   "base": "donkey",
+   "kind": "tier",
+   "tri": 2000,
+   "s": [
+    0.5,
+    1.7,
+    2.02
+   ],
+   "min": [
+    -0.251,
+    0,
+    -1.012
+   ],
+   "bytes": 258780,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.43
+  },
+  {
+   "base": "fox",
+   "kind": "tier",
+   "tri": 1848,
+   "s": [
+    0.32,
+    0.8,
+    1.68
+   ],
+   "min": [
+    -0.158,
+    0,
+    -0.84
+   ],
+   "bytes": 250476,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.3
+  },
+  {
+   "base": "horse",
+   "kind": "tier",
+   "tri": 2182,
+   "s": [
+    0.64,
+    2.2,
+    2.59
+   ],
+   "min": [
+    -0.322,
+    0,
+    -1.294
+   ],
+   "bytes": 272816,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.4561
+  },
+  {
+   "base": "horse_white",
+   "kind": "tier",
+   "tri": 2182,
+   "s": [
+    0.64,
+    2.2,
+    2.59
+   ],
+   "min": [
+    -0.322,
+    0,
+    -1.294
+   ],
+   "bytes": 271224,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.4561
+  },
+  {
+   "base": "husky",
+   "kind": "tier",
+   "tri": 1920,
+   "s": [
+    0.31,
+    1,
+    1.22
+   ],
+   "min": [
+    -0.156,
+    0,
+    -0.611
+   ],
+   "bytes": 237420,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.3142
+  },
+  {
+   "base": "shibainu",
+   "kind": "tier",
+   "tri": 1950,
+   "s": [
+    0.26,
+    0.75,
+    1.01
+   ],
+   "min": [
+    -0.13,
+    0,
+    -0.506
+   ],
+   "bytes": 230904,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.243
+  },
+  {
+   "base": "wolf",
+   "kind": "tier",
+   "tri": 1962,
+   "s": [
+    0.45,
+    1.15,
+    2.27
+   ],
+   "min": [
+    -0.227,
+    0,
+    -1.134
+   ],
+   "bytes": 254692,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "eat",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.4301
+  },
+  {
+   "base": "chick",
+   "kind": "tier",
+   "tri": 250,
+   "s": [
+    0.22,
+    0.4,
+    0.35
+   ],
+   "min": [
+    -0.111,
+    0,
+    -0.176
+   ],
+   "bytes": 28228,
+   "texNames": [],
+   "anim": [
+    "idle"
+   ],
+   "scale": 0.083
+  },
+  {
+   "base": "bird",
+   "kind": "tier",
+   "tri": 158,
+   "s": [
+    0.7,
+    0.38,
+    0.89
+   ],
+   "min": [
+    -0.35,
+    0,
+    -0.444
+   ],
+   "bytes": 19412,
+   "texNames": [],
+   "anim": [
+    "fly"
+   ],
+   "scale": 0.1459
+  },
+  {
+   "base": "dolphin",
+   "kind": "tier",
+   "tri": 440,
+   "s": [
+    0.86,
+    0.8,
+    2.4
+   ],
+   "min": [
+    -0.428,
+    0,
+    -1.2
+   ],
+   "bytes": 33316,
+   "texNames": [],
+   "anim": [
+    "swim"
+   ],
+   "scale": 0.2599
+  },
+  {
+   "base": "whale",
+   "kind": "tier",
+   "tri": 452,
+   "s": [
+    3.2,
+    2.56,
+    8
+   ],
+   "min": [
+    -1.601,
+    0,
+    -4
+   ],
+   "bytes": 31564,
+   "texNames": [],
+   "anim": [
+    "swim"
+   ],
+   "scale": 0.7883
+  },
+  {
+   "base": "fish1",
+   "kind": "tier",
+   "tri": 544,
+   "s": [
+    0.1,
+    0.23,
+    0.7
+   ],
+   "min": [
+    -0.05,
+    0,
+    -0.35
+   ],
+   "bytes": 36604,
+   "texNames": [],
+   "anim": [
+    "swim"
+   ],
+   "scale": 0.0873
+  },
+  {
+   "base": "fish2",
+   "kind": "tier",
+   "tri": 502,
+   "s": [
+    0.1,
+    0.46,
+    0.75
+   ],
+   "min": [
+    -0.048,
+    0,
+    -0.375
+   ],
+   "bytes": 32756,
+   "texNames": [],
+   "anim": [
+    "swim"
+   ],
+   "scale": 0.075
+  },
+  {
+   "base": "fish3",
+   "kind": "tier",
+   "tri": 686,
+   "s": [
+    0.07,
+    0.31,
+    0.6
+   ],
+   "min": [
+    -0.037,
+    0,
+    -0.3
+   ],
+   "bytes": 41384,
+   "texNames": [],
+   "anim": [
+    "swim"
+   ],
+   "scale": 0.0764
+  },
+  {
+   "base": "manta",
+   "kind": "tier",
+   "tri": 696,
+   "s": [
+    3.5,
+    0.48,
+    4.88
+   ],
+   "min": [
+    -1.75,
+    0,
+    -2.442
+   ],
+   "bytes": 46156,
+   "texNames": [],
+   "anim": [
+    "swim"
+   ],
+   "scale": 0.4172
+  },
+  {
+   "base": "reefshark",
+   "kind": "tier",
+   "tri": 644,
+   "s": [
+    0.97,
+    0.85,
+    2.6
+   ],
+   "min": [
+    -0.486,
+    0,
+    -1.3
+   ],
+   "bytes": 40744,
+   "texNames": [],
+   "anim": [
+    "swim"
+   ],
+   "scale": 0.164
+  },
+  {
+   "base": "shark",
+   "kind": "tier",
+   "tri": 6604,
+   "s": [
+    1.72,
+    1.52,
+    4.2
+   ],
+   "min": [
+    -0.858,
+    0,
+    -2.1
+   ],
+   "bytes": 283144,
+   "texNames": [
+    "shark_AtlasMaterial"
+   ],
+   "anim": [
+    "swim",
+    "run",
+    "attack"
+   ],
+   "scale": 0.7546
+  },
+  {
+   "base": "bat",
+   "kind": "tier",
+   "tri": 1046,
+   "s": [
+    0.37,
+    0.55,
+    0.58
+   ],
+   "min": [
+    -0.184,
+    0,
+    -0.291
+   ],
+   "bytes": 106524,
+   "texNames": [],
+   "anim": [
+    "fly",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.1349
+  },
+  {
+   "base": "dragon",
+   "kind": "tier",
+   "tri": 1344,
+   "s": [
+    2.3,
+    2.6,
+    2.79
+   ],
+   "min": [
+    -1.151,
+    0,
+    -1.394
+   ],
+   "bytes": 126884,
+   "texNames": [],
+   "anim": [
+    "fly",
+    "attack",
+    "hit",
+    "die"
+   ],
+   "scale": 0.6749
+  },
+  {
+   "base": "slime",
+   "kind": "tier",
+   "tri": 1440,
+   "s": [
+    1.41,
+    0.9,
+    1.17
+   ],
+   "min": [
+    -0.707,
+    0,
+    -0.586
+   ],
+   "bytes": 93344,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "attack",
+    "die"
+   ],
+   "scale": 0.462
+  }
+ ],
+ "textures": {
+  "shark_AtlasMaterial": {
+   "file": "assets/zoo/atlas-dd6b467c.webp"
+  }
+ },
+ "log": [],
+ "errors": []
+}

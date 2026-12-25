@@ -25,7 +25,7 @@ export function makeSpiel(R) {
     body(e) {
       const P = R.world, z = e.size, ph = e.phys, M = MATS[ph.m] || MATS.holz; let d;
       if (ph.s === 'ball') d = RAPIER.ColliderDesc.ball(Math.max(.05, Math.max(e.half.x, e.half.y, e.half.z) * z)).setTranslation(e.mid.x * z, e.mid.y * z, e.mid.z * z);
-      else { d = RAPIER.ColliderDesc.convexHull(R.geo(e).v) || null; if (!d) d = RAPIER.ColliderDesc.cuboid(Math.max(.02, e.half.x * z), Math.max(.02, e.half.y * z), Math.max(.02, e.half.z * z)).setTranslation(e.mid.x * z, e.mid.y * z, e.mid.z * z); }
+      else { const pts = R.geo(e).v; d = pts.length > 11 ? RAPIER.ColliderDesc.convexHull(pts) || null : null; if (!d) d = RAPIER.ColliderDesc.cuboid(Math.max(.02, e.half.x * z), Math.max(.02, e.half.y * z), Math.max(.02, e.half.z * z)).setTranslation(e.mid.x * z, e.mid.y * z, e.mid.z * z); }
       tq.setFromEuler(te.set(e.rx, e.yaw, e.rz, 'YXZ')); const vol = e.half.x * e.half.y * e.half.z * 8 * z * z * z + .01;
       const B = RAPIER.RigidBodyDesc.dynamic().setLinearDamping(ph.s === 'ball' ? .08 : .15).setAngularDamping(ph.s === 'ball' ? .12 : .4).setCcdEnabled(true).setGravityScale(M.gs ?? 1).setTranslation(e.pos.x, e.pos.y, e.pos.z).setRotation(tq);
       e.body = P.createRigidBody(B); d.setDensity(clamp(40 * M.d / vol, .02, 400)).setFriction(M.f).setRestitution(M.r);
@@ -78,8 +78,8 @@ export function makeSpiel(R) {
     /* ---- Abenteuer ---- */
     take(n, k = 1) { n = String(n).trim() || 'Ding'; S.bag.set(n, (S.bag.get(n) || 0) + k); R.hud(); },
     give(n, k) { n = String(n).trim(); const h = S.bag.get(n) || 0, g = k > 0 ? Math.min(h, k) : h; if (h - g > 0) S.bag.set(n, h - g); else S.bag.delete(n); R.hud(); return g; },
-    packBag() { return { bag: [...S.bag], score: R.score, gold: R.gold }; },
-    unpackBag(c) { S.bag = new Map(c.bag); R.score = c.score || 0; R.gold = c.gold || 0; R.hud(); },
+    packBag() { return { bag: [...S.bag], score: R.score, gold: R.gold, hand: R.wf.packe() }; },
+    unpackBag(c) { S.bag = new Map(c.bag); R.score = c.score || 0; R.gold = c.gold || 0; R.hud(); if (c.hand) R.queueT(.15, () => R.wf.auspacken(c.hand)); },
     has(n) { return S.bag.get(String(n).trim()) || 0; },
     /* Frage mit Antworten oder Tastenfeld: hält das Spiel an, bis geantwortet ist */
     open(html, keys) { if (R.vr) R.vr.close(); /* Pappbrille aus, sonst sieht man die Frage nicht */ const s = { done: false, v: 0 }; S.box = s; R.input.release(); R.state = 'pause'; R.ask = s; if (R.tt) R.tt.classList.remove('on'); const m = R.menu; m.innerHTML = html; m.classList.add('on', 'ask'); const b = m.querySelector('button'); b && b.focus({ preventScroll: true });
@@ -92,7 +92,7 @@ export function makeSpiel(R) {
     timer(a) { const k = 'wb-best-' + R.W.id; if (a === 's') { S.watch = { t0: R.time, run: true }; R.hud(); return; } if (!S.watch || !S.watch.run) return; const t = R.time - S.watch.t0; S.watch = { t, run: false }; let best = +localStorage.getItem(k) || 0;
       if (!best || t < best) { try { localStorage.setItem(k, String(t)); } catch { /* privat */ } R.title((best ? 'Neue Bestzeit! ' : 'Zeit: ') + fmt(t), 3); best = t; } else R.title('Zeit ' + fmt(t) + ' · Bestzeit ' + fmt(best), 3); S.best = best; R.hud(); },
     goal(v) { S.goals[v] = (S.goals[v] || 0) + 1; R.hud(); },
-    zip(t, w, v) { const P = R.paths[w]; if (!t || t !== R.player || t.zip || t.flyer || t.ball || !P || P.length < 2) return; const C = new THREE.CurvePath(); for (let i = 0; i < P.length - 1; i++) C.add(new THREE.LineCurve3(P[i], P[i + 1])); t.zip = { C, len: C.getLength(), u: 0, v }; R.sound('warp'); },
+    zip(t, w, v) { const P = R.paths[w]; if (!t || t !== R.player || t.zip || R.fz.im || t.flyer || t.ball || !P || P.length < 2) return; const C = new THREE.CurvePath(); for (let i = 0; i < P.length - 1; i++) C.add(new THREE.LineCurve3(P[i], P[i + 1])); t.zip = { C, len: C.getLength(), u: 0, v }; R.sound('warp'); },
     zipStep(e, dt) { const z = e.zip, I = R.input; z.u += z.v * dt / Math.max(.1, z.len); const end = z.u >= 1 || (R.state === 'play' && I.take('jump') && z.u > .05), p = z.C.getPointAt(Math.min(1, z.u)), d = z.C.getTangentAt(Math.min(1, z.u));
       R.place(e, p.x, p.y - e.half.y * 2 * e.size - .15, p.z); e.yaw = Math.atan2(d.x, d.z); e.ground = false; if (e.mix) R.anim(e, 'jump');
       if (end) { e.zip = null; e.vel.set(d.x * z.v * .5, 2, d.z * z.v * .5); e.boostT = .2; } },

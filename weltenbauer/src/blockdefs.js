@@ -1,14 +1,21 @@
 /* Alle Blöcke an einer Stelle: daraus entstehen Blockly-Blöcke, Werkzeugkasten und die Schnell-Einstellungen im Bau-Modus.
    s: hat = Kopfblock, st = Befehl, end = letzter Befehl, c = Klammer, num/bool/txt = Wert */
+import { MUSIK_NAMEN } from './musik.js';
 const N = (n, v, l) => ({ k: 'num', n, v, l }), T = (n, v, l) => ({ k: 'txt', n, v, l }), B = n => ({ k: 'bool', n }), S = n => ({ k: 'st', n });
 const F = (n, v, min, max, l, p = 0) => ({ k: 'fnum', n, v, min, max, l, p }), D = (n, o, l) => ({ k: 'dd', n, o, l }), O = (n, v, l, w = '') => ({ k: 'obj', n, v, l, w }), V = (n, l) => ({ k: 'var', n, l }), X = (n, v, l) => ({ k: 'ftxt', n, v, l }), C = n => ({ k: 'col', n, l: 'Farbe' }), W = n => ({ k: 'weg', n, l: 'Weg' });
+/* Musikstücke: dieselbe Liste wie unter „Welt“ (musik.js) */
+const MUSIKWAHL = [['aus', ''], ...Object.entries(MUSIK_NAMEN).map(([k, n]) => [n, k])];
 export const CATS = [
   ['ev', 'Ereignisse', '#E9A62C'], ['sp', 'Spielart', '#E2654F'], ['mo', 'Bewegung', '#4C8FE0'], ['ph', 'Physik', '#3F6FD1'], ['lo', 'Aussehen', '#9B6FD0'], ['so', 'Klang', '#CF63CF'],
-  ['co', 'Steuerung', '#E98A2C'], ['ga', 'Spiel', '#2DA68D'], ['se', 'Fühlen', '#3FA9C9'], ['op', 'Rechnen', '#5FB14B'], ['va', 'Variablen', '#E5762E']];
+  ['co', 'Steuerung', '#E98A2C'], ['ga', 'Spiel', '#2DA68D'], ['se', 'Fühlen', '#3FA9C9'], ['op', 'Rechnen', '#5FB14B'], ['va', 'Variablen', '#E5762E'],
+  ['wa', 'Waffen & Tragen', '#8A6A4F']];
+/* Waffenarten: Schlüssel wie in waffen-griff.js (ARTEN) */
+const WART = [['automatisch (passt zum Modell)', 'auto'], ['Pistole / Blaster', 'pistole'], ['Schnellfeuer', 'schnell'], ['Schrot (viele Kugeln)', 'schrot'], ['Laser (geht durch alles)', 'laser'], ['Rakete', 'rakete'], ['Granate', 'granate'], ['Zauber (findet sein Ziel)', 'zauber'], ['Feuer (brennt weiter)', 'feuer'], ['Eis (friert ein)', 'eis'], ['Wasser (schiebt weg)', 'wasser'], ['Bogen (halten = stärker)', 'bogen'], ['Armbrust', 'armbrust'], ['Schwert (Schwung)', 'schwert'], ['Dolch (schnell)', 'dolch'], ['Axt (langsam, stark)', 'axt'], ['Hammer (Druckwelle)', 'hammer'], ['Speer stechen', 'speer'], ['Speer werfen', 'speerwurf'], ['Wurfstern (kommt zurück)', 'stern'], ['einfach werfen', 'wurf']];
+const BRUCH = [['falle ich auseinander', 'teile'], ['explodiere ich', 'ex'], ['zersplittere ich', 'weg'], ['verbrenne ich', 'brenn'], ['falle ich nur um', 'nur']];
 const AXIS = [['nach vorne', 'f'], ['nach hinten', 'b'], ['nach links', 'l'], ['nach rechts', 'r'], ['nach oben', 'u'], ['nach unten', 'd']];
 export const KEYS = [['Leertaste', ' '], ['Pfeil hoch', 'ArrowUp'], ['Pfeil runter', 'ArrowDown'], ['Pfeil links', 'ArrowLeft'], ['Pfeil rechts', 'ArrowRight'], ['Aktion (E)', 'e'], ['F', 'f'], ['Q', 'q'], ['R', 'r'], ['1', '1'], ['2', '2'], ['3', '3']];
 export const SOUNDS = [['Münze', 'coin'], ['Sprung', 'jump'], ['Treffer', 'hit'], ['Explosion', 'boom'], ['Kraft', 'power'], ['Jubel', 'cheer'], ['Tür', 'door'], ['Schuss', 'shoot'], ['Zerbrechen', 'break'], ['Platsch', 'splash'], ['Teleport', 'warp'], ['Klick', 'click'], ['Fehler', 'lose'], ['Gong', 'gong']];
-const ANIM = [['stehen', 'idle'], ['gehen', 'walk'], ['rennen', 'run'], ['springen', 'jump'], ['angreifen', 'attack'], ['schießen', 'shoot'], ['getroffen', 'hit'], ['umfallen', 'die'], ['jubeln', 'cheer'], ['sitzen', 'sit'], ['benutzen', 'interact']];
+const ANIM = [['stehen', 'idle'], ['gehen', 'walk'], ['rennen', 'run'], ['springen', 'jump'], ['angreifen', 'attack'], ['schießen', 'shoot'], ['getroffen', 'hit'], ['umfallen', 'die'], ['schwimmen', 'swim'], ['tauchen', 'dive'], ['fliegen', 'fly'], ['fressen', 'eat'], ['jubeln', 'cheer'], ['sitzen', 'sit'], ['benutzen', 'interact']];
 export const DEFS = [
   /* Ereignisse */
   { t: 'e_start', c: 'ev', s: 'hat', m: ['▶ Wenn das Spiel startet'] },
@@ -30,12 +37,19 @@ export const DEFS = [
   { t: 'p_heli', c: 'sp', s: 'st', m: ['🚁 Ich bin der Hubschrauber', 'Tempo %1 Steigen %2', 'Waffe %3 Schaden %4'], a: [F('V', 10, 1, 50, 'Tempo', .5), F('U', 6, 1, 30, 'Steigen', .5), D('S', [['keine', '0'], ['Kanone', 'k'], ['Raketen', 'r']], 'Waffe'), F('D', 1, 0, 100, 'Schaden', 1)], tip: 'Schwebt auf der Stelle. Steuerkreuz fliegt, Leertaste steigt, Umschalt oder C sinkt.' },
   { t: 'p_strat', c: 'sp', s: 'st', m: ['🏰 Strategie-Ansicht von oben', 'Höhe %1 Startgold %2'], a: [F('H', 24, 8, 80, 'Kamerahöhe', 1), F('G', 100, 0, 99999, 'Startgold', 10)], tip: 'Kamera verschieben und zoomen, Bauplätze antippen, Einheiten auswählen und losschicken.' },
   { t: 'b_enemy', c: 'sp', s: 'end', m: ['👾 Ich bin ein Gegner: %1', 'Tempo %2 sieht %3 m weit', 'Leben %4 Schaden %5'], a: [D('A', [['läuft hin und her', 'p'], ['jagt den Spieler', 'j'], ['schießt auf den Spieler', 's'], ['fliegt und schießt', 'f']], 'Verhalten'), F('V', 2.5, 0, 30, 'Tempo', .5), F('S', 12, 1, 100, 'Sichtweite', 1), F('H', 1, 1, 9999, 'Leben', 1), F('D', 1, 0, 99, 'Schaden', 1)] },
+  { t: 'b_tier', c: 'sp', s: 'end', m: ['🐾 Ich bewege mich frei: %1', 'Umkreis %2 Tempo %3', 'Höhe oder Tiefe %4'], a: [D('A', [['wie es zu mir passt', 'a'], ['laufe', 'l'], ['schwimme', 's'], ['fliege', 'f'], ['renne weg vor der Spielfigur', 'x'], ['folge der Spielfigur', 'g'], ['bleibe ruhig stehen', 'b'], ['sitze und fliege weg, wenn jemand kommt', 'w']], 'Bewegung'), F('R', 0, 0, 60, 'Umkreis in m (0 = passend)', 1), F('V', 0, 0, 30, 'Tempo (0 = passend)', .5), F('H', 0, 0, 60, 'Höhe über dem Boden oder Tiefe unter Wasser (0 = passend)', .5)], tip: 'Für alle Tiere. Sie weichen Hindernissen aus: Landtiere bleiben am Boden, Fische unter Wasser, Vögel in der Luft. Bei 0 sucht das Tier selbst aus.' },
+  { t: 'b_jagd', c: 'sp', s: 'end', m: ['🦈 Ich jage %1: %2', 'Tempo %3 sehe %4 m weit', 'Leben %5 Schaden %6'], a: [O('O', '@player', 'Wen'), D('A', [['schwimme oder fliege hinterher', 'j'], ['bleibe hier und schlage zu', 's']], 'Jagd'), F('V', 5, 0, 30, 'Tempo', .5), F('S', 18, 1, 100, 'Sichtweite', 1), F('H', 3, 1, 9999, 'Leben', 1), F('D', 1, 0, 99, 'Schaden', 1)], tip: 'Haie jagen nur, wer im Wasser oder im Boot ist. Am Strand bist du sicher. „Schlage zu“ passt zur Riesenkrake.' },
   { t: 'b_racer', c: 'sp', s: 'end', m: ['🏁 Ich fahre selbst auf Weg %1', 'Tempo %2'], a: [W('W'), F('V', 17, 1, 80, 'Tempo', .5)] },
   { t: 'b_tower', c: 'sp', s: 'end', m: ['🗼 Ich bin ein Turm', 'Reichweite %1 Schaden %2', 'Schüsse pro Sekunde %3 Art %4', 'Ziel %5'], a: [F('R', 10, 1, 60, 'Reichweite', 1), F('D', 1, 0, 999, 'Schaden', 1), F('T', 1, .1, 20, 'Schüsse pro Sekunde', .1), D('A', [['Pfeil', 'p'], ['Kanonenkugel', 'k'], ['Zauber (bremst)', 'z']], 'Art'), D('Z', [['vorderster', 'f'], ['stärkster', 's'], ['nächster', 'n']], 'Ziel')], tip: 'Kanonenkugeln treffen keine fliegenden Gegner. Gebaute Türme antippen: verbessern, Ziel wählen, verkaufen.' },
   { t: 'b_unit', c: 'sp', s: 'end', m: ['🛡 Ich bin eine Einheit zum Befehlen', 'Tempo %1 Schaden %2 Leben %3'], a: [F('V', 4, .5, 20, 'Tempo', .5), F('D', 1, 0, 99, 'Schaden', 1), F('H', 5, 1, 999, 'Leben', 1)] },
   { t: 'b_site', c: 'sp', s: 'st', m: ['🔨 Bauplatz: %1 für %2 Gold', 'oder %3 für %4 Gold', 'oder %5 für %6 Gold'], a: [O('O1', '', 'Bauwerk 1', 'none'), F('G1', 50, 0, 99999, 'Preis 1', 5), O('O2', '', 'Bauwerk 2', 'none'), F('G2', 80, 0, 99999, 'Preis 2', 5), O('O3', '', 'Bauwerk 3', 'none'), F('G3', 120, 0, 99999, 'Preis 3', 5)], tip: 'Die Bauwerke sind Vorlagen-Objekte irgendwo in der Welt. Am besten dort „als Vorlage verstecken“.' },
   { t: 'b_wave', c: 'sp', s: 'st', m: ['🌊 Welle: %1 × %2 auf Weg %3', 'alle %4 Sekunden, Tempo %5', 'Flughöhe %6'], a: [F('N', 5, 1, 200, 'Anzahl', 1), O('O', '', 'Gegner', 'none'), W('W'), F('T', 1.5, .1, 60, 'Abstand in Sekunden', .1), F('V', 2, .2, 30, 'Tempo', .1), F('H', 0, 0, 40, 'Flughöhe (0 = läuft)', .5)] },
   { t: 'b_next', c: 'sp', s: 'st', m: ['⏭ warte auf die nächste Welle', 'höchstens %1 Sekunden'], a: [F('S', 15, 1, 600, 'Wartezeit', 1)], tip: 'Zeigt den Knopf „Nächste Welle“ mit Countdown und zählt die Wellen. Wer früher startet, bekommt die übrige Zeit als Gold.' },
+  { t: 'p_ship', c: 'sp', s: 'st', m: ['⛵ Ich bin das Schiff', 'Tempo %1 Lenkung %2', 'Kanonen %3 Schaden %4'], a: [F('V', 9, 1, 40, 'Tempo', .5), F('L', .8, .1, 4, 'Lenkung', .1), D('S', [['keine', '0'], ['ja', 'k']], 'Kanonen'), F('D', 2, 0, 100, 'Schaden', 1)], tip: 'Fährt auf dem Wasser, schaukelt und legt sich in die Kurve. An Land und an Felsen bleibt es hängen. Schalte unter „Welt“ das Wasser ein.' },
+  { t: 'p_space', c: 'sp', s: 'st', m: ['🚀 Ich bin das Raumschiff', 'Tempo %1 Wendigkeit %2', 'Waffe %3 Schaden %4'], a: [F('V', 18, 2, 80, 'Tempo', 1), F('L', 1.7, .3, 5, 'Wendigkeit', .1), D('S', [['keine', '0'], ['Laser', 'k'], ['Raketen', 'r']], 'Waffe'), F('D', 1, 0, 100, 'Schaden', 1)], tip: 'Schwebt, wenn du loslässt. Vor und zurück gibt Schub, Leertaste steigt, C sinkt, Umschalt ist der Turbo.' },
+  { t: 'p_tier', c: 'sp', s: 'st', m: ['🐾 Ich bin das Tier: %1', 'Tempo %2', 'Angriff %3 Schaden %4'], a: [D('A', [['wie es zu mir passt', 'a'], ['laufe', 'l'], ['schwimme und tauche', 's'], ['fliege', 'f']], 'Bewegung'), F('V', 7, 1, 40, 'Tempo', .5), D('S', [['keiner', '0'], ['zubeißen', 'm'], ['Feuer spucken', 's']], 'Angriff'), F('D', 1, 0, 100, 'Schaden', 1)], tip: 'Du steuerst das Tier. Leertaste: springen, auftauchen oder steigen. C: abtauchen oder landen. Umschalt: schnell.' },
+  { t: 'b_ein', c: 'sp', s: 'st', m: ['🚪 Man kann in mich einsteigen', '%1 Die Figur %2'], a: [D('A', [['beim Berühren', 'b'], ['mit Taste X', 'x']], 'Einsteigen'), D('F', [['automatisch', 'a'], ['steht drauf', 'o'], ['sitzt drauf', 's'], ['ist nicht zu sehen', 'u']], 'Die Figur')], tip: 'Kommt zu einem Spielfigur-Block wie „Ich bin das Schiff“. Erst wenn deine Figur einsteigt, steuerst du dieses Objekt. Mit X oder dem Knopf steigst du wieder aus.' },
+  { t: 'b_weg', c: 'mo', s: 'st', m: ['🛤 bewege mich auf %1', '%2 Tempo %3'], a: [W('W'), D('L', [['im Kreis', 'r'], ['hin und zurück', 'h'], ['einmal', 'o']], 'Ablauf'), F('V', 3, .1, 60, 'Tempo', .5)], tip: 'Die Höhe geht von allein: Schiffe bleiben auf dem Wasser, Flieger in der Luft, alles andere am Boden. Den Weg zeichnest du mit „Auf einem Weg bewegen“ in der Auswahl.' },
   { t: 'b_path', c: 'sp', s: 'st', m: ['gehe den Weg %1 entlang, Tempo %2', '%3 Höhe %4 Kurven %5'], a: [W('W'), F('V', 3, .1, 60, 'Tempo', .5), D('L', [['einmal', 'o'], ['im Kreis', 'r'], ['hin und zurück', 'h']], 'Ablauf'), D('H', [['am Boden', 'b'], ['wie die Wegpunkte', 'h']], 'Höhe'), D('R', [['eckig', 'e'], ['weich', 'w']], 'Kurven')], tip: 'Wegpunkte setzt du mit dem Objekt „Wegpunkt“ (System). Mit „Anheben“ bekommt ein Wegpunkt Höhe.' },
   /* Bewegung */
   { t: 'm_move', c: 'mo', s: 'st', m: ['bewege mich %1 m %2 in %3 s'], a: [N('M', 2, 'Meter'), D('D', AXIS, 'Richtung'), N('S', 1, 'Sekunden')] },
@@ -67,10 +81,11 @@ export const DEFS = [
   { t: 'l_anim', c: 'lo', s: 'st', m: ['spiele Bewegung %1'], a: [D('A', ANIM, 'Bewegung')] },
   { t: 'l_rotor', c: 'lo', s: 'st', m: ['drehe Propeller und Rotoren mit %1 Umdrehungen pro Sekunde'], a: [N('U', 6, 'Umdrehungen pro Sekunde')], tip: 'Für Flugzeug, Hubschrauber und Modelle mit Teilen namens „rotor“ oder „prop“.' },
   { t: 'l_fx', c: 'lo', s: 'st', m: ['Effekt %1'], a: [D('A', [['Funkeln', 'spark'], ['Explosion', 'boom'], ['Rauch', 'smoke'], ['Konfetti', 'konfetti']], 'Effekt')] },
+  { t: 'l_lava', c: 'lo', s: 'st', m: ['🌋 %1 breitet sich hier aus', 'Umkreis %2 m in %3 s'], a: [D('A', [['Lava', '7'], ['Eis', '11'], ['Schnee', '4'], ['Wiese', '0'], ['Blumenwiese', '12'], ['Sumpf', '36'], ['verfluchter Boden', '37'], ['Abkühlen: Lava wird Stein', 'kalt'], ['alter Boden kommt zurück', 'alt']], 'Boden'), F('R', 8, 1, 60, 'Umkreis', 1), F('S', 10, 0, 600, 'Sekunden', 1)], tip: 'Fließt von mir aus los, bergab schneller als bergauf. Nur im Spiel, deine gebaute Welt bleibt, wie sie ist. Ob Lava ein Herz kostet, stellst du unter „Gelände“ ein.' },
   /* Klang */
   { t: 's_play', c: 'so', s: 'st', m: ['spiele Klang %1'], a: [D('A', SOUNDS, 'Klang')] },
   { t: 's_own', c: 'so', s: 'st', m: ['🎤 spiele meine Aufnahme %1'], a: [{ k: 'snd', n: 'A', v: '', l: 'Aufnahme' }], tip: 'Aufnehmen kannst du unter „Welt“ bei „Eigene Klänge“.' },
-  { t: 's_music', c: 'so', s: 'st', m: ['Musik %1'], a: [D('A', [['aus', ''], ['Heiter', 'heiter'], ['Abenteuer', 'abenteuer'], ['Tempo', 'tempo'], ['Geheimnis', 'geheim']], 'Musik')] },
+  { t: 's_music', c: 'so', s: 'st', m: ['Musik %1'], a: [D('A', MUSIKWAHL, 'Musik')] },
   /* Steuerung */
   { t: 'c_wait', c: 'co', s: 'st', m: ['warte %1 Sekunden'], a: [N('S', 1, 'Sekunden')] },
   { t: 'c_rep', c: 'co', s: 'c', m: ['wiederhole %1 mal', '%2'], a: [N('N', 10, 'Anzahl'), S('DO')] },
@@ -130,10 +145,26 @@ export const DEFS = [
   { t: 'v_set', c: 'va', s: 'st', m: ['setze %1 auf %2'], a: [V('V', 'Variable'), N('N', 0, 'Wert')] },
   { t: 'v_add', c: 'va', s: 'st', m: ['ändere %1 um %2'], a: [V('V', 'Variable'), N('N', 1, 'Wert')] },
   { t: 'v_get', c: 'va', s: 'num', m: ['%1'], a: [V('V', 'Variable')] },
-  { t: 'v_show', c: 'va', s: 'st', m: ['%2 %1 auf dem Bildschirm'], a: [V('V', 'Variable'), D('A', [['zeige', '1'], ['verstecke', '0']], 'Anzeige')] }
+  { t: 'v_show', c: 'va', s: 'st', m: ['%2 %1 auf dem Bildschirm'], a: [V('V', 'Variable'), D('A', [['zeige', '1'], ['verstecke', '0']], 'Anzeige')] },
+  /* Waffen & Tragen */
+  { t: 'e_hand', c: 'wa', s: 'hat', m: ['Wenn ich in die Hand genommen werde'] },
+  { t: 'e_use', c: 'wa', s: 'hat', m: ['Wenn ich benutzt werde'] },
+  { t: 'w_trag', c: 'wa', s: 'st', m: ['✋ man kann mich in die Hand nehmen'], tip: 'Taste E oder der Knopf „nehmen“. Mit Q weglegen, beim Laufen werfen.' },
+  { t: 'w_waffe', c: 'wa', s: 'st', m: ['⚔️ Ich bin eine Waffe: %1', 'Schaden %2'], a: [D('A', WART, 'Waffenart'), F('D', 0, 0, 100, 'Schaden (0 = passend zur Art)', .5)], tip: 'Aufheben mit E, benutzen mit der Angriffstaste. Schaden 0 nimmt den üblichen Wert der Waffenart.' },
+  { t: 'w_nimm', c: 'wa', s: 'st', m: ['%1 nimmt %2 in die Hand'], a: [O('O', '@player', 'Wer'), O('W', '@me', 'Was')], tip: 'Hat schon jemand anderes den Gegenstand, gibt es eine Kopie.' },
+  { t: 'w_hol', c: 'wa', s: 'st', m: ['hole mir die nächste Waffe, höchstens %1 m weit'], a: [F('R', 15, 1, 200, 'Wie weit suchen', 1)] },
+  { t: 'w_los', c: 'wa', s: 'st', m: ['%1 lässt los'], a: [O('O', '@player', 'Wer')] },
+  { t: 'w_wurf', c: 'wa', s: 'st', m: ['%1 wirft, was in der Hand ist, Kraft %2'], a: [O('O', '@me', 'Wer'), F('K', 11, 1, 40, 'Wurfkraft', 1)] },
+  { t: 'w_nutz', c: 'wa', s: 'st', m: ['%1 benutzt die Waffe'], a: [O('O', '@me', 'Wer')] },
+  { t: 'w_leben', c: 'wa', s: 'st', m: ['🧱 Ich halte %1 Treffer aus, dann %2', 'Umkreis der Explosion %3 m'], a: [F('N', 3, 1, 999, 'Leben', 1), D('A', BRUCH, 'Wenn ich kaputtgehe'), F('R', 4, 1, 20, 'Umkreis der Explosion', .5)] },
+  { t: 'w_kaputt', c: 'wa', s: 'end', m: ['jetzt %1'], a: [D('A', BRUCH, 'Was passiert')] },
+  { t: 'f_haelt', c: 'wa', s: 'bool', m: ['hält %1 gerade %2?'], a: [O('O', '@player', 'Wer'), O('W', '@me', 'Was', 'any')] },
+  { t: 'f_inhand', c: 'wa', s: 'bool', m: ['bin ich in der Hand?'] }
 ];
-/* Einfach-Modus: diese Blöcke sind am Anfang zu sehen, der Rest im Profi-Modus */
-export const EASY = new Set(['e_start', 'e_touch', 'e_click', 'e_key', 'p_jump', 'b_enemy', 'm_move', 'm_turn', 'm_jump', 'm_spin', 'l_say', 'l_show', 'l_col', 's_play', 's_own', 'c_wait', 'c_rep', 'c_ever', 'g_score', 'g_live', 'g_win']);
+/* Drei Stufen: „basic“ (wenige Blöcke zum Anfangen), „einfach“ (alle Bausteine wie in Scratch, ohne fertige Verhalten und Spezialblöcke), „profi“ (alles) */
+export const BASIC = new Set(['e_start', 'e_touch', 'e_click', 'e_key', 'm_move', 'm_turn', 'm_jump', 'b_weg', 'l_say', 'l_show', 'l_col', 's_play', 's_own', 'c_wait', 'c_rep', 'c_ever', 'g_score', 'g_win']);
+const SCRATCH = new Set(['ev', 'mo', 'lo', 'so', 'co', 'se', 'op', 'va']), EXTRA = new Set(['l_code', 'l_rotor', 'm_fly', 'm_tilt', 'm_solid', 'f_has', 'f_bag']), SPIEL = new Set(['g_score', 'g_live', 'g_hurt', 'g_hp', 'g_win', 'g_lose']);
+export const inStufe = (d, stufe) => stufe === 'profi' || (stufe === 'basic' ? BASIC.has(d.t) : SCRATCH.has(d.c) ? !EXTRA.has(d.t) : SPIEL.has(d.t));
 export const DEF = Object.fromEntries(DEFS.map(d => [d.t, d]));
 export const catColor = c => CATS.find(x => x[0] === c)[2];
 

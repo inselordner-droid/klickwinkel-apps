@@ -1,0 +1,1111 @@
+{
+ "pack": "werkstatt",
+ "items": [
+  {
+   "base": "anvil",
+   "kind": "static",
+   "tri": 316,
+   "s": [
+    0.97,
+    0.48,
+    0.45
+   ],
+   "min": [
+    -0.543,
+    0,
+    -0.225
+   ],
+   "bytes": 9556,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "axe",
+   "kind": "static",
+   "tri": 508,
+   "s": [
+    0.37,
+    0.63,
+    0.14
+   ],
+   "min": [
+    -0.256,
+    -0.171,
+    -0.067
+   ],
+   "bytes": 13820,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "blueprint",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    0.89,
+    0.11,
+    0.88
+   ],
+   "min": [
+    -0.447,
+    0,
+    -0.438
+   ],
+   "bytes": 6556,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "blueprint_stacked",
+   "kind": "static",
+   "tri": 384,
+   "s": [
+    1.27,
+    0.16,
+    1.05
+   ],
+   "min": [
+    -0.643,
+    0,
+    -0.526
+   ],
+   "bytes": 16984,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "bucket_metal",
+   "kind": "static",
+   "tri": 466,
+   "s": [
+    0.55,
+    0.69,
+    0.48
+   ],
+   "min": [
+    -0.274,
+    0,
+    -0.24
+   ],
+   "bytes": 12004,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "chisel",
+   "kind": "static",
+   "tri": 214,
+   "s": [
+    0.09,
+    0.65,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 7060,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "compass_base",
+   "kind": "static",
+   "tri": 1320,
+   "s": [
+    0.34,
+    0.16,
+    0.42
+   ],
+   "min": [
+    -0.172,
+    -0.083,
+    -0.224
+   ],
+   "bytes": 34080,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "drafting_compass",
+   "kind": "static",
+   "tri": 1144,
+   "s": [
+    0.28,
+    0.51,
+    0.11
+   ],
+   "min": [
+    -0.137,
+    0,
+    -0.053
+   ],
+   "bytes": 34824,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "file",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 8020,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "grindstone",
+   "kind": "static",
+   "tri": 1114,
+   "s": [
+    1.16,
+    0.93,
+    1.36
+   ],
+   "min": [
+    -0.42,
+    0,
+    -0.66
+   ],
+   "bytes": 31044,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "hammer",
+   "kind": "static",
+   "tri": 396,
+   "s": [
+    0.33,
+    0.49,
+    0.2
+   ],
+   "min": [
+    -0.163,
+    -0.135,
+    -0.098
+   ],
+   "bytes": 9768,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "handdrill",
+   "kind": "static",
+   "tri": 898,
+   "s": [
+    0.26,
+    0.75,
+    0.1
+   ],
+   "min": [
+    -0.052,
+    0,
+    -0.052
+   ],
+   "bytes": 19856,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "handplane",
+   "kind": "static",
+   "tri": 650,
+   "s": [
+    0.24,
+    0.2,
+    0.64
+   ],
+   "min": [
+    -0.119,
+    -0.006,
+    -0.317
+   ],
+   "bytes": 15684,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "journal_closed",
+   "kind": "static",
+   "tri": 657,
+   "s": [
+    0.23,
+    0.47,
+    0.34
+   ],
+   "min": [
+    -0.115,
+    -0.264,
+    -0.088
+   ],
+   "bytes": 19624,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "journal_open",
+   "kind": "static",
+   "tri": 539,
+   "s": [
+    0.56,
+    0.44,
+    0.21
+   ],
+   "min": [
+    -0.282,
+    -0.251,
+    -0.044
+   ],
+   "bytes": 15424,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "knife",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    0.17,
+    0.78,
+    0.09
+   ],
+   "min": [
+    -0.127,
+    -0.141,
+    -0.045
+   ],
+   "bytes": 7572,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "lantern",
+   "kind": "static",
+   "tri": 772,
+   "s": [
+    0.45,
+    0.66,
+    0.45
+   ],
+   "min": [
+    -0.226,
+    0,
+    -0.226
+   ],
+   "bytes": 20796,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "magnifying_glass",
+   "kind": "static",
+   "tri": 570,
+   "s": [
+    0.28,
+    0.57,
+    0.07
+   ],
+   "min": [
+    -0.139,
+    -0.131,
+    -0.038
+   ],
+   "bytes": 14988,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "mallet",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    0.39,
+    0.59,
+    0.26
+   ],
+   "min": [
+    -0.193,
+    -0.135,
+    -0.13
+   ],
+   "bytes": 10660,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "map",
+   "kind": "static",
+   "tri": 596,
+   "s": [
+    1.16,
+    0.21,
+    0.73
+   ],
+   "min": [
+    -0.582,
+    -0.002,
+    -0.368
+   ],
+   "bytes": 14952,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "map_empty",
+   "kind": "static",
+   "tri": 596,
+   "s": [
+    1.16,
+    0.21,
+    0.73
+   ],
+   "min": [
+    -0.582,
+    -0.002,
+    -0.368
+   ],
+   "bytes": 14964,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "map_rolled",
+   "kind": "static",
+   "tri": 348,
+   "s": [
+    0.14,
+    0.14,
+    0.73
+   ],
+   "min": [
+    -0.073,
+    -0.072,
+    -0.361
+   ],
+   "bytes": 7888,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "nail",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    0.1,
+    0.18,
+    0.1
+   ],
+   "min": [
+    -0.048,
+    -0.101,
+    -0.048
+   ],
+   "bytes": 2936,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pencil_a_long",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.05,
+    0.38,
+    0.06
+   ],
+   "min": [
+    -0.026,
+    -0.193,
+    -0.03
+   ],
+   "bytes": 2916,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pencil_a_short",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.05,
+    0.23,
+    0.06
+   ],
+   "min": [
+    -0.026,
+    -0.133,
+    -0.03
+   ],
+   "bytes": 2920,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pencil_b_long",
+   "kind": "static",
+   "tri": 268,
+   "s": [
+    0.07,
+    0.39,
+    0.07
+   ],
+   "min": [
+    -0.034,
+    -0.193,
+    -0.034
+   ],
+   "bytes": 8676,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pencil_b_short",
+   "kind": "static",
+   "tri": 268,
+   "s": [
+    0.07,
+    0.24,
+    0.07
+   ],
+   "min": [
+    -0.034,
+    -0.133,
+    -0.034
+   ],
+   "bytes": 8680,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "pickaxe",
+   "kind": "static",
+   "tri": 508,
+   "s": [
+    0.87,
+    0.83,
+    0.13
+   ],
+   "min": [
+    -0.435,
+    -0.135,
+    -0.063
+   ],
+   "bytes": 13292,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rope_bundle_a",
+   "kind": "static",
+   "tri": 1248,
+   "s": [
+    0.84,
+    0.15,
+    0.32
+   ],
+   "min": [
+    -0.416,
+    -0.072,
+    -0.159
+   ],
+   "bytes": 20436,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "rope_bundle_b",
+   "kind": "static",
+   "tri": 826,
+   "s": [
+    0.64,
+    0.14,
+    0.57
+   ],
+   "min": [
+    -0.325,
+    0.003,
+    -0.294
+   ],
+   "bytes": 14744,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "saw",
+   "kind": "static",
+   "tri": 512,
+   "s": [
+    0.81,
+    0.34,
+    0.08
+   ],
+   "min": [
+    -0.733,
+    -0.171,
+    -0.031
+   ],
+   "bytes": 15596,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "scissors",
+   "kind": "static",
+   "tri": 780,
+   "s": [
+    0.27,
+    0.72,
+    0.04
+   ],
+   "min": [
+    -0.137,
+    0,
+    -0.028
+   ],
+   "bytes": 17716,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screw_a",
+   "kind": "static",
+   "tri": 240,
+   "s": [
+    0.1,
+    0.18,
+    0.1
+   ],
+   "min": [
+    -0.048,
+    -0.101,
+    -0.048
+   ],
+   "bytes": 7332,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screw_b",
+   "kind": "static",
+   "tri": 264,
+   "s": [
+    0.1,
+    0.18,
+    0.1
+   ],
+   "min": [
+    -0.048,
+    -0.101,
+    -0.048
+   ],
+   "bytes": 8084,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_a_long",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    0.09,
+    0.51,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 6536,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_a_long_color",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    0.09,
+    0.51,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 6548,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_a_short",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    0.09,
+    0.42,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 6536,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_a_short_color",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    0.09,
+    0.42,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 6548,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_b_long",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    0.09,
+    0.51,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 7272,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_b_long_color",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    0.09,
+    0.51,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 7284,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_b_short",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    0.09,
+    0.43,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 7144,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "screwdriver_b_short_color",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    0.09,
+    0.43,
+    0.09
+   ],
+   "min": [
+    -0.045,
+    -0.111,
+    -0.045
+   ],
+   "bytes": 7156,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "shovel",
+   "kind": "static",
+   "tri": 810,
+   "s": [
+    0.32,
+    0.95,
+    0.09
+   ],
+   "min": [
+    -0.161,
+    0,
+    -0.045
+   ],
+   "bytes": 18120,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "tongs",
+   "kind": "static",
+   "tri": 340,
+   "s": [
+    0.25,
+    0.77,
+    0.12
+   ],
+   "min": [
+    -0.123,
+    0,
+    -0.059
+   ],
+   "bytes": 9852,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "torch",
+   "kind": "static",
+   "tri": 474,
+   "s": [
+    0.13,
+    0.7,
+    0.14
+   ],
+   "min": [
+    -0.063,
+    -0.135,
+    -0.069
+   ],
+   "bytes": 11516,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "torch_burnt",
+   "kind": "static",
+   "tri": 474,
+   "s": [
+    0.13,
+    0.7,
+    0.14
+   ],
+   "min": [
+    -0.063,
+    -0.135,
+    -0.069
+   ],
+   "bytes": 11528,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "trowel",
+   "kind": "static",
+   "tri": 242,
+   "s": [
+    0.11,
+    0.85,
+    0.3
+   ],
+   "min": [
+    -0.068,
+    -0.141,
+    -0.152
+   ],
+   "bytes": 7480,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wrench_a",
+   "kind": "static",
+   "tri": 356,
+   "s": [
+    0.16,
+    0.49,
+    0.07
+   ],
+   "min": [
+    -0.079,
+    -0.246,
+    -0.033
+   ],
+   "bytes": 10584,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  },
+  {
+   "base": "wrench_b",
+   "kind": "static",
+   "tri": 212,
+   "s": [
+    0.16,
+    0.49,
+    0.05
+   ],
+   "min": [
+    -0.079,
+    -0.246,
+    -0.025
+   ],
+   "bytes": 7160,
+   "texNames": [
+    "tools"
+   ],
+   "scale": 0.6,
+   "dir": "Assets/gltf",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "tools": {
+   "file": "assets/werkstatt/tools.webp",
+   "bytes": 23308,
+   "lossless": true,
+   "px": 1024
+  },
+  "tools_blueprint": {
+   "file": "assets/werkstatt/tools-blueprint.webp",
+   "bytes": 16000,
+   "lossless": true,
+   "px": 512
+  },
+  "tools_map": {
+   "file": "assets/werkstatt/tools-map.webp",
+   "bytes": 18336,
+   "lossless": true,
+   "px": 512
+  },
+  "tools_map_empty": {
+   "file": "assets/werkstatt/tools-map-empty.webp",
+   "bytes": 390,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

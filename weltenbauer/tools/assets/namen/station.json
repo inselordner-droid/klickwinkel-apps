@@ -1,0 +1,487 @@
+{
+ "balcony-floor": [
+  "Balkonboden U-Form",
+  "weltraum",
+  "balkon boden station plattform raumstation"
+ ],
+ "balcony-floor-center": [
+  "Balkonboden gerade",
+  "weltraum",
+  "balkon boden station plattform raumstation"
+ ],
+ "balcony-floor-corner": [
+  "Balkonboden Ecke",
+  "weltraum",
+  "balkon boden ecke station raumstation"
+ ],
+ "balcony-rail": [
+  "Balkongeländer U-Form",
+  "weltraum",
+  "balkon geländer station raumstation"
+ ],
+ "balcony-rail-center": [
+  "Balkongeländer gerade",
+  "weltraum",
+  "balkon geländer station raumstation"
+ ],
+ "balcony-rail-corner": [
+  "Balkongeländer Ecke",
+  "weltraum",
+  "balkon geländer ecke station raumstation"
+ ],
+ "bed-double": [
+  "Doppelbett",
+  "moebel",
+  "bett schlafen doppelbett kissen raumstation"
+ ],
+ "bed-double-cover": [
+  "Decke für Doppelbett",
+  "moebel",
+  "decke bett schlafen gelb raumstation"
+ ],
+ "bed-single": [
+  "Einzelbett",
+  "moebel",
+  "bett schlafen einzelbett kissen raumstation"
+ ],
+ "bed-single-cover": [
+  "Decke für Einzelbett",
+  "moebel",
+  "decke bett schlafen gelb raumstation"
+ ],
+ "chair": [
+  "Stuhl gelb",
+  "moebel",
+  "stuhl sitz sessel raumstation"
+ ],
+ "chair-armrest": [
+  "Stuhl mit Armlehnen",
+  "moebel",
+  "stuhl sitz sessel armlehne raumstation"
+ ],
+ "chair-armrest-headrest": [
+  "Stuhl Armlehnen Kopfstütze",
+  "moebel",
+  "stuhl sitz sessel armlehne kopfstütze"
+ ],
+ "chair-cushion": [
+  "Sitz mit Rahmen",
+  "moebel",
+  "stuhl sitz sessel rahmen raumstation"
+ ],
+ "chair-cushion-headrest": [
+  "Sitz mit Rahmen und Kopfstütze",
+  "moebel",
+  "stuhl sitz sessel rahmen kopfstütze"
+ ],
+ "chair-headrest": [
+  "Stuhl mit Kopfstütze",
+  "moebel",
+  "stuhl sitz sessel kopfstütze raumstation"
+ ],
+ "computer": [
+  "Computer klein",
+  "moebel",
+  "computer bildschirm monitor tastatur raumstation"
+ ],
+ "computer-screen": [
+  "Computer mit großem Bildschirm",
+  "moebel",
+  "computer bildschirm monitor groß raumstation"
+ ],
+ "computer-system": [
+  "Computerzentrale",
+  "moebel",
+  "computer zentrale steuerung bildschirm raumstation"
+ ],
+ "computer-wide": [
+  "Computer breit",
+  "moebel",
+  "computer bildschirm monitor breit raumstation"
+ ],
+ "container": [
+  "Behälter rund",
+  "weltraum",
+  "behälter container tonne fass raumstation"
+ ],
+ "container-flat": [
+  "Behälter liegend",
+  "weltraum",
+  "behälter container tonne liegend raumstation"
+ ],
+ "container-flat-open": [
+  "Behälter liegend offen",
+  "weltraum",
+  "behälter container tonne offen raumstation"
+ ],
+ "container-tall": [
+  "Behälter hoch",
+  "weltraum",
+  "behälter container tonne hoch raumstation"
+ ],
+ "container-wide": [
+  "Behälter breit",
+  "weltraum",
+  "behälter container tonne breit raumstation"
+ ],
+ "display-wall": [
+  "Wandbildschirm",
+  "weltraum",
+  "bildschirm wand display monitor raumstation"
+ ],
+ "display-wall-wide": [
+  "Wandbildschirm breit",
+  "weltraum",
+  "bildschirm wand display monitor breit"
+ ],
+ "door-double": [
+  "Doppeltür-Rahmen",
+  "weltraum",
+  "tür doppeltür rahmen eingang raumstation"
+ ],
+ "door-double-closed": [
+  "Doppeltür geschlossen",
+  "weltraum",
+  "tür doppeltür geschlossen raumstation"
+ ],
+ "door-double-half": [
+  "Doppeltür halb offen",
+  "weltraum",
+  "tür doppeltür halb offen raumstation"
+ ],
+ "door-single": [
+  "Tür-Rahmen",
+  "weltraum",
+  "tür rahmen eingang raumstation"
+ ],
+ "door-single-closed": [
+  "Tür geschlossen",
+  "weltraum",
+  "tür geschlossen raumstation"
+ ],
+ "door-single-half": [
+  "Tür halb offen",
+  "weltraum",
+  "tür halb offen raumstation"
+ ],
+ "floor": [
+  "Bodenplatte glatt",
+  "weltraum",
+  "boden platte fußboden raumstation"
+ ],
+ "floor-corner": [
+  "Bodenplatte abgeschrägt",
+  "weltraum",
+  "boden platte ecke fußboden raumstation"
+ ],
+ "floor-detail": [
+  "Bodenplatte mit Luke",
+  "weltraum",
+  "boden platte luke fußboden raumstation"
+ ],
+ "floor-panel": [
+  "Bodenplatte mit Vertiefung",
+  "weltraum",
+  "boden platte fußboden raumstation"
+ ],
+ "floor-panel-corner": [
+  "Bodenplatte Ecke vertieft",
+  "weltraum",
+  "boden platte ecke fußboden raumstation"
+ ],
+ "floor-panel-end": [
+  "Bodenplatte Ende vertieft",
+  "weltraum",
+  "boden platte ende fußboden raumstation"
+ ],
+ "floor-panel-straight": [
+  "Bodenplatte Rinne gerade",
+  "weltraum",
+  "boden platte rinne gerade fußboden"
+ ],
+ "pipe": [
+  "Rohr gerade",
+  "weltraum",
+  "rohr leitung röhre raumstation"
+ ],
+ "pipe-bend": [
+  "Rohr Knick",
+  "weltraum",
+  "rohr leitung kurve knick raumstation"
+ ],
+ "pipe-bend-diagonal": [
+  "Rohr schräger Knick",
+  "weltraum",
+  "rohr leitung knick schräg raumstation"
+ ],
+ "pipe-end": [
+  "Rohr mit Fuß",
+  "weltraum",
+  "rohr leitung fuß ende raumstation"
+ ],
+ "pipe-end-colored": [
+  "Rohr mit gelbem Fuß",
+  "weltraum",
+  "rohr leitung fuß gelb raumstation"
+ ],
+ "pipe-ring": [
+  "Rohr mit Ring",
+  "weltraum",
+  "rohr leitung ring raumstation"
+ ],
+ "pipe-ring-colored": [
+  "Rohr mit gelbem Ring",
+  "weltraum",
+  "rohr leitung ring gelb raumstation"
+ ],
+ "rail": [
+  "Geländer breit",
+  "weltraum",
+  "geländer stange handlauf raumstation"
+ ],
+ "rail-narrow": [
+  "Geländer schmal",
+  "weltraum",
+  "geländer stange handlauf schmal raumstation"
+ ],
+ "rocks": [
+  "Orangene Gesteinsbrocken",
+  "weltraum",
+  "steine felsen gestein brocken orange"
+ ],
+ "skip": [
+  "Lore leer",
+  "weltraum",
+  "lore wanne behälter transport raumstation"
+ ],
+ "skip-rocks": [
+  "Lore mit Gestein",
+  "weltraum",
+  "lore wanne steine felsen transport"
+ ],
+ "stairs": [
+  "Treppe gelb gestreift",
+  "weltraum",
+  "treppe stufen aufgang raumstation"
+ ],
+ "stairs-corner": [
+  "Treppe Ecke außen",
+  "weltraum",
+  "treppe stufen ecke raumstation"
+ ],
+ "stairs-corner-inner": [
+  "Treppe Ecke innen",
+  "weltraum",
+  "treppe stufen ecke raumstation"
+ ],
+ "stairs-handrail": [
+  "Treppengeländer zwei Stangen",
+  "weltraum",
+  "geländer treppe handlauf stange"
+ ],
+ "stairs-handrail-single": [
+  "Treppengeländer einzeln",
+  "weltraum",
+  "geländer treppe handlauf stange"
+ ],
+ "stairs-ramp": [
+  "Treppe mit Rampe",
+  "weltraum",
+  "treppe rampe stufen schräge"
+ ],
+ "stairs-small-center": [
+  "Kleine Treppe Mitte",
+  "weltraum",
+  "treppe klein stufen aufgang"
+ ],
+ "stairs-small-corner": [
+  "Kleine Treppe Ecke außen",
+  "weltraum",
+  "treppe klein ecke stufen"
+ ],
+ "stairs-small-corner-inner": [
+  "Kleine Treppe Ecke innen",
+  "weltraum",
+  "treppe klein ecke stufen"
+ ],
+ "stairs-small-edge": [
+  "Kleine Treppe mit Seitenwand",
+  "weltraum",
+  "treppe klein stufen seitenwand"
+ ],
+ "stairs-small-edge-handrail": [
+  "Kleine Treppe Seite Geländer",
+  "weltraum",
+  "treppe klein stufen geländer"
+ ],
+ "stairs-small-edges": [
+  "Kleine Treppe zwei Seitenwände",
+  "weltraum",
+  "treppe klein stufen seitenwand"
+ ],
+ "stairs-small-edges-handrail": [
+  "Kleine Treppe beide Geländer",
+  "weltraum",
+  "treppe klein stufen geländer"
+ ],
+ "structure": [
+  "Gerüstrahmen",
+  "weltraum",
+  "gerüst rahmen gestell raumstation"
+ ],
+ "structure-barrier": [
+  "Gerüst mit gelben Füßen",
+  "weltraum",
+  "gerüst rahmen gestell gelb"
+ ],
+ "structure-barrier-high": [
+  "Gerüst mit hohen gelben Füßen",
+  "weltraum",
+  "gerüst rahmen gestell gelb hoch"
+ ],
+ "structure-panel": [
+  "Flache Platte mit Griffen",
+  "weltraum",
+  "platte panel deckel raumstation"
+ ],
+ "table": [
+  "Tisch",
+  "moebel",
+  "tisch ablage raumstation"
+ ],
+ "table-display": [
+  "Anzeigetisch",
+  "moebel",
+  "tisch anzeige display raumstation"
+ ],
+ "table-display-planet": [
+  "Tisch mit Planet",
+  "moebel",
+  "tisch planet anzeige sockel"
+ ],
+ "table-display-small": [
+  "Kleiner Anzeigetisch",
+  "moebel",
+  "tisch anzeige display klein"
+ ],
+ "table-inset": [
+  "Tisch mit Mulde",
+  "moebel",
+  "tisch mulde ablage raumstation"
+ ],
+ "table-inset-small": [
+  "Kleiner Tisch mit Mulde",
+  "moebel",
+  "tisch mulde klein ablage"
+ ],
+ "table-large": [
+  "Großer Tisch",
+  "moebel",
+  "tisch groß ablage raumstation"
+ ],
+ "wall": [
+  "Station Wand",
+  "weltraum",
+  "wand mauer raumstation"
+ ],
+ "wall-banner": [
+  "Station Wand mit Streifen",
+  "weltraum",
+  "wand mauer streifen gelb"
+ ],
+ "wall-corner": [
+  "Station Wand Ecke",
+  "weltraum",
+  "wand mauer ecke raumstation"
+ ],
+ "wall-corner-banner": [
+  "Station Wand Ecke mit Streifen",
+  "weltraum",
+  "wand mauer ecke streifen"
+ ],
+ "wall-corner-round": [
+  "Station Wand Ecke rund",
+  "weltraum",
+  "wand mauer ecke rund"
+ ],
+ "wall-corner-round-banner": [
+  "Wand Ecke rund mit Streifen",
+  "weltraum",
+  "wand mauer ecke rund streifen"
+ ],
+ "wall-detail": [
+  "Zwei Wandrohre",
+  "weltraum",
+  "wand rohre rohr säulen"
+ ],
+ "wall-door": [
+  "Station Wand mit Tür",
+  "weltraum",
+  "wand tür eingang raumstation"
+ ],
+ "wall-door-banner": [
+  "Wand mit Tür und Streifen",
+  "weltraum",
+  "wand tür streifen gelb"
+ ],
+ "wall-door-center": [
+  "Wand über der Tür",
+  "weltraum",
+  "wand tür balken oberteil"
+ ],
+ "wall-door-edge": [
+  "Wand mit Tür am Rand",
+  "weltraum",
+  "wand tür rand ecke"
+ ],
+ "wall-door-edge-banner": [
+  "Wand Tür am Rand Streifen",
+  "weltraum",
+  "wand tür rand streifen"
+ ],
+ "wall-door-wide": [
+  "Wand mit breiter Tür",
+  "weltraum",
+  "wand tür breit eingang"
+ ],
+ "wall-door-wide-banner": [
+  "Wand breite Tür mit Streifen",
+  "weltraum",
+  "wand tür breit streifen"
+ ],
+ "wall-pillar": [
+  "Wand mit Pfeiler",
+  "weltraum",
+  "wand pfeiler säule raumstation"
+ ],
+ "wall-pillar-banner": [
+  "Wand Pfeiler mit Streifen",
+  "weltraum",
+  "wand pfeiler säule streifen"
+ ],
+ "wall-switch": [
+  "Lichtschalter",
+  "weltraum",
+  "schalter knopf wand licht"
+ ],
+ "wall-window": [
+  "Wand mit Fenster",
+  "weltraum",
+  "wand fenster scheibe raumstation"
+ ],
+ "wall-window-banner": [
+  "Wand Fenster mit Streifen",
+  "weltraum",
+  "wand fenster streifen"
+ ],
+ "wall-window-frame": [
+  "Fensterrahmen",
+  "weltraum",
+  "fenster rahmen scheibe"
+ ],
+ "wall-window-shutters": [
+  "Fenster mit Lamellen",
+  "weltraum",
+  "fenster lamellen jalousie rolladen"
+ ]
+}

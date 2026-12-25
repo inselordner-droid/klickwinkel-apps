@@ -1,0 +1,362 @@
+{
+ "barrel": [
+  "Fass mit Eisenringen",
+  "gegenstaende",
+  "fass tonne holz rum piraten"
+ ],
+ "boat-row-large": [
+  "Ruderboot weiß",
+  "fahrzeuge",
+  "boot ruderboot rudern wasser weiß"
+ ],
+ "boat-row-small": [
+  "Ruderboot braun",
+  "fahrzeuge",
+  "boot ruderboot rudern wasser braun"
+ ],
+ "bottle": [
+  "Grüne Flasche",
+  "gegenstaende",
+  "flasche rum glas getränk"
+ ],
+ "bottle-large": [
+  "Dicke braune Flasche",
+  "gegenstaende",
+  "flasche rum glas getränk braun"
+ ],
+ "cannon": [
+  "Kanone",
+  "waffen",
+  "kanone geschütz piraten schießen"
+ ],
+ "cannon-ball": [
+  "Kanonenkugel",
+  "gegenstaende",
+  "kugel kanonenkugel kanone munition"
+ ],
+ "cannon-mobile": [
+  "Kanone auf Rädern",
+  "waffen",
+  "kanone geschütz räder piraten"
+ ],
+ "castle-door": [
+  "Festungsturm mit Tür",
+  "burg",
+  "festung turm tür burg mauer"
+ ],
+ "castle-gate": [
+  "Festungstor",
+  "burg",
+  "festung tor burg eingang bogen"
+ ],
+ "castle-wall": [
+  "Festungsmauer",
+  "burg",
+  "festung mauer burg wand zinnen"
+ ],
+ "castle-window": [
+  "Festungsmauer mit Fenster",
+  "burg",
+  "festung mauer fenster burg zinnen"
+ ],
+ "chest": [
+  "Schatztruhe",
+  "gegenstaende",
+  "schatztruhe truhe schatz piraten kiste"
+ ],
+ "crate": [
+  "Holzkiste offen",
+  "gegenstaende",
+  "kiste holz kasten lager"
+ ],
+ "crate-bottles": [
+  "Kiste mit Flaschen",
+  "gegenstaende",
+  "kiste flaschen rum holz"
+ ],
+ "flag": [
+  "Weiße Flagge",
+  "gegenstaende",
+  "flagge fahne weiß mast"
+ ],
+ "flag-high": [
+  "Weiße Flagge hoch",
+  "gegenstaende",
+  "flagge fahne weiß hoch mast"
+ ],
+ "flag-high-pennant": [
+  "Weißer Wimpel hoch",
+  "gegenstaende",
+  "wimpel flagge fahne weiß hoch"
+ ],
+ "flag-pennant": [
+  "Weißer Wimpel",
+  "gegenstaende",
+  "wimpel flagge fahne weiß"
+ ],
+ "flag-pirate": [
+  "Piratenflagge",
+  "gegenstaende",
+  "flagge fahne piraten schwarz"
+ ],
+ "flag-pirate-high": [
+  "Piratenflagge hoch",
+  "gegenstaende",
+  "flagge fahne piraten schwarz hoch"
+ ],
+ "flag-pirate-high-pennant": [
+  "Piratenwimpel hoch",
+  "gegenstaende",
+  "wimpel flagge piraten schwarz hoch"
+ ],
+ "flag-pirate-pennant": [
+  "Piratenwimpel",
+  "gegenstaende",
+  "wimpel flagge piraten schwarz"
+ ],
+ "grass": [
+  "Zwei Grasblätter",
+  "natur",
+  "gras pflanze grün blätter"
+ ],
+ "grass-patch": [
+  "Grasbüschel viele Halme",
+  "natur",
+  "gras büschel halme wiese grün"
+ ],
+ "grass-plant": [
+  "Grüner Busch",
+  "natur",
+  "busch pflanze gras grün"
+ ],
+ "hole": [
+  "Loch im Sand",
+  "natur",
+  "loch grube sand schatz graben"
+ ],
+ "mast": [
+  "Mast mit Rahen",
+  "gegenstaende",
+  "mast schiff segel holz rah"
+ ],
+ "mast-ropes": [
+  "Mast mit Seilen",
+  "gegenstaende",
+  "mast schiff seile takelage holz"
+ ],
+ "palm-bend": [
+  "Palme geschwungen",
+  "natur",
+  "palme baum insel strand tropen"
+ ],
+ "palm-detailed-bend": [
+  "Palme geschwungen mit Wedeln",
+  "natur",
+  "palme baum insel strand tropen"
+ ],
+ "palm-detailed-straight": [
+  "Palme gerade mit Wedeln",
+  "natur",
+  "palme baum insel strand tropen"
+ ],
+ "palm-straight": [
+  "Palme gerade",
+  "natur",
+  "palme baum insel strand tropen"
+ ],
+ "patch-grass": [
+  "Grasfläche",
+  "natur",
+  "gras wiese boden fläche grün"
+ ],
+ "patch-grass-foliage": [
+  "Grasfläche mit Pflanzen",
+  "natur",
+  "gras wiese boden pflanzen grün"
+ ],
+ "patch-sand": [
+  "Sandfläche",
+  "natur",
+  "sand strand boden fläche insel"
+ ],
+ "patch-sand-foliage": [
+  "Sandfläche mit Steinchen",
+  "natur",
+  "sand strand boden steinchen insel"
+ ],
+ "platform": [
+  "Holzplattform",
+  "bauteile",
+  "plattform holz bretter steg boden"
+ ],
+ "platform-planks": [
+  "Holzbretter schräg",
+  "bauteile",
+  "bretter holz planken steg"
+ ],
+ "rocks-a": [
+  "Graue Felsen A hoch",
+  "natur",
+  "felsen steine grau klippe"
+ ],
+ "rocks-b": [
+  "Graue Felsen B Turm",
+  "natur",
+  "felsen steine grau klippe turm"
+ ],
+ "rocks-c": [
+  "Graue Felsen C flach",
+  "natur",
+  "felsen steine grau klippe flach"
+ ],
+ "rocks-sand-a": [
+  "Sandfelsen A hoch",
+  "natur",
+  "felsen steine sand orange klippe"
+ ],
+ "rocks-sand-b": [
+  "Sandfelsen B Turm",
+  "natur",
+  "felsen steine sand orange klippe"
+ ],
+ "rocks-sand-c": [
+  "Sandfelsen C flach",
+  "natur",
+  "felsen steine sand orange klippe"
+ ],
+ "ship-ghost": [
+  "Geisterschiff",
+  "fahrzeuge",
+  "schiff geisterschiff grün gruselig segel"
+ ],
+ "ship-large": [
+  "Segelschiff groß",
+  "fahrzeuge",
+  "schiff segelschiff segel meer"
+ ],
+ "ship-medium": [
+  "Segelschiff mittel",
+  "fahrzeuge",
+  "schiff segelschiff segel meer"
+ ],
+ "ship-pirate-large": [
+  "Piratenschiff groß",
+  "fahrzeuge",
+  "piratenschiff schiff piraten segel totenkopf"
+ ],
+ "ship-pirate-medium": [
+  "Piratenschiff mittel",
+  "fahrzeuge",
+  "piratenschiff schiff piraten segel totenkopf"
+ ],
+ "ship-pirate-small": [
+  "Piratenschiff klein",
+  "fahrzeuge",
+  "piratenschiff schiff piraten segel totenkopf"
+ ],
+ "ship-small": [
+  "Segelschiff klein",
+  "fahrzeuge",
+  "schiff segelschiff segel meer"
+ ],
+ "ship-wreck": [
+  "Schiffswrack",
+  "gegenstaende",
+  "wrack schiff schiffbruch alt kaputt"
+ ],
+ "structure": [
+  "Holzgerüst mit Dach",
+  "bauteile",
+  "gerüst holz dach unterstand pfosten"
+ ],
+ "structure-fence": [
+  "Holzgerüst mit Geländer",
+  "bauteile",
+  "gerüst holz geländer dach pfosten"
+ ],
+ "structure-fence-sides": [
+  "Holzgerüst Geländer seitlich",
+  "bauteile",
+  "gerüst holz geländer seiten dach"
+ ],
+ "structure-platform": [
+  "Holzsteg breit",
+  "bauteile",
+  "steg plattform holz bretter hafen"
+ ],
+ "structure-platform-dock": [
+  "Anlegesteg mit Pfosten",
+  "bauteile",
+  "steg anlegestelle hafen holz pfosten"
+ ],
+ "structure-platform-dock-small": [
+  "Anlegesteg klein",
+  "bauteile",
+  "steg anlegestelle hafen holz klein"
+ ],
+ "structure-platform-small": [
+  "Holzsteg schmal",
+  "bauteile",
+  "steg plattform holz bretter schmal"
+ ],
+ "structure-roof": [
+  "Strohdach auf Pfosten",
+  "bauteile",
+  "dach stroh pfosten hütte unterstand"
+ ],
+ "tool-paddle": [
+  "Paddel",
+  "gegenstaende",
+  "paddel ruder boot werkzeug"
+ ],
+ "tool-shovel": [
+  "Schaufel",
+  "gegenstaende",
+  "schaufel graben werkzeug schatz"
+ ],
+ "tower-base": [
+  "Turmsockel",
+  "burg",
+  "turm sockel unterteil festung"
+ ],
+ "tower-base-door": [
+  "Turmsockel mit Tür",
+  "burg",
+  "turm sockel tür festung eingang"
+ ],
+ "tower-complete-large": [
+  "Hoher Turm mit blauem Dach",
+  "burg",
+  "turm hoch festung dach blau"
+ ],
+ "tower-complete-small": [
+  "Turm mit Zinnen",
+  "burg",
+  "turm zinnen festung tür"
+ ],
+ "tower-middle": [
+  "Turmmittelteil",
+  "burg",
+  "turm mittelteil festung stein"
+ ],
+ "tower-middle-windows": [
+  "Turmmittelteil mit Tür",
+  "burg",
+  "turm mittelteil tür festung"
+ ],
+ "tower-roof": [
+  "Blaues Turmdach",
+  "burg",
+  "turm dach spitze blau festung"
+ ],
+ "tower-top": [
+  "Turmspitze mit Zinnen",
+  "burg",
+  "turm zinnen oben festung"
+ ],
+ "tower-watch": [
+  "Turm mit Schlitzfenstern",
+  "burg",
+  "turm fenster wachturm festung"
+ ]
+}

@@ -2,6 +2,9 @@
    Kein eval: geteilte Dateien können nur tun, was die Blöcke erlauben. */
 import { heads } from './blockdefs.js';
 import { XS, valS } from './spiel.js';
+import { WX, valW } from './waffen.js';
+import { TX } from './tiere-bloecke.js';
+import { LX } from './lava.js';
 const inp = (b, n) => { const i = b.inputs && b.inputs[n]; return i && (i.block || i.shadow) || null; };
 const fld = (b, n, d = '') => b.fields && b.fields[n] != null ? b.fields[n] : d;
 const toNum = v => { const n = typeof v === 'number' ? v : parseFloat(String(v).replace(',', '.')); return Number.isFinite(n) ? n : 0; };
@@ -11,10 +14,10 @@ export class Interp {
   /* alle Skripte eines Objekts anmelden */
   attach(ent, bl) { ent.hats = heads(bl).filter(b => b.type[0] === 'e').map(b => ({ b, type: b.type, t: 0, on: false })); }
   fire(ent, type, test, ctx) { if (!ent.hats) return 0; let n = 0; for (const h of ent.hats) if (h.type === type && (!test || test(h.b, h))) { this.start(ent, h, ctx); n++; } return n; }
-  start(ent, h, ctx = {}) { if (h.th && !h.th.done) { if (h.type !== 'e_key' && h.type !== 'e_click' && h.type !== 'e_hit') return; h.th.done = true; } const th = { ent, done: false, wait: 0, ctx }; th.g = this.seq(h.b.next && h.b.next.block, ent, th); h.th = th; this.threads.push(th); }
+  start(ent, h, ctx = {}) { if (h.th && !h.th.done) { if (h.type !== 'e_key' && h.type !== 'e_click' && h.type !== 'e_hit' && h.type !== 'e_use') return; h.th.done = true; } const th = { ent, done: false, wait: 0, ctx }; th.g = this.seq(h.b.next && h.b.next.block, ent, th); h.th = th; this.threads.push(th); }
   stopEnt(ent) { for (const t of this.threads) if (t.ent === ent) t.done = true; }
   step(dt) {
-    const L = this.threads; for (let i = 0; i < L.length; i++) { const t = L[i]; if (t.done) continue; if (t.wait > 0) { t.wait -= dt; if (t.wait > 0) continue; } try { const r = t.g.next(); if (r.done) t.done = true; else if (typeof r.value === 'number') t.wait = r.value; } catch (e) { t.done = true; console.warn('Skript angehalten', e); } }
+    const L = this.threads; for (let i = 0; i < L.length; i++) { const t = L[i]; if (t.done || (t.ent.frost > this.rt.time && !t.ent.lastWords)) continue; if (t.wait > 0) { t.wait -= dt; if (t.wait > 0) continue; } try { const r = t.g.next(); if (r.done) t.done = true; else if (typeof r.value === 'number') t.wait = r.value; } catch (e) { t.done = true; console.warn('Skript angehalten', e); } }
     if (L.length) this.threads = L.filter(t => !t.done);
   }
   *seq(b, ent, th) { for (; b; b = b.next && b.next.block) { const f = X[b.type]; if (f) { th.cur = b.id; if (this.trace) this.trace(b, ent); const r = yield* f.call(this, b, ent, th); if (r === 'stop') return 'stop'; } if (ent.dead && !ent.lastWords) return 'stop'; } }
@@ -32,7 +35,7 @@ export class Interp {
       case 'f_touch': return R.touching(ent, fld(b, 'O')); case 'f_key': return R.key(fld(b, 'K')); case 'f_dist': return R.dist(ent, fld(b, 'O'));
       case 'f_pos': { const e = R.one(fld(b, 'O'), ent); if (!e) return 0; const a = fld(b, 'A'); return a === 'r' ? ((e.yaw * 180 / Math.PI) % 360 + 360) % 360 : a === 'hp' ? (e === R.player ? R.lives : e.hp || 0) : e.pos[a]; }
       case 'f_game': return R[fld(b, 'A')] || 0; case 'f_count': return R.find(fld(b, 'O'), ent).length; case 'v_get': return R.vars[fld(b, 'V')] ?? 0;
-    } return valS(this, b, ent) ?? 0;
+    } return valS(this, b, ent) ?? valW(this, b, ent) ?? 0;
   }
 }
 
@@ -78,9 +81,11 @@ const X = {
   *g_win() { this.rt.end(true); return 'stop'; }, *g_lose() { this.rt.end(false); return 'stop'; },
   *v_set(b, e) { const x = inp(b, 'N'); this.rt.vars[fld(b, 'V')] = x ? this.val(x, e) : 0; this.rt.hud(); }, *v_add(b, e) { const k = fld(b, 'V'); this.rt.vars[k] = toNum(this.rt.vars[k] ?? 0) + this.num(b, 'N', e); this.rt.hud(); },
   *v_show(b) { const k = fld(b, 'V'); if (fld(b, 'A') === '0') this.rt.shown.delete(k); else this.rt.shown.add(k); this.rt.hud(); },
-  *p_jump(b, e) { this.rt.control(e, 'jump', b); }, *p_fps(b, e) { this.rt.control(e, 'fps', b); }, *p_car(b, e) { this.rt.control(e, 'car', b); }, *p_plane(b, e) { this.rt.control(e, 'plane', b); }, *p_heli(b, e) { this.rt.control(e, 'heli', b); }, *p_strat(b, e) { this.rt.control(e, 'strat', b); },
+  *p_jump(b, e) { this.rt.control(e, 'jump', b); }, *p_fps(b, e) { this.rt.control(e, 'fps', b); }, *p_car(b, e) { this.rt.control(e, 'car', b); }, *p_plane(b, e) { this.rt.control(e, 'plane', b); }, *p_heli(b, e) { this.rt.control(e, 'heli', b); }, *p_tier(b, e) { this.rt.control(e, 'tier', b); }, *p_ship(b, e) { this.rt.control(e, 'ship', b); }, *p_space(b, e) { this.rt.control(e, 'space', b); }, *b_ein() { }, *b_weg(b, e) { yield* this.rt.ai.weg(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3), fld(b, 'L', 'r')); }, *p_strat(b, e) { this.rt.control(e, 'strat', b); },
   *b_enemy(b, e) { yield* this.rt.ai.enemy(e, b); }, *b_racer(b, e) { yield* this.rt.ai.racer(e, b); }, *b_tower(b, e) { yield* this.rt.ai.tower(e, b); }, *b_unit(b, e) { yield* this.rt.ai.unit(e, b); },
   *b_site(b, e) { this.rt.site(e, b); }, *b_wave(b, e) { yield* this.rt.ai.wave(e, b); }, *b_path(b, e) { const L = fld(b, 'L', 'o'), H = fld(b, 'H', 'b'), R = fld(b, 'R', 'e'); if (L === 'o' && H === 'b' && R === 'e') yield* this.rt.ai.path(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3)); else yield* this.rt.ai.follow(e, String(fld(b, 'W', 'A')), fnum(b, 'V', 3), L, H, R); }
 };
-Object.assign(X, XS);
+Object.assign(X, XS, WX);
+Object.assign(X, TX);
+Object.assign(X, LX);
 

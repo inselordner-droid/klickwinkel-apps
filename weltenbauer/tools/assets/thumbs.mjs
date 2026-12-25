@@ -30,7 +30,7 @@ export function itemList(packId) {
     const it = byBase.get(b);
     const tex = {};
     for (const n of it.texNames) tex[n] = '/' + rep.textures[n].file;
-    return { id: packId + '/' + b, base: b, url: `/assets/${packId}/${b}.glb`, tex, rig: it.kind === 'rig', clip: it.kind === 'animated' ? 'idle' : undefined, kind: it.kind };
+    return { id: packId + '/' + b, base: b, url: `/assets/${packId}/${b}.glb`, tex, rig: it.kind === 'rig', clip: it.kind === 'animated' ? 'idle' : it.kind === 'tier' ? it.anim[0] : undefined, kind: it.kind };
   });
 }
 

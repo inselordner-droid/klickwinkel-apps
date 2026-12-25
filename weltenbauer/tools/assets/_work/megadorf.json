@@ -1,0 +1,4057 @@
+{
+ "pack": "megadorf",
+ "items": [
+  {
+   "base": "balcony_cross_corner",
+   "kind": "static",
+   "tri": 264,
+   "s": [
+    2.1,
+    1.23,
+    2.1
+   ],
+   "min": [
+    -1,
+    -0.105,
+    -1.104
+   ],
+   "bytes": 13036,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "balcony_cross_straight",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    2,
+    1.23,
+    0.21
+   ],
+   "min": [
+    -1,
+    -0.105,
+    0.898
+   ],
+   "bytes": 7032,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "balcony_simple_corner",
+   "kind": "static",
+   "tri": 2240,
+   "s": [
+    2.1,
+    1.23,
+    2.1
+   ],
+   "min": [
+    -1,
+    -0.105,
+    -1.104
+   ],
+   "bytes": 84176,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "balcony_simple_straight",
+   "kind": "static",
+   "tri": 1120,
+   "s": [
+    2,
+    1.23,
+    0.21
+   ],
+   "min": [
+    -1,
+    -0.105,
+    0.898
+   ],
+   "bytes": 42712,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_exterior_brick",
+   "kind": "static",
+   "tri": 3102,
+   "s": [
+    0.53,
+    3.02,
+    0.58
+   ],
+   "min": [
+    -0.353,
+    -0.007,
+    -0.199
+   ],
+   "bytes": 58708,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_exterior_topdown",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    0.09,
+    2.47,
+    0.09
+   ],
+   "min": [
+    -0.092,
+    0.65,
+    -0.001
+   ],
+   "bytes": 1936,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_exterior_toponly",
+   "kind": "static",
+   "tri": 8,
+   "s": [
+    0.09,
+    0.23,
+    0.09
+   ],
+   "min": [
+    -0.092,
+    2.883,
+    -0.001
+   ],
+   "bytes": 1640,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_exterior_wood",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.21,
+    3,
+    0.24
+   ],
+   "min": [
+    -0.105,
+    0,
+    -0.12
+   ],
+   "bytes": 1752,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_exteriorwide_brick",
+   "kind": "static",
+   "tri": 2882,
+   "s": [
+    0.71,
+    3.04,
+    0.76
+   ],
+   "min": [
+    -0.49,
+    -0.019,
+    -0.222
+   ],
+   "bytes": 54596,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_exteriorwide_wood",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    0.29,
+    3,
+    0.33
+   ],
+   "min": [
+    -0.145,
+    0,
+    -0.166
+   ],
+   "bytes": 2288,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_interior_big",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    0.33,
+    3,
+    0.37
+   ],
+   "min": [
+    -0.009,
+    0,
+    -0.324
+   ],
+   "bytes": 2012,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "corner_interior_small",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.21,
+    3,
+    0.24
+   ],
+   "min": [
+    0.195,
+    0,
+    -0.42
+   ],
+   "bytes": 1748,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_1_flat",
+   "kind": "static",
+   "tri": 314,
+   "s": [
+    1.12,
+    2.1,
+    0.12
+   ],
+   "min": [
+    -0.559,
+    0,
+    -0.06
+   ],
+   "bytes": 14960,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_1_round",
+   "kind": "static",
+   "tri": 470,
+   "s": [
+    1.12,
+    2.32,
+    0.12
+   ],
+   "min": [
+    -0.56,
+    0,
+    -0.06
+   ],
+   "bytes": 19816,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_2_flat",
+   "kind": "static",
+   "tri": 6032,
+   "s": [
+    1.11,
+    2.1,
+    0.26
+   ],
+   "min": [
+    -0.557,
+    0,
+    -0.13
+   ],
+   "bytes": 103476,
+   "texNames": [
+    "MI_WoodTrim_Wear",
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_2_round",
+   "kind": "static",
+   "tri": 6188,
+   "s": [
+    1.12,
+    2.33,
+    0.26
+   ],
+   "min": [
+    -0.558,
+    0,
+    -0.13
+   ],
+   "bytes": 110644,
+   "texNames": [
+    "MI_WoodTrim_Wear",
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_4_flat",
+   "kind": "static",
+   "tri": 1044,
+   "s": [
+    1.12,
+    2.09,
+    0.21
+   ],
+   "min": [
+    -0.559,
+    0,
+    -0.105
+   ],
+   "bytes": 37940,
+   "texNames": [
+    "MI_WoodTrim_Wear",
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_4_round",
+   "kind": "static",
+   "tri": 1228,
+   "s": [
+    1.11,
+    2.32,
+    0.21
+   ],
+   "min": [
+    -0.557,
+    0,
+    -0.105
+   ],
+   "bytes": 42744,
+   "texNames": [
+    "MI_WoodTrim_Wear",
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_8_flat",
+   "kind": "static",
+   "tri": 986,
+   "s": [
+    1.12,
+    2.1,
+    0.2
+   ],
+   "min": [
+    -0.559,
+    0,
+    -0.1
+   ],
+   "bytes": 29460,
+   "texNames": [
+    "MI_WoodTrim_Wear",
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "door_8_round",
+   "kind": "static",
+   "tri": 1142,
+   "s": [
+    1.15,
+    2.32,
+    0.2
+   ],
+   "min": [
+    -0.576,
+    0,
+    -0.1
+   ],
+   "bytes": 36192,
+   "texNames": [
+    "MI_WoodTrim_Wear",
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "doorframe_flat_brick",
+   "kind": "static",
+   "tri": 1880,
+   "s": [
+    1.57,
+    2.38,
+    0.49
+   ],
+   "min": [
+    -0.788,
+    -0.002,
+    -0.295
+   ],
+   "bytes": 36436,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "doorframe_flat_wooddark",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    1.57,
+    2.31,
+    0.39
+   ],
+   "min": [
+    -0.786,
+    -0.009,
+    -0.243
+   ],
+   "bytes": 3984,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "doorframe_round_brick",
+   "kind": "static",
+   "tri": 2046,
+   "s": [
+    1.6,
+    2.59,
+    0.48
+   ],
+   "min": [
+    -0.804,
+    -0.002,
+    -0.295
+   ],
+   "bytes": 39464,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "doorframe_round_wooddark",
+   "kind": "static",
+   "tri": 320,
+   "s": [
+    1.41,
+    2.56,
+    0.54
+   ],
+   "min": [
+    -0.704,
+    -0.009,
+    -0.24
+   ],
+   "bytes": 10496,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_brick",
+   "kind": "static",
+   "tri": 4,
+   "s": [
+    2,
+    0.02,
+    2
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -1
+   ],
+   "bytes": 1276,
+   "texNames": [
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_redbrick",
+   "kind": "static",
+   "tri": 4,
+   "s": [
+    2,
+    0.02,
+    2
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -1
+   ],
+   "bytes": 1284,
+   "texNames": [
+    "MI_RedBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_unevenbrick",
+   "kind": "static",
+   "tri": 4,
+   "s": [
+    2,
+    0.02,
+    2
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -1
+   ],
+   "bytes": 1296,
+   "texNames": [
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_wooddark",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    2,
+    0.02,
+    2
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -1
+   ],
+   "bytes": 2596,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_wooddark_half1",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1,
+    0.02,
+    2
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -1
+   ],
+   "bytes": 2612,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_wooddark_half2",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1,
+    0.02,
+    2
+   ],
+   "min": [
+    0,
+    -0.01,
+    -1
+   ],
+   "bytes": 2612,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_wooddark_half3",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    2,
+    0.02,
+    1
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -1
+   ],
+   "bytes": 1928,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_wooddark_overhangcorner",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1,
+    0.02,
+    1.76
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -0.756
+   ],
+   "bytes": 2028,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_wooddark_overhangcorner2",
+   "kind": "static",
+   "tri": 26,
+   "s": [
+    0.96,
+    0.02,
+    1.75
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -0.75
+   ],
+   "bytes": 2484,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_woodlight",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    2,
+    0.02,
+    2
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -1
+   ],
+   "bytes": 2596,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_woodlight_overhangcorner",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1,
+    0.02,
+    1.76
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -0.756
+   ],
+   "bytes": 2032,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "floor_woodlight_overhangcorner2",
+   "kind": "static",
+   "tri": 26,
+   "s": [
+    0.96,
+    0.02,
+    1.75
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -0.75
+   ],
+   "bytes": 2484,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "holecover_90angle",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    2.12,
+    0.21,
+    2.12
+   ],
+   "min": [
+    -1,
+    -0.105,
+    -1.12
+   ],
+   "bytes": 2052,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "holecover_90half",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.12,
+    0.21,
+    1.12
+   ],
+   "min": [
+    0,
+    -0.105,
+    -1.12
+   ],
+   "bytes": 2004,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "holecover_90stairs",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    0.32,
+    0.21,
+    2.12
+   ],
+   "min": [
+    0.796,
+    -0.105,
+    -1.12
+   ],
+   "bytes": 1976,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "holecover_straight",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    2,
+    0.21,
+    0.24
+   ],
+   "min": [
+    -1,
+    -0.105,
+    -1.12
+   ],
+   "bytes": 1680,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "holecover_straighthalf",
+   "kind": "static",
+   "tri": 10,
+   "s": [
+    1,
+    0.21,
+    0.24
+   ],
+   "min": [
+    -0.5,
+    -0.105,
+    -1.12
+   ],
+   "bytes": 1676,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_plaster_corner",
+   "kind": "static",
+   "tri": 440,
+   "s": [
+    3.1,
+    3.12,
+    3.1
+   ],
+   "min": [
+    -2,
+    0,
+    -1.101
+   ],
+   "bytes": 15316,
+   "texNames": [
+    "MI_Plaster",
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_plaster_corner_front",
+   "kind": "static",
+   "tri": 142,
+   "s": [
+    3.12,
+    3.14,
+    3.12
+   ],
+   "min": [
+    -2,
+    -0.023,
+    -1.118
+   ],
+   "bytes": 8052,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_plaster_long",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    2,
+    3.03,
+    2.2
+   ],
+   "min": [
+    -1,
+    0,
+    -0.2
+   ],
+   "bytes": 8412,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_plaster_short",
+   "kind": "static",
+   "tri": 222,
+   "s": [
+    2,
+    3.12,
+    1.32
+   ],
+   "min": [
+    -1,
+    0,
+    -0.2
+   ],
+   "bytes": 8528,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_roof_plaster",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    2,
+    0.27,
+    2.02
+   ],
+   "min": [
+    -1,
+    0,
+    -1.022
+   ],
+   "bytes": 3668,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_roof_unevenbricks",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    2,
+    0.27,
+    2.02
+   ],
+   "min": [
+    -1,
+    0,
+    -1.022
+   ],
+   "bytes": 3684,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_roofincline_plaster",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    2,
+    0.27,
+    1.43
+   ],
+   "min": [
+    -1,
+    0,
+    -1.022
+   ],
+   "bytes": 3524,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_roofincline_unevenbricks",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    2,
+    0.27,
+    1.43
+   ],
+   "min": [
+    -1,
+    0,
+    -1.022
+   ],
+   "bytes": 3536,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_plaster_long_l",
+   "kind": "static",
+   "tri": 314,
+   "s": [
+    0.48,
+    6.12,
+    2.31
+   ],
+   "min": [
+    -1.165,
+    0,
+    -0.314
+   ],
+   "bytes": 12984,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_plaster_long_r",
+   "kind": "static",
+   "tri": 314,
+   "s": [
+    0.48,
+    6.12,
+    2.31
+   ],
+   "min": [
+    0.686,
+    0,
+    -0.314
+   ],
+   "bytes": 12984,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_plaster_short_l",
+   "kind": "static",
+   "tri": 302,
+   "s": [
+    0.48,
+    6.12,
+    1.44
+   ],
+   "min": [
+    -1.165,
+    0,
+    -0.314
+   ],
+   "bytes": 12232,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_plaster_short_r",
+   "kind": "static",
+   "tri": 302,
+   "s": [
+    0.48,
+    6.12,
+    1.44
+   ],
+   "min": [
+    0.686,
+    0,
+    -0.314
+   ],
+   "bytes": 12232,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_unevenbrick_long_l",
+   "kind": "static",
+   "tri": 292,
+   "s": [
+    0.48,
+    6.12,
+    2.31
+   ],
+   "min": [
+    -1.165,
+    0,
+    -0.314
+   ],
+   "bytes": 12604,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_unevenbrick_long_r",
+   "kind": "static",
+   "tri": 292,
+   "s": [
+    0.48,
+    6.12,
+    2.31
+   ],
+   "min": [
+    0.686,
+    0,
+    -0.314
+   ],
+   "bytes": 12600,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_unevenbrick_short_l",
+   "kind": "static",
+   "tri": 294,
+   "s": [
+    0.48,
+    6.12,
+    1.44
+   ],
+   "min": [
+    -1.165,
+    0,
+    -0.314
+   ],
+   "bytes": 12536,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_side_unevenbrick_short_r",
+   "kind": "static",
+   "tri": 294,
+   "s": [
+    0.48,
+    6.12,
+    1.44
+   ],
+   "min": [
+    0.686,
+    0,
+    -0.314
+   ],
+   "bytes": 12532,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_unevenbrick_corner",
+   "kind": "static",
+   "tri": 420,
+   "s": [
+    3.1,
+    3.12,
+    3.1
+   ],
+   "min": [
+    -2,
+    0,
+    -1.101
+   ],
+   "bytes": 15156,
+   "texNames": [
+    "MI_Plaster",
+    "MI_WoodTrim",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_unevenbrick_corner_front",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    3.12,
+    3.12,
+    3.12
+   ],
+   "min": [
+    -2,
+    0,
+    -1.118
+   ],
+   "bytes": 4796,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_unevenbrick_long",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    2,
+    3.03,
+    2.2
+   ],
+   "min": [
+    -1,
+    0,
+    -0.2
+   ],
+   "bytes": 8720,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "overhang_unevenbrick_short",
+   "kind": "static",
+   "tri": 214,
+   "s": [
+    2,
+    3.12,
+    1.32
+   ],
+   "min": [
+    -1,
+    0,
+    -0.2
+   ],
+   "bytes": 8832,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_brick1",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.35,
+    0.21,
+    0.25
+   ],
+   "min": [
+    -0.173,
+    0,
+    -0.125
+   ],
+   "bytes": 3208,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_brick2",
+   "kind": "static",
+   "tri": 94,
+   "s": [
+    0.4,
+    0.24,
+    0.22
+   ],
+   "min": [
+    -0.198,
+    0,
+    -0.108
+   ],
+   "bytes": 3044,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_brick3",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    0.38,
+    0.25,
+    0.22
+   ],
+   "min": [
+    -0.191,
+    0,
+    -0.108
+   ],
+   "bytes": 3572,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_brick4",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    0.26,
+    0.25,
+    0.22
+   ],
+   "min": [
+    -0.128,
+    0,
+    -0.108
+   ],
+   "bytes": 3572,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_chimney",
+   "kind": "static",
+   "tri": 618,
+   "s": [
+    0.95,
+    3.18,
+    1
+   ],
+   "min": [
+    -0.473,
+    0,
+    -0.5
+   ],
+   "bytes": 14064,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_chimney2",
+   "kind": "static",
+   "tri": 130,
+   "s": [
+    0.95,
+    3,
+    0.99
+   ],
+   "min": [
+    -0.473,
+    0,
+    -0.494
+   ],
+   "bytes": 4536,
+   "texNames": [
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_crate",
+   "kind": "static",
+   "tri": 230,
+   "s": [
+    1.08,
+    1.06,
+    1.08
+   ],
+   "min": [
+    -0.542,
+    0,
+    -0.542
+   ],
+   "bytes": 9988,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_exteriorborder_corner",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    0.7,
+    0.13,
+    0.7
+   ],
+   "min": [
+    -0.35,
+    0,
+    -0.35
+   ],
+   "bytes": 1924,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_exteriorborder_straight1",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    2,
+    0.13,
+    0.7
+   ],
+   "min": [
+    -1,
+    0,
+    -0.35
+   ],
+   "bytes": 1752,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_exteriorborder_straight2",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    2,
+    0.13,
+    0.7
+   ],
+   "min": [
+    -1,
+    0,
+    -0.35
+   ],
+   "bytes": 1848,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_metalfence_ornament",
+   "kind": "static",
+   "tri": 3988,
+   "s": [
+    1.95,
+    2.85,
+    0.16
+   ],
+   "min": [
+    -0.976,
+    0,
+    -0.078
+   ],
+   "bytes": 88672,
+   "texNames": [
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_metalfence_simple",
+   "kind": "static",
+   "tri": 2744,
+   "s": [
+    1.95,
+    2.87,
+    0.16
+   ],
+   "min": [
+    -0.975,
+    0,
+    -0.078
+   ],
+   "bytes": 61236,
+   "texNames": [
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_support",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    0.2,
+    1.71,
+    2.04
+   ],
+   "min": [
+    -0.099,
+    0,
+    -1.018
+   ],
+   "bytes": 1848,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_vine1",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    1.54,
+    2.6,
+    0.22
+   ],
+   "min": [
+    -0.768,
+    0,
+    -0.109
+   ],
+   "bytes": 4416,
+   "texNames": [
+    "MI_Vine"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_vine2",
+   "kind": "static",
+   "tri": 45,
+   "s": [
+    1.39,
+    2.6,
+    0.21
+   ],
+   "min": [
+    -0.693,
+    0,
+    -0.107
+   ],
+   "bytes": 3056,
+   "texNames": [
+    "MI_Vine"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_vine4",
+   "kind": "static",
+   "tri": 31,
+   "s": [
+    1.02,
+    1.59,
+    0.15
+   ],
+   "min": [
+    -0.508,
+    0,
+    -0.075
+   ],
+   "bytes": 2488,
+   "texNames": [
+    "MI_Vine"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_vine5",
+   "kind": "static",
+   "tri": 117,
+   "s": [
+    2.3,
+    2.99,
+    1.13
+   ],
+   "min": [
+    -1.151,
+    0,
+    -0.563
+   ],
+   "bytes": 5028,
+   "texNames": [
+    "MI_Vine"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_vine6",
+   "kind": "static",
+   "tri": 114,
+   "s": [
+    4.14,
+    2.47,
+    1.47
+   ],
+   "min": [
+    -2.068,
+    0,
+    -0.735
+   ],
+   "bytes": 4892,
+   "texNames": [
+    "MI_Vine"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_vine9",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    4.14,
+    1.47,
+    1.47
+   ],
+   "min": [
+    -2.068,
+    0,
+    -0.735
+   ],
+   "bytes": 2776,
+   "texNames": [
+    "MI_Vine"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_wagon",
+   "kind": "static",
+   "tri": 1672,
+   "s": [
+    1.95,
+    1.53,
+    4.02
+   ],
+   "min": [
+    -0.976,
+    0,
+    -2.012
+   ],
+   "bytes": 59176,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_woodenfence_extension1",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    2.04,
+    0.84,
+    0.11
+   ],
+   "min": [
+    -1.023,
+    0,
+    -0.055
+   ],
+   "bytes": 2888,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_woodenfence_extension2",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    2.03,
+    0.84,
+    0.11
+   ],
+   "min": [
+    -1.014,
+    0,
+    -0.055
+   ],
+   "bytes": 2700,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "prop_woodenfence_single",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    2.06,
+    0.84,
+    0.12
+   ],
+   "min": [
+    -1.032,
+    0,
+    -0.06
+   ],
+   "bytes": 2916,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_2x4_roundtile",
+   "kind": "static",
+   "tri": 1112,
+   "s": [
+    3.29,
+    2.67,
+    4.23
+   ],
+   "min": [
+    -1.647,
+    0,
+    -2.125
+   ],
+   "bytes": 35512,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_dormer_roundtile",
+   "kind": "static",
+   "tri": 904,
+   "s": [
+    1.97,
+    2.67,
+    2.44
+   ],
+   "min": [
+    -0.066,
+    0.03,
+    -1.22
+   ],
+   "bytes": 34020,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick2",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    2.61,
+    1.77,
+    0.75
+   ],
+   "min": [
+    -1.332,
+    -0.133,
+    -0.335
+   ],
+   "bytes": 5368,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick4",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    4.4,
+    3.07,
+    1.13
+   ],
+   "min": [
+    -2.184,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 10812,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick4_half_l",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    2.41,
+    3.2,
+    0.49
+   ],
+   "min": [
+    -2.281,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 7144,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick4_half_r",
+   "kind": "static",
+   "tri": 146,
+   "s": [
+    2.42,
+    3.2,
+    0.49
+   ],
+   "min": [
+    -0.129,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 7420,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick6",
+   "kind": "static",
+   "tri": 328,
+   "s": [
+    6.69,
+    4.52,
+    1.13
+   ],
+   "min": [
+    -3.347,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 14388,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick6_half_l",
+   "kind": "static",
+   "tri": 186,
+   "s": [
+    3.41,
+    4.52,
+    0.49
+   ],
+   "min": [
+    -3.364,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 9232,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick6_half_r",
+   "kind": "static",
+   "tri": 186,
+   "s": [
+    3.4,
+    4.52,
+    0.49
+   ],
+   "min": [
+    -0.05,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 9228,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick8",
+   "kind": "static",
+   "tri": 364,
+   "s": [
+    8.51,
+    5.45,
+    1.13
+   ],
+   "min": [
+    -4.255,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 16448,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick8_half_l",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    4.33,
+    5.45,
+    0.49
+   ],
+   "min": [
+    -4.276,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 10332,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_front_brick8_half_r",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    4.35,
+    5.45,
+    0.49
+   ],
+   "min": [
+    -0.051,
+    -0.132,
+    -0.335
+   ],
+   "bytes": 10252,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_frontsupports",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    5.49,
+    0.23,
+    0.65
+   ],
+   "min": [
+    -2.743,
+    -0.118,
+    -0.027
+   ],
+   "bytes": 4036,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_log",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    1.15,
+    1.39,
+    10.7
+   ],
+   "min": [
+    -0.586,
+    0,
+    -5.348
+   ],
+   "bytes": 5820,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_modular_roundtiles",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    0.66,
+    0.51,
+    2.25
+   ],
+   "min": [
+    -0.333,
+    0.006,
+    -1.206
+   ],
+   "bytes": 4684,
+   "texNames": [
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtile_2x1",
+   "kind": "static",
+   "tri": 612,
+   "s": [
+    3.3,
+    2.66,
+    1.95
+   ],
+   "min": [
+    -1.649,
+    0,
+    -0.469
+   ],
+   "bytes": 23128,
+   "texNames": [
+    "MI_RoundTiles",
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtile_2x1_long",
+   "kind": "static",
+   "tri": 628,
+   "s": [
+    4.35,
+    3.33,
+    1.95
+   ],
+   "min": [
+    -2.174,
+    0,
+    -0.469
+   ],
+   "bytes": 24016,
+   "texNames": [
+    "MI_RoundTiles",
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_4x4",
+   "kind": "static",
+   "tri": 1996,
+   "s": [
+    5.51,
+    4.25,
+    5.56
+   ],
+   "min": [
+    -2.757,
+    0,
+    -2.74
+   ],
+   "bytes": 60808,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_4x6",
+   "kind": "static",
+   "tri": 2520,
+   "s": [
+    5.51,
+    4.23,
+    7.57
+   ],
+   "min": [
+    -2.757,
+    0,
+    -3.786
+   ],
+   "bytes": 73272,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_4x8",
+   "kind": "static",
+   "tri": 3116,
+   "s": [
+    5.51,
+    4.23,
+    9.68
+   ],
+   "min": [
+    -2.757,
+    0,
+    -4.829
+   ],
+   "bytes": 88864,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_6x10",
+   "kind": "static",
+   "tri": 4300,
+   "s": [
+    8.25,
+    5.67,
+    11.85
+   ],
+   "min": [
+    -4.125,
+    0,
+    -5.898
+   ],
+   "bytes": 118872,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_6x12",
+   "kind": "static",
+   "tri": 4752,
+   "s": [
+    8.25,
+    5.67,
+    13.66
+   ],
+   "min": [
+    -4.125,
+    0,
+    -6.829
+   ],
+   "bytes": 130244,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_6x14",
+   "kind": "static",
+   "tri": 5372,
+   "s": [
+    8.25,
+    5.67,
+    15.71
+   ],
+   "min": [
+    -4.125,
+    0,
+    -7.877
+   ],
+   "bytes": 143984,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_6x4",
+   "kind": "static",
+   "tri": 2192,
+   "s": [
+    8.25,
+    5.67,
+    4.99
+   ],
+   "min": [
+    -4.125,
+    0,
+    -0.138
+   ],
+   "bytes": 65100,
+   "texNames": [
+    "MI_RoundTiles",
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_6x6",
+   "kind": "static",
+   "tri": 3244,
+   "s": [
+    8.25,
+    5.67,
+    8.03
+   ],
+   "min": [
+    -4.125,
+    0,
+    -3.938
+   ],
+   "bytes": 94552,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_6x8",
+   "kind": "static",
+   "tri": 3796,
+   "s": [
+    8.25,
+    5.67,
+    9.68
+   ],
+   "min": [
+    -4.125,
+    0,
+    -4.829
+   ],
+   "bytes": 106324,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_8x10",
+   "kind": "static",
+   "tri": 4480,
+   "s": [
+    9.95,
+    6.78,
+    11.86
+   ],
+   "min": [
+    -4.976,
+    0,
+    -5.852
+   ],
+   "bytes": 128812,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_8x12",
+   "kind": "static",
+   "tri": 6356,
+   "s": [
+    9.95,
+    6.78,
+    14.13
+   ],
+   "min": [
+    -4.976,
+    0,
+    -7.117
+   ],
+   "bytes": 182112,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_8x14",
+   "kind": "static",
+   "tri": 5484,
+   "s": [
+    9.95,
+    6.78,
+    15.71
+   ],
+   "min": [
+    -4.976,
+    0,
+    -7.877
+   ],
+   "bytes": 150680,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_roundtiles_8x8",
+   "kind": "static",
+   "tri": 3888,
+   "s": [
+    9.95,
+    6.78,
+    10.33
+   ],
+   "min": [
+    -4.976,
+    0,
+    -5.085
+   ],
+   "bytes": 112516,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RoundTiles"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_support2",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    0.2,
+    0.74,
+    0.77
+   ],
+   "min": [
+    -0.1,
+    0,
+    0
+   ],
+   "bytes": 4252,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_tower_roundtiles",
+   "kind": "static",
+   "tri": 4024,
+   "s": [
+    5.65,
+    7.36,
+    5.43
+   ],
+   "min": [
+    -2.825,
+    0,
+    -2.713
+   ],
+   "bytes": 123664,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_RockTrim",
+    "MI_RoundTiles",
+    "MI_MetalOrnaments"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_wooden_2x1",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    2.26,
+    1.25,
+    1.56
+   ],
+   "min": [
+    -1.129,
+    -0.161,
+    -0.041
+   ],
+   "bytes": 11920,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_wooden_2x1_center",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    2,
+    1.21,
+    1.5
+   ],
+   "min": [
+    -1,
+    -0.145,
+    0
+   ],
+   "bytes": 4152,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_wooden_2x1_center_mirror",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    2,
+    1.21,
+    1.5
+   ],
+   "min": [
+    -1,
+    -0.145,
+    -1.499
+   ],
+   "bytes": 4168,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_wooden_2x1_corner",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    1.54,
+    1.18,
+    1.56
+   ],
+   "min": [
+    -0.101,
+    -0.169,
+    -1.443
+   ],
+   "bytes": 5640,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_wooden_2x1_l",
+   "kind": "static",
+   "tri": 158,
+   "s": [
+    2.13,
+    1.25,
+    1.56
+   ],
+   "min": [
+    -1.129,
+    -0.161,
+    -0.041
+   ],
+   "bytes": 8968,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_wooden_2x1_middle",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    2,
+    0.14,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 2308,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_wooden_2x1_r",
+   "kind": "static",
+   "tri": 158,
+   "s": [
+    2.13,
+    1.25,
+    1.56
+   ],
+   "min": [
+    -1,
+    -0.161,
+    -0.041
+   ],
+   "bytes": 8968,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stair_interior_rails",
+   "kind": "static",
+   "tri": 3144,
+   "s": [
+    1.72,
+    3.93,
+    4.56
+   ],
+   "min": [
+    -0.858,
+    0.023,
+    -4.319
+   ],
+   "bytes": 92940,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stair_interior_simple",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    1.68,
+    3.04,
+    4.62
+   ],
+   "min": [
+    -0.835,
+    -0.01,
+    -4.585
+   ],
+   "bytes": 10852,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stair_interior_solid",
+   "kind": "static",
+   "tri": 306,
+   "s": [
+    1.77,
+    3.05,
+    4.71
+   ],
+   "min": [
+    -0.884,
+    -0.018,
+    -4.352
+   ],
+   "bytes": 15224,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stair_interior_solidextended",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    1.77,
+    3.05,
+    6.16
+   ],
+   "min": [
+    -0.885,
+    -0.018,
+    -5.8
+   ],
+   "bytes": 17980,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_nofirststep",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    2,
+    1,
+    2.08
+   ],
+   "min": [
+    -1,
+    0,
+    -1.077
+   ],
+   "bytes": 4156,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_platform",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1.001
+   ],
+   "bytes": 3244,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_platform45",
+   "kind": "static",
+   "tri": 55,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 3796,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_platform45clean",
+   "kind": "static",
+   "tri": 45,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 3428,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_platformu",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 3928,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_sideplatform",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1.001
+   ],
+   "bytes": 3168,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_sides",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 1800,
+   "texNames": [
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_sides45",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 2076,
+   "texNames": [
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_sidesu",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 2772,
+   "texNames": [
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_singleside",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.2,
+    1,
+    2
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 1656,
+   "texNames": [
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_singlesidethick",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.4,
+    1,
+    2
+   ],
+   "min": [
+    -0.2,
+    0,
+    -1
+   ],
+   "bytes": 1668,
+   "texNames": [
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_straight",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    2,
+    1.2,
+    2.08
+   ],
+   "min": [
+    -1,
+    -0.204,
+    -1.077
+   ],
+   "bytes": 4572,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_straight_center",
+   "kind": "static",
+   "tri": 50,
+   "s": [
+    2,
+    1.02,
+    2.08
+   ],
+   "min": [
+    -1,
+    -0.204,
+    -1.077
+   ],
+   "bytes": 3408,
+   "texNames": [
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_straight_l",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    2,
+    1.2,
+    2.08
+   ],
+   "min": [
+    -1,
+    -0.204,
+    -1.077
+   ],
+   "bytes": 4316,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs_exterior_straight_r",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    2,
+    1.2,
+    2.08
+   ],
+   "min": [
+    -1,
+    -0.204,
+    -1.077
+   ],
+   "bytes": 4316,
+   "texNames": [
+    "MI_RockTrim",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_arch",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    2,
+    3,
+    0.06
+   ],
+   "min": [
+    -1,
+    0,
+    0
+   ],
+   "bytes": 7620,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_bottomcover",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    2,
+    0.24,
+    0.43
+   ],
+   "min": [
+    -1,
+    -0.117,
+    -0.314
+   ],
+   "bytes": 2208,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_door_flat",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 5788,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_door_round",
+   "kind": "static",
+   "tri": 137,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 6964,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_door_roundinset",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    2,
+    3.12,
+    1.09
+   ],
+   "min": [
+    -1,
+    0,
+    -1
+   ],
+   "bytes": 7576,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_RockTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_straight",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    2,
+    3.13,
+    0.41
+   ],
+   "min": [
+    -1,
+    -0.002,
+    -0.314
+   ],
+   "bytes": 5224,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_straight_base",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 4528,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_straight_l",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 4828,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_straight_r",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1.002,
+    0,
+    -0.314
+   ],
+   "bytes": 4828,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_window_thin_round",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 7436,
+   "texNames": [
+    "MI_Plaster",
+    "MI_Brick",
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_window_wide_flat",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 5276,
+   "texNames": [
+    "MI_Plaster",
+    "MI_Brick",
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_window_wide_flat2",
+   "kind": "static",
+   "tri": 122,
+   "s": [
+    2,
+    3.15,
+    0.41
+   ],
+   "min": [
+    -1,
+    -0.023,
+    -0.314
+   ],
+   "bytes": 6176,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_window_wide_round",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 6008,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_Brick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_plaster_woodgrid",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 11356,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_unevenbrick_door_flat",
+   "kind": "static",
+   "tri": 74,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 4744,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_unevenbrick_door_round",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 6044,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_unevenbrick_straight",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 4224,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_unevenbrick_window_thin_round",
+   "kind": "static",
+   "tri": 158,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 6648,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_unevenbrick_window_wide_flat",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 4964,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "wall_unevenbrick_window_wide_round",
+   "kind": "static",
+   "tri": 116,
+   "s": [
+    2,
+    3.12,
+    0.41
+   ],
+   "min": [
+    -1,
+    0,
+    -0.314
+   ],
+   "bytes": 5696,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_Plaster",
+    "MI_UnevenBrick"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "window_roof_thin",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    0.85,
+    1.18,
+    1.18
+   ],
+   "min": [
+    -0.426,
+    0,
+    -0.59
+   ],
+   "bytes": 4136,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "window_roof_wide",
+   "kind": "static",
+   "tri": 66,
+   "s": [
+    1.42,
+    1.18,
+    1.18
+   ],
+   "min": [
+    -0.708,
+    0,
+    -0.59
+   ],
+   "bytes": 5100,
+   "texNames": [
+    "MI_WoodTrim",
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "window_thin_flat1",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    0.79,
+    1.56,
+    0.44
+   ],
+   "min": [
+    -0.394,
+    0,
+    -0.218
+   ],
+   "bytes": 6760,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "window_thin_round1",
+   "kind": "static",
+   "tri": 418,
+   "s": [
+    0.89,
+    1.6,
+    0.34
+   ],
+   "min": [
+    -0.444,
+    0,
+    -0.172
+   ],
+   "bytes": 14168,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "window_wide_flat1",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.61,
+    1.58,
+    0.68
+   ],
+   "min": [
+    -0.804,
+    0,
+    -0.342
+   ],
+   "bytes": 8588,
+   "texNames": [
+    "MI_WoodTrim"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "window_wide_round1",
+   "kind": "static",
+   "tri": 354,
+   "s": [
+    1.36,
+    1.73,
+    0.53
+   ],
+   "min": [
+    -0.682,
+    0,
+    -0.265
+   ],
+   "bytes": 12560,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_thin_flat_closed",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    0.85,
+    1.42,
+    0.14
+   ],
+   "min": [
+    -0.426,
+    0,
+    -0.068
+   ],
+   "bytes": 5688,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_thin_flat_open",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    1.35,
+    1.42,
+    0.38
+   ],
+   "min": [
+    -0.677,
+    0,
+    -0.189
+   ],
+   "bytes": 5764,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_thin_round_closed",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    0.87,
+    1.52,
+    0.14
+   ],
+   "min": [
+    -0.434,
+    0,
+    -0.068
+   ],
+   "bytes": 6348,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_thin_round_open",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    1.61,
+    1.52,
+    0.38
+   ],
+   "min": [
+    -0.803,
+    0,
+    -0.188
+   ],
+   "bytes": 6384,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_wide_flat_closed",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    1.35,
+    1.42,
+    0.14
+   ],
+   "min": [
+    -0.674,
+    0,
+    -0.068
+   ],
+   "bytes": 6792,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_wide_flat_open",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    2.48,
+    1.42,
+    0.46
+   ],
+   "min": [
+    -1.24,
+    0,
+    -0.228
+   ],
+   "bytes": 6788,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_wide_round_closed",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    1.35,
+    1.65,
+    0.14
+   ],
+   "min": [
+    -0.673,
+    0,
+    -0.068
+   ],
+   "bytes": 7572,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "windowshutters_wide_round_open",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    2.3,
+    1.65,
+    0.47
+   ],
+   "min": [
+    -1.152,
+    0,
+    -0.236
+   ],
+   "bytes": 7528,
+   "texNames": [
+    "MI_WoodTrim_Wear"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "MI_WoodTrim": {
+   "file": "assets/megadorf/mi-woodtrim.webp",
+   "bytes": 30942,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_RockTrim": {
+   "file": "assets/megadorf/mi-rocktrim.webp",
+   "bytes": 21648,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_WoodTrim_Wear": {
+   "file": "assets/megadorf/mi-woodtrim-wear.webp",
+   "bytes": 30942,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_MetalOrnaments": {
+   "file": "assets/megadorf/mi-metalornaments.webp",
+   "bytes": 38702,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_Brick": {
+   "file": "assets/megadorf/mi-brick.webp",
+   "bytes": 23718,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_RedBrick": {
+   "file": "assets/megadorf/mi-redbrick.webp",
+   "bytes": 31166,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_UnevenBrick": {
+   "file": "assets/megadorf/mi-unevenbrick.webp",
+   "bytes": 24696,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_Plaster": {
+   "file": "assets/megadorf/mi-plaster.webp",
+   "bytes": 9788,
+   "lossless": false,
+   "px": 512
+  },
+  "MI_Vine": {
+   "file": "assets/megadorf/mi-vine.webp",
+   "bytes": 23308,
+   "lossless": true,
+   "px": 512
+  },
+  "MI_RoundTiles": {
+   "file": "assets/megadorf/mi-roundtiles.webp",
+   "bytes": 19662,
+   "lossless": false,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

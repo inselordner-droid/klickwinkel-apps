@@ -1,0 +1,1587 @@
+{
+ "bridge-high": [
+  "Hohe Brücke gerade",
+  "strasse",
+  "brücke hoch fluss straße"
+ ],
+ "bridge-high-corner": [
+  "Hohe Brücke Kurve",
+  "strasse",
+  "brücke hoch kurve fluss straße"
+ ],
+ "bridge-long-high": [
+  "Lange hohe Brücke",
+  "strasse",
+  "brücke lang hoch fluss tal"
+ ],
+ "bridge-long-high-railing": [
+  "Lange hohe Brücke Geländer",
+  "strasse",
+  "brücke lang hoch geländer fluss"
+ ],
+ "bridge-long-low": [
+  "Lange niedrige Brücke",
+  "strasse",
+  "brücke lang niedrig fluss"
+ ],
+ "bridge-long-low-railing": [
+  "Lange niedrige Brücke Geländer",
+  "strasse",
+  "brücke lang niedrig geländer fluss"
+ ],
+ "bridge-low": [
+  "Niedrige Brücke gerade",
+  "strasse",
+  "brücke niedrig fluss straße"
+ ],
+ "bridge-low-corner": [
+  "Niedrige Brücke Kurve",
+  "strasse",
+  "brücke niedrig kurve fluss straße"
+ ],
+ "bridge-short-railing": [
+  "Kurze Brücke Geländer",
+  "strasse",
+  "brücke kurz geländer straße fluss"
+ ],
+ "corners": [
+  "Eckpfosten Set",
+  "bauteile",
+  "pfosten ecken pfeiler brücke geländer"
+ ],
+ "dirt-path-bump": [
+  "Feldweg Bodenwelle",
+  "strasse",
+  "feldweg weg pfad erde hügel"
+ ],
+ "dirt-path-bump-down": [
+  "Feldweg Mulde",
+  "strasse",
+  "feldweg weg pfad erde senke"
+ ],
+ "dirt-path-corner": [
+  "Feldweg Kurve",
+  "strasse",
+  "feldweg weg pfad erde kurve"
+ ],
+ "dirt-path-corner-wide": [
+  "Feldweg Kurve weit",
+  "strasse",
+  "feldweg weg pfad erde kurve breit"
+ ],
+ "dirt-path-crossing": [
+  "Feldweg Kreuzung",
+  "strasse",
+  "feldweg weg pfad erde kreuzung"
+ ],
+ "dirt-path-end": [
+  "Feldweg Ende",
+  "strasse",
+  "feldweg weg pfad erde ende"
+ ],
+ "dirt-path-hill": [
+  "Feldweg Hang",
+  "strasse",
+  "feldweg weg pfad erde berg hügel"
+ ],
+ "dirt-path-junction": [
+  "Feldweg Abzweigung",
+  "strasse",
+  "feldweg weg pfad erde abzweigung"
+ ],
+ "dirt-path-straight": [
+  "Feldweg gerade",
+  "strasse",
+  "feldweg weg pfad erde gerade"
+ ],
+ "empty-road": [
+  "Straße pur gerade",
+  "strasse",
+  "straße weg gerade"
+ ],
+ "empty-road-bridge-bridge-block": [
+  "Straße pur Brückenblock",
+  "strasse",
+  "straße weg brückenblock"
+ ],
+ "empty-road-bridge-bridge-overhang": [
+  "Straße pur Brückenüberhang",
+  "strasse",
+  "straße weg brückenüberhang"
+ ],
+ "empty-road-bridge-bridge-overhang-large": [
+  "Schlicht Brückenüberhang groß",
+  "strasse",
+  "straße weg brückenüberhang groß"
+ ],
+ "empty-road-bridge-walls": [
+  "Straße pur Brückenmauern",
+  "strasse",
+  "straße weg brückenmauern"
+ ],
+ "empty-road-bridge-walls-transition": [
+  "Schlicht Brückenwand Übergang",
+  "strasse",
+  "straße weg brückenwand übergang"
+ ],
+ "empty-road-bump": [
+  "Straße pur Bodenwelle",
+  "strasse",
+  "straße weg bodenwelle"
+ ],
+ "empty-road-corner": [
+  "Straße pur Kurve",
+  "strasse",
+  "straße weg kurve"
+ ],
+ "empty-road-corner-inner-round": [
+  "Straße pur Kurve innen rund",
+  "strasse",
+  "straße weg kurve innen rund"
+ ],
+ "empty-road-corner-inner-square": [
+  "Straße pur Kurve innen eckig",
+  "strasse",
+  "straße weg kurve innen eckig"
+ ],
+ "empty-road-corner-large": [
+  "Straße pur Kurve groß",
+  "strasse",
+  "straße weg kurve groß"
+ ],
+ "empty-road-corner-large-open": [
+  "Straße pur Kurve groß offen",
+  "strasse",
+  "straße weg kurve groß offen"
+ ],
+ "empty-road-crossing": [
+  "Straße pur Kreuzung",
+  "strasse",
+  "straße weg kreuzung"
+ ],
+ "empty-road-end": [
+  "Straße pur Ende",
+  "strasse",
+  "straße weg ende"
+ ],
+ "empty-road-end-round": [
+  "Straße pur Ende rund",
+  "strasse",
+  "straße weg ende rund"
+ ],
+ "empty-road-hill": [
+  "Straße pur Rampe hoch",
+  "strasse",
+  "straße weg rampe hoch"
+ ],
+ "empty-road-hill-low": [
+  "Straße pur Rampe niedrig",
+  "strasse",
+  "straße weg rampe niedrig"
+ ],
+ "empty-road-hill-low-open": [
+  "Straße pur Rampe niedrig offen",
+  "strasse",
+  "straße weg rampe niedrig offen"
+ ],
+ "empty-road-hill-open": [
+  "Straße pur Rampe hoch offen",
+  "strasse",
+  "straße weg rampe hoch offen"
+ ],
+ "empty-road-hill-variant-a": [
+  "Straße pur Rampe mit Absatz",
+  "strasse",
+  "straße weg rampe absatz"
+ ],
+ "empty-road-hill-variant-b": [
+  "Straße pur Rampe mit Keil",
+  "strasse",
+  "straße weg rampe keil"
+ ],
+ "empty-road-hill-variant-c": [
+  "Straße pur Rampe auf Pfeilern",
+  "strasse",
+  "straße weg rampe pfeilern"
+ ],
+ "empty-road-junction": [
+  "Straße pur Abzweig",
+  "strasse",
+  "straße weg abzweig"
+ ],
+ "empty-road-junction-small": [
+  "Straße pur Abzweig klein",
+  "strasse",
+  "straße weg abzweig klein"
+ ],
+ "empty-road-low": [
+  "Straße pur Senke",
+  "strasse",
+  "straße weg senke"
+ ],
+ "empty-road-low-bridge": [
+  "Straße pur Senke mit Brücke",
+  "strasse",
+  "straße weg senke brücke"
+ ],
+ "empty-road-low-corner": [
+  "Straße pur Senke Kurve",
+  "strasse",
+  "straße weg senke kurve"
+ ],
+ "empty-road-low-hill": [
+  "Straße pur Senke Rampe",
+  "strasse",
+  "straße weg senke rampe"
+ ],
+ "empty-road-low-transition": [
+  "Straße pur Senke Übergang",
+  "strasse",
+  "straße weg senke übergang"
+ ],
+ "empty-road-open-corner": [
+  "Straße pur Ecke offen",
+  "strasse",
+  "straße weg ecke offen"
+ ],
+ "empty-road-open-corner-round": [
+  "Straße pur Kurve offen rund",
+  "strasse",
+  "straße weg kurve offen rund"
+ ],
+ "empty-road-open-junction": [
+  "Straße pur Abzweig offen",
+  "strasse",
+  "straße weg abzweig offen"
+ ],
+ "empty-road-open-side": [
+  "Straße pur Seite offen",
+  "strasse",
+  "straße weg seite offen"
+ ],
+ "empty-road-overhang": [
+  "Straße pur Überhang",
+  "strasse",
+  "straße weg überhang"
+ ],
+ "empty-road-overhang-open": [
+  "Straße pur Überhang offen",
+  "strasse",
+  "straße weg überhang offen"
+ ],
+ "empty-road-overhang-walls": [
+  "Straße pur Überhang Wände",
+  "strasse",
+  "straße weg überhang wände"
+ ],
+ "empty-road-parking-crossing": [
+  "Straße pur Parken Querung",
+  "strasse",
+  "straße weg parken querung"
+ ],
+ "empty-road-parking-junction": [
+  "Straße pur Parken Abzweig",
+  "strasse",
+  "straße weg parken abzweig"
+ ],
+ "empty-road-pedestrian": [
+  "Straße pur Zebrastreifen",
+  "strasse",
+  "straße weg zebrastreifen"
+ ],
+ "empty-road-roundabout": [
+  "Straße pur Kreisel Bogen",
+  "strasse",
+  "straße weg kreisel bogen"
+ ],
+ "empty-road-roundabout-assembled": [
+  "Straße pur Kreisel ganz",
+  "strasse",
+  "straße weg kreisel ganz"
+ ],
+ "empty-road-roundabout-corner": [
+  "Straße pur Kreisel Ecke",
+  "strasse",
+  "straße weg kreisel ecke"
+ ],
+ "empty-road-roundabout-exit": [
+  "Straße pur Kreisel Zufahrt",
+  "strasse",
+  "straße weg kreisel zufahrt"
+ ],
+ "empty-road-small": [
+  "Straße pur schmal gerade",
+  "strasse",
+  "straße weg schmal gerade"
+ ],
+ "empty-road-small-corner": [
+  "Straße pur schmal Kurve",
+  "strasse",
+  "straße weg schmal kurve"
+ ],
+ "empty-road-small-crossing": [
+  "Straße pur schmal Kreuzung",
+  "strasse",
+  "straße weg schmal kreuzung"
+ ],
+ "empty-road-small-end": [
+  "Straße pur schmal Ende",
+  "strasse",
+  "straße weg schmal ende"
+ ],
+ "empty-road-small-end-round": [
+  "Straße pur schmal Ende rund",
+  "strasse",
+  "straße weg schmal ende rund"
+ ],
+ "empty-road-small-junction": [
+  "Straße pur schmal Abzweig",
+  "strasse",
+  "straße weg schmal abzweig"
+ ],
+ "empty-road-small-split": [
+  "Straße pur schmal Gabelung",
+  "strasse",
+  "straße weg schmal gabelung"
+ ],
+ "empty-road-small-split-straight": [
+  "Straße pur schmal Gabel gerade",
+  "strasse",
+  "straße weg schmal gabel gerade"
+ ],
+ "empty-road-transition": [
+  "Straße pur Übergang",
+  "strasse",
+  "straße weg übergang"
+ ],
+ "empty-road-wall-corner": [
+  "Straße pur Mauer Ecke",
+  "strasse",
+  "straße weg mauer ecke"
+ ],
+ "empty-road-wall-corner-inner": [
+  "Straße pur Mauer Ecke innen",
+  "strasse",
+  "straße weg mauer ecke innen"
+ ],
+ "empty-road-wall-corner-inner-round": [
+  "Schlicht Mauer Ecke innen rund",
+  "strasse",
+  "straße weg mauer ecke innen rund"
+ ],
+ "empty-road-wall-corner-round": [
+  "Straße pur Mauer Ecke rund",
+  "strasse",
+  "straße weg mauer ecke rund"
+ ],
+ "empty-road-wall-side": [
+  "Straße pur Mauer Seite",
+  "strasse",
+  "straße weg mauer seite"
+ ],
+ "empty-road-wall-transition": [
+  "Straße pur Mauer Übergang",
+  "strasse",
+  "straße weg mauer übergang"
+ ],
+ "grass": [
+  "Grasbüschel",
+  "natur",
+  "gras büschel pflanze wiese"
+ ],
+ "grass-river": [
+  "Fluss Gras gerade",
+  "natur",
+  "fluss bach wasser gras wiese gerade"
+ ],
+ "grass-river-bridge": [
+  "Fluss Gras Brücke",
+  "strasse",
+  "fluss bach wasser gras wiese brücke"
+ ],
+ "grass-river-bridge-hill": [
+  "Fluss Gras Brücke Hügel",
+  "strasse",
+  "fluss bach wasser gras wiese brücke hügel"
+ ],
+ "grass-river-corner": [
+  "Fluss Gras Kurve",
+  "natur",
+  "fluss bach wasser gras wiese kurve"
+ ],
+ "grass-river-crossing": [
+  "Fluss Gras Kreuzung",
+  "natur",
+  "fluss bach wasser gras wiese kreuzung"
+ ],
+ "grass-river-end": [
+  "Fluss Gras Ende",
+  "natur",
+  "fluss bach wasser gras wiese ende"
+ ],
+ "grass-river-end-round": [
+  "Fluss Gras Ende rund",
+  "natur",
+  "fluss bach wasser gras wiese ende rund"
+ ],
+ "grass-river-hill": [
+  "Fluss Gras Hang",
+  "natur",
+  "fluss bach wasser gras wiese hang"
+ ],
+ "grass-river-junction": [
+  "Fluss Gras Abzweig",
+  "natur",
+  "fluss bach wasser gras wiese abzweig"
+ ],
+ "grass-river-junction-corner": [
+  "Fluss Gras Abzweig Ecke",
+  "natur",
+  "fluss bach wasser gras wiese abzweig ecke"
+ ],
+ "grass-river-junction-corners": [
+  "Fluss Gras Abzweig Ecken",
+  "natur",
+  "fluss bach wasser gras wiese abzweig ecken"
+ ],
+ "grass-river-low": [
+  "Fluss Gras Schlucht",
+  "natur",
+  "fluss bach wasser gras wiese schlucht"
+ ],
+ "grass-river-low-bridge": [
+  "Fluss Gras Schlucht Brücke",
+  "strasse",
+  "fluss bach wasser gras wiese schlucht brücke"
+ ],
+ "grass-river-low-corner": [
+  "Fluss Gras Schlucht Kurve",
+  "natur",
+  "fluss bach wasser gras wiese schlucht kurve"
+ ],
+ "grass-river-low-transition": [
+  "Fluss Gras Schlucht Hang",
+  "natur",
+  "fluss bach wasser gras wiese schlucht hang"
+ ],
+ "grass-river-split": [
+  "Fluss Gras Gabelung",
+  "natur",
+  "fluss bach wasser gras wiese gabelung"
+ ],
+ "grass-river-water": [
+  "Fluss Gras Wasserfläche",
+  "natur",
+  "fluss bach wasser gras wiese wasserfläche"
+ ],
+ "grass-road": [
+  "Straße Gras gerade",
+  "strasse",
+  "straße weg gras wiese gerade"
+ ],
+ "grass-road-bridge-walls": [
+  "Straße Gras Brückenmauern",
+  "strasse",
+  "straße weg gras wiese brückenmauern"
+ ],
+ "grass-road-bridge-walls-transition": [
+  "Gras Brückenwand Übergang",
+  "strasse",
+  "straße weg gras wiese brückenwand übergang"
+ ],
+ "grass-road-bump": [
+  "Straße Gras Bodenwelle",
+  "strasse",
+  "straße weg gras wiese bodenwelle"
+ ],
+ "grass-road-corner": [
+  "Straße Gras Kurve",
+  "strasse",
+  "straße weg gras wiese kurve"
+ ],
+ "grass-road-corner-inner-round": [
+  "Straße Gras Kurve innen rund",
+  "strasse",
+  "straße weg gras wiese kurve innen rund"
+ ],
+ "grass-road-corner-inner-square": [
+  "Straße Gras Kurve innen eckig",
+  "strasse",
+  "straße weg gras wiese kurve innen eckig"
+ ],
+ "grass-road-corner-large": [
+  "Straße Gras Kurve groß",
+  "strasse",
+  "straße weg gras wiese kurve groß"
+ ],
+ "grass-road-corner-large-open": [
+  "Straße Gras Kurve groß offen",
+  "strasse",
+  "straße weg gras wiese kurve groß offen"
+ ],
+ "grass-road-crossing": [
+  "Straße Gras Kreuzung",
+  "strasse",
+  "straße weg gras wiese kreuzung"
+ ],
+ "grass-road-end": [
+  "Straße Gras Ende",
+  "strasse",
+  "straße weg gras wiese ende"
+ ],
+ "grass-road-end-round": [
+  "Straße Gras Ende rund",
+  "strasse",
+  "straße weg gras wiese ende rund"
+ ],
+ "grass-road-hill": [
+  "Straße Gras Rampe hoch",
+  "strasse",
+  "straße weg gras wiese rampe hoch"
+ ],
+ "grass-road-hill-low": [
+  "Straße Gras Rampe niedrig",
+  "strasse",
+  "straße weg gras wiese rampe niedrig"
+ ],
+ "grass-road-hill-low-open": [
+  "Gras Rampe niedrig offen",
+  "strasse",
+  "straße weg gras wiese rampe niedrig offen"
+ ],
+ "grass-road-hill-open": [
+  "Straße Gras Rampe hoch offen",
+  "strasse",
+  "straße weg gras wiese rampe hoch offen"
+ ],
+ "grass-road-hill-variant-a": [
+  "Straße Gras Rampe mit Absatz",
+  "strasse",
+  "straße weg gras wiese rampe absatz"
+ ],
+ "grass-road-hill-variant-b": [
+  "Straße Gras Rampe mit Keil",
+  "strasse",
+  "straße weg gras wiese rampe keil"
+ ],
+ "grass-road-hill-variant-c": [
+  "Straße Gras Rampe auf Pfeilern",
+  "strasse",
+  "straße weg gras wiese rampe pfeilern"
+ ],
+ "grass-road-junction": [
+  "Straße Gras Abzweig",
+  "strasse",
+  "straße weg gras wiese abzweig"
+ ],
+ "grass-road-junction-small": [
+  "Straße Gras Abzweig klein",
+  "strasse",
+  "straße weg gras wiese abzweig klein"
+ ],
+ "grass-road-low": [
+  "Straße Gras Senke",
+  "strasse",
+  "straße weg gras wiese senke"
+ ],
+ "grass-road-low-bridge": [
+  "Straße Gras Senke mit Brücke",
+  "strasse",
+  "straße weg gras wiese senke brücke"
+ ],
+ "grass-road-low-corner": [
+  "Straße Gras Senke Kurve",
+  "strasse",
+  "straße weg gras wiese senke kurve"
+ ],
+ "grass-road-low-hill": [
+  "Straße Gras Senke Rampe",
+  "strasse",
+  "straße weg gras wiese senke rampe"
+ ],
+ "grass-road-low-transition": [
+  "Straße Gras Senke Übergang",
+  "strasse",
+  "straße weg gras wiese senke übergang"
+ ],
+ "grass-road-open-corner": [
+  "Straße Gras Ecke offen",
+  "strasse",
+  "straße weg gras wiese ecke offen"
+ ],
+ "grass-road-open-corner-round": [
+  "Straße Gras Kurve offen rund",
+  "strasse",
+  "straße weg gras wiese kurve offen rund"
+ ],
+ "grass-road-open-junction": [
+  "Straße Gras Abzweig offen",
+  "strasse",
+  "straße weg gras wiese abzweig offen"
+ ],
+ "grass-road-open-side": [
+  "Straße Gras Seite offen",
+  "strasse",
+  "straße weg gras wiese seite offen"
+ ],
+ "grass-road-overhang": [
+  "Straße Gras Überhang",
+  "strasse",
+  "straße weg gras wiese überhang"
+ ],
+ "grass-road-overhang-open": [
+  "Straße Gras Überhang offen",
+  "strasse",
+  "straße weg gras wiese überhang offen"
+ ],
+ "grass-road-overhang-walls": [
+  "Straße Gras Überhang Wände",
+  "strasse",
+  "straße weg gras wiese überhang wände"
+ ],
+ "grass-road-parking-crossing": [
+  "Straße Gras Parken Querung",
+  "strasse",
+  "straße weg gras wiese parken querung"
+ ],
+ "grass-road-parking-junction": [
+  "Straße Gras Parken Abzweig",
+  "strasse",
+  "straße weg gras wiese parken abzweig"
+ ],
+ "grass-road-pedestrian": [
+  "Straße Gras Zebrastreifen",
+  "strasse",
+  "straße weg gras wiese zebrastreifen"
+ ],
+ "grass-road-roundabout": [
+  "Straße Gras Kreisel Bogen",
+  "strasse",
+  "straße weg gras wiese kreisel bogen"
+ ],
+ "grass-road-roundabout-assembled": [
+  "Straße Gras Kreisel ganz",
+  "strasse",
+  "straße weg gras wiese kreisel ganz"
+ ],
+ "grass-road-roundabout-corner": [
+  "Straße Gras Kreisel Ecke",
+  "strasse",
+  "straße weg gras wiese kreisel ecke"
+ ],
+ "grass-road-roundabout-exit": [
+  "Straße Gras Kreisel Zufahrt",
+  "strasse",
+  "straße weg gras wiese kreisel zufahrt"
+ ],
+ "grass-road-small": [
+  "Straße Gras schmal gerade",
+  "strasse",
+  "straße weg gras wiese schmal gerade"
+ ],
+ "grass-road-small-corner": [
+  "Straße Gras schmal Kurve",
+  "strasse",
+  "straße weg gras wiese schmal kurve"
+ ],
+ "grass-road-small-crossing": [
+  "Straße Gras schmal Kreuzung",
+  "strasse",
+  "straße weg gras wiese schmal kreuzung"
+ ],
+ "grass-road-small-end": [
+  "Straße Gras schmal Ende",
+  "strasse",
+  "straße weg gras wiese schmal ende"
+ ],
+ "grass-road-small-end-round": [
+  "Straße Gras schmal Ende rund",
+  "strasse",
+  "straße weg gras wiese schmal ende rund"
+ ],
+ "grass-road-small-junction": [
+  "Straße Gras schmal Abzweig",
+  "strasse",
+  "straße weg gras wiese schmal abzweig"
+ ],
+ "grass-road-small-split": [
+  "Straße Gras schmal Gabelung",
+  "strasse",
+  "straße weg gras wiese schmal gabelung"
+ ],
+ "grass-road-small-split-straight": [
+  "Gras schmal Gabel gerade",
+  "strasse",
+  "straße weg gras wiese schmal gabel gerade"
+ ],
+ "grass-road-transition": [
+  "Straße Gras Übergang",
+  "strasse",
+  "straße weg gras wiese übergang"
+ ],
+ "grass-road-wall-corner": [
+  "Straße Gras Mauer Ecke",
+  "strasse",
+  "straße weg gras wiese mauer ecke"
+ ],
+ "grass-road-wall-corner-inner": [
+  "Straße Gras Mauer Ecke innen",
+  "strasse",
+  "straße weg gras wiese mauer ecke innen"
+ ],
+ "grass-road-wall-corner-inner-round": [
+  "Gras Mauer Ecke innen rund",
+  "strasse",
+  "straße weg gras wiese mauer ecke innen rund"
+ ],
+ "grass-road-wall-corner-round": [
+  "Straße Gras Mauer Ecke rund",
+  "strasse",
+  "straße weg gras wiese mauer ecke rund"
+ ],
+ "grass-road-wall-corner-smooth": [
+  "Straße Gras Mauer Ecke glatt",
+  "strasse",
+  "straße weg gras wiese mauer ecke glatt"
+ ],
+ "grass-road-wall-side": [
+  "Straße Gras Mauer Seite",
+  "strasse",
+  "straße weg gras wiese mauer seite"
+ ],
+ "grass-road-wall-transition": [
+  "Straße Gras Mauer Übergang",
+  "strasse",
+  "straße weg gras wiese mauer übergang"
+ ],
+ "grass-water-corner": [
+  "Wasser Gras Ecke",
+  "natur",
+  "wasser ufer teich gras"
+ ],
+ "grass-water-side": [
+  "Wasser Gras Seite",
+  "natur",
+  "wasser ufer teich gras"
+ ],
+ "grass-waterfall": [
+  "Wasserfall Gras",
+  "natur",
+  "wasser wasserfall rand gras"
+ ],
+ "grass-waterfall-edge": [
+  "Wasserfall Gras Rand",
+  "natur",
+  "wasser wasserfall rand gras"
+ ],
+ "pavement-river": [
+  "Fluss Pflaster gerade",
+  "natur",
+  "fluss bach wasser pflaster gerade"
+ ],
+ "pavement-river-bridge": [
+  "Fluss Pflaster Brücke",
+  "strasse",
+  "fluss bach wasser pflaster brücke"
+ ],
+ "pavement-river-bridge-hill": [
+  "Fluss Pflaster Brücke Hügel",
+  "strasse",
+  "fluss bach wasser pflaster brücke hügel"
+ ],
+ "pavement-river-corner": [
+  "Fluss Pflaster Kurve",
+  "natur",
+  "fluss bach wasser pflaster kurve"
+ ],
+ "pavement-river-crossing": [
+  "Fluss Pflaster Kreuzung",
+  "natur",
+  "fluss bach wasser pflaster kreuzung"
+ ],
+ "pavement-river-end": [
+  "Fluss Pflaster Ende",
+  "natur",
+  "fluss bach wasser pflaster ende"
+ ],
+ "pavement-river-end-round": [
+  "Fluss Pflaster Ende rund",
+  "natur",
+  "fluss bach wasser pflaster ende rund"
+ ],
+ "pavement-river-hill": [
+  "Fluss Pflaster Hang",
+  "natur",
+  "fluss bach wasser pflaster hang"
+ ],
+ "pavement-river-junction": [
+  "Fluss Pflaster Abzweig",
+  "natur",
+  "fluss bach wasser pflaster abzweig"
+ ],
+ "pavement-river-junction-corner": [
+  "Fluss Pflaster Abzweig Ecke",
+  "natur",
+  "fluss bach wasser pflaster abzweig ecke"
+ ],
+ "pavement-river-junction-corners": [
+  "Fluss Pflaster Abzweig Ecken",
+  "natur",
+  "fluss bach wasser pflaster abzweig ecken"
+ ],
+ "pavement-river-low": [
+  "Fluss Pflaster Schlucht",
+  "natur",
+  "fluss bach wasser pflaster schlucht"
+ ],
+ "pavement-river-low-bridge": [
+  "Fluss Pflaster Schlucht Brücke",
+  "strasse",
+  "fluss bach wasser pflaster schlucht brücke"
+ ],
+ "pavement-river-low-corner": [
+  "Fluss Pflaster Schlucht Kurve",
+  "natur",
+  "fluss bach wasser pflaster schlucht kurve"
+ ],
+ "pavement-river-low-transition": [
+  "Fluss Pflaster Schlucht Hang",
+  "natur",
+  "fluss bach wasser pflaster schlucht hang"
+ ],
+ "pavement-river-split": [
+  "Fluss Pflaster Gabelung",
+  "natur",
+  "fluss bach wasser pflaster gabelung"
+ ],
+ "pavement-river-water": [
+  "Fluss Pflaster Wasserfläche",
+  "natur",
+  "fluss bach wasser pflaster wasserfläche"
+ ],
+ "pavement-road": [
+  "Straße Pflaster gerade",
+  "strasse",
+  "straße weg pflaster gerade"
+ ],
+ "pavement-road-bridge-bridge-block": [
+  "Straße Pflaster Brückenblock",
+  "strasse",
+  "straße weg pflaster brückenblock"
+ ],
+ "pavement-road-bridge-bridge-overhang": [
+  "Pflaster Brückenüberhang",
+  "strasse",
+  "straße weg pflaster brückenüberhang"
+ ],
+ "pavement-road-bridge-bridge-overhang-large": [
+  "Pflaster Brückenüberhang groß",
+  "strasse",
+  "straße weg pflaster brückenüberhang groß"
+ ],
+ "pavement-road-bridge-walls": [
+  "Straße Pflaster Brückenmauern",
+  "strasse",
+  "straße weg pflaster brückenmauern"
+ ],
+ "pavement-road-bridge-walls-transition": [
+  "Pflaster Brückenwand Übergang",
+  "strasse",
+  "straße weg pflaster brückenwand übergang"
+ ],
+ "pavement-road-bump": [
+  "Straße Pflaster Bodenwelle",
+  "strasse",
+  "straße weg pflaster bodenwelle"
+ ],
+ "pavement-road-corner": [
+  "Straße Pflaster Kurve",
+  "strasse",
+  "straße weg pflaster kurve"
+ ],
+ "pavement-road-corner-inner-round": [
+  "Pflaster Kurve innen rund",
+  "strasse",
+  "straße weg pflaster kurve innen rund"
+ ],
+ "pavement-road-corner-inner-square": [
+  "Pflaster Kurve innen eckig",
+  "strasse",
+  "straße weg pflaster kurve innen eckig"
+ ],
+ "pavement-road-corner-large": [
+  "Straße Pflaster Kurve groß",
+  "strasse",
+  "straße weg pflaster kurve groß"
+ ],
+ "pavement-road-corner-large-open": [
+  "Pflaster Kurve groß offen",
+  "strasse",
+  "straße weg pflaster kurve groß offen"
+ ],
+ "pavement-road-crossing": [
+  "Straße Pflaster Kreuzung",
+  "strasse",
+  "straße weg pflaster kreuzung"
+ ],
+ "pavement-road-end": [
+  "Straße Pflaster Ende",
+  "strasse",
+  "straße weg pflaster ende"
+ ],
+ "pavement-road-end-round": [
+  "Straße Pflaster Ende rund",
+  "strasse",
+  "straße weg pflaster ende rund"
+ ],
+ "pavement-road-hill": [
+  "Straße Pflaster Rampe hoch",
+  "strasse",
+  "straße weg pflaster rampe hoch"
+ ],
+ "pavement-road-hill-low": [
+  "Straße Pflaster Rampe niedrig",
+  "strasse",
+  "straße weg pflaster rampe niedrig"
+ ],
+ "pavement-road-hill-low-open": [
+  "Pflaster Rampe niedrig offen",
+  "strasse",
+  "straße weg pflaster rampe niedrig offen"
+ ],
+ "pavement-road-hill-open": [
+  "Pflaster Rampe hoch offen",
+  "strasse",
+  "straße weg pflaster rampe hoch offen"
+ ],
+ "pavement-road-hill-variant-a": [
+  "Pflaster Rampe mit Absatz",
+  "strasse",
+  "straße weg pflaster rampe absatz"
+ ],
+ "pavement-road-hill-variant-b": [
+  "Straße Pflaster Rampe mit Keil",
+  "strasse",
+  "straße weg pflaster rampe keil"
+ ],
+ "pavement-road-hill-variant-c": [
+  "Pflaster Rampe auf Pfeilern",
+  "strasse",
+  "straße weg pflaster rampe pfeilern"
+ ],
+ "pavement-road-junction": [
+  "Straße Pflaster Abzweig",
+  "strasse",
+  "straße weg pflaster abzweig"
+ ],
+ "pavement-road-junction-small": [
+  "Straße Pflaster Abzweig klein",
+  "strasse",
+  "straße weg pflaster abzweig klein"
+ ],
+ "pavement-road-low": [
+  "Straße Pflaster Senke",
+  "strasse",
+  "straße weg pflaster senke"
+ ],
+ "pavement-road-low-bridge": [
+  "Pflaster Senke mit Brücke",
+  "strasse",
+  "straße weg pflaster senke brücke"
+ ],
+ "pavement-road-low-corner": [
+  "Straße Pflaster Senke Kurve",
+  "strasse",
+  "straße weg pflaster senke kurve"
+ ],
+ "pavement-road-low-hill": [
+  "Straße Pflaster Senke Rampe",
+  "strasse",
+  "straße weg pflaster senke rampe"
+ ],
+ "pavement-road-low-transition": [
+  "Straße Pflaster Senke Übergang",
+  "strasse",
+  "straße weg pflaster senke übergang"
+ ],
+ "pavement-road-open-corner": [
+  "Straße Pflaster Ecke offen",
+  "strasse",
+  "straße weg pflaster ecke offen"
+ ],
+ "pavement-road-open-corner-round": [
+  "Pflaster Kurve offen rund",
+  "strasse",
+  "straße weg pflaster kurve offen rund"
+ ],
+ "pavement-road-open-junction": [
+  "Straße Pflaster Abzweig offen",
+  "strasse",
+  "straße weg pflaster abzweig offen"
+ ],
+ "pavement-road-open-side": [
+  "Straße Pflaster Seite offen",
+  "strasse",
+  "straße weg pflaster seite offen"
+ ],
+ "pavement-road-overhang": [
+  "Straße Pflaster Überhang",
+  "strasse",
+  "straße weg pflaster überhang"
+ ],
+ "pavement-road-overhang-open": [
+  "Straße Pflaster Überhang offen",
+  "strasse",
+  "straße weg pflaster überhang offen"
+ ],
+ "pavement-road-overhang-walls": [
+  "Straße Pflaster Überhang Wände",
+  "strasse",
+  "straße weg pflaster überhang wände"
+ ],
+ "pavement-road-parking": [
+  "Pflaster Parkbucht eckig",
+  "strasse",
+  "straße weg pflaster parkbucht eckig"
+ ],
+ "pavement-road-parking-crossing": [
+  "Straße Pflaster Parken Querung",
+  "strasse",
+  "straße weg pflaster parken querung"
+ ],
+ "pavement-road-parking-junction": [
+  "Straße Pflaster Parken Abzweig",
+  "strasse",
+  "straße weg pflaster parken abzweig"
+ ],
+ "pavement-road-parking-smooth": [
+  "Straße Pflaster Parkbucht rund",
+  "strasse",
+  "straße weg pflaster parkbucht rund"
+ ],
+ "pavement-road-parkings": [
+  "Pflaster Doppelparkbucht eckig",
+  "strasse",
+  "straße weg pflaster doppelparkbucht eckig"
+ ],
+ "pavement-road-parkings-smooth": [
+  "Pflaster Doppelparkbucht rund",
+  "strasse",
+  "straße weg pflaster doppelparkbucht rund"
+ ],
+ "pavement-road-pedestrian": [
+  "Straße Pflaster Zebrastreifen",
+  "strasse",
+  "straße weg pflaster zebrastreifen"
+ ],
+ "pavement-road-roundabout": [
+  "Straße Pflaster Kreisel Bogen",
+  "strasse",
+  "straße weg pflaster kreisel bogen"
+ ],
+ "pavement-road-roundabout-assembled": [
+  "Straße Pflaster Kreisel ganz",
+  "strasse",
+  "straße weg pflaster kreisel ganz"
+ ],
+ "pavement-road-roundabout-corner": [
+  "Straße Pflaster Kreisel Ecke",
+  "strasse",
+  "straße weg pflaster kreisel ecke"
+ ],
+ "pavement-road-roundabout-exit": [
+  "Pflaster Kreisel Zufahrt",
+  "strasse",
+  "straße weg pflaster kreisel zufahrt"
+ ],
+ "pavement-road-small": [
+  "Straße Pflaster schmal gerade",
+  "strasse",
+  "straße weg pflaster schmal gerade"
+ ],
+ "pavement-road-small-corner": [
+  "Straße Pflaster schmal Kurve",
+  "strasse",
+  "straße weg pflaster schmal kurve"
+ ],
+ "pavement-road-small-crossing": [
+  "Pflaster schmal Kreuzung",
+  "strasse",
+  "straße weg pflaster schmal kreuzung"
+ ],
+ "pavement-road-small-end": [
+  "Straße Pflaster schmal Ende",
+  "strasse",
+  "straße weg pflaster schmal ende"
+ ],
+ "pavement-road-small-end-round": [
+  "Pflaster schmal Ende rund",
+  "strasse",
+  "straße weg pflaster schmal ende rund"
+ ],
+ "pavement-road-small-junction": [
+  "Straße Pflaster schmal Abzweig",
+  "strasse",
+  "straße weg pflaster schmal abzweig"
+ ],
+ "pavement-road-small-split": [
+  "Pflaster schmal Gabelung",
+  "strasse",
+  "straße weg pflaster schmal gabelung"
+ ],
+ "pavement-road-small-split-straight": [
+  "Pflaster schmal Gabel gerade",
+  "strasse",
+  "straße weg pflaster schmal gabel gerade"
+ ],
+ "pavement-road-transition": [
+  "Straße Pflaster Übergang",
+  "strasse",
+  "straße weg pflaster übergang"
+ ],
+ "pavement-road-wall-corner": [
+  "Straße Pflaster Mauer Ecke",
+  "strasse",
+  "straße weg pflaster mauer ecke"
+ ],
+ "pavement-road-wall-corner-inner": [
+  "Pflaster Mauer Ecke innen",
+  "strasse",
+  "straße weg pflaster mauer ecke innen"
+ ],
+ "pavement-road-wall-corner-inner-round": [
+  "Pflaster Mauer Ecke innen rund",
+  "strasse",
+  "straße weg pflaster mauer ecke innen rund"
+ ],
+ "pavement-road-wall-corner-round": [
+  "Pflaster Mauer Ecke rund",
+  "strasse",
+  "straße weg pflaster mauer ecke rund"
+ ],
+ "pavement-road-wall-corner-smooth": [
+  "Pflaster Mauer Ecke glatt",
+  "strasse",
+  "straße weg pflaster mauer ecke glatt"
+ ],
+ "pavement-road-wall-side": [
+  "Straße Pflaster Mauer Seite",
+  "strasse",
+  "straße weg pflaster mauer seite"
+ ],
+ "pavement-road-wall-transition": [
+  "Straße Pflaster Mauer Übergang",
+  "strasse",
+  "straße weg pflaster mauer übergang"
+ ],
+ "pavement-water-corner": [
+  "Wasser Pflaster Ecke",
+  "natur",
+  "wasser ufer teich pflaster"
+ ],
+ "pavement-water-side": [
+  "Wasser Pflaster Seite",
+  "natur",
+  "wasser ufer teich pflaster"
+ ],
+ "pavement-waterfall": [
+  "Wasserfall Pflaster",
+  "natur",
+  "wasser wasserfall rand pflaster"
+ ],
+ "pavement-waterfall-edge": [
+  "Wasserfall Pflaster Rand",
+  "natur",
+  "wasser wasserfall rand pflaster"
+ ],
+ "pillar-long": [
+  "Brückenpfeiler hoch",
+  "bauteile",
+  "pfeiler säule brücke hoch stütze"
+ ],
+ "pillar-short": [
+  "Brückenpfeiler niedrig",
+  "bauteile",
+  "pfeiler säule brücke niedrig stütze"
+ ],
+ "rail-bend": [
+  "Gleis Bogen groß",
+  "strasse",
+  "gleis schiene eisenbahn zug kurve"
+ ],
+ "rail-corner": [
+  "Gleis Kurve",
+  "strasse",
+  "gleis schiene eisenbahn zug kurve"
+ ],
+ "rail-corners": [
+  "Gleis Doppelkurve",
+  "strasse",
+  "gleis schiene eisenbahn zug kurve"
+ ],
+ "rail-crossing": [
+  "Gleis Kreuzung",
+  "strasse",
+  "gleis schiene eisenbahn zug kreuzung"
+ ],
+ "rail-end": [
+  "Gleis Ende",
+  "strasse",
+  "gleis schiene eisenbahn zug ende"
+ ],
+ "rail-hill": [
+  "Gleis Rampe",
+  "strasse",
+  "gleis schiene eisenbahn zug rampe berg"
+ ],
+ "rail-junction": [
+  "Gleis Weiche",
+  "strasse",
+  "gleis schiene eisenbahn zug weiche"
+ ],
+ "rail-junctions": [
+  "Gleis Doppelweiche",
+  "strasse",
+  "gleis schiene eisenbahn zug weiche"
+ ],
+ "rail-junctions-straight": [
+  "Gleis Doppelweiche gerade",
+  "strasse",
+  "gleis schiene eisenbahn zug weiche gerade"
+ ],
+ "rail-road": [
+  "Gleis mit Straße",
+  "strasse",
+  "gleis schiene eisenbahn straße zug"
+ ],
+ "rail-road-center": [
+  "Gleis Straße Mitte",
+  "strasse",
+  "gleis schiene eisenbahn straße zug"
+ ],
+ "rail-road-crossing": [
+  "Bahnübergang",
+  "strasse",
+  "bahnübergang gleis schiene straße zug"
+ ],
+ "rail-road-offset": [
+  "Gleis Straße versetzt",
+  "strasse",
+  "gleis schiene eisenbahn straße zug"
+ ],
+ "rail-road-side": [
+  "Gleis Straße Seite",
+  "strasse",
+  "gleis schiene eisenbahn straße zug"
+ ],
+ "rail-straight": [
+  "Gleis gerade",
+  "strasse",
+  "gleis schiene eisenbahn zug gerade"
+ ],
+ "rail-straight-junction": [
+  "Gleis gerade mit Weiche",
+  "strasse",
+  "gleis schiene eisenbahn zug weiche"
+ ],
+ "rocks": [
+  "Felsen braun",
+  "natur",
+  "felsen steine stein braun brocken"
+ ],
+ "rocks-grey": [
+  "Felsen grau",
+  "natur",
+  "felsen steine stein grau brocken"
+ ],
+ "rocks-grey-large": [
+  "Felsen grau groß",
+  "natur",
+  "felsen steine stein grau groß berg"
+ ],
+ "rocks-large": [
+  "Felsen braun groß",
+  "natur",
+  "felsen steine stein braun groß berg"
+ ],
+ "terrain-grass": [
+  "Wiese Platte",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-block": [
+  "Wiese Block",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-corner-a": [
+  "Wiese Pyramide",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-corner-b": [
+  "Wiese Ecke flach",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-corner-c": [
+  "Wiese Ecke steil",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-corners": [
+  "Wiese Platte Ecksteine",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-hill": [
+  "Wiese Hang",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-hill-round-corner": [
+  "Wiese Hang Rundecke",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-hill-round-corner-flat": [
+  "Wiese Hang Rundecke flach",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-round-corner": [
+  "Wiese Viertelkreis",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-grass-round-corner-block": [
+  "Wiese Viertelkreis Block",
+  "natur",
+  "wiese gras grün gelände boden kachel"
+ ],
+ "terrain-road": [
+  "Straßenplatte",
+  "strasse",
+  "straße platte boden asphalt kachel"
+ ],
+ "terrain-sand": [
+  "Sand Platte",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-block": [
+  "Sand Block",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-corner-a": [
+  "Sand Pyramide",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-corner-b": [
+  "Sand Ecke flach",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-corner-c": [
+  "Sand Ecke steil",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-hill": [
+  "Sand Hang",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-hill-round-corner": [
+  "Sand Hang Rundecke",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-hill-round-corner-flat": [
+  "Sand Hang Rundecke flach",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-round-corner": [
+  "Sand Viertelkreis",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "terrain-sand-round-corner-block": [
+  "Sand Viertelkreis Block",
+  "natur",
+  "sand strand wüste beige gelände boden kachel"
+ ],
+ "tree": [
+  "Laubbaum",
+  "natur",
+  "baum laubbaum wald pflanze"
+ ],
+ "tree-forest": [
+  "Laubwald",
+  "natur",
+  "wald bäume laubbaum baumgruppe"
+ ],
+ "tree-forest-pine": [
+  "Tannenwald",
+  "natur",
+  "wald tannen bäume nadelwald baumgruppe"
+ ],
+ "tree-pine": [
+  "Tanne",
+  "natur",
+  "baum tanne nadelbaum wald"
+ ],
+ "tree-pine-tall": [
+  "Hohe Tanne",
+  "natur",
+  "baum tanne nadelbaum hoch wald"
+ ],
+ "tree-tall": [
+  "Hoher Laubbaum",
+  "natur",
+  "baum laubbaum hoch wald"
+ ],
+ "tunnel": [
+  "Tunnel Eingang",
+  "strasse",
+  "tunnel straße berg durchfahrt"
+ ],
+ "tunnel-assembled-a": [
+  "Tunnel lang A",
+  "strasse",
+  "tunnel lang straße berg"
+ ],
+ "tunnel-assembled-b": [
+  "Tunnel lang B",
+  "strasse",
+  "tunnel lang straße berg"
+ ],
+ "tunnel-corner": [
+  "Tunnelblock geschlossen",
+  "strasse",
+  "tunnel block berg straße"
+ ],
+ "tunnel-low": [
+  "Tunnel niedrig",
+  "strasse",
+  "tunnel niedrig straße berg"
+ ],
+ "tunnel-open": [
+  "Tunnel mit Fenster",
+  "strasse",
+  "tunnel fenster straße berg"
+ ],
+ "tunnel-opening": [
+  "Tunnel Einfahrt schräg",
+  "strasse",
+  "tunnel einfahrt straße berg"
+ ],
+ "tunnel-opening-walls-a": [
+  "Tunnel Einfahrt Mauern",
+  "strasse",
+  "tunnel einfahrt mauer straße"
+ ],
+ "tunnel-opening-walls-b": [
+  "Tunnel Einfahrt Rampe",
+  "strasse",
+  "tunnel einfahrt rampe straße"
+ ],
+ "tunnel-round": [
+  "Tunnel rund",
+  "strasse",
+  "tunnel rund bogen straße berg"
+ ],
+ "tunnel-transition": [
+  "Tunnel Übergang",
+  "strasse",
+  "tunnel übergang straße berg"
+ ],
+ "water": [
+  "Wasserplatte",
+  "natur",
+  "wasser see meer fluss kachel"
+ ],
+ "water-coast-corner": [
+  "Küste Kurve",
+  "natur",
+  "küste ufer wasser meer strand"
+ ],
+ "water-coast-corner-large": [
+  "Küste Kurve groß",
+  "natur",
+  "küste ufer wasser meer strand"
+ ],
+ "water-coast-corner-outer": [
+  "Küste Ecke außen",
+  "natur",
+  "küste ufer wasser meer strand"
+ ],
+ "water-coast-corner-outer-large": [
+  "Küste Ecke außen groß",
+  "natur",
+  "küste ufer wasser meer strand"
+ ],
+ "water-coast-side": [
+  "Küste gerade",
+  "natur",
+  "küste ufer wasser meer strand"
+ ],
+ "water-coast-side-bank": [
+  "Küste Sandbank",
+  "natur",
+  "küste ufer wasser meer strand"
+ ],
+ "water-coast-side-pier": [
+  "Küste Steg",
+  "natur",
+  "küste ufer wasser meer strand steg anlegestelle"
+ ],
+ "water-coast-transition": [
+  "Küste Übergang",
+  "natur",
+  "küste ufer wasser meer strand"
+ ],
+ "water-coast-wall-corner": [
+  "Küste Mauer Kurve",
+  "natur",
+  "küste ufer wasser meer strand mauer"
+ ],
+ "water-coast-wall-corner-large": [
+  "Küste Mauer Kurve groß",
+  "natur",
+  "küste ufer wasser meer strand mauer"
+ ],
+ "water-coast-wall-corner-outer": [
+  "Küste Mauer Ecke außen",
+  "natur",
+  "küste ufer wasser meer strand mauer"
+ ],
+ "water-coast-wall-corner-outer-large": [
+  "Küste Mauer Ecke außen groß",
+  "natur",
+  "küste ufer wasser meer strand mauer"
+ ],
+ "water-coast-wall-side": [
+  "Küste Mauer gerade",
+  "natur",
+  "küste ufer wasser meer strand mauer"
+ ],
+ "water-coast-wall-side-bank": [
+  "Küste Mauer Sandbank",
+  "natur",
+  "küste ufer wasser meer strand mauer"
+ ],
+ "water-coast-wall-side-pier": [
+  "Küste Mauer Steg",
+  "natur",
+  "küste ufer wasser meer strand mauer steg anlegestelle"
+ ],
+ "water-coast-wall-transition": [
+  "Küste Mauer Übergang",
+  "natur",
+  "küste ufer wasser meer strand mauer"
+ ]
+}

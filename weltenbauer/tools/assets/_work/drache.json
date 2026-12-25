@@ -1,0 +1,31 @@
+{
+ "pack": "drache",
+ "items": [
+  {
+   "base": "dragon",
+   "kind": "tier",
+   "tri": 2482,
+   "s": [
+    5.05,
+    3.3,
+    9.14
+   ],
+   "min": [
+    -2.524,
+    0,
+    -4.572
+   ],
+   "bytes": 192240,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "fly"
+   ],
+   "scale": 0.5687
+  }
+ ],
+ "textures": {},
+ "log": [],
+ "errors": []
+}

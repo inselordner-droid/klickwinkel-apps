@@ -1,0 +1,10 @@
+{
+"autos2": {"src": ["Pickup Truck by Quaternius - qn4grQgHm8.glb", "Pickup Truck Armored by Quaternius - RUwMItmU4B.glb", "Police Car by Quaternius - BwwnUrWGmV.glb", "Sports Car by Quaternius - Gzj704DXdr.glb", "Sports Car Armored by Quaternius - bG0hEKshdv/Vehicle_Sports_Armored.fbx", "Truck by Quaternius - cXw6oiFtZ8.glb", "Truck Armored by Quaternius - VvX8nmoCN5/Vehicle_Truck_Armored.fbx"],
+  "name": {"Pickup Truck by Quaternius - qn4grQgHm8": "pickup", "Pickup Truck Armored by Quaternius - RUwMItmU4B": "pickup_armored", "Police Car by Quaternius - BwwnUrWGmV": "police", "Sports Car by Quaternius - Gzj704DXdr": "sports", "Vehicle_Sports_Armored": "sports_armored", "Truck by Quaternius - cXw6oiFtZ8": "truck", "Vehicle_Truck_Armored": "truck_armored"}},
+"schiffe2": {"src": ["Ship by Quaternius - mEQj2wZ3GC.glb", "Small Ship by Quaternius - W2vMzztgIi.glb"], "name": {"Ship by Quaternius - mEQj2wZ3GC": "ship", "Small Ship by Quaternius - W2vMzztgIi": "ship-small"}, "rotY": {"ship": 90, "ship-small": 90}},
+"haeuser2": {"src": ["House by Quaternius - g7eSJLFi4V.glb", "House by Quaternius - 054zKsr7q4.glb", "House by Quaternius - 2kytqGs4rH.glb"], "name": {"House by Quaternius - g7eSJLFi4V": "house1", "House by Quaternius - 054zKsr7q4": "house2", "House by Quaternius - 2kytqGs4rH": "house3"}},
+"weltraum2": {"src": ["Ultimate Space Kit-zip/*/*.fbx"], "skip": "^(Astronaut|Mech|Enemy)_|^HousePod$"},
+"natur3": {"src": ["ultimate_nature_pack_by_quaternius/*/FBX/*.fbx"]},
+"megawald": {"src": ["stylized_nature_megakitstandard/**/glTF*/*.gltf"]},
+"megadorf": {"src": ["medieval_village_megakitstandard/**/glTF*/*.gltf"]}
+}

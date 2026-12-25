@@ -1,0 +1,917 @@
+{
+ "pack": "laden",
+ "items": [
+  {
+   "base": "building-a",
+   "kind": "static",
+   "tri": 1252,
+   "s": [
+    7.07,
+    10.34,
+    7.52
+   ],
+   "min": [
+    -3.534,
+    0,
+    -3.76
+   ],
+   "bytes": 33484,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-b",
+   "kind": "static",
+   "tri": 1276,
+   "s": [
+    7.76,
+    10.34,
+    7.52
+   ],
+   "min": [
+    -3.88,
+    0,
+    -3.76
+   ],
+   "bytes": 33660,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-c",
+   "kind": "static",
+   "tri": 1195,
+   "s": [
+    7.07,
+    7.14,
+    8.72
+   ],
+   "min": [
+    -3.534,
+    0,
+    -4.36
+   ],
+   "bytes": 30680,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-d",
+   "kind": "static",
+   "tri": 1100,
+   "s": [
+    6.72,
+    10.34,
+    7.2
+   ],
+   "min": [
+    -3.36,
+    0,
+    -3.6
+   ],
+   "bytes": 28760,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-e",
+   "kind": "static",
+   "tri": 1509,
+   "s": [
+    13.12,
+    7.14,
+    8.06
+   ],
+   "min": [
+    -6.56,
+    0,
+    -4.032
+   ],
+   "bytes": 41628,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-f",
+   "kind": "static",
+   "tri": 1794,
+   "s": [
+    6.72,
+    13.54,
+    8.24
+   ],
+   "min": [
+    -3.36,
+    0,
+    -4.12
+   ],
+   "bytes": 46492,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-g",
+   "kind": "static",
+   "tri": 2006,
+   "s": [
+    7.76,
+    13.54,
+    7.38
+   ],
+   "min": [
+    -3.88,
+    0,
+    -3.688
+   ],
+   "bytes": 53396,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-h",
+   "kind": "static",
+   "tri": 1512,
+   "s": [
+    7.07,
+    10.34,
+    8.06
+   ],
+   "min": [
+    -3.534,
+    0,
+    -4.032
+   ],
+   "bytes": 39520,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-i",
+   "kind": "static",
+   "tri": 2544,
+   "s": [
+    9.92,
+    13.44,
+    10.42
+   ],
+   "min": [
+    -4.96,
+    0,
+    -5.208
+   ],
+   "bytes": 69460,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-j",
+   "kind": "static",
+   "tri": 5246,
+   "s": [
+    16.67,
+    13.54,
+    10.72
+   ],
+   "min": [
+    -8.334,
+    -0.001,
+    -5.36
+   ],
+   "bytes": 133496,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-k",
+   "kind": "static",
+   "tri": 2960,
+   "s": [
+    16.67,
+    11.76,
+    7.54
+   ],
+   "min": [
+    -8.334,
+    0,
+    -3.768
+   ],
+   "bytes": 78516,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-l",
+   "kind": "static",
+   "tri": 3512,
+   "s": [
+    10.96,
+    18.16,
+    11.22
+   ],
+   "min": [
+    -5.48,
+    0,
+    -5.608
+   ],
+   "bytes": 90244,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-m",
+   "kind": "static",
+   "tri": 3740,
+   "s": [
+    9.92,
+    25.2,
+    9.94
+   ],
+   "min": [
+    -4.959,
+    0,
+    -4.969
+   ],
+   "bytes": 96736,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-n",
+   "kind": "static",
+   "tri": 4350,
+   "s": [
+    18.56,
+    19.84,
+    14.56
+   ],
+   "min": [
+    -9.281,
+    0,
+    -7.28
+   ],
+   "bytes": 107144,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-skyscraper-a",
+   "kind": "static",
+   "tri": 1292,
+   "s": [
+    10.88,
+    23.04,
+    10.88
+   ],
+   "min": [
+    -5.44,
+    0,
+    -5.44
+   ],
+   "bytes": 37836,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-skyscraper-b",
+   "kind": "static",
+   "tri": 1592,
+   "s": [
+    10.88,
+    35.84,
+    10.88
+   ],
+   "min": [
+    -5.441,
+    0,
+    -5.441
+   ],
+   "bytes": 47076,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-skyscraper-c",
+   "kind": "static",
+   "tri": 1704,
+   "s": [
+    10.24,
+    32.64,
+    11.1
+   ],
+   "min": [
+    -5.121,
+    0,
+    -5.551
+   ],
+   "bytes": 47964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-skyscraper-d",
+   "kind": "static",
+   "tri": 1892,
+   "s": [
+    10.24,
+    43.76,
+    11.1
+   ],
+   "min": [
+    -5.12,
+    0,
+    -5.551
+   ],
+   "bytes": 54784,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "building-skyscraper-e",
+   "kind": "static",
+   "tri": 1156,
+   "s": [
+    10.36,
+    32.64,
+    9.93
+   ],
+   "min": [
+    -5.18,
+    0,
+    -4.967
+   ],
+   "bytes": 34424,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "detail-awning",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    3.2,
+    3.2,
+    1.18
+   ],
+   "min": [
+    -1.6,
+    0,
+    0.8
+   ],
+   "bytes": 2624,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "detail-awning-wide",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    6.4,
+    3.2,
+    1.18
+   ],
+   "min": [
+    -3.2,
+    0,
+    0.8
+   ],
+   "bytes": 2632,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "detail-overhang",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    4,
+    3.2,
+    1.6
+   ],
+   "min": [
+    -2,
+    0,
+    0.4
+   ],
+   "bytes": 3236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "detail-overhang-wide",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    8,
+    3.2,
+    1.6
+   ],
+   "min": [
+    -4,
+    0,
+    0.4
+   ],
+   "bytes": 3248,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "detail-parasol-a",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    2.77,
+    3.6,
+    3.2
+   ],
+   "min": [
+    -1.386,
+    0,
+    -1.6
+   ],
+   "bytes": 3724,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "detail-parasol-b",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    2.77,
+    3.6,
+    3.2
+   ],
+   "min": [
+    -1.386,
+    0,
+    -1.6
+   ],
+   "bytes": 4252,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-a",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    4,
+    16,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 6396,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-b",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    4,
+    17.8,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 6976,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-c",
+   "kind": "static",
+   "tri": 142,
+   "s": [
+    4,
+    18,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 5444,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-d",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    4,
+    14,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 4108,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-e",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    4,
+    14.4,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 3920,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-f",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    4,
+    16,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 3424,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-g",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    4,
+    16,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 6276,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-h",
+   "kind": "static",
+   "tri": 378,
+   "s": [
+    4,
+    16.8,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 11184,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-i",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    4,
+    14.2,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 5408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-j",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    4,
+    14,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 6896,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-k",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    4,
+    12.4,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 3672,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-l",
+   "kind": "static",
+   "tri": 150,
+   "s": [
+    4,
+    14.8,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 5524,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-m",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    4,
+    15.8,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 6524,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-n",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    4,
+    5.6,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 3016,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-wide-a",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    8,
+    8.8,
+    4
+   ],
+   "min": [
+    -4,
+    0,
+    -2
+   ],
+   "bytes": 5772,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "low-detail-building-wide-b",
+   "kind": "static",
+   "tri": 246,
+   "s": [
+    8,
+    9.2,
+    4
+   ],
+   "min": [
+    -4,
+    0,
+    -2
+   ],
+   "bytes": 7980,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 8,
+   "dir": "Models/GLB format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/laden/colormap.webp",
+   "bytes": 2848,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

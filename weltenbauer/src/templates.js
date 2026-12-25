@@ -3,6 +3,7 @@
 import { newWorld, newTerrain, newObj, heightAt, limits, uid } from './world.js';
 import { J, stack, ws } from './blockdefs.js';
 import { BEHX } from './behaviors.js';
+import { altWege } from './wege.js';
 const WANT = { leer: [40, 40], jump: [40, 110], shooter: [50, 50], race: [100, 80], strat: [50, 50], abenteuer: [40, 70], parcours: [30, 100], td: [50, 50], flug: [100, 100] };
 export const TMIN = { leer: [10, 10], jump: [20, 50], shooter: [40, 40], race: [60, 50], strat: [40, 40], abenteuer: [40, 60], parcours: [30, 90], td: [40, 40], flug: [80, 80] };
 const st = (...l) => stack(J('e_start'), ...l), P = '@player';
@@ -218,6 +219,6 @@ function flug(name, limit) {
 export function makeTemplate(genre, name, limit) {
   const W = { jump, shooter, race, strat, abenteuer, parcours, flug, td: (n, l) => strat(n, l, true) }[genre]?.(name, limit) || newWorld(name, 'leer', limit); W.id = uid('w');
   for (const o of W.objs) if (o.bl) for (const b of o.bl.blocks.blocks) for (const f of vars(b)) if (!W.vars.includes(f)) W.vars.push(f);
-  return W;
+  altWege(W); return W;
 }
 function vars(b) { const s = JSON.stringify(b), o = []; for (const m of s.matchAll(/"type":"v_[a-z]+"[^}]*?"fields":\{"V":"([^"]+)"/g)) o.push(m[1]); return o; }

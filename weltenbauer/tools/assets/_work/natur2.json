@@ -1,0 +1,6588 @@
+{
+ "pack": "natur2",
+ "items": [
+  {
+   "base": "bed",
+   "kind": "static",
+   "tri": 268,
+   "s": [
+    1,
+    0.82,
+    2.24
+   ],
+   "min": [
+    -0.524,
+    -0.15,
+    -1.13
+   ],
+   "bytes": 12864,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bed_floor",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.96,
+    0.28,
+    2.24
+   ],
+   "min": [
+    -0.48,
+    -0.15,
+    -1.13
+   ],
+   "bytes": 7748,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_center_stone",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    0.9,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 3880,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_center_stoneround",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    0.6,
+    3
+   ],
+   "min": [
+    -1.5,
+    0.3,
+    -1.5
+   ],
+   "bytes": 3892,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_center_wood",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    0.9,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 4528,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_center_woodround",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    3,
+    0.6,
+    3
+   ],
+   "min": [
+    -1.5,
+    0.3,
+    -1.5
+   ],
+   "bytes": 5512,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_side_stone",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    3.06,
+    1.2,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 7752,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_side_stoneround",
+   "kind": "static",
+   "tri": 198,
+   "s": [
+    3.06,
+    1.35,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 9280,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_side_wood",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    3.06,
+    1.2,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 7668,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_side_woodround",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    3.06,
+    1.35,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 10124,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_stone",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    3.12,
+    1.2,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 11524,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_stonenarrow",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    3.12,
+    1.05,
+    2.52
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.26
+   ],
+   "bytes": 11532,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_stoneround",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    3.12,
+    1.35,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 14900,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_stoneroundnarrow",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    3.12,
+    1.2,
+    2.52
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.26
+   ],
+   "bytes": 14912,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_wood",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    3.12,
+    1.2,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 10708,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_woodnarrow",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    3.12,
+    1.05,
+    2.52
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.26
+   ],
+   "bytes": 10720,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_woodround",
+   "kind": "static",
+   "tri": 336,
+   "s": [
+    3.12,
+    1.35,
+    3.12
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.56
+   ],
+   "bytes": 14980,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bridge_woodroundnarrow",
+   "kind": "static",
+   "tri": 336,
+   "s": [
+    3.12,
+    1.2,
+    2.52
+   ],
+   "min": [
+    -1.56,
+    -0.15,
+    -1.26
+   ],
+   "bytes": 14980,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cactus_short",
+   "kind": "static",
+   "tri": 116,
+   "s": [
+    1.02,
+    1.6,
+    0.89
+   ],
+   "min": [
+    -0.505,
+    -0.15,
+    -0.352
+   ],
+   "bytes": 5708,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cactus_tall",
+   "kind": "static",
+   "tri": 122,
+   "s": [
+    1.19,
+    2.25,
+    1.02
+   ],
+   "min": [
+    -0.598,
+    -0.15,
+    -0.397
+   ],
+   "bytes": 6224,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "campfire_bricks",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    1.41,
+    0.2,
+    1.41
+   ],
+   "min": [
+    -0.704,
+    -0.15,
+    -0.704
+   ],
+   "bytes": 6536,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "campfire_logs",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    0.88,
+    0.19,
+    0.88
+   ],
+   "min": [
+    -0.438,
+    -0.15,
+    -0.438
+   ],
+   "bytes": 6352,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "campfire_planks",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    1.05,
+    0.12,
+    1.05
+   ],
+   "min": [
+    -0.525,
+    -0.15,
+    -0.525
+   ],
+   "bytes": 5264,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "campfire_stones",
+   "kind": "static",
+   "tri": 264,
+   "s": [
+    1.62,
+    0.23,
+    1.55
+   ],
+   "min": [
+    -0.75,
+    -0.15,
+    -0.773
+   ],
+   "bytes": 10780,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "canoe",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    0.9,
+    0.55,
+    3.45
+   ],
+   "min": [
+    -0.45,
+    -0.15,
+    -1.725
+   ],
+   "bytes": 10296,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "canoe_paddle",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.23,
+    0.11,
+    1.77
+   ],
+   "min": [
+    -0.115,
+    -0.15,
+    -1.004
+   ],
+   "bytes": 2764,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_block_rock",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2424,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_block_stone",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2428,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockcave_rock",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 4020,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockcave_stone",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 4024,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockdiagonal_rock",
+   "kind": "static",
+   "tri": 8,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2360,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockdiagonal_stone",
+   "kind": "static",
+   "tri": 8,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2364,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockhalf_rock",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2432,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockhalf_stone",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2436,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockquarter_rock",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    0.75,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2436,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockquarter_stone",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    3,
+    0.75,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2440,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockslope_rock",
+   "kind": "static",
+   "tri": 70,
+   "s": [
+    3.6,
+    3,
+    3
+   ],
+   "min": [
+    -1.8,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 4856,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockslope_stone",
+   "kind": "static",
+   "tri": 70,
+   "s": [
+    3.6,
+    3,
+    3
+   ],
+   "min": [
+    -1.8,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 4860,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockslopehalfwalls_rock",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5992,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockslopehalfwalls_stone",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5996,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockslopewalls_rock",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5980,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_blockslopewalls_stone",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5984,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cave_rock",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    3,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 3648,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cave_stone",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    3,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 3652,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_corner_rock",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.51,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 1832,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_corner_stone",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    0.51,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 1836,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerinner_rock",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 3356,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerinner_stone",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5496,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerinnerlarge_rock",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2932,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerinnerlarge_stone",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 2936,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerinnertop_rock",
+   "kind": "static",
+   "tri": 89,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5340,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerinnertop_stone",
+   "kind": "static",
+   "tri": 89,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5344,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerlarge_rock",
+   "kind": "static",
+   "tri": 12,
+   "s": [
+    1.26,
+    3,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 1844,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornerlarge_stone",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    1.26,
+    3,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 2404,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornertop_rock",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    0.81,
+    3,
+    0.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.695
+   ],
+   "bytes": 2692,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_cornertop_stone",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    0.81,
+    3,
+    0.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.695
+   ],
+   "bytes": 2696,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_diagonal_rock",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3.51,
+    3,
+    3.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -2.006
+   ],
+   "bytes": 2952,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_diagonal_stone",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3.51,
+    3,
+    3.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -2.006
+   ],
+   "bytes": 2956,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_half_rock",
+   "kind": "static",
+   "tri": 53,
+   "s": [
+    3,
+    1.5,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 3956,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_half_stone",
+   "kind": "static",
+   "tri": 53,
+   "s": [
+    3,
+    1.5,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 3960,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_halfcorner_rock",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.26,
+    1.5,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 2700,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_halfcorner_stone",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.26,
+    1.5,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 2704,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_halfcornerinner_rock",
+   "kind": "static",
+   "tri": 89,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5960,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_halfcornerinner_stone",
+   "kind": "static",
+   "tri": 89,
+   "s": [
+    3,
+    1.5,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5964,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_large_rock",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    3,
+    3,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 2496,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_large_stone",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    3,
+    3,
+    1.26
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.244
+   ],
+   "bytes": 2500,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_rock",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    3,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 2480,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_steps_rock",
+   "kind": "static",
+   "tri": 219,
+   "s": [
+    3,
+    3,
+    3.15
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.65
+   ],
+   "bytes": 10412,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_steps_stone",
+   "kind": "static",
+   "tri": 219,
+   "s": [
+    3,
+    3,
+    3.15
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.65
+   ],
+   "bytes": 10416,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_stepscorner_rock",
+   "kind": "static",
+   "tri": 245,
+   "s": [
+    3.15,
+    3,
+    3.15
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.65
+   ],
+   "bytes": 11400,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_stepscorner_stone",
+   "kind": "static",
+   "tri": 245,
+   "s": [
+    3.15,
+    3,
+    3.15
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.65
+   ],
+   "bytes": 11404,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_stepscornerinner_rock",
+   "kind": "static",
+   "tri": 213,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 10176,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_stepscornerinner_stone",
+   "kind": "static",
+   "tri": 213,
+   "s": [
+    3,
+    3,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 10180,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_stone",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    3,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 2484,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_top_rock",
+   "kind": "static",
+   "tri": 53,
+   "s": [
+    3,
+    3,
+    0.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.695
+   ],
+   "bytes": 3948,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_top_stone",
+   "kind": "static",
+   "tri": 53,
+   "s": [
+    3,
+    3,
+    0.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.695
+   ],
+   "bytes": 3952,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_topdiagonal_rock",
+   "kind": "static",
+   "tri": 66,
+   "s": [
+    3.81,
+    3,
+    3.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -2.306
+   ],
+   "bytes": 4532,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_topdiagonal_stone",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    3.81,
+    3,
+    3.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -2.306
+   ],
+   "bytes": 7096,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_waterfall_rock",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    3,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 3836,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_waterfall_stone",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    3,
+    3,
+    0.51
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.995
+   ],
+   "bytes": 4424,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_waterfalltop_rock",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    3,
+    3,
+    0.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.695
+   ],
+   "bytes": 6304,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "cliff_waterfalltop_stone",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    3,
+    3,
+    0.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    0.695
+   ],
+   "bytes": 6976,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crop_carrot",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    1.03,
+    1.86,
+    1.03
+   ],
+   "min": [
+    -0.515,
+    -0.15,
+    -0.515
+   ],
+   "bytes": 8484,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crop_melon",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    1.25,
+    1.04,
+    1.08
+   ],
+   "min": [
+    -0.626,
+    -0.15,
+    -0.543
+   ],
+   "bytes": 11216,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crop_pumpkin",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    1.32,
+    1,
+    1.36
+   ],
+   "min": [
+    -0.662,
+    -0.15,
+    -0.678
+   ],
+   "bytes": 7444,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crop_turnip",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    1.03,
+    1.98,
+    1.03
+   ],
+   "min": [
+    -0.515,
+    -0.15,
+    -0.515
+   ],
+   "bytes": 9412,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_bamboostagea",
+   "kind": "static",
+   "tri": 276,
+   "s": [
+    1.02,
+    1.65,
+    0.92
+   ],
+   "min": [
+    -0.53,
+    -0.15,
+    -0.484
+   ],
+   "bytes": 13760,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_bamboostageb",
+   "kind": "static",
+   "tri": 564,
+   "s": [
+    1.02,
+    2.67,
+    0.92
+   ],
+   "min": [
+    -0.53,
+    -0.15,
+    -0.484
+   ],
+   "bytes": 24612,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_cornstagea",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    0.91,
+    1.5,
+    0.91
+   ],
+   "min": [
+    -0.456,
+    -0.15,
+    -0.456
+   ],
+   "bytes": 5860,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_cornstageb",
+   "kind": "static",
+   "tri": 116,
+   "s": [
+    0.91,
+    3,
+    0.91
+   ],
+   "min": [
+    -0.456,
+    -0.15,
+    -0.456
+   ],
+   "bytes": 6272,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_cornstagec",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    0.91,
+    3.75,
+    0.91
+   ],
+   "min": [
+    -0.456,
+    -0.15,
+    -0.456
+   ],
+   "bytes": 7584,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_cornstaged",
+   "kind": "static",
+   "tri": 300,
+   "s": [
+    1.32,
+    3.75,
+    1.32
+   ],
+   "min": [
+    -0.662,
+    -0.15,
+    -0.662
+   ],
+   "bytes": 15776,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_dirtdoublerow",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    3,
+    0.15,
+    2.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.314
+   ],
+   "bytes": 5320,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_dirtdoublerowcorner",
+   "kind": "static",
+   "tri": 50,
+   "s": [
+    2.81,
+    0.15,
+    2.81
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.314
+   ],
+   "bytes": 4084,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_dirtdoublerowend",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    1.8,
+    0.15,
+    2.81
+   ],
+   "min": [
+    -0.3,
+    -0.15,
+    -1.314
+   ],
+   "bytes": 4600,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_dirtrow",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3,
+    0.15,
+    1.86
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -0.837
+   ],
+   "bytes": 3600,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_dirtrowcorner",
+   "kind": "static",
+   "tri": 19,
+   "s": [
+    2.34,
+    0.15,
+    2.34
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -0.837
+   ],
+   "bytes": 2784,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_dirtrowend",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1.8,
+    0.15,
+    1.86
+   ],
+   "min": [
+    -0.3,
+    -0.15,
+    -0.837
+   ],
+   "bytes": 3268,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_dirtsingle",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1.2,
+    0.3,
+    1.04
+   ],
+   "min": [
+    -0.6,
+    -0.15,
+    -0.52
+   ],
+   "bytes": 3280,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_leafsstagea",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    1.17,
+    1.28,
+    1.17
+   ],
+   "min": [
+    -0.584,
+    -0.15,
+    -0.584
+   ],
+   "bytes": 4680,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_leafsstageb",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    1.17,
+    2.03,
+    1.17
+   ],
+   "min": [
+    -0.584,
+    -0.15,
+    -0.584
+   ],
+   "bytes": 5044,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_wheatstagea",
+   "kind": "static",
+   "tri": 720,
+   "s": [
+    1.62,
+    1,
+    1.34
+   ],
+   "min": [
+    -0.809,
+    -0.15,
+    -0.67
+   ],
+   "bytes": 34392,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "crops_wheatstageb",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    1.62,
+    1.6,
+    1.34
+   ],
+   "min": [
+    -0.809,
+    -0.15,
+    -0.67
+   ],
+   "bytes": 18936,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_bend",
+   "kind": "static",
+   "tri": 240,
+   "s": [
+    3,
+    1.03,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 10516,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_bendcenter",
+   "kind": "static",
+   "tri": 298,
+   "s": [
+    3,
+    1.03,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 13128,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_corner",
+   "kind": "static",
+   "tri": 116,
+   "s": [
+    3,
+    1.03,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5928,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_gate",
+   "kind": "static",
+   "tri": 524,
+   "s": [
+    3,
+    1.03,
+    0.21
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 19432,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_planks",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    3,
+    1.03,
+    0.29
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.578
+   ],
+   "bytes": 4988,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_planksdouble",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    3,
+    1.03,
+    0.18
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.578
+   ],
+   "bytes": 6936,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_simple",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    3,
+    1.03,
+    0.21
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 4188,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_simplecenter",
+   "kind": "static",
+   "tri": 116,
+   "s": [
+    3,
+    1.03,
+    0.21
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 5956,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_simplediagonal",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    3,
+    1.03,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 4768,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_simplediagonalcenter",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    3,
+    1.03,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 7772,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_simplehigh",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3.12,
+    1.03,
+    0.33
+   ],
+   "min": [
+    -1.562,
+    -0.15,
+    -1.562
+   ],
+   "bytes": 2984,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fence_simplelow",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3.12,
+    0.58,
+    0.33
+   ],
+   "min": [
+    -1.562,
+    -0.15,
+    -1.562
+   ],
+   "bytes": 2984,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_purplea",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.48,
+    0.73,
+    0.54
+   ],
+   "min": [
+    -0.314,
+    -0.15,
+    -0.272
+   ],
+   "bytes": 5080,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_purpleb",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    0.62,
+    0.63,
+    0.72
+   ],
+   "min": [
+    -0.386,
+    -0.15,
+    -0.359
+   ],
+   "bytes": 5652,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_purplec",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    0.54,
+    0.55,
+    0.54
+   ],
+   "min": [
+    -0.314,
+    -0.15,
+    -0.272
+   ],
+   "bytes": 5764,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_reda",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.48,
+    0.88,
+    0.54
+   ],
+   "min": [
+    -0.314,
+    -0.15,
+    -0.272
+   ],
+   "bytes": 5072,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_redb",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    0.62,
+    0.78,
+    0.72
+   ],
+   "min": [
+    -0.386,
+    -0.15,
+    -0.359
+   ],
+   "bytes": 5652,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_redc",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    0.54,
+    0.7,
+    0.54
+   ],
+   "min": [
+    -0.314,
+    -0.15,
+    -0.272
+   ],
+   "bytes": 5756,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_yellowa",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    0.48,
+    0.58,
+    0.54
+   ],
+   "min": [
+    -0.314,
+    -0.15,
+    -0.272
+   ],
+   "bytes": 5092,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_yellowb",
+   "kind": "static",
+   "tri": 154,
+   "s": [
+    0.62,
+    0.47,
+    0.72
+   ],
+   "min": [
+    -0.386,
+    -0.15,
+    -0.359
+   ],
+   "bytes": 7564,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flower_yellowc",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    0.54,
+    0.4,
+    0.54
+   ],
+   "min": [
+    -0.314,
+    -0.15,
+    -0.272
+   ],
+   "bytes": 5772,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grass",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.14,
+    0.76,
+    1.18
+   ],
+   "min": [
+    -0.597,
+    -0.15,
+    -0.718
+   ],
+   "bytes": 7352,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grass_large",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    1.23,
+    0.76,
+    1.22
+   ],
+   "min": [
+    -0.597,
+    -0.15,
+    -0.636
+   ],
+   "bytes": 11596,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grass_leafs",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    0.7,
+    0.43,
+    0.77
+   ],
+   "min": [
+    -0.369,
+    -0.15,
+    -0.4
+   ],
+   "bytes": 3184,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grass_leafslarge",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    1.43,
+    0.43,
+    1.46
+   ],
+   "min": [
+    -0.725,
+    -0.15,
+    -0.729
+   ],
+   "bytes": 8880,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_grass",
+   "kind": "static",
+   "tri": 2,
+   "s": [
+    3,
+    0,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -1.5
+   ],
+   "bytes": 1280,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathbend",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 3792,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathbendbank",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 3952,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathcorner",
+   "kind": "static",
+   "tri": 22,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 3372,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathcornersmall",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 3432,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathcross",
+   "kind": "static",
+   "tri": 74,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5324,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathend",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4424,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathendclosed",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4892,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathopen",
+   "kind": "static",
+   "tri": 8,
+   "s": [
+    3,
+    0,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 1440,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathrocks",
+   "kind": "static",
+   "tri": 102,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 6216,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathside",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 3760,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathsideopen",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4040,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathsplit",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5048,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathstraight",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4776,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_pathtile",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5396,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riverbend",
+   "kind": "static",
+   "tri": 54,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5196,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riverbendbank",
+   "kind": "static",
+   "tri": 54,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5204,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_rivercorner",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4492,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_rivercornersmall",
+   "kind": "static",
+   "tri": 26,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4180,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_rivercross",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 6360,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riverend",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5092,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riverendclosed",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 6024,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riveropen",
+   "kind": "static",
+   "tri": 8,
+   "s": [
+    3,
+    0,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 1436,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riverrocks",
+   "kind": "static",
+   "tri": 102,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 7556,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riverside",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4428,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riversideopen",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 4892,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riversplit",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5740,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_riverstraight",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 5448,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ground_rivertile",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    3,
+    0.15,
+    3
+   ],
+   "min": [
+    -1.5,
+    -0.3,
+    -1.5
+   ],
+   "bytes": 7440,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "hanging_moss",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    0.48,
+    1.44,
+    0.1
+   ],
+   "min": [
+    -0.24,
+    -0.15,
+    1.395
+   ],
+   "bytes": 3256,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lily_large",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    0.82,
+    0.29,
+    0.94
+   ],
+   "min": [
+    -0.408,
+    -0.15,
+    -0.471
+   ],
+   "bytes": 6044,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lily_small",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    0.57,
+    0.12,
+    0.65
+   ],
+   "min": [
+    -0.283,
+    -0.15,
+    -0.327
+   ],
+   "bytes": 4192,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "log",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    0.7,
+    0.52,
+    2.13
+   ],
+   "min": [
+    -0.328,
+    -0.15,
+    -1.065
+   ],
+   "bytes": 9372,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "log_large",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    3,
+    1.25,
+    1.65
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -0.758
+   ],
+   "bytes": 5512,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "log_stack",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    1.27,
+    1.04,
+    2.13
+   ],
+   "min": [
+    -0.674,
+    -0.15,
+    -1.065
+   ],
+   "bytes": 8012,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "log_stacklarge",
+   "kind": "static",
+   "tri": 310,
+   "s": [
+    1.9,
+    1.04,
+    2.13
+   ],
+   "min": [
+    -0.974,
+    -0.15,
+    -1.065
+   ],
+   "bytes": 13180,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "mushroom_red",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.52,
+    0.61,
+    0.6
+   ],
+   "min": [
+    -0.258,
+    -0.15,
+    -0.286
+   ],
+   "bytes": 4476,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "mushroom_redgroup",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    0.81,
+    0.75,
+    0.76
+   ],
+   "min": [
+    -0.409,
+    -0.15,
+    -0.336
+   ],
+   "bytes": 9552,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "mushroom_redtall",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.37,
+    0.75,
+    0.43
+   ],
+   "min": [
+    -0.183,
+    -0.15,
+    -0.203
+   ],
+   "bytes": 4508,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "mushroom_tan",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.57,
+    0.46,
+    0.66
+   ],
+   "min": [
+    -0.284,
+    -0.15,
+    -0.316
+   ],
+   "bytes": 4276,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "mushroom_tangroup",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    0.81,
+    0.75,
+    0.76
+   ],
+   "min": [
+    -0.409,
+    -0.15,
+    -0.336
+   ],
+   "bytes": 9548,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "mushroom_tantall",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    0.37,
+    0.75,
+    0.43
+   ],
+   "min": [
+    -0.183,
+    -0.15,
+    -0.203
+   ],
+   "bytes": 4504,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "path_stone",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    3,
+    0.15,
+    1.73
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -0.896
+   ],
+   "bytes": 8456,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "path_stonecircle",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    2.8,
+    0.15,
+    2.63
+   ],
+   "min": [
+    -1.399,
+    -0.15,
+    -1.315
+   ],
+   "bytes": 8676,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "path_stonecorner",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    2.21,
+    0.15,
+    2.33
+   ],
+   "min": [
+    -1.411,
+    -0.15,
+    -0.912
+   ],
+   "bytes": 7548,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "path_stoneend",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    1.85,
+    0.15,
+    1.71
+   ],
+   "min": [
+    -0.355,
+    -0.15,
+    -0.879
+   ],
+   "bytes": 6540,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "path_wood",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    3,
+    0.15,
+    1.54
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -0.772
+   ],
+   "bytes": 4628,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "path_woodcorner",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    2.25,
+    0.15,
+    2.25
+   ],
+   "min": [
+    -1.5,
+    -0.15,
+    -0.75
+   ],
+   "bytes": 4656,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "path_woodend",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    1.84,
+    0.15,
+    1.54
+   ],
+   "min": [
+    -0.345,
+    -0.15,
+    -0.772
+   ],
+   "bytes": 4300,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_bush",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1.19,
+    0.73,
+    1.19
+   ],
+   "min": [
+    -0.594,
+    -0.15,
+    -0.594
+   ],
+   "bytes": 3036,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_bushdetailed",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    1.81,
+    1.08,
+    1.81
+   ],
+   "min": [
+    -0.904,
+    -0.15,
+    -0.904
+   ],
+   "bytes": 6532,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_bushlarge",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    1.12,
+    0.73,
+    1.01
+   ],
+   "min": [
+    -0.561,
+    -0.15,
+    -0.504
+   ],
+   "bytes": 4260,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_bushlargetriangle",
+   "kind": "static",
+   "tri": 39,
+   "s": [
+    1.22,
+    0.51,
+    1.41
+   ],
+   "min": [
+    -0.753,
+    -0.15,
+    -0.706
+   ],
+   "bytes": 3148,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_bushsmall",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.15,
+    0.62,
+    1.01
+   ],
+   "min": [
+    -0.574,
+    -0.15,
+    -0.505
+   ],
+   "bytes": 2308,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_bushtriangle",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    1.09,
+    0.89,
+    1.24
+   ],
+   "min": [
+    -0.716,
+    -0.15,
+    -0.62
+   ],
+   "bytes": 2780,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_flatshort",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.83,
+    0.7,
+    0.83
+   ],
+   "min": [
+    -0.416,
+    -0.15,
+    -0.416
+   ],
+   "bytes": 2724,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "plant_flattall",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    0.81,
+    0.85,
+    0.81
+   ],
+   "min": [
+    -0.407,
+    -0.15,
+    -0.407
+   ],
+   "bytes": 2452,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "platform_beach",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    2.68,
+    0.25,
+    2.17
+   ],
+   "min": [
+    -1.335,
+    -0.15,
+    -1.062
+   ],
+   "bytes": 8332,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "platform_grass",
+   "kind": "static",
+   "tri": 186,
+   "s": [
+    2.68,
+    0.25,
+    2.17
+   ],
+   "min": [
+    -1.335,
+    -0.15,
+    -1.062
+   ],
+   "bytes": 8564,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "platform_stone",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    2.68,
+    0.25,
+    2.17
+   ],
+   "min": [
+    -1.335,
+    -0.15,
+    -1.062
+   ],
+   "bytes": 9000,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pot_large",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    1.69,
+    0.6,
+    1.46
+   ],
+   "min": [
+    -0.845,
+    -0.15,
+    -0.732
+   ],
+   "bytes": 4472,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pot_small",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    0.97,
+    0.8,
+    0.84
+   ],
+   "min": [
+    -0.485,
+    -0.15,
+    -0.42
+   ],
+   "bytes": 5324,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_largea",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    2.35,
+    0.78,
+    3.05
+   ],
+   "min": [
+    -1.177,
+    -0.15,
+    -1.523
+   ],
+   "bytes": 5324,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_largeb",
+   "kind": "static",
+   "tri": 85,
+   "s": [
+    2.3,
+    1.29,
+    3.05
+   ],
+   "min": [
+    -1.15,
+    -0.15,
+    -1.523
+   ],
+   "bytes": 6184,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_largec",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    3.19,
+    0.96,
+    3.05
+   ],
+   "min": [
+    -1.597,
+    -0.15,
+    -1.524
+   ],
+   "bytes": 4988,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_larged",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    3.21,
+    1.71,
+    3.09
+   ],
+   "min": [
+    -1.603,
+    -0.15,
+    -1.545
+   ],
+   "bytes": 5892,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_largee",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    3.29,
+    0.88,
+    2.76
+   ],
+   "min": [
+    -1.643,
+    -0.15,
+    -1.38
+   ],
+   "bytes": 4664,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_largef",
+   "kind": "static",
+   "tri": 73,
+   "s": [
+    3.29,
+    1.44,
+    2.7
+   ],
+   "min": [
+    -1.643,
+    -0.15,
+    -1.349
+   ],
+   "bytes": 5588,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smalla",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.08,
+    0.57,
+    1.08
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 2608,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallb",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    1.08,
+    0.53,
+    1.08
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 2900,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallc",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.08,
+    0.37,
+    1.08
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 2608,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smalld",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1.28,
+    0.69,
+    1.11
+   ],
+   "min": [
+    -0.639,
+    -0.15,
+    -0.553
+   ],
+   "bytes": 3188,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smalle",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    1.08,
+    0.77,
+    0.94
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.469
+   ],
+   "bytes": 4344,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallf",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    1.06,
+    0.74,
+    0.92
+   ],
+   "min": [
+    -0.53,
+    -0.15,
+    -0.459
+   ],
+   "bytes": 4200,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallflata",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    1.49,
+    0.2,
+    1.29
+   ],
+   "min": [
+    -0.744,
+    -0.15,
+    -0.644
+   ],
+   "bytes": 2756,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallflatb",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.29,
+    0.2,
+    1.21
+   ],
+   "min": [
+    -0.644,
+    -0.15,
+    -0.604
+   ],
+   "bytes": 2616,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallflatc",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    1.41,
+    0.2,
+    1.08
+   ],
+   "min": [
+    -0.706,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 3488,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallg",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1.78,
+    0.74,
+    2.06
+   ],
+   "min": [
+    -0.891,
+    -0.15,
+    -1.028
+   ],
+   "bytes": 3308,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smallh",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    1.39,
+    1.22,
+    1.39
+   ],
+   "min": [
+    -0.693,
+    -0.15,
+    -0.693
+   ],
+   "bytes": 4516,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smalli",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    1.07,
+    0.83,
+    1.24
+   ],
+   "min": [
+    -0.538,
+    -0.15,
+    -0.621
+   ],
+   "bytes": 3860,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smalltopa",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    1.46,
+    0.66,
+    1.47
+   ],
+   "min": [
+    -0.732,
+    -0.15,
+    -0.734
+   ],
+   "bytes": 3920,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_smalltopb",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    1.87,
+    0.84,
+    1.94
+   ],
+   "min": [
+    -0.933,
+    -0.15,
+    -0.969
+   ],
+   "bytes": 4780,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_talla",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    2.95,
+    2.99,
+    2.05
+   ],
+   "min": [
+    -1.475,
+    -0.15,
+    -1.025
+   ],
+   "bytes": 8204,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_tallb",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    2.29,
+    2.65,
+    2.31
+   ],
+   "min": [
+    -1.147,
+    -0.15,
+    -1.155
+   ],
+   "bytes": 9244,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_tallc",
+   "kind": "static",
+   "tri": 37,
+   "s": [
+    1.37,
+    2.35,
+    1.31
+   ],
+   "min": [
+    -0.684,
+    -0.15,
+    -0.655
+   ],
+   "bytes": 4244,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_talld",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    1.33,
+    2.32,
+    1.39
+   ],
+   "min": [
+    -0.664,
+    -0.15,
+    -0.692
+   ],
+   "bytes": 4212,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_talle",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    1.37,
+    1.33,
+    1.58
+   ],
+   "min": [
+    -0.684,
+    -0.15,
+    -0.79
+   ],
+   "bytes": 4236,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_tallf",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    1.33,
+    1.72,
+    1.54
+   ],
+   "min": [
+    -0.666,
+    -0.15,
+    -0.768
+   ],
+   "bytes": 4500,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_tallg",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    1.27,
+    2.35,
+    1.47
+   ],
+   "min": [
+    -0.637,
+    -0.15,
+    -0.736
+   ],
+   "bytes": 5196,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_tallh",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    1.73,
+    2.13,
+    1.99
+   ],
+   "min": [
+    -0.862,
+    -0.15,
+    -0.996
+   ],
+   "bytes": 5820,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_talli",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    1.37,
+    2.44,
+    1.39
+   ],
+   "min": [
+    -0.684,
+    -0.15,
+    -0.696
+   ],
+   "bytes": 4472,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rock_tallj",
+   "kind": "static",
+   "tri": 42,
+   "s": [
+    1.46,
+    1.86,
+    1.61
+   ],
+   "min": [
+    -0.732,
+    -0.15,
+    -0.807
+   ],
+   "bytes": 4392,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "sign",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.9,
+    1.23,
+    0.21
+   ],
+   "min": [
+    -0.45,
+    -0.15,
+    -0.158
+   ],
+   "bytes": 4272,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "statue_block",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "min": [
+    -0.6,
+    -0.15,
+    -0.6
+   ],
+   "bytes": 7568,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "statue_column",
+   "kind": "static",
+   "tri": 122,
+   "s": [
+    0.9,
+    3,
+    0.9
+   ],
+   "min": [
+    -0.45,
+    -0.15,
+    -0.45
+   ],
+   "bytes": 7476,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "statue_columndamaged",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.9,
+    2.1,
+    0.9
+   ],
+   "min": [
+    -0.45,
+    -0.15,
+    -0.45
+   ],
+   "bytes": 6112,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "statue_head",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    2.18,
+    3,
+    1.66
+   ],
+   "min": [
+    -1.089,
+    -0.15,
+    -0.943
+   ],
+   "bytes": 10108,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "statue_obelisk",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    0.92,
+    2.63,
+    0.92
+   ],
+   "min": [
+    -0.461,
+    -0.15,
+    -0.461
+   ],
+   "bytes": 3584,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "statue_ring",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    1.8,
+    2.39,
+    1.2
+   ],
+   "min": [
+    -0.9,
+    -0.15,
+    -0.6
+   ],
+   "bytes": 4736,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_largea",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    2.35,
+    0.78,
+    3.05
+   ],
+   "min": [
+    -1.177,
+    -0.15,
+    -1.523
+   ],
+   "bytes": 4648,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_largeb",
+   "kind": "static",
+   "tri": 85,
+   "s": [
+    2.3,
+    1.29,
+    3.05
+   ],
+   "min": [
+    -1.15,
+    -0.15,
+    -1.523
+   ],
+   "bytes": 5508,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_largec",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    3.19,
+    0.96,
+    3.05
+   ],
+   "min": [
+    -1.597,
+    -0.15,
+    -1.524
+   ],
+   "bytes": 4320,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_larged",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    3.21,
+    1.71,
+    3.09
+   ],
+   "min": [
+    -1.603,
+    -0.15,
+    -1.545
+   ],
+   "bytes": 5216,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_largee",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    3.29,
+    0.88,
+    2.76
+   ],
+   "min": [
+    -1.643,
+    -0.15,
+    -1.38
+   ],
+   "bytes": 3992,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_largef",
+   "kind": "static",
+   "tri": 73,
+   "s": [
+    3.29,
+    1.44,
+    2.7
+   ],
+   "min": [
+    -1.643,
+    -0.15,
+    -1.349
+   ],
+   "bytes": 4916,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smalla",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.08,
+    0.57,
+    1.08
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 1936,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallb",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    1.08,
+    0.53,
+    1.08
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 2228,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallc",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.08,
+    0.37,
+    1.08
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 1940,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smalld",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1.28,
+    0.69,
+    1.11
+   ],
+   "min": [
+    -0.639,
+    -0.15,
+    -0.553
+   ],
+   "bytes": 2516,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smalle",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    1.08,
+    0.77,
+    0.94
+   ],
+   "min": [
+    -0.541,
+    -0.15,
+    -0.469
+   ],
+   "bytes": 3672,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallf",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    1.06,
+    0.74,
+    0.92
+   ],
+   "min": [
+    -0.53,
+    -0.15,
+    -0.459
+   ],
+   "bytes": 3528,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallflata",
+   "kind": "static",
+   "tri": 20,
+   "s": [
+    1.49,
+    0.2,
+    1.29
+   ],
+   "min": [
+    -0.744,
+    -0.15,
+    -0.644
+   ],
+   "bytes": 2092,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallflatb",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    1.29,
+    0.2,
+    1.21
+   ],
+   "min": [
+    -0.644,
+    -0.15,
+    -0.604
+   ],
+   "bytes": 1944,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallflatc",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    1.41,
+    0.2,
+    1.08
+   ],
+   "min": [
+    -0.706,
+    -0.15,
+    -0.541
+   ],
+   "bytes": 2816,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallg",
+   "kind": "static",
+   "tri": 32,
+   "s": [
+    1.78,
+    0.74,
+    2.06
+   ],
+   "min": [
+    -0.891,
+    -0.15,
+    -1.028
+   ],
+   "bytes": 2640,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smallh",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    1.39,
+    1.22,
+    1.39
+   ],
+   "min": [
+    -0.693,
+    -0.15,
+    -0.693
+   ],
+   "bytes": 3848,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smalli",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    1.07,
+    0.83,
+    1.24
+   ],
+   "min": [
+    -0.538,
+    -0.15,
+    -0.621
+   ],
+   "bytes": 3192,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smalltopa",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    1.46,
+    0.66,
+    1.47
+   ],
+   "min": [
+    -0.732,
+    -0.15,
+    -0.734
+   ],
+   "bytes": 3244,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_smalltopb",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    1.87,
+    0.84,
+    1.94
+   ],
+   "min": [
+    -0.933,
+    -0.15,
+    -0.969
+   ],
+   "bytes": 4112,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_talla",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    2.95,
+    2.99,
+    2.05
+   ],
+   "min": [
+    -1.475,
+    -0.15,
+    -1.025
+   ],
+   "bytes": 7532,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_tallb",
+   "kind": "static",
+   "tri": 172,
+   "s": [
+    2.29,
+    2.65,
+    2.31
+   ],
+   "min": [
+    -1.147,
+    -0.15,
+    -1.155
+   ],
+   "bytes": 8568,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_tallc",
+   "kind": "static",
+   "tri": 37,
+   "s": [
+    1.37,
+    2.35,
+    1.31
+   ],
+   "min": [
+    -0.684,
+    -0.15,
+    -0.655
+   ],
+   "bytes": 3572,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_talld",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    1.33,
+    2.32,
+    1.39
+   ],
+   "min": [
+    -0.664,
+    -0.15,
+    -0.692
+   ],
+   "bytes": 3536,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_talle",
+   "kind": "static",
+   "tri": 38,
+   "s": [
+    1.37,
+    1.33,
+    1.58
+   ],
+   "min": [
+    -0.684,
+    -0.15,
+    -0.79
+   ],
+   "bytes": 3564,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_tallf",
+   "kind": "static",
+   "tri": 46,
+   "s": [
+    1.33,
+    1.72,
+    1.54
+   ],
+   "min": [
+    -0.666,
+    -0.15,
+    -0.768
+   ],
+   "bytes": 3828,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_tallg",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    1.27,
+    2.35,
+    1.47
+   ],
+   "min": [
+    -0.637,
+    -0.15,
+    -0.736
+   ],
+   "bytes": 4528,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_tallh",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    1.73,
+    2.13,
+    1.99
+   ],
+   "min": [
+    -0.862,
+    -0.15,
+    -0.996
+   ],
+   "bytes": 5140,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_talli",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    1.37,
+    2.44,
+    1.39
+   ],
+   "min": [
+    -0.684,
+    -0.15,
+    -0.696
+   ],
+   "bytes": 3800,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stone_tallj",
+   "kind": "static",
+   "tri": 42,
+   "s": [
+    1.46,
+    1.86,
+    1.61
+   ],
+   "min": [
+    -0.732,
+    -0.15,
+    -0.807
+   ],
+   "bytes": 3632,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stump_old",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    1.07,
+    0.8,
+    1.11
+   ],
+   "min": [
+    -0.482,
+    -0.15,
+    -0.556
+   ],
+   "bytes": 6144,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stump_oldtall",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    1.07,
+    2,
+    1.11
+   ],
+   "min": [
+    -0.482,
+    -0.15,
+    -0.556
+   ],
+   "bytes": 6152,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stump_round",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    0.96,
+    0.62,
+    1.11
+   ],
+   "min": [
+    -0.482,
+    -0.15,
+    -0.556
+   ],
+   "bytes": 4180,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stump_rounddetailed",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    1.07,
+    0.62,
+    1.11
+   ],
+   "min": [
+    -0.482,
+    -0.15,
+    -0.556
+   ],
+   "bytes": 5740,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stump_square",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    1.08,
+    0.9,
+    0.9
+   ],
+   "min": [
+    -0.45,
+    -0.15,
+    -0.45
+   ],
+   "bytes": 3640,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stump_squaredetailed",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    1.32,
+    0.6,
+    1.32
+   ],
+   "min": [
+    -0.66,
+    -0.15,
+    -0.66
+   ],
+   "bytes": 5328,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "stump_squaredetailedwide",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    1.92,
+    0.6,
+    1.92
+   ],
+   "min": [
+    -0.96,
+    -0.15,
+    -0.96
+   ],
+   "bytes": 5332,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tent_detailedclosed",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    2.63,
+    1.68,
+    1.91
+   ],
+   "min": [
+    -1.312,
+    -0.15,
+    -0.955
+   ],
+   "bytes": 10384,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tent_detailedopen",
+   "kind": "static",
+   "tri": 232,
+   "s": [
+    2.63,
+    1.68,
+    2
+   ],
+   "min": [
+    -1.312,
+    -0.15,
+    -1.045
+   ],
+   "bytes": 9980,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tent_smallclosed",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    1.64,
+    1.68,
+    1.91
+   ],
+   "min": [
+    -0.821,
+    -0.15,
+    -0.955
+   ],
+   "bytes": 9604,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tent_smallopen",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    1.64,
+    1.68,
+    2
+   ],
+   "min": [
+    -0.821,
+    -0.15,
+    -1.045
+   ],
+   "bytes": 9328,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_blocks",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.8,
+    3.56,
+    1.8
+   ],
+   "min": [
+    -0.9,
+    -0.15,
+    -0.9
+   ],
+   "bytes": 6872,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_blocks_dark",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.8,
+    3.56,
+    1.8
+   ],
+   "min": [
+    -0.9,
+    -0.15,
+    -0.9
+   ],
+   "bytes": 6876,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_blocks_fall",
+   "kind": "static",
+   "tri": 264,
+   "s": [
+    1.8,
+    3.56,
+    1.8
+   ],
+   "min": [
+    -0.9,
+    -0.15,
+    -0.9
+   ],
+   "bytes": 11832,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_cone",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.59,
+    4.29,
+    1.59
+   ],
+   "min": [
+    -0.794,
+    -0.15,
+    -0.794
+   ],
+   "bytes": 7356,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_cone_dark",
+   "kind": "static",
+   "tri": 264,
+   "s": [
+    1.59,
+    4.29,
+    1.59
+   ],
+   "min": [
+    -0.794,
+    -0.15,
+    -0.794
+   ],
+   "bytes": 12804,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_cone_fall",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.59,
+    4.29,
+    1.59
+   ],
+   "min": [
+    -0.794,
+    -0.15,
+    -0.794
+   ],
+   "bytes": 7348,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_default",
+   "kind": "static",
+   "tri": 114,
+   "s": [
+    2.27,
+    5.12,
+    1.96
+   ],
+   "min": [
+    -1.132,
+    -0.15,
+    -0.981
+   ],
+   "bytes": 6452,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_default_dark",
+   "kind": "static",
+   "tri": 114,
+   "s": [
+    2.27,
+    5.12,
+    1.96
+   ],
+   "min": [
+    -1.132,
+    -0.15,
+    -0.981
+   ],
+   "bytes": 6456,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_default_fall",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    2.27,
+    5.12,
+    1.96
+   ],
+   "min": [
+    -1.132,
+    -0.15,
+    -0.981
+   ],
+   "bytes": 10976,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_detailed",
+   "kind": "static",
+   "tri": 402,
+   "s": [
+    2.54,
+    4,
+    2.29
+   ],
+   "min": [
+    -1.298,
+    -0.15,
+    -1.116
+   ],
+   "bytes": 20176,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_detailed_dark",
+   "kind": "static",
+   "tri": 402,
+   "s": [
+    2.54,
+    4,
+    2.29
+   ],
+   "min": [
+    -1.298,
+    -0.15,
+    -1.116
+   ],
+   "bytes": 20180,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_detailed_fall",
+   "kind": "static",
+   "tri": 402,
+   "s": [
+    2.54,
+    4,
+    2.29
+   ],
+   "min": [
+    -1.298,
+    -0.15,
+    -1.116
+   ],
+   "bytes": 20168,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_fat",
+   "kind": "static",
+   "tri": 50,
+   "s": [
+    2.27,
+    3.45,
+    1.96
+   ],
+   "min": [
+    -1.133,
+    -0.15,
+    -0.981
+   ],
+   "bytes": 4136,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_fat_darkh",
+   "kind": "static",
+   "tri": 50,
+   "s": [
+    2.27,
+    3.45,
+    1.96
+   ],
+   "min": [
+    -1.133,
+    -0.15,
+    -0.981
+   ],
+   "bytes": 4144,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_fat_fall",
+   "kind": "static",
+   "tri": 50,
+   "s": [
+    2.27,
+    3.45,
+    1.96
+   ],
+   "min": [
+    -1.133,
+    -0.15,
+    -0.981
+   ],
+   "bytes": 4132,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_oak",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    1.92,
+    3.68,
+    2.22
+   ],
+   "min": [
+    -0.961,
+    -0.15,
+    -1.11
+   ],
+   "bytes": 9604,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_oak_dark",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    1.92,
+    3.68,
+    2.22
+   ],
+   "min": [
+    -0.961,
+    -0.15,
+    -1.11
+   ],
+   "bytes": 9608,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_oak_fall",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    1.92,
+    3.68,
+    2.22
+   ],
+   "min": [
+    -0.961,
+    -0.15,
+    -1.11
+   ],
+   "bytes": 9600,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_palm",
+   "kind": "static",
+   "tri": 186,
+   "s": [
+    2.81,
+    4.54,
+    3.04
+   ],
+   "min": [
+    -1.403,
+    -0.15,
+    -1.519
+   ],
+   "bytes": 8956,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_palmbend",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    2.81,
+    4.14,
+    3.04
+   ],
+   "min": [
+    -1.403,
+    -0.15,
+    -1.519
+   ],
+   "bytes": 9692,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_palmdetailedshort",
+   "kind": "static",
+   "tri": 336,
+   "s": [
+    3.1,
+    3.37,
+    3.1
+   ],
+   "min": [
+    -1.551,
+    -0.15,
+    -1.544
+   ],
+   "bytes": 16788,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_palmdetailedtall",
+   "kind": "static",
+   "tri": 336,
+   "s": [
+    3.1,
+    4.27,
+    3.1
+   ],
+   "min": [
+    -1.552,
+    -0.15,
+    -1.544
+   ],
+   "bytes": 16788,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_palmshort",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    3.1,
+    3.17,
+    3.1
+   ],
+   "min": [
+    -1.551,
+    -0.15,
+    -1.544
+   ],
+   "bytes": 10232,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_palmtall",
+   "kind": "static",
+   "tri": 190,
+   "s": [
+    3.1,
+    4.07,
+    3.1
+   ],
+   "min": [
+    -1.551,
+    -0.15,
+    -1.544
+   ],
+   "bytes": 10228,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinedefaulta",
+   "kind": "static",
+   "tri": 230,
+   "s": [
+    1.6,
+    4.64,
+    1.6
+   ],
+   "min": [
+    -0.798,
+    -0.15,
+    -0.798
+   ],
+   "bytes": 11156,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinedefaultb",
+   "kind": "static",
+   "tri": 246,
+   "s": [
+    1.6,
+    4.64,
+    1.6
+   ],
+   "min": [
+    -0.798,
+    -0.15,
+    -0.798
+   ],
+   "bytes": 11732,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinegrounda",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    1.44,
+    2.74,
+    1.66
+   ],
+   "min": [
+    -0.721,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 4392,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinegroundb",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    1.44,
+    3.13,
+    1.66
+   ],
+   "min": [
+    -0.72,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 4392,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinerounda",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    1.85,
+    4.1,
+    2.14
+   ],
+   "min": [
+    -0.926,
+    -0.15,
+    -1.069
+   ],
+   "bytes": 9476,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pineroundb",
+   "kind": "static",
+   "tri": 262,
+   "s": [
+    1.6,
+    3.59,
+    1.84
+   ],
+   "min": [
+    -0.829,
+    -0.15,
+    -0.917
+   ],
+   "bytes": 12288,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pineroundc",
+   "kind": "static",
+   "tri": 206,
+   "s": [
+    1.44,
+    3.76,
+    1.66
+   ],
+   "min": [
+    -0.721,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 10008,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pineroundd",
+   "kind": "static",
+   "tri": 170,
+   "s": [
+    1.44,
+    3.25,
+    1.66
+   ],
+   "min": [
+    -0.721,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 9072,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinerounde",
+   "kind": "static",
+   "tri": 198,
+   "s": [
+    1.6,
+    3.76,
+    1.6
+   ],
+   "min": [
+    -0.798,
+    -0.15,
+    -0.798
+   ],
+   "bytes": 10000,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pineroundf",
+   "kind": "static",
+   "tri": 214,
+   "s": [
+    1.6,
+    3.76,
+    1.6
+   ],
+   "min": [
+    -0.798,
+    -0.15,
+    -0.798
+   ],
+   "bytes": 10580,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinesmalla",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    1.5,
+    2.9,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    -0.15,
+    -0.75
+   ],
+   "bytes": 8512,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinesmallb",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    1.16,
+    3.03,
+    1.18
+   ],
+   "min": [
+    -0.547,
+    -0.15,
+    -0.598
+   ],
+   "bytes": 5524,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinesmallc",
+   "kind": "static",
+   "tri": 54,
+   "s": [
+    1.16,
+    3.37,
+    1.18
+   ],
+   "min": [
+    -0.535,
+    -0.15,
+    -0.535
+   ],
+   "bytes": 4048,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinesmalld",
+   "kind": "static",
+   "tri": 54,
+   "s": [
+    1.07,
+    2.87,
+    1.07
+   ],
+   "min": [
+    -0.535,
+    -0.15,
+    -0.535
+   ],
+   "bytes": 4012,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetalla",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    1.16,
+    4.59,
+    1.18
+   ],
+   "min": [
+    -0.537,
+    -0.15,
+    -0.582
+   ],
+   "bytes": 5144,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetalla_detailed",
+   "kind": "static",
+   "tri": 134,
+   "s": [
+    1.16,
+    4.59,
+    1.18
+   ],
+   "min": [
+    -0.537,
+    -0.15,
+    -0.582
+   ],
+   "bytes": 7264,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetallb",
+   "kind": "static",
+   "tri": 78,
+   "s": [
+    1.16,
+    5.8,
+    1.18
+   ],
+   "min": [
+    -0.537,
+    -0.15,
+    -0.582
+   ],
+   "bytes": 5144,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetallb_detailed",
+   "kind": "static",
+   "tri": 166,
+   "s": [
+    1.16,
+    5.8,
+    1.18
+   ],
+   "min": [
+    -0.537,
+    -0.15,
+    -0.582
+   ],
+   "bytes": 8416,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetallc",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    1.44,
+    5.01,
+    1.66
+   ],
+   "min": [
+    -0.72,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 5628,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetallc_detailed",
+   "kind": "static",
+   "tri": 154,
+   "s": [
+    1.44,
+    5.01,
+    1.66
+   ],
+   "min": [
+    -0.72,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 7748,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetalld",
+   "kind": "static",
+   "tri": 98,
+   "s": [
+    1.44,
+    6.23,
+    1.66
+   ],
+   "min": [
+    -0.721,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 5628,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_pinetalld_detailed",
+   "kind": "static",
+   "tri": 170,
+   "s": [
+    1.44,
+    6.23,
+    1.66
+   ],
+   "min": [
+    -0.721,
+    -0.15,
+    -0.832
+   ],
+   "bytes": 8324,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_plateau",
+   "kind": "static",
+   "tri": 215,
+   "s": [
+    1.83,
+    3.75,
+    1.97
+   ],
+   "min": [
+    -0.985,
+    -0.15,
+    -0.977
+   ],
+   "bytes": 10640,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_plateau_dark",
+   "kind": "static",
+   "tri": 215,
+   "s": [
+    1.83,
+    3.75,
+    1.97
+   ],
+   "min": [
+    -0.985,
+    -0.15,
+    -0.977
+   ],
+   "bytes": 10648,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_plateau_fall",
+   "kind": "static",
+   "tri": 215,
+   "s": [
+    1.83,
+    3.75,
+    1.97
+   ],
+   "min": [
+    -0.985,
+    -0.15,
+    -0.977
+   ],
+   "bytes": 10636,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_simple",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    1.06,
+    4.56,
+    1.23
+   ],
+   "min": [
+    -0.532,
+    -0.15,
+    -0.614
+   ],
+   "bytes": 4688,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_simple_dark",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    1.06,
+    4.56,
+    1.23
+   ],
+   "min": [
+    -0.532,
+    -0.15,
+    -0.614
+   ],
+   "bytes": 4692,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_simple_fall",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    1.06,
+    4.56,
+    1.23
+   ],
+   "min": [
+    -0.532,
+    -0.15,
+    -0.614
+   ],
+   "bytes": 4684,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_small",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    1.06,
+    3.33,
+    1.23
+   ],
+   "min": [
+    -0.532,
+    -0.15,
+    -0.614
+   ],
+   "bytes": 4696,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_small_dark",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    1.06,
+    3.33,
+    1.23
+   ],
+   "min": [
+    -0.532,
+    -0.15,
+    -0.614
+   ],
+   "bytes": 7484,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_small_fall",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    1.06,
+    3.33,
+    1.23
+   ],
+   "min": [
+    -0.532,
+    -0.15,
+    -0.614
+   ],
+   "bytes": 4688,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_tall",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    1.2,
+    5.06,
+    1.38
+   ],
+   "min": [
+    -0.599,
+    -0.15,
+    -0.692
+   ],
+   "bytes": 4988,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_tall_dark",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    1.2,
+    5.06,
+    1.38
+   ],
+   "min": [
+    -0.599,
+    -0.15,
+    -0.692
+   ],
+   "bytes": 4996,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_tall_fall",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    1.2,
+    5.06,
+    1.38
+   ],
+   "min": [
+    -0.599,
+    -0.15,
+    -0.692
+   ],
+   "bytes": 8056,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_thin",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    2.04,
+    4.47,
+    1.85
+   ],
+   "min": [
+    -0.772,
+    -0.15,
+    -0.755
+   ],
+   "bytes": 11168,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_thin_dark",
+   "kind": "static",
+   "tri": 456,
+   "s": [
+    2.04,
+    4.47,
+    1.85
+   ],
+   "min": [
+    -0.772,
+    -0.15,
+    -0.755
+   ],
+   "bytes": 20388,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tree_thin_fall",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    2.04,
+    4.47,
+    1.85
+   ],
+   "min": [
+    -0.772,
+    -0.15,
+    -0.755
+   ],
+   "bytes": 11164,
+   "texNames": [],
+   "scale": 3,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  }
+ ],
+ "textures": {},
+ "log": [],
+ "errors": []
+}

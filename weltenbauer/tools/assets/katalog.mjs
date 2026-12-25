@@ -1,9 +1,14 @@
-/* Baut assets/katalog.json aus den Umwandlungs-Berichten (_work/<paket>.json) und den deutschen Namen. Aufruf: node tools/assets/katalog.mjs */
-import fs from 'node:fs'; import { PACKS } from './packs.mjs'; import { eintrag } from './namen.mjs';
+/* Baut assets/katalog.json aus den Umwandlungs-Berichten (_work/<paket>.json) und den deutschen Namen. Aufruf: node tools/assets/katalog.mjs
+   Ältere Pakete: Namen aus namen.mjs. Neue Pakete: Namen, Kategorie und Suchwörter aus namen/<paket>.json ({ datei: [Name, Kategorie, Suchwörter] }). */
+import fs from 'node:fs'; import { PACKS } from './packs.mjs'; import { eintrag } from './namen.mjs'; import { gruppen } from './gruppen.mjs';
+/* Verhalten der Tiere (Lebensraum, Tempo, Umkreis, scheu) aus tiere.json */
+const TIER = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(new URL('./tiere.json', import.meta.url)))).map(([p, l]) => [p, Object.fromEntries(l.map(i => [i.base, i.tier]))]));
 const W = new URL('./_work/', import.meta.url), lies = f => JSON.parse(fs.readFileSync(new URL(f, W))), items = [], packs = []; let uw = 0;
-for (const p of PACKS) { const r = lies(p.id + '.json'), order = lies(`order-${p.id}.json`);
-  packs.push({ id: p.id, name: p.name, autor: p.autor, lizenz: 'CC0 1.0', quelle: p.quelle, thumbs: `assets/${p.id}/thumbs.webp`, cols: 16, cell: 96 });
-  for (const it of r.items) { const e = eintrag(p.id, it.base); if (e.unknown) uw++; const tex = Object.fromEntries(it.texNames.map(n => [n, r.textures[n].file]));
-    items.push({ id: p.id + '/' + it.base, n: e.n, k: e.k, t: e.t, p: p.id, f: `assets/${p.id}/${it.base}.glb`, ...(it.texNames.length ? { tex } : {}), s: it.kind === 'rig' ? [.9, 1.8, .8] : it.s, tri: it.tri, i: order.indexOf(it.base), ...(it.kind === 'rig' ? { rig: 'held' } : {}) }); } }
+const FOLD = s => s.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss'), KATS = new Set('figuren tiere natur plattformen gebaeude bauteile burg stadt strasse fahrzeuge gegenstaende moebel essen waffen weltraum grusel formen'.split(' '));
+for (const p of PACKS) { if (!fs.existsSync(new URL(p.id + '.json', W))) continue; const r = lies(p.id + '.json'), order = lies(`order-${p.id}.json`), nf = new URL(`./namen/${p.id}.json`, import.meta.url), N = p.ordner ? JSON.parse(fs.readFileSync(nf)) : null;
+  packs.push({ id: p.id, name: p.name, autor: p.autor, lizenz: p.lizenzKurz || 'CC0 1.0', quelle: p.quelle, ...(p.hinweis ? { hinweis: p.hinweis } : {}), thumbs: `assets/${p.id}/thumbs.webp`, cols: 16, cell: 96, ...(p.th ? { th: p.th } : {}) });
+  for (const it of r.items) { let e; if (N) { const x = N[it.base]; if (!x || !KATS.has(x[1])) throw new Error(`Name fehlt oder Kategorie falsch: ${p.id}/${it.base}`); const w = new Set([...x[2].toLowerCase().split(/\s+/), ...it.base.toLowerCase().split(/[^a-z]+/).filter(t => t.length > 2), ...x[0].toLowerCase().split(/\s+/)].flatMap(t => [t, FOLD(t)]).filter(Boolean)); e = { n: x[0], k: x[1], t: [...w].join(' ') }; } else e = eintrag(p.id, it.base); if (e.unknown) uw++; const tex = Object.fromEntries(it.texNames.map(n => [n, r.textures[n].file]));
+    items.push({ id: p.id + '/' + it.base, n: e.n, k: e.k, t: e.t, p: p.id, f: `assets/${p.id}/${it.base}.glb`, ...(it.texNames.length ? { tex } : {}), s: it.kind === 'rig' ? [.9, 1.8, .8] : it.s, tri: it.tri, i: order.indexOf(it.base), ...(it.kind === 'rig' ? { rig: 'held' } : {}), ...(TIER[p.id]?.[it.base] ? { tier: TIER[p.id][it.base] } : {}) }); } }
 const fehlt = items.filter(i => !fs.existsSync(new URL('../../' + i.f, import.meta.url)) || i.i < 0); if (fehlt.length) throw new Error('Datei fehlt: ' + fehlt.map(i => i.id));
-fs.writeFileSync(new URL('../../assets/katalog.json', import.meta.url), JSON.stringify({ packs, items })); const k = {}; items.forEach(i => { k[i.k] = (k[i.k] || 0) + 1; }); console.log(items.length, 'Modelle', k, 'Wörter offen:', uw);
+const gr = gruppen(items); if (gr.fehler.length) throw new Error('Gruppen: ' + gr.fehler.join('; ')); for (const it of items) if (gr.has(it.id)) it.g = gr.get(it.id);
+fs.writeFileSync(new URL('../../assets/katalog.json', import.meta.url), JSON.stringify({ packs, groups: Object.fromEntries(gr.titel), items })); const k = {}; items.forEach(i => { k[i.k] = (k[i.k] || 0) + 1; }); console.log(items.length, 'Modelle', gr.titel.size, 'Gruppen', k, 'Wörter offen:', uw);

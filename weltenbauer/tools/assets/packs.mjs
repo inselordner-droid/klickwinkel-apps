@@ -3,11 +3,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { NEU } from './packs-neu.mjs';
 
 export const QUELLEN = process.env.QUELLEN || 'quellen';
 export const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const ASSETS = path.join(APP, 'assets');
 export const WORK = path.join(APP, 'tools', 'assets', '_work');
+export const PAKETE = process.env.PAKETE || path.join(APP, 'C00 3D GameAssets');
 
 const KK = 'Kay Lousberg';
 const KENNEY = 'Kenney';
@@ -103,10 +105,11 @@ export const PACKS = [
     lizenz: 'CC0 1.0 (Modelle), Projektcode MIT', quelle: KEURL + 'Starter-Kit-Racing',
     scale: 1, dirs: ['models'], ext: /\.glb$/i, keepY: /./, movable: /wheel/i, movableTop: true,
   },
+  ...NEU,
 ];
 
 export function findSources(p) {
-  const root = path.join(QUELLEN, p.repo);
+  const root = p.roh ? path.join(process.env.ROH || path.join(WORK, 'roh'), p.ordner) : p.ordner ? path.join(PAKETE, p.ordner) : path.join(QUELLEN, p.repo);
   const out = [];
   const addonDir = fs.existsSync(path.join(root, 'addons'))
     ? path.join(root, 'addons', fs.readdirSync(path.join(root, 'addons')).find((d) => d.startsWith('kaykit')))

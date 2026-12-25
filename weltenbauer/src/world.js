@@ -1,4 +1,6 @@
 /* Weltformat, Baufläche und Admin-Begrenzung */
+import { altWege } from './wege.js';
+import { MUSIK_NAMEN } from './musik.js';
 export const HARD_MAX = 600;           // größte Kantenlänge in Metern (Leistung)
 export const STEP = 10;                // Erweitern in 10-Meter-Schritten
 export const START = 40;
@@ -27,17 +29,33 @@ export const SKIES = {
   schnee: { n: 'Winter', top: '#9FBFDC', bot: '#F4F8FB', sun: '#FFFFFF', si: 2.2, hi: 1.7, fog: '#E6EFF5' },
   bonbon: { n: 'Bonbon', top: '#F08BB5', bot: '#FFF0C9', sun: '#FFF3DC', si: 2.4, hi: 1.6, fog: '#FBD3DA' }
 };
+/* Böden: [Name, mittlere Farbe, Themenwelten (Schlüssel wie THEMEN in models.js, leer = Grundfarbe), Muster in boden-muster.js].
+   Die Nummer steht in jeder gespeicherten Welt: nur hinten anhängen, nie umsortieren. 5 und 6 sind im Rennen Straße, 7 ist Lava, 20 abgekühlte Lava. */
 export const GROUNDS = [
-  ['Wiese', '#79BE5B'], ['Erde', '#A8784F'], ['Sand', '#EAD08F'], ['Stein', '#9AA0AC'], ['Schnee', '#F3F7FB'], ['Kiesweg', '#CDB893'],
-  ['Asphalt', '#565A68'], ['Lava', '#F0592B'], ['Dunkelwald', '#3F7F4C'], ['Rosa', '#F2A3C0'], ['Lila', '#8E7CC8'], ['Eis', '#A9DDF0']];
-export const MUSIC = { '': 'Keine', heiter: 'Heiter', abenteuer: 'Abenteuer', tempo: 'Tempo', geheim: 'Geheimnis' };
+  ['Wiese', '#79BE5B', [], 'wiese'], ['Erde', '#A8784F', [], 'erde'], ['Sand', '#EAD08F', [], 'sand'], ['Stein', '#9AA0AC', [], 'fels'], ['Schnee', '#F3F7FB', [], 'schnee'], ['Kiesweg', '#CDB893', [], 'kies'],
+  ['Asphalt', '#565A68', [], 'asphalt'], ['Lava', '#F0592B', ['abenteuer', 'natur'], 'lava'], ['Dunkelwald', '#3F7F4C', [], 'dunkelwald'], ['Rosa', '#F2A3C0', [], 'rosa'], ['Lila', '#8E7CC8', [], 'lila'], ['Eis', '#A9DDF0', [], 'eis'],
+  /* ab hier Böden der Themenwelten */
+  ['Blumenwiese', '#84BE64', ['natur'], 'blumen'], ['Waldboden', '#896C3E', ['natur'], 'laub'], ['Moos', '#659548', ['natur'], 'moos'], ['Acker', '#7B5E39', ['natur', 'mittelalter'], 'acker'],
+  ['Kopfsteinpflaster', '#8C8A8D', ['mittelalter', 'stadt'], 'kopf'], ['Burgplatten', '#979189', ['mittelalter', 'grusel'], 'burg'],
+  ['Dschungel', '#3B713E', ['abenteuer', 'natur'], 'dschungel'], ['Tempelsteine', '#B9A571', ['abenteuer'], 'tempel'], ['Abgekühlte Lava', '#604D4D', ['abenteuer', 'natur'], 'basalt'],
+  ['Meeresgrund', '#CFC495', ['wasser', 'piraten'], 'meer'], ['Korallensand', '#F1D4BE', ['wasser'], 'korallen'], ['Schiffsplanken', '#9B6B3D', ['piraten', 'wasser'], 'planken'], ['Muschelstrand', '#ECD59F', ['piraten', 'wasser'], 'strand'],
+  ['Gehwegplatten', '#B6B6B7', ['stadt'], 'gehweg'], ['Fischgrätpflaster', '#BC775D', ['stadt', 'mittelalter'], 'graet'],
+  ['Riffelblech', '#96A0AD', ['fabrik', 'weltraum'], 'riffel'], ['Warnstreifen', '#927936', ['fabrik', 'eisenbahn'], 'warn'], ['Beton', '#B3B3B0', ['fabrik', 'stadt'], 'beton'],
+  ['Gleisschotter', '#777372', ['eisenbahn'], 'schotter'], ['Bahnsteig', '#AEADAE', ['eisenbahn'], 'bahnsteig'],
+  ['Mondstaub', '#B2B1BB', ['weltraum'], 'mond'], ['Marsboden', '#C86B46', ['weltraum'], 'mars'], ['Leuchtplatten', '#556982', ['weltraum', 'fabrik'], 'leucht'],
+  ['Friedhofserde', '#5A5249', ['grusel'], 'friedhof'], ['Sumpf', '#576941', ['grusel', 'natur'], 'sumpf'], ['Verfluchter Boden', '#5E566F', ['grusel'], 'fluch'],
+  ['Holzparkett', '#C49157', ['zuhause'], 'parkett'], ['Fliesen', '#D4E4E9', ['zuhause'], 'fliesen'], ['Teppich', '#AF5350', ['zuhause', 'mittelalter'], 'teppich'],
+  ['Schokolade', '#794A30', ['essen'], 'schoko'], ['Zuckerguss', '#F1B3C8', ['essen'], 'guss'], ['Keks', '#CD9959', ['essen'], 'keks'],
+  ['Schachbrett', '#979698', ['spiel'], 'schach'], ['Bausteinplatte', '#999671', ['spiel'], 'bausteine'], ['Spielrasen', '#65AE51', ['spiel'], 'rasen']];
+export const LAVA = 7, KALT = 20;
+export const MUSIC = { '': 'Keine', ...MUSIK_NAMEN };
 
 export function newTerrain(w, d, ground = 0) { const n = (w + 1) * (d + 1); return { w, d, h: new Float32Array(n), c: new Uint8Array(n).fill(ground) }; }
 export function newWorld(name, genre = 'leer', limit = null) {
   const s = limit ? Math.min(START, limit.maxW, limit.maxD) : START;
   return { v: 1, id: uid('w'), name, genre, created: Date.now(), updated: Date.now(), thumb: '',
     area: { x0: -s / 2, z0: -s / 2, w: s, d: s }, terrain: newTerrain(s, s), limit: limit ? { ...limit } : null,
-    env: { sky: 'tag', fog: 1, water: null, waterKill: false, gravity: 1, music: '' },
+    wege: {}, env: { sky: 'tag', fog: 1, water: null, waterKill: false, gravity: 1, music: '' },
     game: { lives: 3, time: 0, goal: '', next: '' }, vars: [], objs: [], bl: null, own: [], sounds: [] };
 }
 /* ---- Baufläche ---- */
@@ -78,10 +96,15 @@ export function unpack(P) {
   const bytes = unb(P.terrain.h), c = unb(P.terrain.c); if (bytes.length !== n * 2 || c.length !== n) throw new Error('Das Gelände in der Datei ist beschädigt.');
   const q = new Int16Array(bytes.buffer), h = new Float32Array(n); for (let i = 0; i < n; i++) { h[i] = q[i] / 100; if (c[i] >= GROUNDS.length) c[i] = 0; }
   const num = (v, f) => Number.isFinite(+v) ? +v : f, v3 = (a, f) => [0, 1, 2].map(i => num(a && a[i], f));
+  const rein = (L, tief) => L.filter(o => o && typeof o.m === 'string' && (!o.m.startsWith('grp/') || Array.isArray(o.teile) && o.teile.length && tief < 6)).map(o => { const q = { ...o, id: String(o.id || uid('o')), name: String(o.name || 'Objekt').slice(0, 40), p: v3(o.p, 0), r: v3(o.r, 0), s: v3(o.s, 1).map(x => Math.max(.02, Math.min(100, Math.abs(x)))) }; if (o.m.startsWith('grp/')) q.teile = rein(o.teile, tief + 1); else delete q.teile; return q; });
   const base = newWorld(String(P.name || 'Welt').slice(0, 60), GENRES[P.genre] ? P.genre : 'leer');
-  return { ...base, ...P, name: base.name, genre: base.genre, env: { ...base.env, ...P.env }, game: { ...base.game, ...P.game }, vars: Array.isArray(P.vars) ? P.vars.map(String) : [], own: Array.isArray(P.own) ? P.own : [], sounds: (Array.isArray(P.sounds) ? P.sounds : []).filter(s => s && /^snd\/[a-z0-9]+$/i.test(s.id)).map(s => ({ id: s.id, n: String(s.n || 'Klang').slice(0, 30), d: +s.d || 0 })),
-    terrain: { w, d, h, c }, objs: P.objs.filter(o => o && typeof o.m === 'string').map(o => ({ ...o, id: String(o.id || uid('o')), name: String(o.name || 'Objekt').slice(0, 40), p: v3(o.p, 0), r: v3(o.r, 0), s: v3(o.s, 1).map(x => Math.max(.02, Math.min(100, Math.abs(x)))) })) };
+  const W = { ...base, ...P, name: base.name, genre: base.genre, env: { ...base.env, ...P.env }, game: { ...base.game, ...P.game }, wege: Object.fromEntries(Object.entries(P.wege && typeof P.wege === 'object' ? P.wege : {}).filter(([k, n]) => /^([A-Z]|W\d+)$/.test(k) && typeof n === 'string' && n.trim()).map(([k, n]) => [k, n.slice(0, 30)])), vars: Array.isArray(P.vars) ? P.vars.map(String) : [], own: Array.isArray(P.own) ? P.own : [], sounds: (Array.isArray(P.sounds) ? P.sounds : []).filter(s => s && /^snd\/[a-z0-9]+$/i.test(s.id)).map(s => ({ id: s.id, n: String(s.n || 'Klang').slice(0, 30), d: +s.d || 0 })),
+    terrain: { w, d, h, c }, objs: rein(P.objs, 0) }; altWege(W); return W;
 }
+/* Alle Objekte samt den Teilen in Gruppen; alle benutzten Modelle (ohne die Gruppen selbst) */
+export function* alleTeile(objs) { for (const o of objs) { yield o; if (Array.isArray(o.teile)) yield* alleTeile(o.teile); } }
+export const modelle = objs => { const s = new Set(); for (const o of alleTeile(objs)) if (!o.m.startsWith('grp/')) s.add(o.m); return s; };
+export const zahl = objs => { let n = 0; for (const o of alleTeile(objs)) if (!Array.isArray(o.teile)) n++; return n; };
 export const newObj = (m, name, x, y, z, extra) => ({ id: uid('o'), m, name, p: [x, y, z], r: [0, 0, 0], s: [1, 1, 1], ...extra });
 
 /* ---- Levels: wohin führen Tore und „nach dem Gewinnen weiter mit“? ---- */

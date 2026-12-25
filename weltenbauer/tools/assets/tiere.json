@@ -1,0 +1,767 @@
+{
+ "zoo": [
+  {
+   "base": "alpaca",
+   "src": "Animated Animal Pack-zip/Alpaca.glb/Alpaca.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Headbutt",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 1.7,
+   "tier": {
+    "reich": "land",
+    "v": 0.9,
+    "run": 4,
+    "r": 8,
+    "scheu": true
+   }
+  },
+  {
+   "base": "bull",
+   "src": "Animated Animal Pack-zip/Bull.glb/Bull.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Headbutt",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 1.9,
+   "tier": {
+    "reich": "land",
+    "v": 0.8,
+    "run": 5,
+    "r": 8,
+    "scheu": false
+   }
+  },
+  {
+   "base": "cow",
+   "src": "Animated Animal Pack-zip/Cow.glb/Cow.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Headbutt",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 1.75,
+   "tier": {
+    "reich": "land",
+    "v": 0.7,
+    "run": 3,
+    "r": 7,
+    "scheu": true
+   }
+  },
+  {
+   "base": "stag",
+   "src": "Animated Animal Pack-zip/Stag.glb/Stag.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Headbutt",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 2.3,
+   "tier": {
+    "reich": "land",
+    "v": 1.2,
+    "run": 7,
+    "r": 12,
+    "scheu": true
+   }
+  },
+  {
+   "base": "deer",
+   "src": "Animated Animal Pack-zip/Deer.glb/Deer.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Headbutt",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 1.6,
+   "tier": {
+    "reich": "land",
+    "v": 1.2,
+    "run": 7,
+    "r": 12,
+    "scheu": true
+   }
+  },
+  {
+   "base": "donkey",
+   "src": "Animated Animal Pack-zip/Donkey.glb/Donkey.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Kick",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 1.7,
+   "tier": {
+    "reich": "land",
+    "v": 0.9,
+    "run": 4.5,
+    "r": 8,
+    "scheu": true
+   }
+  },
+  {
+   "base": "fox",
+   "src": "Animated Animal Pack-zip/Fox.glb/Fox.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 0.8,
+   "tier": {
+    "reich": "land",
+    "v": 1.1,
+    "run": 6,
+    "r": 10,
+    "scheu": true
+   }
+  },
+  {
+   "base": "horse",
+   "src": "Animated Animal Pack-zip/Horse.glb/Horse.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Kick",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 2.2,
+   "tier": {
+    "reich": "land",
+    "v": 1.4,
+    "run": 8,
+    "r": 14,
+    "scheu": true
+   }
+  },
+  {
+   "base": "horse_white",
+   "src": "Animated Animal Pack-zip/White Horse.glb/Horse_White.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack_Kick",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 2.2,
+   "tier": {
+    "reich": "land",
+    "v": 1.4,
+    "run": 8,
+    "r": 14,
+    "scheu": true
+   }
+  },
+  {
+   "base": "husky",
+   "src": "Animated Animal Pack-zip/Husky.glb/Husky.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 1.0,
+   "tier": {
+    "reich": "land",
+    "v": 1.2,
+    "run": 6,
+    "r": 10,
+    "scheu": false
+   }
+  },
+  {
+   "base": "shibainu",
+   "src": "Animated Animal Pack-zip/Shiba Inu.glb/ShibaInu.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 0.75,
+   "tier": {
+    "reich": "land",
+    "v": 1.1,
+    "run": 5.5,
+    "r": 8,
+    "scheu": false
+   }
+  },
+  {
+   "base": "wolf",
+   "src": "Animated Animal Pack-zip/Wolf.glb/Wolf.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Gallop",
+    "jump": "Gallop_Jump",
+    "eat": "Eating",
+    "attack": "Attack",
+    "hit": "Idle_HitReact_Left",
+    "die": "Death"
+   },
+   "h": 1.15,
+   "tier": {
+    "reich": "land",
+    "v": 1.3,
+    "run": 7,
+    "r": 14,
+    "scheu": false
+   }
+  },
+  {
+   "base": "chick",
+   "src": "Animals Pack by Quaternius/Animals Pack by Quaternius/FBX/Chick.fbx",
+   "clips": {
+    "idle": "ArmatureAction"
+   },
+   "h": 0.4,
+   "rotY": -90,
+   "farben": {
+    "Material.001": "#FFD84A",
+    "Material.002": "#F08A24"
+   },
+   "tier": {
+    "reich": "land",
+    "v": 0.4,
+    "run": 2,
+    "r": 4,
+    "scheu": true
+   }
+  },
+  {
+   "base": "bird",
+   "src": "Animals Pack by Quaternius/Animals Pack by Quaternius/FBX/bird.fbx",
+   "clips": {
+    "fly": "^ArmatureAction"
+   },
+   "w": 0.7,
+   "farben": {
+    "Material.002": "#5E9ED6",
+    "Material.006": "#F7B23B"
+   },
+   "tier": {
+    "reich": "luft",
+    "v": 3,
+    "run": 7,
+    "r": 14,
+    "scheu": true
+   }
+  },
+  {
+   "base": "dolphin",
+   "src": "Animated Fish Pack by @Quaternius/Animated Fish Pack by @Quaternius/FBX/Dolphin.fbx",
+   "clips": {
+    "swim": "Swim"
+   },
+   "len": 2.4,
+   "tier": {
+    "reich": "wasser",
+    "v": 2.2,
+    "run": 6,
+    "r": 14,
+    "scheu": false
+   }
+  },
+  {
+   "base": "whale",
+   "src": "Animated Fish Pack by @Quaternius/Animated Fish Pack by @Quaternius/FBX/Whale.fbx",
+   "clips": {
+    "swim": "Swim"
+   },
+   "len": 8,
+   "tier": {
+    "reich": "wasser",
+    "v": 1.2,
+    "run": 3,
+    "r": 20,
+    "scheu": false
+   }
+  },
+  {
+   "base": "fish1",
+   "src": "Animated Fish Pack by @Quaternius/Animated Fish Pack by @Quaternius/FBX/Fish1.fbx",
+   "clips": {
+    "swim": "Swim"
+   },
+   "len": 0.7,
+   "tier": {
+    "reich": "wasser",
+    "v": 0.8,
+    "run": 3,
+    "r": 6,
+    "scheu": true
+   }
+  },
+  {
+   "base": "fish2",
+   "src": "Animated Fish Pack by @Quaternius/Animated Fish Pack by @Quaternius/FBX/Fish2.fbx",
+   "clips": {
+    "swim": "Swim"
+   },
+   "len": 0.75,
+   "tier": {
+    "reich": "wasser",
+    "v": 0.8,
+    "run": 3,
+    "r": 6,
+    "scheu": true
+   }
+  },
+  {
+   "base": "fish3",
+   "src": "Animated Fish Pack by @Quaternius/Animated Fish Pack by @Quaternius/FBX/Fish3.fbx",
+   "clips": {
+    "swim": "Swim"
+   },
+   "len": 0.6,
+   "tier": {
+    "reich": "wasser",
+    "v": 0.7,
+    "run": 3,
+    "r": 5,
+    "scheu": true
+   }
+  },
+  {
+   "base": "manta",
+   "src": "Animated Fish Pack by @Quaternius/Animated Fish Pack by @Quaternius/FBX/Manta ray.fbx",
+   "clips": {
+    "swim": "Swim"
+   },
+   "w": 3.5,
+   "tier": {
+    "reich": "wasser",
+    "v": 1,
+    "run": 3,
+    "r": 14,
+    "scheu": true
+   }
+  },
+  {
+   "base": "reefshark",
+   "src": "Animated Fish Pack by @Quaternius/Animated Fish Pack by @Quaternius/FBX/Shark.fbx",
+   "clips": {
+    "swim": "Swim"
+   },
+   "len": 2.6,
+   "tier": {
+    "reich": "wasser",
+    "v": 1.6,
+    "run": 5,
+    "r": 16,
+    "scheu": false
+   }
+  },
+  {
+   "base": "shark",
+   "src": "Shark by Quaternius - YYsK3gRCBZ.glb",
+   "clips": {
+    "swim": "\\|Swim\\|",
+    "run": "Swim_Fast",
+    "attack": "Swim_Bite"
+   },
+   "len": 4.2,
+   "tier": {
+    "reich": "wasser",
+    "v": 1.6,
+    "run": 5.5,
+    "r": 18,
+    "scheu": false
+   }
+  },
+  {
+   "base": "bat",
+   "src": "Bat by Quaternius - hNO9XvjlKa/Bat.fbx",
+   "clips": {
+    "fly": "Bat_Flying",
+    "attack": "Bat_Attack",
+    "hit": "Bat_Hit",
+    "die": "Bat_Death"
+   },
+   "h": 0.55,
+   "tier": {
+    "reich": "luft",
+    "v": 2.5,
+    "run": 6,
+    "r": 10,
+    "scheu": false
+   }
+  },
+  {
+   "base": "dragon",
+   "src": "Dragon by Quaternius - VBvzjFIYws/Dragon.fbx",
+   "clips": {
+    "fly": "Dragon_Flying",
+    "attack": "Dragon_Attack",
+    "hit": "Dragon_Hit",
+    "die": "Dragon_Death"
+   },
+   "h": 2.6,
+   "tier": {
+    "reich": "luft",
+    "v": 3,
+    "run": 8,
+    "r": 22,
+    "scheu": false
+   }
+  },
+  {
+   "base": "slime",
+   "src": "Slime by Quaternius - LyjSUKHKnh/Slime.fbx",
+   "clips": {
+    "idle": "Slime_Idle",
+    "walk": "Slime_Walk",
+    "attack": "Slime_Attack",
+    "die": "Slime_Death"
+   },
+   "h": 0.9,
+   "tier": {
+    "reich": "land",
+    "v": 0.6,
+    "run": 2,
+    "r": 5,
+    "scheu": false
+   },
+   "rotY": -90
+  }
+ ],
+ "dinos": [
+  {
+   "base": "trex",
+   "src": "Animated Dinosaur Bundle-zip/T-Rex/Trex.fbx",
+   "clips": {
+    "idle": "TRex_Idle",
+    "walk": "TRex_Walk",
+    "run": "TRex_Run",
+    "jump": "TRex_Jump",
+    "attack": "TRex_Attack",
+    "die": "TRex_Death"
+   },
+   "h": 5,
+   "tier": {
+    "reich": "land",
+    "v": 1.6,
+    "run": 7,
+    "r": 18,
+    "scheu": false
+   }
+  },
+  {
+   "base": "velociraptor",
+   "src": "Animated Dinosaur Bundle-zip/Velociraptor/Velociraptor.fbx",
+   "clips": {
+    "idle": "Velociraptor_Idle",
+    "walk": "Velociraptor_Walk",
+    "run": "Velociraptor_Run",
+    "jump": "Velociraptor_Jump",
+    "attack": "Velociraptor_Attack",
+    "die": "Velociraptor_Death"
+   },
+   "h": 1.8,
+   "tier": {
+    "reich": "land",
+    "v": 1.6,
+    "run": 8,
+    "r": 14,
+    "scheu": false
+   }
+  },
+  {
+   "base": "triceratops",
+   "src": "Animated Dinosaur Bundle-zip/Triceratops/Triceratops.fbx",
+   "clips": {
+    "idle": "Triceratops_Idle",
+    "walk": "Triceratops_Walk",
+    "run": "Triceratops_Run",
+    "jump": "Triceratops_Jump",
+    "attack": "Triceratops_Attack",
+    "die": "Triceratops_Death"
+   },
+   "h": 3,
+   "tier": {
+    "reich": "land",
+    "v": 1,
+    "run": 5,
+    "r": 12,
+    "scheu": false
+   }
+  },
+  {
+   "base": "stegosaurus",
+   "src": "Animated Dinosaur Bundle-zip/Stegosaurus/Stegosaurus.fbx",
+   "clips": {
+    "idle": "Stegosaurus_Idle",
+    "walk": "Stegosaurus_Walk",
+    "run": "Stegosaurus_Run",
+    "jump": "Stegosaurus_Jump",
+    "attack": "Stegosaurus_Attack",
+    "die": "Stegosaurus_Death"
+   },
+   "h": 3.6,
+   "tier": {
+    "reich": "land",
+    "v": 0.8,
+    "run": 3.5,
+    "r": 12,
+    "scheu": true
+   }
+  },
+  {
+   "base": "apatosaurus",
+   "src": "Animated Dinosaur Bundle-zip/Apatosaurus/Apatosaurus.fbx",
+   "clips": {
+    "idle": "Apatosaurus_Idle",
+    "walk": "Apatosaurus_Walk",
+    "run": "Apatosaurus_Run",
+    "jump": "Apatosaurus_Jump",
+    "attack": "Apatosaurus_Attack",
+    "die": "Stegosaurus_Death"
+   },
+   "h": 6,
+   "tier": {
+    "reich": "land",
+    "v": 1,
+    "run": 3,
+    "r": 16,
+    "scheu": true
+   }
+  },
+  {
+   "base": "parasaurolophus",
+   "src": "Animated Dinosaur Bundle-zip/Parasaurolophus/Parasaurolophus.fbx",
+   "clips": {
+    "idle": "Parasaurolophus_Idle",
+    "walk": "Parasaurolophus_Walk",
+    "run": "Parasaurolophus_Run",
+    "jump": "Parasaurolophus_Jump",
+    "attack": "Parasaurolophus_Attack",
+    "die": "Parasaurolophus_Death"
+   },
+   "h": 4,
+   "tier": {
+    "reich": "land",
+    "v": 1.2,
+    "run": 6,
+    "r": 14,
+    "scheu": true
+   }
+  }
+ ],
+ "drache": [
+  {
+   "base": "dragon",
+   "src": "Dragon Rigged by na3ee1 - WIOTISRjeX.glb",
+   "clips": {
+    "idle": "idle",
+    "walk": "walk",
+    "fly": "fly"
+   },
+   "bau": "fluegel",
+   "h": 3.3,
+   "tier": {
+    "reich": "luft",
+    "v": 4,
+    "run": 10,
+    "r": 30,
+    "scheu": false
+   }
+  }
+ ],
+ "astro": [
+  {
+   "base": "astronaut_bee",
+   "src": "Ultimate Space Kit-zip/Astronaut/Astronaut_BarbaraTheBee.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Punch",
+    "hit": "HitReact",
+    "die": "Death"
+   },
+   "h": 1.8,
+   "ohne": "Pistol"
+  },
+  {
+   "base": "astronaut_flamingo",
+   "src": "Ultimate Space Kit-zip/Astronaut/Astronaut_FernandoTheFlamingo.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Punch",
+    "hit": "HitReact",
+    "die": "Death"
+   },
+   "h": 1.8,
+   "ohne": "Pistol"
+  },
+  {
+   "base": "astronaut_frog",
+   "src": "Ultimate Space Kit-zip/Astronaut/Astronaut_FinnTheFrog.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Punch",
+    "hit": "HitReact",
+    "die": "Death"
+   },
+   "h": 1.8,
+   "ohne": "Pistol"
+  },
+  {
+   "base": "mech_bee",
+   "src": "Ultimate Space Kit-zip/Mech-4UvIHxnoSR/Mech_BarbaraTheBee.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Kick",
+    "hit": "HitRecieve_1",
+    "die": "Death"
+   },
+   "h": 3
+  },
+  {
+   "base": "mech_frog",
+   "src": "Ultimate Space Kit-zip/Mech-o3Ps8z8ByP/Mech_FinnTheFrog.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Kick",
+    "hit": "HitRecieve_1",
+    "die": "Death"
+   },
+   "h": 3
+  },
+  {
+   "base": "mech_flamingo",
+   "src": "Ultimate Space Kit-zip/Mech/Mech_FernandoTheFlamingo.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Kick",
+    "hit": "HitRecieve_1",
+    "die": "Death"
+   },
+   "h": 3.3
+  },
+  {
+   "base": "mech_panda",
+   "src": "Ultimate Space Kit-zip/Mech/Mech_RaeTheRedPanda.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Kick",
+    "hit": "HitRecieve_1",
+    "die": "Death"
+   },
+   "h": 3
+  },
+  {
+   "base": "alien_large",
+   "src": "Ultimate Space Kit-zip/Enemy Large/Enemy_Large.fbx",
+   "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jump",
+    "attack": "Punch",
+    "hit": "HitReact",
+    "die": "Death"
+   },
+   "h": 2.1
+  },
+  {
+   "base": "alien_flying",
+   "src": "Ultimate Space Kit-zip/Enemy Flying/Enemy_Flying.fbx",
+   "clips": {
+    "idle": "Flying_Idle",
+    "fly": "Fast_Flying",
+    "attack": "Headbutt",
+    "hit": "HitReact",
+    "die": "Death"
+   },
+   "h": 1.3
+  },
+  {
+   "base": "alien_small",
+   "src": "Ultimate Space Kit-zip/Enemy Small/Enemy_ExtraSmall.fbx",
+   "clips": {
+    "idle": "Flying_Idle",
+    "fly": "Fast_Flying",
+    "attack": "Headbutt",
+    "hit": "HitReact",
+    "die": "Death"
+   },
+   "h": 0.8
+  }
+ ]
+}

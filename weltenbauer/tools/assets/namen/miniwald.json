@@ -1,0 +1,112 @@
+{
+ "bridge": [
+  "Holzbrücke mit Seil",
+  "strasse",
+  "bruecke holz seil fluss"
+ ],
+ "building-platform": [
+  "Holzplattform mit Pfosten",
+  "bauteile",
+  "boden plattform podest holz"
+ ],
+ "building-roof": [
+  "Blaues Dach mit Beinen",
+  "bauteile",
+  "dach blau unterstand"
+ ],
+ "building-structure": [
+  "Holzgerüst",
+  "bauteile",
+  "geruest balken turm holz"
+ ],
+ "character-archer": [
+  "Bogenschütze",
+  "figuren",
+  "mensch jaeger schuetze robin hood"
+ ],
+ "fence": [
+  "Holzzaun mit Seil",
+  "bauteile",
+  "zaun seil pfosten"
+ ],
+ "flag": [
+  "Blaue Fahne",
+  "gegenstaende",
+  "fahne flagge stange"
+ ],
+ "ladder": [
+  "Holzleiter",
+  "bauteile",
+  "leiter klettern holz"
+ ],
+ "patch-dirt": [
+  "Erdfleck",
+  "natur",
+  "boden erde braun"
+ ],
+ "patch-grass": [
+  "Grasfleck",
+  "natur",
+  "boden wiese gras"
+ ],
+ "plant": [
+  "Grüne Pflanze",
+  "natur",
+  "blatt busch gruen"
+ ],
+ "platform": [
+  "Schwebende Grasinsel",
+  "plattformen",
+  "insel plattform huepfen gras"
+ ],
+ "rocks-high": [
+  "Hoher Felsblock",
+  "natur",
+  "felsen berg stein"
+ ],
+ "rocks-low": [
+  "Niedriger Felsblock",
+  "natur",
+  "felsen stein klein"
+ ],
+ "rocks-ramp": [
+  "Felsrampe",
+  "natur",
+  "felsen stein stufen treppe"
+ ],
+ "stones": [
+  "Orange Steine",
+  "natur",
+  "steine felsen haufen brocken"
+ ],
+ "target": [
+  "Zielscheibe",
+  "gegenstaende",
+  "ziel schiessen bogenschiessen"
+ ],
+ "tent": [
+  "Blaues Zelt",
+  "gebaeude",
+  "zelt camping lager"
+ ],
+ "tree": [
+  "Kleiner Nadelbaum",
+  "natur",
+  "baum tanne wald gruen"
+ ],
+ "tree-high": [
+  "Hoher Nadelbaum",
+  "natur",
+  "baum tanne wald hoch"
+ ],
+ "weapon-arrow": [
+  "Pfeil",
+  "gegenstaende",
+  "pfeil bogen spitze"
+ ],
+ "weapon-bow": [
+  "Bogen",
+  "waffen",
+  "bogen schiessen jagd"
+ ]
+}

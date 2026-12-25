@@ -1,0 +1,2289 @@
+{
+ "pack": "rennbahn",
+ "items": [
+  {
+   "base": "bannertowergreen",
+   "kind": "static",
+   "tri": 426,
+   "s": [
+    2.31,
+    7.47,
+    2.31
+   ],
+   "min": [
+    -1.156,
+    -0.06,
+    -1.156
+   ],
+   "bytes": 20448,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "bannertowerred",
+   "kind": "static",
+   "tri": 426,
+   "s": [
+    2.31,
+    7.47,
+    2.31
+   ],
+   "min": [
+    -1.156,
+    -0.06,
+    -1.156
+   ],
+   "bytes": 20440,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "barrierred",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    1.5,
+    0.79,
+    0.74
+   ],
+   "min": [
+    -0.75,
+    -0.06,
+    -0.369
+   ],
+   "bytes": 2344,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "barrierwall",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    6,
+    0.79,
+    0.74
+   ],
+   "min": [
+    -3,
+    -0.06,
+    2.262
+   ],
+   "bytes": 5320,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "barrierwhite",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    1.5,
+    0.79,
+    0.74
+   ],
+   "min": [
+    -0.75,
+    -0.06,
+    -0.369
+   ],
+   "bytes": 2348,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "billboard",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    6,
+    2.86
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -1.429
+   ],
+   "bytes": 7764,
+   "texNames": [
+    "tankco"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "billboarddouble_exclusive",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    6,
+    6,
+    2.18
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -1.091
+   ],
+   "bytes": 7900,
+   "texNames": [
+    "tankco"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "billboardlow",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    4.14,
+    2.86
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -1.429
+   ],
+   "bytes": 7736,
+   "texNames": [
+    "tankco"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "billboardlower",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    3,
+    1.68,
+    0.43
+   ],
+   "min": [
+    -1.5,
+    -0.24,
+    -0.216
+   ],
+   "bytes": 6956,
+   "texNames": [
+    "tankco"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "camera_exclusive",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    0.64,
+    2.45,
+    1.58
+   ],
+   "min": [
+    -0.321,
+    -0.06,
+    -0.791
+   ],
+   "bytes": 8064,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fencecurved",
+   "kind": "static",
+   "tri": 352,
+   "s": [
+    6,
+    4.92,
+    1.92
+   ],
+   "min": [
+    -3,
+    -0.06,
+    1.584
+   ],
+   "bytes": 13396,
+   "texNames": [
+    "net"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "fencestraight",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    6,
+    3,
+    0.21
+   ],
+   "min": [
+    -3,
+    -0.06,
+    2.793
+   ],
+   "bytes": 3440,
+   "texNames": [
+    "net"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flagcheckers",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    1.18,
+    7.5,
+    0.21
+   ],
+   "min": [
+    -0.591,
+    -0.06,
+    -0.106
+   ],
+   "bytes": 9880,
+   "texNames": [
+    "checkers"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flagcheckerssmall",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.14,
+    1.8,
+    0.21
+   ],
+   "min": [
+    -0.57,
+    -0.06,
+    -0.106
+   ],
+   "bytes": 7552,
+   "texNames": [
+    "checkers"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flaggreen",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    1.18,
+    7.5,
+    0.21
+   ],
+   "min": [
+    -0.591,
+    -0.06,
+    -0.106
+   ],
+   "bytes": 11584,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flagred",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    1.18,
+    7.5,
+    0.21
+   ],
+   "min": [
+    -0.591,
+    -0.06,
+    -0.106
+   ],
+   "bytes": 11576,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "flagtankco",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    1.18,
+    7.5,
+    0.21
+   ],
+   "min": [
+    -0.591,
+    -0.06,
+    -0.106
+   ],
+   "bytes": 9852,
+   "texNames": [
+    "tankco"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grandstand",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    5.38,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 8916,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grandstandawning",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    8.31,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 13872,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grandstandcovered",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    6,
+    7.12,
+    6.12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 11220,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grandstandcoveredround",
+   "kind": "static",
+   "tri": 1302,
+   "s": [
+    9.82,
+    7.12,
+    9.82
+   ],
+   "min": [
+    -4.91,
+    -0.06,
+    -4.91
+   ],
+   "bytes": 58084,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grandstandround",
+   "kind": "static",
+   "tri": 1022,
+   "s": [
+    9.82,
+    5.38,
+    9.82
+   ],
+   "min": [
+    -4.91,
+    -0.06,
+    -4.91
+   ],
+   "bytes": 44484,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "grass",
+   "kind": "static",
+   "tri": 2,
+   "s": [
+    6,
+    0,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 1316,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lightcolored",
+   "kind": "static",
+   "tri": 268,
+   "s": [
+    0.42,
+    3.87,
+    0.65
+   ],
+   "min": [
+    -0.212,
+    -0.06,
+    -0.326
+   ],
+   "bytes": 13760,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lightpost_exclusive",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    1.2,
+    4.77,
+    0.58
+   ],
+   "min": [
+    -0.6,
+    -0.06,
+    -0.291
+   ],
+   "bytes": 11520,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lightpostlarge",
+   "kind": "static",
+   "tri": 340,
+   "s": [
+    2.28,
+    4.77,
+    0.58
+   ],
+   "min": [
+    -1.14,
+    -0.06,
+    -0.291
+   ],
+   "bytes": 15712,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lightpostmodern",
+   "kind": "static",
+   "tri": 198,
+   "s": [
+    0.29,
+    4.69,
+    1.07
+   ],
+   "min": [
+    -0.147,
+    -0.06,
+    -0.533
+   ],
+   "bytes": 10544,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lightred",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    0.42,
+    4.28,
+    0.65
+   ],
+   "min": [
+    -0.212,
+    -0.06,
+    -0.326
+   ],
+   "bytes": 14480,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "lightreddouble",
+   "kind": "static",
+   "tri": 560,
+   "s": [
+    0.85,
+    4.1,
+    0.65
+   ],
+   "min": [
+    -0.425,
+    -0.06,
+    -0.326
+   ],
+   "bytes": 22092,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "overhead",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    7.56,
+    4.01,
+    1.14
+   ],
+   "min": [
+    -3.78,
+    -0.06,
+    -0.57
+   ],
+   "bytes": 5920,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "overheadlights",
+   "kind": "static",
+   "tri": 432,
+   "s": [
+    7.56,
+    4.16,
+    1.14
+   ],
+   "min": [
+    -3.78,
+    -0.06,
+    -0.57
+   ],
+   "bytes": 18128,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "overheadround",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    11.2,
+    5.6,
+    1.98
+   ],
+   "min": [
+    -5.601,
+    -0.06,
+    -0.99
+   ],
+   "bytes": 6508,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "overheadroundcolored",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    11.2,
+    5.6,
+    1.98
+   ],
+   "min": [
+    -5.601,
+    -0.06,
+    -0.99
+   ],
+   "bytes": 6164,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pitsgarage",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    4.2,
+    6.54
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 7120,
+   "texNames": [
+    "tankco"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pitsgarageclosed",
+   "kind": "static",
+   "tri": 162,
+   "s": [
+    6,
+    4.2,
+    6.54
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 9704,
+   "texNames": [
+    "tankco"
+   ],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pitsgaragecorner",
+   "kind": "static",
+   "tri": 109,
+   "s": [
+    6.3,
+    4.2,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 8312,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pitsoffice",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    3.06,
+    6.24
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 6728,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pitsofficecorner",
+   "kind": "static",
+   "tri": 126,
+   "s": [
+    6.24,
+    3.06,
+    6.24
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 7324,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pitsofficeroof",
+   "kind": "static",
+   "tri": 142,
+   "s": [
+    6,
+    5.11,
+    6.24
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 8796,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "pylon",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    0.72,
+    0.79,
+    0.72
+   ],
+   "min": [
+    -0.36,
+    -0.06,
+    -0.36
+   ],
+   "bytes": 5288,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "racecargreen",
+   "kind": "static",
+   "tri": 1430,
+   "s": [
+    2.62,
+    1.43,
+    4.84
+   ],
+   "min": [
+    -1.312,
+    -0.121,
+    -2.423
+   ],
+   "bytes": 68120,
+   "texNames": [],
+   "scale": 3.6,
+   "dir": "Models/GLTF format",
+   "parts": 4
+  },
+  {
+   "base": "racecarorange",
+   "kind": "static",
+   "tri": 1430,
+   "s": [
+    2.62,
+    1.43,
+    4.84
+   ],
+   "min": [
+    -1.312,
+    -0.121,
+    -2.423
+   ],
+   "bytes": 68144,
+   "texNames": [],
+   "scale": 3.6,
+   "dir": "Models/GLTF format",
+   "parts": 4
+  },
+  {
+   "base": "racecarred",
+   "kind": "static",
+   "tri": 1430,
+   "s": [
+    2.62,
+    1.43,
+    4.84
+   ],
+   "min": [
+    -1.312,
+    -0.121,
+    -2.423
+   ],
+   "bytes": 68112,
+   "texNames": [],
+   "scale": 3.6,
+   "dir": "Models/GLTF format",
+   "parts": 4
+  },
+  {
+   "base": "racecarwhite",
+   "kind": "static",
+   "tri": 1430,
+   "s": [
+    2.62,
+    1.43,
+    4.84
+   ],
+   "min": [
+    -1.312,
+    -0.121,
+    -2.423
+   ],
+   "bytes": 68004,
+   "texNames": [],
+   "scale": 3.6,
+   "dir": "Models/GLTF format",
+   "parts": 4
+  },
+  {
+   "base": "radarequipment",
+   "kind": "static",
+   "tri": 292,
+   "s": [
+    3.53,
+    3.26,
+    2.48
+   ],
+   "min": [
+    -1.767,
+    -0.06,
+    -1.239
+   ],
+   "bytes": 13040,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "rail",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    6,
+    0.96,
+    0.3
+   ],
+   "min": [
+    -3,
+    -0.06,
+    3
+   ],
+   "bytes": 4012,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "raildouble",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    6,
+    1.68,
+    0.3
+   ],
+   "min": [
+    -3,
+    -0.06,
+    3
+   ],
+   "bytes": 5648,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "ramp",
+   "kind": "static",
+   "tri": 94,
+   "s": [
+    3.3,
+    1.98,
+    4.38
+   ],
+   "min": [
+    -1.65,
+    -0.06,
+    -2.19
+   ],
+   "bytes": 5100,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadbump",
+   "kind": "static",
+   "tri": 94,
+   "s": [
+    6,
+    0.6,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 6360,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerbridgelarge",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    12,
+    0.76,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 13852,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerbridgelarger",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    18,
+    0.76,
+    18
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -15
+   ],
+   "bytes": 13908,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerbridgesmall",
+   "kind": "static",
+   "tri": 260,
+   "s": [
+    6,
+    0.76,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 12136,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlarge",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 10388,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargeborder",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    13.26,
+    0.12,
+    13.26
+   ],
+   "min": [
+    -4.26,
+    -0.06,
+    -10.26
+   ],
+   "bytes": 5112,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargeborderinner",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    3,
+    -0.06,
+    -3
+   ],
+   "bytes": 5200,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlarger",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    18,
+    0.12,
+    18
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -15
+   ],
+   "bytes": 7992,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargerborder",
+   "kind": "static",
+   "tri": 79,
+   "s": [
+    19.26,
+    0.12,
+    19.26
+   ],
+   "min": [
+    -4.26,
+    -0.06,
+    -16.26
+   ],
+   "bytes": 5504,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargerborderinner",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    3,
+    -0.06,
+    -9
+   ],
+   "bytes": 5124,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargersand",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    21.18,
+    0,
+    21.18
+   ],
+   "min": [
+    -6.18,
+    -0.06,
+    -18.18
+   ],
+   "bytes": 1964,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargersandinner",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    12,
+    0,
+    12
+   ],
+   "min": [
+    3,
+    -0.06,
+    -9
+   ],
+   "bytes": 1972,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargerwall",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    21.48,
+    0.24,
+    21.48
+   ],
+   "min": [
+    -6.48,
+    -0.061,
+    -18.48
+   ],
+   "bytes": 5132,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargerwallinner",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    8.82,
+    0.24,
+    8.82
+   ],
+   "min": [
+    6.18,
+    -0.06,
+    -5.82
+   ],
+   "bytes": 5208,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargesand",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    15.18,
+    0,
+    15.18
+   ],
+   "min": [
+    -6.18,
+    -0.06,
+    -12.18
+   ],
+   "bytes": 1960,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargesandinner",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    0,
+    6
+   ],
+   "min": [
+    3,
+    -0.06,
+    -3
+   ],
+   "bytes": 1976,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargewall",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    15.48,
+    0.24,
+    15.48
+   ],
+   "min": [
+    -6.48,
+    -0.06,
+    -12.48
+   ],
+   "bytes": 5124,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornerlargewallinner",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    2.82,
+    0.24,
+    2.82
+   ],
+   "min": [
+    6.18,
+    -0.06,
+    0.18
+   ],
+   "bytes": 5824,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornersmall",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 9984,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornersmallborder",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    7.26,
+    0.12,
+    7.26
+   ],
+   "min": [
+    -4.26,
+    -0.06,
+    -4.26
+   ],
+   "bytes": 5188,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornersmallsand",
+   "kind": "static",
+   "tri": 25,
+   "s": [
+    9.18,
+    0,
+    9.18
+   ],
+   "min": [
+    -6.18,
+    -0.06,
+    -6.18
+   ],
+   "bytes": 1988,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornersmallsquare",
+   "kind": "static",
+   "tri": 182,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 11476,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcornersmallwall",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    9.48,
+    0.24,
+    9.48
+   ],
+   "min": [
+    -6.48,
+    -0.06,
+    -6.48
+   ],
+   "bytes": 5128,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcrossing",
+   "kind": "static",
+   "tri": 266,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    0
+   ],
+   "bytes": 12432,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcurved",
+   "kind": "static",
+   "tri": 432,
+   "s": [
+    9,
+    0.12,
+    12
+   ],
+   "min": [
+    -6,
+    -0.06,
+    -9
+   ],
+   "bytes": 17776,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadcurvedsplit",
+   "kind": "static",
+   "tri": 592,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    -6,
+    -0.06,
+    -9
+   ],
+   "bytes": 23376,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadend",
+   "kind": "static",
+   "tri": 125,
+   "s": [
+    6,
+    0.12,
+    9
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -6
+   ],
+   "bytes": 7144,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadpitentry",
+   "kind": "static",
+   "tri": 34,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 4120,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadpitgarage",
+   "kind": "static",
+   "tri": 58,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 4816,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadpitstraight",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 3068,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadpitstraightlong",
+   "kind": "static",
+   "tri": 16,
+   "s": [
+    6,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 3184,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadramp",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    6,
+    1.62,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 3444,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadramplong",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    6,
+    3.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 3496,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadramplongcurved",
+   "kind": "static",
+   "tri": 417,
+   "s": [
+    6,
+    3.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 18316,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadramplongcurvedwall",
+   "kind": "static",
+   "tri": 474,
+   "s": [
+    6,
+    3.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 19916,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadramplongwall",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    6,
+    3.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 3932,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadrampwall",
+   "kind": "static",
+   "tri": 30,
+   "s": [
+    6,
+    1.62,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 3880,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadside",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 5028,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadsplit",
+   "kind": "static",
+   "tri": 37,
+   "s": [
+    18,
+    0.12,
+    12
+   ],
+   "min": [
+    -9,
+    -0.06,
+    -9
+   ],
+   "bytes": 4140,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadsplitlarge",
+   "kind": "static",
+   "tri": 187,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 9356,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadsplitlarger",
+   "kind": "static",
+   "tri": 201,
+   "s": [
+    18,
+    0.12,
+    18
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -15
+   ],
+   "bytes": 12024,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadsplitround",
+   "kind": "static",
+   "tri": 375,
+   "s": [
+    18,
+    0.12,
+    12
+   ],
+   "min": [
+    -9,
+    -0.06,
+    -9
+   ],
+   "bytes": 15756,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadsplitroundlarge",
+   "kind": "static",
+   "tri": 393,
+   "s": [
+    30,
+    0.12,
+    18
+   ],
+   "min": [
+    -15,
+    -0.06,
+    -15.001
+   ],
+   "bytes": 19408,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadsplitsmall",
+   "kind": "static",
+   "tri": 134,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 7564,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstart",
+   "kind": "static",
+   "tri": 182,
+   "s": [
+    7.56,
+    4.01,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 9620,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstartpositions",
+   "kind": "static",
+   "tri": 82,
+   "s": [
+    6,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 5156,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraight",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 3360,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightarrow",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    6,
+    0.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 3852,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightbridge",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    6,
+    3.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 5024,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightbridgemid",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    6,
+    0.76,
+    6
+   ],
+   "min": [
+    -3,
+    2.3,
+    -3
+   ],
+   "bytes": 4444,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightbridgestart",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    6,
+    3.12,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 4928,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightlong",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    6,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 3480,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightlongbump",
+   "kind": "static",
+   "tri": 834,
+   "s": [
+    6,
+    1.56,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 33768,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightlongbumpround",
+   "kind": "static",
+   "tri": 114,
+   "s": [
+    6,
+    0.24,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 6984,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightlongmid",
+   "kind": "static",
+   "tri": 122,
+   "s": [
+    6,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 7240,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "roadstraightskew",
+   "kind": "static",
+   "tri": 18,
+   "s": [
+    12,
+    0.12,
+    12
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -9
+   ],
+   "bytes": 3456,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tent",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    6,
+    4.2,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 5560,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tentclosed",
+   "kind": "static",
+   "tri": 110,
+   "s": [
+    6,
+    4.2,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 6564,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tentclosedlong",
+   "kind": "static",
+   "tri": 110,
+   "s": [
+    12,
+    4.2,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 6552,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tentlong",
+   "kind": "static",
+   "tri": 86,
+   "s": [
+    12,
+    4.2,
+    6
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -3
+   ],
+   "bytes": 5548,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tentroof",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    3.36,
+    3.78,
+    5.94
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -2.94
+   ],
+   "bytes": 7420,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "tentroofdouble",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    6.72,
+    3.78,
+    5.94
+   ],
+   "min": [
+    -3,
+    -0.06,
+    -2.94
+   ],
+   "bytes": 11096,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "treelarge",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    2.14,
+    9.04,
+    2.47
+   ],
+   "min": [
+    -1.07,
+    -0.06,
+    -1.236
+   ],
+   "bytes": 5016,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  },
+  {
+   "base": "treesmall",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    1.52,
+    6.42,
+    1.75
+   ],
+   "min": [
+    -0.76,
+    -0.06,
+    -0.877
+   ],
+   "bytes": 5016,
+   "texNames": [],
+   "scale": 6,
+   "dir": "Models/GLTF format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "tankco": {
+   "file": "assets/rennbahn/tankco.webp",
+   "bytes": 1420,
+   "lossless": true,
+   "px": 256
+  },
+  "net": {
+   "file": "assets/rennbahn/net.webp",
+   "bytes": 264,
+   "lossless": true,
+   "px": 128
+  },
+  "checkers": {
+   "file": "assets/rennbahn/checkers.webp",
+   "bytes": 62,
+   "lossless": true,
+   "px": 128
+  }
+ },
+ "log": [],
+ "errors": []
+}

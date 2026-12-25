@@ -1,0 +1,1775 @@
+{
+ "pack": "wildnis",
+ "items": [
+  {
+   "base": "barrel",
+   "kind": "static",
+   "tri": 412,
+   "s": [
+    0.71,
+    1.03,
+    0.71
+   ],
+   "min": [
+    -0.355,
+    0,
+    -0.355
+   ],
+   "bytes": 10392,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "barrel-open",
+   "kind": "static",
+   "tri": 380,
+   "s": [
+    0.71,
+    1.03,
+    0.71
+   ],
+   "min": [
+    -0.355,
+    0,
+    -0.355
+   ],
+   "bytes": 9704,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bedroll",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    0.93,
+    0.37,
+    1.82
+   ],
+   "min": [
+    -0.466,
+    -0.15,
+    -0.911
+   ],
+   "bytes": 4740,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bedroll-frame",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    0.82,
+    0.44,
+    1.82
+   ],
+   "min": [
+    -0.408,
+    0,
+    -0.911
+   ],
+   "bytes": 4560,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bedroll-packed",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.78,
+    0.27,
+    0.27
+   ],
+   "min": [
+    -0.391,
+    0,
+    -0.135
+   ],
+   "bytes": 4076,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bottle",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    0.16,
+    0.46,
+    0.18
+   ],
+   "min": [
+    -0.079,
+    0,
+    -0.091
+   ],
+   "bytes": 3468,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bottle-large",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    0.22,
+    0.43,
+    0.25
+   ],
+   "min": [
+    -0.109,
+    0,
+    -0.125
+   ],
+   "bytes": 3492,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "box",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 4248,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "box-large",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.75,
+    0.75,
+    1.5
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.75
+   ],
+   "bytes": 4264,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "box-large-open",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    0.75,
+    0.92,
+    1.5
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.75
+   ],
+   "bytes": 5380,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "box-open",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    0.75,
+    0.92,
+    0.75
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "bytes": 5404,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bucket",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    0.43,
+    0.58,
+    0.43
+   ],
+   "min": [
+    -0.216,
+    0,
+    -0.216
+   ],
+   "bytes": 2880,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "campfire-fishing-stand",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    1.18,
+    0.83,
+    0.76
+   ],
+   "min": [
+    -0.592,
+    0,
+    -0.38
+   ],
+   "bytes": 4340,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "campfire-pit",
+   "kind": "static",
+   "tri": 305,
+   "s": [
+    0.83,
+    0.33,
+    0.81
+   ],
+   "min": [
+    -0.417,
+    0,
+    -0.404
+   ],
+   "bytes": 10392,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "campfire-stand",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    1.23,
+    0.84,
+    0.37
+   ],
+   "min": [
+    -0.615,
+    0,
+    -0.187
+   ],
+   "bytes": 3852,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "chest",
+   "kind": "static",
+   "tri": 322,
+   "s": [
+    0.78,
+    0.77,
+    0.82
+   ],
+   "min": [
+    -0.391,
+    0,
+    -0.425
+   ],
+   "bytes": 10124,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    1.5,
+    1.55,
+    0.13
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 3096,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence-doorway",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    1.5,
+    1.55,
+    0.14
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.758
+   ],
+   "bytes": 5400,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fence-fortified",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    1.5,
+    1.55,
+    0.16
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 5864,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fish",
+   "kind": "static",
+   "tri": 233,
+   "s": [
+    0.61,
+    0.32,
+    0.2
+   ],
+   "min": [
+    -0.307,
+    0,
+    -0.098
+   ],
+   "bytes": 7604,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "fish-large",
+   "kind": "static",
+   "tri": 233,
+   "s": [
+    0.92,
+    0.48,
+    0.29
+   ],
+   "min": [
+    -0.461,
+    0,
+    -0.147
+   ],
+   "bytes": 7620,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "floor",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    1.5,
+    0.15,
+    1.5
+   ],
+   "min": [
+    -0.766,
+    0,
+    -0.74
+   ],
+   "bytes": 4444,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "floor-hole",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    1.5,
+    0.2,
+    1.5
+   ],
+   "min": [
+    -0.766,
+    0,
+    -0.74
+   ],
+   "bytes": 6740,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "floor-old",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    1.5,
+    0.15,
+    1.5
+   ],
+   "min": [
+    -0.766,
+    0,
+    -0.74
+   ],
+   "bytes": 4456,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    0.7,
+    0.43,
+    0.77
+   ],
+   "min": [
+    -0.352,
+    0,
+    -0.386
+   ],
+   "bytes": 2452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-large",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    1.43,
+    0.43,
+    1.46
+   ],
+   "min": [
+    -0.714,
+    0,
+    -0.731
+   ],
+   "bytes": 5976,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "metal-panel",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    1.5,
+    1.5,
+    0.15
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.075
+   ],
+   "bytes": 7764,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "metal-panel-narrow",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    0.75,
+    1.5,
+    0.15
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.075
+   ],
+   "bytes": 4968,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "metal-panel-screws",
+   "kind": "static",
+   "tri": 320,
+   "s": [
+    1.5,
+    1.5,
+    0.19
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.075
+   ],
+   "bytes": 8812,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "metal-panel-screws-half",
+   "kind": "static",
+   "tri": 320,
+   "s": [
+    1.5,
+    0.75,
+    0.19
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.075
+   ],
+   "bytes": 8828,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "metal-panel-screws-narrow",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    0.75,
+    1.5,
+    0.19
+   ],
+   "min": [
+    -0.375,
+    0,
+    -0.075
+   ],
+   "bytes": 6016,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "patch-grass",
+   "kind": "static",
+   "tri": 33,
+   "s": [
+    3.6,
+    0,
+    3.6
+   ],
+   "min": [
+    -1.8,
+    0,
+    -1.8
+   ],
+   "bytes": 1980,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "patch-grass-large",
+   "kind": "static",
+   "tri": 33,
+   "s": [
+    4.2,
+    0,
+    3.6
+   ],
+   "min": [
+    -2.1,
+    0,
+    -1.8
+   ],
+   "bytes": 2000,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "resource-planks",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    1.12,
+    0.28,
+    1.88
+   ],
+   "min": [
+    -0.559,
+    0,
+    -0.939
+   ],
+   "bytes": 4040,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "resource-stone",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.5,
+    0.32,
+    0.43
+   ],
+   "min": [
+    -0.248,
+    0,
+    -0.213
+   ],
+   "bytes": 2380,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "resource-stone-large",
+   "kind": "static",
+   "tri": 132,
+   "s": [
+    1.13,
+    0.48,
+    1.01
+   ],
+   "min": [
+    -0.564,
+    0,
+    -0.505
+   ],
+   "bytes": 4612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "resource-wood",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    0.61,
+    0.19,
+    0.26
+   ],
+   "min": [
+    -0.308,
+    0,
+    -0.131
+   ],
+   "bytes": 3040,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-a",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    1.67,
+    1.18,
+    1.86
+   ],
+   "min": [
+    -0.9,
+    0,
+    -0.891
+   ],
+   "bytes": 4772,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-b",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    2.5,
+    1.26,
+    2.17
+   ],
+   "min": [
+    -1.135,
+    0,
+    -1.065
+   ],
+   "bytes": 6328,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-c",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    2.35,
+    1.53,
+    1.7
+   ],
+   "min": [
+    -1.144,
+    0,
+    -0.868
+   ],
+   "bytes": 5188,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-flat",
+   "kind": "static",
+   "tri": 274,
+   "s": [
+    5.36,
+    0.58,
+    4.34
+   ],
+   "min": [
+    -2.689,
+    0,
+    -2.22
+   ],
+   "bytes": 10056,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-flat-grass",
+   "kind": "static",
+   "tri": 758,
+   "s": [
+    5.36,
+    0.68,
+    4.34
+   ],
+   "min": [
+    -2.689,
+    0,
+    -2.22
+   ],
+   "bytes": 22068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-sand-a",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    1.67,
+    1.18,
+    1.45
+   ],
+   "min": [
+    -0.9,
+    0,
+    -0.572
+   ],
+   "bytes": 4328,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-sand-b",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    2.4,
+    1.35,
+    2.37
+   ],
+   "min": [
+    -1.135,
+    0,
+    -1.092
+   ],
+   "bytes": 7256,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rock-sand-c",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    2.35,
+    1.53,
+    1.71
+   ],
+   "min": [
+    -1.144,
+    0,
+    -0.921
+   ],
+   "bytes": 6108,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "signpost",
+   "kind": "static",
+   "tri": 44,
+   "s": [
+    0.64,
+    1.38,
+    0.13
+   ],
+   "min": [
+    -0.337,
+    0,
+    -0.054
+   ],
+   "bytes": 2908,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "signpost-single",
+   "kind": "static",
+   "tri": 28,
+   "s": [
+    0.63,
+    1.38,
+    0.13
+   ],
+   "min": [
+    -0.337,
+    0,
+    -0.054
+   ],
+   "bytes": 2352,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 4296,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-canvas",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 4732,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-floor",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    1.5,
+    1.65,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 7560,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-metal",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    1.61,
+    1.5,
+    1.61
+   ],
+   "min": [
+    -0.803,
+    0,
+    -0.803
+   ],
+   "bytes": 6744,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-metal-doorway",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.61,
+    1.55,
+    0.27
+   ],
+   "min": [
+    -0.803,
+    0,
+    -0.803
+   ],
+   "bytes": 6640,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-metal-floor",
+   "kind": "static",
+   "tri": 352,
+   "s": [
+    1.5,
+    1.54,
+    1.5
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bytes": 10588,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-metal-roof",
+   "kind": "static",
+   "tri": 456,
+   "s": [
+    1.63,
+    1.5,
+    1.65
+   ],
+   "min": [
+    -0.811,
+    0,
+    -0.825
+   ],
+   "bytes": 13044,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-metal-wall",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    1.61,
+    1.5,
+    0.27
+   ],
+   "min": [
+    -0.803,
+    0,
+    -0.803
+   ],
+   "bytes": 4048,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "structure-roof",
+   "kind": "static",
+   "tri": 188,
+   "s": [
+    1.61,
+    1.97,
+    1.66
+   ],
+   "min": [
+    -0.817,
+    0,
+    -0.828
+   ],
+   "bytes": 8452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tent",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    1.68,
+    1.47,
+    1.68
+   ],
+   "min": [
+    -0.841,
+    0,
+    -0.825
+   ],
+   "bytes": 5472,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tent-canvas",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    1.68,
+    1.47,
+    1.68
+   ],
+   "min": [
+    -0.841,
+    0,
+    -0.825
+   ],
+   "bytes": 6148,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tent-canvas-half",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    1.68,
+    1.47,
+    1.68
+   ],
+   "min": [
+    -0.841,
+    0,
+    -0.825
+   ],
+   "bytes": 5856,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-axe",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    0.34,
+    0.77,
+    0.09
+   ],
+   "min": [
+    -0.22,
+    0,
+    -0.046
+   ],
+   "bytes": 3836,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-axe-upgraded",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    0.44,
+    0.77,
+    0.12
+   ],
+   "min": [
+    -0.22,
+    0,
+    -0.06
+   ],
+   "bytes": 5204,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-hammer",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    0.27,
+    0.46,
+    0.12
+   ],
+   "min": [
+    -0.135,
+    0,
+    -0.06
+   ],
+   "bytes": 2736,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-hammer-upgraded",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    0.35,
+    0.55,
+    0.15
+   ],
+   "min": [
+    -0.174,
+    0,
+    -0.077
+   ],
+   "bytes": 3444,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-hoe",
+   "kind": "static",
+   "tri": 58,
+   "s": [
+    0.25,
+    0.72,
+    0.21
+   ],
+   "min": [
+    -0.208,
+    0,
+    -0.106
+   ],
+   "bytes": 3156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-hoe-upgraded",
+   "kind": "static",
+   "tri": 106,
+   "s": [
+    0.27,
+    0.72,
+    0.27
+   ],
+   "min": [
+    -0.208,
+    0,
+    -0.136
+   ],
+   "bytes": 4436,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-pickaxe",
+   "kind": "static",
+   "tri": 74,
+   "s": [
+    0.54,
+    0.72,
+    0.12
+   ],
+   "min": [
+    -0.268,
+    0,
+    -0.058
+   ],
+   "bytes": 3644,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-pickaxe-upgraded",
+   "kind": "static",
+   "tri": 110,
+   "s": [
+    0.54,
+    0.72,
+    0.12
+   ],
+   "min": [
+    -0.268,
+    0,
+    -0.06
+   ],
+   "bytes": 4528,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-shovel",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    0.21,
+    0.87,
+    0.09
+   ],
+   "min": [
+    -0.106,
+    0,
+    -0.046
+   ],
+   "bytes": 4576,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tool-shovel-upgraded",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    0.27,
+    0.87,
+    0.14
+   ],
+   "min": [
+    -0.136,
+    0,
+    -0.06
+   ],
+   "bytes": 5896,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree",
+   "kind": "static",
+   "tri": 226,
+   "s": [
+    1.66,
+    4.23,
+    1.58
+   ],
+   "min": [
+    -0.844,
+    0,
+    -0.789
+   ],
+   "bytes": 6372,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-autumn",
+   "kind": "static",
+   "tri": 198,
+   "s": [
+    1.66,
+    4.23,
+    1.58
+   ],
+   "min": [
+    -0.844,
+    0,
+    -0.789
+   ],
+   "bytes": 5712,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-autumn-tall",
+   "kind": "static",
+   "tri": 198,
+   "s": [
+    1.66,
+    5.13,
+    1.58
+   ],
+   "min": [
+    -0.844,
+    0,
+    -0.789
+   ],
+   "bytes": 5728,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-autumn-trunk",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    0.6,
+    0.78,
+    0.6
+   ],
+   "min": [
+    -0.3,
+    0,
+    -0.3
+   ],
+   "bytes": 2760,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-log",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    0.75,
+    0.83,
+    3
+   ],
+   "min": [
+    -0.366,
+    0,
+    -1.5
+   ],
+   "bytes": 3108,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-log-small",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    0.75,
+    0.83,
+    1.95
+   ],
+   "min": [
+    -0.374,
+    0,
+    -0.975
+   ],
+   "bytes": 3156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-tall",
+   "kind": "static",
+   "tri": 254,
+   "s": [
+    1.66,
+    5.13,
+    1.58
+   ],
+   "min": [
+    -0.844,
+    0,
+    -0.789
+   ],
+   "bytes": 7068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-trunk",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    0.6,
+    0.78,
+    0.6
+   ],
+   "min": [
+    -0.3,
+    0,
+    -0.3
+   ],
+   "bytes": 2736,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "workbench",
+   "kind": "static",
+   "tri": 236,
+   "s": [
+    0.98,
+    0.86,
+    0.89
+   ],
+   "min": [
+    -0.443,
+    0,
+    -0.443
+   ],
+   "bytes": 8036,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "workbench-anvil",
+   "kind": "static",
+   "tri": 298,
+   "s": [
+    0.97,
+    1.01,
+    0.89
+   ],
+   "min": [
+    -0.443,
+    0,
+    -0.443
+   ],
+   "bytes": 10088,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "workbench-grind",
+   "kind": "static",
+   "tri": 232,
+   "s": [
+    0.78,
+    0.84,
+    0.99
+   ],
+   "min": [
+    -0.391,
+    0,
+    -0.494
+   ],
+   "bytes": 7868,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 3,
+   "dir": "Models/GLB format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/wildnis/colormap.webp",
+   "bytes": 5476,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

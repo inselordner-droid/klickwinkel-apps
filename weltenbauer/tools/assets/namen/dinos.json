@@ -1,0 +1,8 @@
+{
+"trex": ["T-Rex", "tiere", "dino dinosaurier tyrannosaurus raubsaurier"],
+"velociraptor": ["Raptor", "tiere", "dino dinosaurier velociraptor raubsaurier"],
+"triceratops": ["Triceratops", "tiere", "dino dinosaurier dreihorn hörner"],
+"stegosaurus": ["Stegosaurus", "tiere", "dino dinosaurier platten stacheln"],
+"apatosaurus": ["Langhals", "tiere", "dino dinosaurier apatosaurus brontosaurus riese"],
+"parasaurolophus": ["Kammsaurier", "tiere", "dino dinosaurier parasaurolophus entenschnabel"]
+}

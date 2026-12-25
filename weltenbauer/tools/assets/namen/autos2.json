@@ -1,0 +1,9 @@
+{
+"pickup": ["Pickup", "fahrzeuge", "auto wagen pickup laster"],
+"pickup_armored": ["Gepanzerter Pickup", "fahrzeuge", "auto wagen panzer abenteuer"],
+"police": ["Streifenwagen", "fahrzeuge", "auto polizei polizeiauto blaulicht"],
+"sports": ["Sportwagen", "fahrzeuge", "auto rennwagen flitzer"],
+"sports_armored": ["Gepanzerter Sportwagen", "fahrzeuge", "auto panzer flitzer"],
+"truck": ["Lastwagen", "fahrzeuge", "auto truck laster lkw"],
+"truck_armored": ["Gepanzerter Lastwagen", "fahrzeuge", "auto truck panzer lkw"]
+}

@@ -1,0 +1,1027 @@
+{
+ "pack": "boote",
+ "items": [
+  {
+   "base": "arrow",
+   "kind": "static",
+   "tri": 62,
+   "s": [
+    3.2,
+    0.96,
+    4.8
+   ],
+   "min": [
+    -1.6,
+    0,
+    -2.4
+   ],
+   "bytes": 3128,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "arrow-standing",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    0.96,
+    3.2,
+    4.8
+   ],
+   "min": [
+    -0.48,
+    0,
+    -2.4
+   ],
+   "bytes": 2444,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-fan",
+   "kind": "static",
+   "tri": 310,
+   "s": [
+    2.86,
+    3.5,
+    4.59
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.296
+   ],
+   "bytes": 9560,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-fishing-small",
+   "kind": "static",
+   "tri": 237,
+   "s": [
+    2.86,
+    4.16,
+    6.19
+   ],
+   "min": [
+    -1.428,
+    0,
+    -3.096
+   ],
+   "bytes": 7700,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-house-a",
+   "kind": "static",
+   "tri": 408,
+   "s": [
+    4.28,
+    3.48,
+    7.43
+   ],
+   "min": [
+    -2.142,
+    0,
+    -3.715
+   ],
+   "bytes": 12532,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-house-b",
+   "kind": "static",
+   "tri": 380,
+   "s": [
+    4.28,
+    3.52,
+    8.88
+   ],
+   "min": [
+    -2.142,
+    0,
+    -4.441
+   ],
+   "bytes": 12156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-house-c",
+   "kind": "static",
+   "tri": 452,
+   "s": [
+    4.28,
+    4.8,
+    8.24
+   ],
+   "min": [
+    -2.142,
+    0,
+    -4.121
+   ],
+   "bytes": 13688,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-house-d",
+   "kind": "static",
+   "tri": 550,
+   "s": [
+    4.28,
+    5.5,
+    7.43
+   ],
+   "min": [
+    -2.142,
+    0,
+    -3.715
+   ],
+   "bytes": 16712,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-row-large",
+   "kind": "static",
+   "tri": 174,
+   "s": [
+    4.4,
+    1.36,
+    4.56
+   ],
+   "min": [
+    -2.199,
+    0,
+    -2.282
+   ],
+   "bytes": 6004,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-row-small",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    4.4,
+    1.36,
+    3.79
+   ],
+   "min": [
+    -2.199,
+    0,
+    -1.898
+   ],
+   "bytes": 5784,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-sail-a",
+   "kind": "static",
+   "tri": 386,
+   "s": [
+    2.86,
+    7.58,
+    6.03
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.856
+   ],
+   "bytes": 11544,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-sail-b",
+   "kind": "static",
+   "tri": 426,
+   "s": [
+    2.86,
+    7.17,
+    6.51
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.856
+   ],
+   "bytes": 12492,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-a",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    2.86,
+    2.4,
+    5.39
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.696
+   ],
+   "bytes": 5796,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-b",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    2.86,
+    2.55,
+    5.27
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.633
+   ],
+   "bytes": 5484,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-c",
+   "kind": "static",
+   "tri": 154,
+   "s": [
+    2.86,
+    2.08,
+    5.07
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.536
+   ],
+   "bytes": 5660,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-d",
+   "kind": "static",
+   "tri": 250,
+   "s": [
+    3.2,
+    1.92,
+    6.19
+   ],
+   "min": [
+    -1.599,
+    0,
+    -3.096
+   ],
+   "bytes": 8124,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-e",
+   "kind": "static",
+   "tri": 265,
+   "s": [
+    3.2,
+    2.33,
+    4.59
+   ],
+   "min": [
+    -1.599,
+    0,
+    -2.296
+   ],
+   "bytes": 8488,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-f",
+   "kind": "static",
+   "tri": 234,
+   "s": [
+    3.52,
+    1.92,
+    4.59
+   ],
+   "min": [
+    -1.759,
+    0,
+    -2.296
+   ],
+   "bytes": 7964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-g",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    2.86,
+    2.08,
+    6.1
+   ],
+   "min": [
+    -1.428,
+    0,
+    -3.05
+   ],
+   "bytes": 5100,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-h",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    2.86,
+    1.99,
+    5.87
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.936
+   ],
+   "bytes": 6324,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-i",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    2.86,
+    2.72,
+    6.19
+   ],
+   "min": [
+    -1.428,
+    0,
+    -3.096
+   ],
+   "bytes": 5136,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-speed-j",
+   "kind": "static",
+   "tri": 178,
+   "s": [
+    2.86,
+    1.99,
+    6.83
+   ],
+   "min": [
+    -1.428,
+    0,
+    -3.416
+   ],
+   "bytes": 6332,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-tow-a",
+   "kind": "static",
+   "tri": 576,
+   "s": [
+    4.61,
+    5.32,
+    9.8
+   ],
+   "min": [
+    -2.304,
+    0,
+    -5.304
+   ],
+   "bytes": 16176,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-tow-b",
+   "kind": "static",
+   "tri": 588,
+   "s": [
+    4.61,
+    4.89,
+    9.8
+   ],
+   "min": [
+    -2.304,
+    0,
+    -5.304
+   ],
+   "bytes": 16248,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-tug-a",
+   "kind": "static",
+   "tri": 471,
+   "s": [
+    2.86,
+    3.58,
+    5.55
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.776
+   ],
+   "bytes": 12920,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-tug-b",
+   "kind": "static",
+   "tri": 371,
+   "s": [
+    2.86,
+    3.58,
+    4.59
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.296
+   ],
+   "bytes": 10976,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "boat-tug-c",
+   "kind": "static",
+   "tri": 197,
+   "s": [
+    2.86,
+    2.88,
+    4.59
+   ],
+   "min": [
+    -1.428,
+    0,
+    -2.296
+   ],
+   "bytes": 6540,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "buoy",
+   "kind": "static",
+   "tri": 118,
+   "s": [
+    1.49,
+    2.95,
+    1.49
+   ],
+   "min": [
+    -0.743,
+    0,
+    -0.743
+   ],
+   "bytes": 4780,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "buoy-flag",
+   "kind": "static",
+   "tri": 218,
+   "s": [
+    1.49,
+    4.35,
+    2.06
+   ],
+   "min": [
+    -0.743,
+    0,
+    -1.32
+   ],
+   "bytes": 7392,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "cargo-container-a",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    2.21,
+    1.77,
+    4.42
+   ],
+   "min": [
+    -1.104,
+    0,
+    -2.208
+   ],
+   "bytes": 5452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "cargo-container-b",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    2.21,
+    1.77,
+    4.42
+   ],
+   "min": [
+    -1.104,
+    0,
+    -2.208
+   ],
+   "bytes": 5452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "cargo-container-c",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    2.21,
+    1.77,
+    4.42
+   ],
+   "min": [
+    -1.104,
+    0,
+    -2.208
+   ],
+   "bytes": 5452,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "cargo-pile-a",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    4.06,
+    1.92,
+    4.4
+   ],
+   "min": [
+    -2.032,
+    0,
+    -2.202
+   ],
+   "bytes": 5408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "cargo-pile-b",
+   "kind": "static",
+   "tri": 352,
+   "s": [
+    4.88,
+    1.92,
+    4.75
+   ],
+   "min": [
+    -2.093,
+    0,
+    -2.402
+   ],
+   "bytes": 9576,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "gate",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    9.92,
+    7.44,
+    1.92
+   ],
+   "min": [
+    -4.96,
+    0,
+    -0.96
+   ],
+   "bytes": 3216,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "gate-finish",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    9.92,
+    7.44,
+    1.92
+   ],
+   "min": [
+    -4.96,
+    0,
+    -0.96
+   ],
+   "bytes": 3976,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ramp",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    4.37,
+    1.82,
+    4.5
+   ],
+   "min": [
+    -2.183,
+    0,
+    -2.262
+   ],
+   "bytes": 6156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ramp-wide",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    8.23,
+    1.82,
+    4.5
+   ],
+   "min": [
+    -4.115,
+    0,
+    -2.262
+   ],
+   "bytes": 6164,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-cargo-a",
+   "kind": "static",
+   "tri": 1060,
+   "s": [
+    6.27,
+    5.41,
+    16.88
+   ],
+   "min": [
+    -3.134,
+    0,
+    -8.439
+   ],
+   "bytes": 28568,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-cargo-b",
+   "kind": "static",
+   "tri": 850,
+   "s": [
+    6.27,
+    5.28,
+    16.88
+   ],
+   "min": [
+    -3.134,
+    0,
+    -8.439
+   ],
+   "bytes": 22860,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-cargo-c",
+   "kind": "static",
+   "tri": 362,
+   "s": [
+    6.27,
+    4.14,
+    16.88
+   ],
+   "min": [
+    -3.134,
+    0,
+    -8.439
+   ],
+   "bytes": 11092,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-large",
+   "kind": "static",
+   "tri": 1849,
+   "s": [
+    7.68,
+    15.94,
+    20.96
+   ],
+   "min": [
+    -3.84,
+    0,
+    -10.48
+   ],
+   "bytes": 49032,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-ocean-liner",
+   "kind": "static",
+   "tri": 2796,
+   "s": [
+    7.61,
+    14.29,
+    34.05
+   ],
+   "min": [
+    -3.807,
+    0,
+    -17.024
+   ],
+   "bytes": 76184,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-ocean-liner-small",
+   "kind": "static",
+   "tri": 1750,
+   "s": [
+    7.62,
+    14.29,
+    24.32
+   ],
+   "min": [
+    -3.808,
+    0,
+    -7.296
+   ],
+   "bytes": 48604,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-small",
+   "kind": "static",
+   "tri": 1723,
+   "s": [
+    7.68,
+    15.94,
+    16.96
+   ],
+   "min": [
+    -3.84,
+    0,
+    -8.48
+   ],
+   "bytes": 45236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "ship-small-ghost",
+   "kind": "static",
+   "tri": 1703,
+   "s": [
+    7.68,
+    15.94,
+    16.96
+   ],
+   "min": [
+    -3.84,
+    0,
+    -8.48
+   ],
+   "bytes": 44508,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 1.6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/boote/colormap.webp",
+   "bytes": 6400,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

@@ -1,7 +1,7 @@
 /* Natürliche Bewegung im Vertex-Shader: Pflanzen wiegen sich im Wind, Fahnen und Banner wehen; Wasser siehe view.js.
    Gesteuert von leben.js: wind, flag, wave = 0 schaltet aus, ohne dass Materialien neu übersetzt werden. */
 import * as THREE from 'three';
-export const NATUR = { time: { value: 0 }, wave: { value: 1 }, wind: { value: 1 }, flag: { value: 1 } };
+export const NATUR = { time: { value: 0 }, wave: { value: 1 }, wind: { value: 1 }, flag: { value: 1 }, lava: { value: 0 } }; /* lava = eigene Uhr der Lava, steht mit dem Schalter „Lava fließt“ still */
 
 /* Welche Natur-Objekte sich bewegen und wie stark: amp = Auslenkung an der Spitze (Anteil der Höhe), fl = Flattern der Blätter/Spitzen */
 const PROF = {
@@ -11,11 +11,12 @@ const PROF = {
   gras: { amp: .085, fl: .016, sp: 4.2 }
 };
 const YES = /baum|tree|tanne|palme|birke|eiche|busch|bush|gras|grass|blume|flower|farn|fern|schilf|reed|hecke|hedge|waterplant|wasserpflanze|pflanze|plant|blatt|leaf/;
-const NO = /trunk|stamm|stumpf|stump|_cut|pilz|mushroom|kakt|cact|stein|rock|fels|hex_|mountain|hill|huegel|kachel|decoration|cloud|wolke|seerose|waterlily|holz|\blog\b|zaun|fence|sprite/;
+const NO = /trunk|stamm|stumpf|stump|_cut|pilz|mushroom|kakt|cact|stein|rock|fels|hex_|mountain|hill|huegel|kachel|decoration|cloud|wolke|seerose|waterlily|holz|\blog\b|zaun|fence|sprite|platform_|ground_|insel|cliff|klippe|river|fluss|water|wasserfall|terrain|tile|corner|ecke|kachel/;
 /** Name der Wind-Stärke für einen Katalog-Eintrag oder null (Steine, Stämme, Pilze, Kakteen … bewegen sich nicht) */
 export function windProfile(it) {
   const s = ((it.id || '') + ' ' + (it.n || '')).toLowerCase();
   if (NO.test(s) || !YES.test(s)) return null;
+  const g = it.s; if (g && Math.min(g[0], g[2]) > 2.4 && g[1] < .35 * Math.max(g[0], g[2])) return null; // flache Bodenkacheln mit Gras wackeln nicht
   if (/dead|baum-tot|toter/.test(s)) return 'tot';
   if (/gras|grass|blume|flower|farn|fern|schilf|reed|waterplant|wasserpflanze/.test(s)) return 'gras';
   if (/busch|bush|hecke|hedge|pflanze|plant|blatt|leaf|setzling|baum-jung/.test(s)) return 'busch';
@@ -62,7 +63,7 @@ const VERT_FLAG = `
   transformed += uRelI * d * uOn;
 }
 `;
-export function flagKind(it) { const s = it.id; return /\/banner_/.test(s) ? 'banner' : /mittelalter\/flag_|plattform\/flag$|proc\/(checkpoint|ziel)-fahne/.test(s) ? 'fahne' : null; }
+export function flagKind(it) { const s = it.id; return /\/banner[_-]/.test(s) ? 'banner' : /mittelalter\/flag_|plattform\/flag$|proc\/(checkpoint|ziel)-fahne/.test(s) ? 'fahne' : null; }
 const cache = new Map();
 function shaderMat(src, mesh, rel, rinv3, key, U, on, main, art) {
   const k = src.uuid + '|' + mesh.geometry.uuid + '|' + key;

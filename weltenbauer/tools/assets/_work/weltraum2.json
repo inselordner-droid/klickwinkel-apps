@@ -1,0 +1,1692 @@
+{
+ "pack": "weltraum2",
+ "items": [
+  {
+   "base": "base_large",
+   "kind": "static",
+   "tri": 2790,
+   "s": [
+    8.53,
+    4.97,
+    8.53
+   ],
+   "min": [
+    -4.265,
+    0,
+    -4.265
+   ],
+   "bytes": 68456,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "building_l",
+   "kind": "static",
+   "tri": 2940,
+   "s": [
+    7.8,
+    4.32,
+    7.79
+   ],
+   "min": [
+    -3.899,
+    0,
+    -3.897
+   ],
+   "bytes": 61104,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "bush_1",
+   "kind": "static",
+   "tri": 2304,
+   "s": [
+    3.25,
+    2.48,
+    0.98
+   ],
+   "min": [
+    -1.628,
+    0,
+    -0.49
+   ],
+   "bytes": 45928,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "bush_2",
+   "kind": "static",
+   "tri": 1504,
+   "s": [
+    1.82,
+    1.6,
+    0.62
+   ],
+   "min": [
+    -0.911,
+    0,
+    -0.31
+   ],
+   "bytes": 31648,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "bush_3",
+   "kind": "static",
+   "tri": 640,
+   "s": [
+    1.86,
+    1.58,
+    0.63
+   ],
+   "min": [
+    -0.931,
+    0,
+    -0.314
+   ],
+   "bytes": 13816,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "connector",
+   "kind": "static",
+   "tri": 508,
+   "s": [
+    3.37,
+    2.21,
+    2.17
+   ],
+   "min": [
+    -1.684,
+    0,
+    -1.085
+   ],
+   "bytes": 13208,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "geodesicdome",
+   "kind": "static",
+   "tri": 1432,
+   "s": [
+    8.53,
+    5.28,
+    8.53
+   ],
+   "min": [
+    -4.265,
+    0,
+    -4.265
+   ],
+   "bytes": 42440,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "grass_1",
+   "kind": "static",
+   "tri": 246,
+   "s": [
+    1.27,
+    0.99,
+    0.91
+   ],
+   "min": [
+    -0.635,
+    0,
+    -0.455
+   ],
+   "bytes": 8400,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "grass_2",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    1.7,
+    1.4,
+    1.17
+   ],
+   "min": [
+    -0.852,
+    0,
+    -0.586
+   ],
+   "bytes": 5224,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "grass_3",
+   "kind": "static",
+   "tri": 408,
+   "s": [
+    2.23,
+    2.38,
+    1.49
+   ],
+   "min": [
+    -1.113,
+    0,
+    -0.746
+   ],
+   "bytes": 11900,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "house_cylinder",
+   "kind": "static",
+   "tri": 1166,
+   "s": [
+    5.61,
+    4.32,
+    5.61
+   ],
+   "min": [
+    -2.804,
+    0,
+    -2.804
+   ],
+   "bytes": 27540,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "house_long",
+   "kind": "static",
+   "tri": 2228,
+   "s": [
+    3.99,
+    4.31,
+    7.79
+   ],
+   "min": [
+    -1.997,
+    0,
+    -3.896
+   ],
+   "bytes": 47184,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "house_open",
+   "kind": "static",
+   "tri": 1156,
+   "s": [
+    3.99,
+    4,
+    3.62
+   ],
+   "min": [
+    -1.997,
+    0,
+    -1.807
+   ],
+   "bytes": 24168,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "house_single",
+   "kind": "static",
+   "tri": 1080,
+   "s": [
+    3.99,
+    4,
+    3.8
+   ],
+   "min": [
+    -1.997,
+    0,
+    -1.902
+   ],
+   "bytes": 21252,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "house_single_support",
+   "kind": "static",
+   "tri": 464,
+   "s": [
+    3.58,
+    0.87,
+    3.58
+   ],
+   "min": [
+    -1.79,
+    0,
+    -1.79
+   ],
+   "bytes": 14368,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "metalsupport",
+   "kind": "static",
+   "tri": 540,
+   "s": [
+    0.14,
+    1.2,
+    5.96
+   ],
+   "min": [
+    -0.071,
+    0,
+    -2.977
+   ],
+   "bytes": 13780,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "pickup_bullets",
+   "kind": "static",
+   "tri": 624,
+   "s": [
+    0.58,
+    0.59,
+    0.19
+   ],
+   "min": [
+    -0.29,
+    0,
+    -0.097
+   ],
+   "bytes": 15532,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.7,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "pickup_crate",
+   "kind": "static",
+   "tri": 1348,
+   "s": [
+    0.61,
+    0.6,
+    0.63
+   ],
+   "min": [
+    -0.306,
+    0,
+    -0.315
+   ],
+   "bytes": 39348,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.7,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "pickup_health",
+   "kind": "static",
+   "tri": 684,
+   "s": [
+    0.68,
+    0.7,
+    0.31
+   ],
+   "min": [
+    -0.339,
+    0,
+    -0.154
+   ],
+   "bytes": 20964,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.7,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "pickup_jar",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    0.48,
+    0.72,
+    0.48
+   ],
+   "min": [
+    -0.242,
+    0,
+    -0.242
+   ],
+   "bytes": 9276,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.7,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "pickup_keycard",
+   "kind": "static",
+   "tri": 256,
+   "s": [
+    0.73,
+    0.47,
+    0.06
+   ],
+   "min": [
+    -0.365,
+    0,
+    -0.031
+   ],
+   "bytes": 8044,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.7,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "pickup_sphere",
+   "kind": "static",
+   "tri": 1824,
+   "s": [
+    0.62,
+    0.62,
+    0.62
+   ],
+   "min": [
+    -0.31,
+    0,
+    -0.31
+   ],
+   "bytes": 40176,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.7,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "pickup_thunder",
+   "kind": "static",
+   "tri": 228,
+   "s": [
+    0.68,
+    0.6,
+    0.62
+   ],
+   "min": [
+    -0.34,
+    0,
+    -0.309
+   ],
+   "bytes": 6404,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.7,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_1",
+   "kind": "static",
+   "tri": 8000,
+   "s": [
+    3.79,
+    3.94,
+    3.82
+   ],
+   "min": [
+    -1.895,
+    0,
+    -1.908
+   ],
+   "bytes": 132144,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_10",
+   "kind": "static",
+   "tri": 2586,
+   "s": [
+    5.74,
+    4.68,
+    5.74
+   ],
+   "min": [
+    -2.868,
+    0,
+    -2.868
+   ],
+   "bytes": 49760,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_11",
+   "kind": "static",
+   "tri": 2178,
+   "s": [
+    5.59,
+    5.67,
+    5.74
+   ],
+   "min": [
+    -2.797,
+    0,
+    -2.872
+   ],
+   "bytes": 47344,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_2",
+   "kind": "static",
+   "tri": 8000,
+   "s": [
+    3.81,
+    3.83,
+    3.85
+   ],
+   "min": [
+    -1.905,
+    0,
+    -1.925
+   ],
+   "bytes": 130580,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_3",
+   "kind": "static",
+   "tri": 2400,
+   "s": [
+    3.66,
+    3.68,
+    3.41
+   ],
+   "min": [
+    -1.829,
+    0,
+    -1.707
+   ],
+   "bytes": 40976,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_4",
+   "kind": "static",
+   "tri": 8000,
+   "s": [
+    4.49,
+    4.09,
+    3.97
+   ],
+   "min": [
+    -2.247,
+    0,
+    -1.985
+   ],
+   "bytes": 127392,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_5",
+   "kind": "static",
+   "tri": 1320,
+   "s": [
+    4.23,
+    4.52,
+    4.03
+   ],
+   "min": [
+    -2.117,
+    0,
+    -2.013
+   ],
+   "bytes": 26932,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_6",
+   "kind": "static",
+   "tri": 1598,
+   "s": [
+    3.76,
+    3.75,
+    3.76
+   ],
+   "min": [
+    -1.879,
+    0,
+    -1.879
+   ],
+   "bytes": 31828,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_7",
+   "kind": "static",
+   "tri": 2010,
+   "s": [
+    4.81,
+    2.87,
+    4.46
+   ],
+   "min": [
+    -2.404,
+    0,
+    -2.228
+   ],
+   "bytes": 40720,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_8",
+   "kind": "static",
+   "tri": 1070,
+   "s": [
+    3.45,
+    3.75,
+    3.75
+   ],
+   "min": [
+    -1.725,
+    0,
+    -1.873
+   ],
+   "bytes": 23476,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "planet_9",
+   "kind": "static",
+   "tri": 1864,
+   "s": [
+    3.82,
+    3.75,
+    3.81
+   ],
+   "min": [
+    -1.911,
+    0,
+    -1.904
+   ],
+   "bytes": 35812,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "plant_1",
+   "kind": "static",
+   "tri": 540,
+   "s": [
+    1.8,
+    2.18,
+    0.64
+   ],
+   "min": [
+    -0.902,
+    0,
+    -0.321
+   ],
+   "bytes": 13204,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "plant_2",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    1.06,
+    1.97,
+    1.01
+   ],
+   "min": [
+    -0.528,
+    0,
+    -0.505
+   ],
+   "bytes": 6916,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "plant_3",
+   "kind": "static",
+   "tri": 1608,
+   "s": [
+    2.12,
+    2.98,
+    1.44
+   ],
+   "min": [
+    -1.06,
+    0,
+    -0.722
+   ],
+   "bytes": 39136,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "ramp",
+   "kind": "static",
+   "tri": 192,
+   "s": [
+    1.88,
+    1.39,
+    3.12
+   ],
+   "min": [
+    -0.937,
+    0,
+    -1.557
+   ],
+   "bytes": 7652,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "rock_1",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    3.1,
+    3.61,
+    2.83
+   ],
+   "min": [
+    -1.548,
+    0,
+    -1.415
+   ],
+   "bytes": 7512,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "rock_2",
+   "kind": "static",
+   "tri": 210,
+   "s": [
+    2.74,
+    2.71,
+    2.52
+   ],
+   "min": [
+    -1.371,
+    0,
+    -1.259
+   ],
+   "bytes": 7316,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "rock_3",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    3.3,
+    3.83,
+    3.01
+   ],
+   "min": [
+    -1.651,
+    0,
+    -1.506
+   ],
+   "bytes": 7428,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "rock_4",
+   "kind": "static",
+   "tri": 456,
+   "s": [
+    2.16,
+    3.46,
+    1.7
+   ],
+   "min": [
+    -1.078,
+    0,
+    -0.85
+   ],
+   "bytes": 13516,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "rock_large_1",
+   "kind": "static",
+   "tri": 222,
+   "s": [
+    7.67,
+    3.29,
+    7.33
+   ],
+   "min": [
+    -3.835,
+    0,
+    -3.666
+   ],
+   "bytes": 7620,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "rock_large_2",
+   "kind": "static",
+   "tri": 432,
+   "s": [
+    8.54,
+    8.21,
+    7.62
+   ],
+   "min": [
+    -4.271,
+    0,
+    -3.809
+   ],
+   "bytes": 13664,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "rock_large_3",
+   "kind": "static",
+   "tri": 448,
+   "s": [
+    5.31,
+    7.43,
+    5.19
+   ],
+   "min": [
+    -2.657,
+    0,
+    -2.597
+   ],
+   "bytes": 13640,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_antenna",
+   "kind": "static",
+   "tri": 492,
+   "s": [
+    1.41,
+    3.54,
+    1.43
+   ],
+   "min": [
+    -0.706,
+    0,
+    -0.717
+   ],
+   "bytes": 13824,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roof_radar",
+   "kind": "static",
+   "tri": 972,
+   "s": [
+    1.63,
+    2.71,
+    1.65
+   ],
+   "min": [
+    -0.813,
+    0,
+    -0.825
+   ],
+   "bytes": 22524,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "roundrover",
+   "kind": "static",
+   "tri": 7052,
+   "s": [
+    4.63,
+    4.13,
+    2.95
+   ],
+   "min": [
+    -2.315,
+    0,
+    -1.476
+   ],
+   "bytes": 173368,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.8,
+   "dir": ".",
+   "parts": 4
+  },
+  {
+   "base": "rover1",
+   "kind": "static",
+   "tri": 7346,
+   "s": [
+    3.67,
+    3.91,
+    4.13
+   ],
+   "min": [
+    -1.833,
+    0,
+    -2.064
+   ],
+   "bytes": 186368,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.8,
+   "dir": ".",
+   "parts": 4
+  },
+  {
+   "base": "rover2",
+   "kind": "static",
+   "tri": 7988,
+   "s": [
+    3.67,
+    3.91,
+    5.25
+   ],
+   "min": [
+    -1.833,
+    0,
+    -2.625
+   ],
+   "bytes": 203112,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 0.8,
+   "dir": ".",
+   "parts": 6
+  },
+  {
+   "base": "solarpanel_ground",
+   "kind": "static",
+   "tri": 372,
+   "s": [
+    1.29,
+    1.1,
+    1.67
+   ],
+   "min": [
+    -0.645,
+    0,
+    -0.833
+   ],
+   "bytes": 10552,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "solarpanel_roof",
+   "kind": "static",
+   "tri": 812,
+   "s": [
+    2.73,
+    1.7,
+    1.73
+   ],
+   "min": [
+    -1.364,
+    0,
+    -0.867
+   ],
+   "bytes": 21956,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "solarpanel_structure",
+   "kind": "static",
+   "tri": 1432,
+   "s": [
+    4,
+    3.07,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "bytes": 35064,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "spaceship_barbarathebee",
+   "kind": "static",
+   "tri": 6208,
+   "s": [
+    7.34,
+    5.7,
+    4.96
+   ],
+   "min": [
+    -3.668,
+    0,
+    -2.479
+   ],
+   "bytes": 126724,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "spaceship_fernandotheflamingo",
+   "kind": "static",
+   "tri": 2814,
+   "s": [
+    11.14,
+    2.53,
+    8.66
+   ],
+   "min": [
+    -5.57,
+    0,
+    -4.329
+   ],
+   "bytes": 73132,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "spaceship_finnthefrog",
+   "kind": "static",
+   "tri": 3376,
+   "s": [
+    11.62,
+    3.06,
+    4.11
+   ],
+   "min": [
+    -5.811,
+    0,
+    -2.054
+   ],
+   "bytes": 85772,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "spaceship_raetheredpanda",
+   "kind": "static",
+   "tri": 1614,
+   "s": [
+    9.95,
+    2.35,
+    11.17
+   ],
+   "min": [
+    -4.974,
+    0,
+    -5.583
+   ],
+   "bytes": 47036,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "stairs",
+   "kind": "static",
+   "tri": 256,
+   "s": [
+    1.88,
+    1.39,
+    3.12
+   ],
+   "min": [
+    -0.937,
+    0,
+    -1.557
+   ],
+   "bytes": 9096,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_blob_1",
+   "kind": "static",
+   "tri": 6112,
+   "s": [
+    3.86,
+    5.88,
+    3.86
+   ],
+   "min": [
+    -1.931,
+    0,
+    -1.931
+   ],
+   "bytes": 103464,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_blob_2",
+   "kind": "static",
+   "tri": 5776,
+   "s": [
+    3.69,
+    4.61,
+    3.86
+   ],
+   "min": [
+    -1.843,
+    0,
+    -1.931
+   ],
+   "bytes": 97356,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_blob_3",
+   "kind": "static",
+   "tri": 1892,
+   "s": [
+    2.8,
+    3.42,
+    2.77
+   ],
+   "min": [
+    -1.402,
+    0,
+    -1.386
+   ],
+   "bytes": 36724,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_floating_1",
+   "kind": "static",
+   "tri": 2440,
+   "s": [
+    2.09,
+    4.61,
+    0.83
+   ],
+   "min": [
+    -1.044,
+    0,
+    -0.413
+   ],
+   "bytes": 48224,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_floating_2",
+   "kind": "static",
+   "tri": 4048,
+   "s": [
+    2.63,
+    5.87,
+    0.84
+   ],
+   "min": [
+    -1.314,
+    0,
+    -0.421
+   ],
+   "bytes": 80480,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_floating_3",
+   "kind": "static",
+   "tri": 4080,
+   "s": [
+    3.87,
+    5.21,
+    0.84
+   ],
+   "min": [
+    -1.936,
+    0,
+    -0.421
+   ],
+   "bytes": 80140,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_lava_1",
+   "kind": "static",
+   "tri": 1282,
+   "s": [
+    1.2,
+    3.24,
+    1.2
+   ],
+   "min": [
+    -0.599,
+    0,
+    -0.598
+   ],
+   "bytes": 25956,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_lava_2",
+   "kind": "static",
+   "tri": 1174,
+   "s": [
+    1.23,
+    3.08,
+    1.15
+   ],
+   "min": [
+    -0.613,
+    0,
+    -0.575
+   ],
+   "bytes": 23944,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_lava_3",
+   "kind": "static",
+   "tri": 1088,
+   "s": [
+    1.12,
+    2.09,
+    1.13
+   ],
+   "min": [
+    -0.558,
+    0,
+    -0.563
+   ],
+   "bytes": 22692,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_light_1",
+   "kind": "static",
+   "tri": 2280,
+   "s": [
+    2.63,
+    3.76,
+    1.96
+   ],
+   "min": [
+    -1.317,
+    0,
+    -0.978
+   ],
+   "bytes": 43260,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_light_2",
+   "kind": "static",
+   "tri": 1080,
+   "s": [
+    1.45,
+    2.51,
+    1.51
+   ],
+   "min": [
+    -0.722,
+    0,
+    -0.755
+   ],
+   "bytes": 21480,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_spikes_1",
+   "kind": "static",
+   "tri": 2548,
+   "s": [
+    4.05,
+    5.15,
+    4.05
+   ],
+   "min": [
+    -2.025,
+    0,
+    -2.025
+   ],
+   "bytes": 46552,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_spikes_2",
+   "kind": "static",
+   "tri": 1698,
+   "s": [
+    2.42,
+    4.49,
+    2.12
+   ],
+   "min": [
+    -1.21,
+    0,
+    -1.057
+   ],
+   "bytes": 33608,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_spiral_1",
+   "kind": "static",
+   "tri": 748,
+   "s": [
+    2.36,
+    4.49,
+    2.23
+   ],
+   "min": [
+    -1.182,
+    0,
+    -1.114
+   ],
+   "bytes": 17868,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_spiral_2",
+   "kind": "static",
+   "tri": 1490,
+   "s": [
+    3.8,
+    6.19,
+    2.2
+   ],
+   "min": [
+    -1.901,
+    0,
+    -1.102
+   ],
+   "bytes": 33864,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_spiral_3",
+   "kind": "static",
+   "tri": 1280,
+   "s": [
+    4.22,
+    4.05,
+    2.54
+   ],
+   "min": [
+    -2.11,
+    0,
+    -1.272
+   ],
+   "bytes": 29532,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_swirl_1",
+   "kind": "static",
+   "tri": 2010,
+   "s": [
+    4.61,
+    7.35,
+    1.68
+   ],
+   "min": [
+    -2.303,
+    0,
+    -0.839
+   ],
+   "bytes": 40648,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "tree_swirl_2",
+   "kind": "static",
+   "tri": 1112,
+   "s": [
+    3.07,
+    5.15,
+    1.15
+   ],
+   "min": [
+    -1.537,
+    0,
+    -0.574
+   ],
+   "bytes": 22736,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "Atlas": {
+   "file": "assets/weltraum2/atlas.webp",
+   "bytes": 632,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [
+  "planet_1: 10688 → 8000 Dreiecke",
+  "planet_2: 10880 → 8000 Dreiecke",
+  "planet_4: 10488 → 8000 Dreiecke",
+  "rover2: 8032 → 7988 Dreiecke"
+ ],
+ "errors": []
+}

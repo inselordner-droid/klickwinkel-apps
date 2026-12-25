@@ -1,0 +1,837 @@
+{
+ "balcony-wall": [
+  "Balkon Holzpfosten",
+  "bauteile",
+  "balkon pfosten holz geländer haus"
+ ],
+ "balcony-wall-fence": [
+  "Balkon mit Geländer",
+  "bauteile",
+  "balkon geländer holz zaun haus"
+ ],
+ "banner-green": [
+  "Grüne Fahne",
+  "gegenstaende",
+  "fahne banner flagge grün deko"
+ ],
+ "banner-red": [
+  "Rote Fahne",
+  "gegenstaende",
+  "fahne banner flagge rot deko"
+ ],
+ "blade": [
+  "Windmühlen-Flügel",
+  "gegenstaende",
+  "windmühle flügel segel mühle wind"
+ ],
+ "cart": [
+  "Flacher Holzkarren",
+  "fahrzeuge",
+  "karren wagen holz handkarren rad"
+ ],
+ "cart-high": [
+  "Heuwagen",
+  "fahrzeuge",
+  "karren wagen heu stroh bauer"
+ ],
+ "chimney": [
+  "Schornstein",
+  "bauteile",
+  "schornstein kamin rauch dach haus"
+ ],
+ "chimney-base": [
+  "Schornstein Unterteil",
+  "bauteile",
+  "schornstein kamin ofen dach haus"
+ ],
+ "chimney-top": [
+  "Schornstein Spitze",
+  "bauteile",
+  "schornstein kamin aufsatz dach haus"
+ ],
+ "fence": [
+  "Holzzaun",
+  "bauteile",
+  "zaun gatter holz weide gehege"
+ ],
+ "fence-broken": [
+  "Kaputter Holzzaun",
+  "bauteile",
+  "zaun kaputt gebrochen holz ruine"
+ ],
+ "fence-curved": [
+  "Holzzaun Kurve",
+  "bauteile",
+  "zaun kurve rund holz gehege"
+ ],
+ "fence-gate": [
+  "Holztor mit Zaun",
+  "bauteile",
+  "tor zaun gatter holz tür"
+ ],
+ "fountain-center": [
+  "Wasserfläche Brunnen",
+  "stadt",
+  "brunnen wasser teich becken"
+ ],
+ "fountain-corner": [
+  "Brunnenrand Ecke",
+  "stadt",
+  "brunnen rand ecke wasser stein"
+ ],
+ "fountain-corner-inner": [
+  "Brunnen Ecke rund innen",
+  "stadt",
+  "brunnen ecke innen rund wasser"
+ ],
+ "fountain-corner-inner-square": [
+  "Brunnen Ecke eckig innen",
+  "stadt",
+  "brunnen ecke innen eckig wasser"
+ ],
+ "fountain-curved": [
+  "Brunnenrand Kurve",
+  "stadt",
+  "brunnen rand kurve rund wasser stein"
+ ],
+ "fountain-edge": [
+  "Brunnenrand gerade",
+  "stadt",
+  "brunnen rand gerade wasser stein"
+ ],
+ "fountain-round": [
+  "Runder Brunnen",
+  "stadt",
+  "brunnen rund becken wasser teich"
+ ],
+ "fountain-round-detail": [
+  "Runder Brunnen mit Spender",
+  "stadt",
+  "brunnen rund wasser springbrunnen marktplatz"
+ ],
+ "fountain-square": [
+  "Eckiger Brunnen",
+  "stadt",
+  "brunnen eckig becken wasser teich"
+ ],
+ "fountain-square-detail": [
+  "Eckiger Brunnen mit Spender",
+  "stadt",
+  "brunnen eckig wasser springbrunnen marktplatz"
+ ],
+ "hedge": [
+  "Hecke lang",
+  "natur",
+  "hecke busch grün garten pflanze"
+ ],
+ "hedge-curved": [
+  "Hecke Kurve",
+  "natur",
+  "hecke busch kurve grün garten"
+ ],
+ "hedge-gate": [
+  "Hecke Eingang",
+  "natur",
+  "hecke busch tor eingang garten"
+ ],
+ "hedge-large": [
+  "Hohe Hecke",
+  "natur",
+  "hecke busch hoch grün garten"
+ ],
+ "hedge-large-curved": [
+  "Hohe Hecke Kurve",
+  "natur",
+  "hecke busch hoch kurve garten"
+ ],
+ "hedge-large-gate": [
+  "Hohe Hecke Eingang",
+  "natur",
+  "hecke busch hoch tor eingang garten"
+ ],
+ "lantern": [
+  "Straßenlaterne",
+  "stadt",
+  "laterne lampe licht straße beleuchtung"
+ ],
+ "overhang": [
+  "Holzvorsprung",
+  "bauteile",
+  "vorsprung balkon vordach holz stütze"
+ ],
+ "pillar-stone": [
+  "Steinsäule",
+  "bauteile",
+  "säule pfeiler stein pfosten"
+ ],
+ "pillar-wood": [
+  "Holzsäule",
+  "bauteile",
+  "säule pfeiler holz pfosten balken"
+ ],
+ "planks": [
+  "Holzboden",
+  "bauteile",
+  "boden planken bretter holz steg"
+ ],
+ "planks-half": [
+  "Holzboden halb",
+  "bauteile",
+  "boden planken bretter holz steg halb"
+ ],
+ "planks-opening": [
+  "Holzboden mit Loch",
+  "bauteile",
+  "boden planken bretter holz luke loch"
+ ],
+ "poles": [
+  "Zwei Holzpfosten",
+  "bauteile",
+  "pfosten pfähle holz balken stangen"
+ ],
+ "poles-horizontal": [
+  "Holzpfosten mit Querbalken",
+  "bauteile",
+  "pfosten balken holz gerüst leiter"
+ ],
+ "road": [
+  "Straße flach",
+  "strasse",
+  "straße weg platte boden pflaster"
+ ],
+ "road-bend": [
+  "Straße große Kurve",
+  "strasse",
+  "straße kurve bogen weg abbiegen"
+ ],
+ "road-corner": [
+  "Straße Ecke",
+  "strasse",
+  "straße ecke kurve abbiegen weg"
+ ],
+ "road-corner-inner": [
+  "Straße Ecke innen",
+  "strasse",
+  "straße ecke kurve innen weg"
+ ],
+ "road-curb": [
+  "Straße mit Bordstein",
+  "strasse",
+  "straße bordstein rand weg gehweg"
+ ],
+ "road-curb-end": [
+  "Bordstein Ende",
+  "strasse",
+  "straße bordstein ende rand weg"
+ ],
+ "road-edge": [
+  "Straßenrand",
+  "strasse",
+  "straße rand kante weg gehweg"
+ ],
+ "road-edge-slope": [
+  "Straßenrand Rampe",
+  "strasse",
+  "straße rand rampe schräg weg"
+ ],
+ "road-slope": [
+  "Straße Rampe",
+  "strasse",
+  "straße rampe schräg hügel weg"
+ ],
+ "rock-large": [
+  "Große Felsgruppe",
+  "natur",
+  "fels felsen stein steine gruppe"
+ ],
+ "rock-small": [
+  "Kleine Felsgruppe",
+  "natur",
+  "fels felsen stein steine klein"
+ ],
+ "rock-wide": [
+  "Breite Felsgruppe",
+  "natur",
+  "fels felsen stein steine breit"
+ ],
+ "roof": [
+  "Dach grün schräg",
+  "bauteile",
+  "dach schräg grün haus ziegel"
+ ],
+ "roof-corner": [
+  "Dach grün Ecke",
+  "bauteile",
+  "dach ecke grün haus ziegel"
+ ],
+ "roof-corner-inner": [
+  "Dach grün Ecke innen",
+  "bauteile",
+  "dach ecke innen grün haus ziegel"
+ ],
+ "roof-corner-round": [
+  "Dach grün Ecke rund",
+  "bauteile",
+  "dach ecke rund grün haus ziegel"
+ ],
+ "roof-flat": [
+  "Dach grün flach",
+  "bauteile",
+  "dach flach grün haus ziegel"
+ ],
+ "roof-gable": [
+  "Dach grün Giebel",
+  "bauteile",
+  "dach giebel spitz grün haus ziegel"
+ ],
+ "roof-gable-detail": [
+  "Dach grün Giebel mit Balken",
+  "bauteile",
+  "dach giebel balken grün haus holz"
+ ],
+ "roof-gable-end": [
+  "Dach grün Giebel Ende",
+  "bauteile",
+  "dach giebel ende grün haus ziegel"
+ ],
+ "roof-gable-top": [
+  "Dach grün Giebel oben",
+  "bauteile",
+  "dach giebel first grün haus ziegel"
+ ],
+ "roof-high": [
+  "Dach rot steil",
+  "bauteile",
+  "dach steil rot haus ziegel"
+ ],
+ "roof-high-corner": [
+  "Dach rot steil Ecke",
+  "bauteile",
+  "dach steil ecke rot haus ziegel"
+ ],
+ "roof-high-corner-round": [
+  "Dach rot steil Ecke rund",
+  "bauteile",
+  "dach steil ecke rund rot haus"
+ ],
+ "roof-high-cornerinner": [
+  "Dach rot steil Ecke innen",
+  "bauteile",
+  "dach steil ecke innen rot haus"
+ ],
+ "roof-high-flat": [
+  "Dach rot steil flach",
+  "bauteile",
+  "dach flach rot haus ziegel"
+ ],
+ "roof-high-gable": [
+  "Dach rot steil Giebel",
+  "bauteile",
+  "dach steil giebel spitz rot haus"
+ ],
+ "roof-high-gable-detail": [
+  "Dach rot Giebel mit Balken",
+  "bauteile",
+  "dach steil giebel balken rot haus"
+ ],
+ "roof-high-gable-end": [
+  "Dach rot steil Giebel Ende",
+  "bauteile",
+  "dach steil giebel ende rot haus"
+ ],
+ "roof-high-gable-top": [
+  "Dach rot steil Giebel oben",
+  "bauteile",
+  "dach steil giebel first rot haus"
+ ],
+ "roof-high-left": [
+  "Dach rot steil links",
+  "bauteile",
+  "dach steil links rot haus ziegel"
+ ],
+ "roof-high-point": [
+  "Dach rot Pyramide",
+  "bauteile",
+  "dach pyramide spitze rot turm haus"
+ ],
+ "roof-high-right": [
+  "Dach rot steil rechts",
+  "bauteile",
+  "dach steil rechts holz haus"
+ ],
+ "roof-high-window": [
+  "Dach rot mit Gaube",
+  "bauteile",
+  "dach gaube fenster rot haus"
+ ],
+ "roof-left": [
+  "Dach grün links",
+  "bauteile",
+  "dach links grün haus ziegel"
+ ],
+ "roof-point": [
+  "Dach grün Pyramide",
+  "bauteile",
+  "dach pyramide spitze grün turm haus"
+ ],
+ "roof-right": [
+  "Dach grün rechts",
+  "bauteile",
+  "dach rechts grün haus balken"
+ ],
+ "roof-window": [
+  "Dach grün mit Gaube",
+  "bauteile",
+  "dach gaube fenster grün haus"
+ ],
+ "stairs-full": [
+  "Treppenblock Stein",
+  "bauteile",
+  "treppe block stein stufen"
+ ],
+ "stairs-full-corner-inner": [
+  "Treppenblock Ecke innen",
+  "bauteile",
+  "treppe block ecke innen stein stufen"
+ ],
+ "stairs-full-corner-outer": [
+  "Treppenblock Ecke außen",
+  "bauteile",
+  "treppe block ecke außen stein stufen"
+ ],
+ "stairs-stone": [
+  "Steintreppe",
+  "bauteile",
+  "treppe stein stufen aufgang"
+ ],
+ "stairs-stone-corner": [
+  "Steintreppe Ecke",
+  "bauteile",
+  "treppe stein ecke stufen aufgang"
+ ],
+ "stairs-stone-handrail": [
+  "Steintreppe mit Geländer",
+  "bauteile",
+  "treppe stein geländer stufen aufgang"
+ ],
+ "stairs-stone-round": [
+  "Wendeltreppe Stein",
+  "bauteile",
+  "treppe wendeltreppe rund turm stein"
+ ],
+ "stairs-wide-stone": [
+  "Steintreppe breit",
+  "bauteile",
+  "treppe stein breit stufen aufgang"
+ ],
+ "stairs-wide-stone-handrail": [
+  "Steintreppe breit Geländer",
+  "bauteile",
+  "treppe stein breit geländer stufen"
+ ],
+ "stairs-wide-wood": [
+  "Holztreppe breit",
+  "bauteile",
+  "treppe holz breit stufen aufgang"
+ ],
+ "stairs-wide-wood-handrail": [
+  "Holztreppe breit Geländer",
+  "bauteile",
+  "treppe holz breit geländer stufen"
+ ],
+ "stairs-wood": [
+  "Holztreppe",
+  "bauteile",
+  "treppe holz stufen aufgang"
+ ],
+ "stairs-wood-handrail": [
+  "Holztreppe mit Geländer",
+  "bauteile",
+  "treppe holz geländer stufen aufgang"
+ ],
+ "stall": [
+  "Marktstand Tisch",
+  "moebel",
+  "tisch markt stand verkauf holz"
+ ],
+ "stall-bench": [
+  "Marktbank",
+  "moebel",
+  "bank sitzbank holz markt sitzen"
+ ],
+ "stall-green": [
+  "Marktstand grün",
+  "stadt",
+  "marktstand stand markt verkauf dach grün"
+ ],
+ "stall-red": [
+  "Marktstand rot",
+  "stadt",
+  "marktstand stand markt verkauf dach rot"
+ ],
+ "stall-stool": [
+  "Holzhocker",
+  "moebel",
+  "hocker stuhl sitz holz"
+ ],
+ "tree": [
+  "Tanne",
+  "natur",
+  "baum tanne nadelbaum wald"
+ ],
+ "tree-crooked": [
+  "Tanne schief",
+  "natur",
+  "baum tanne schief krumm wald"
+ ],
+ "tree-high": [
+  "Hohe Tanne",
+  "natur",
+  "baum tanne hoch groß wald"
+ ],
+ "tree-high-crooked": [
+  "Hohe Tanne schief",
+  "natur",
+  "baum tanne hoch schief krumm wald"
+ ],
+ "tree-high-round": [
+  "Hoher Laubbaum",
+  "natur",
+  "baum laubbaum rund hoch wald"
+ ],
+ "wall": [
+  "Steinwand",
+  "bauteile",
+  "stein wand mauer haus"
+ ],
+ "wall-arch": [
+  "Steinwand Bogenpfosten",
+  "bauteile",
+  "stein bogen pfosten rahmen"
+ ],
+ "wall-arch-top": [
+  "Steinwand Bogen oben",
+  "bauteile",
+  "stein bogen schräg dach oben"
+ ],
+ "wall-arch-top-detail": [
+  "Steinwand Bogen mit Klötzen",
+  "bauteile",
+  "stein bogen klötze dekor"
+ ],
+ "wall-block": [
+  "Steinwand Block",
+  "bauteile",
+  "stein block würfel kasten raum"
+ ],
+ "wall-block-half": [
+  "Steinwand Block niedrig",
+  "bauteile",
+  "stein block halb niedrig kasten"
+ ],
+ "wall-broken": [
+  "Steinwand kaputt",
+  "bauteile",
+  "stein kaputt ruine zerstört loch"
+ ],
+ "wall-corner": [
+  "Steinwand Ecke",
+  "bauteile",
+  "stein ecke winkel"
+ ],
+ "wall-corner-diagonal": [
+  "Steinwand Ecke schräg",
+  "bauteile",
+  "stein ecke schräg knick"
+ ],
+ "wall-corner-diagonal-half": [
+  "Steinwand Ecke schräg halb",
+  "bauteile",
+  "stein ecke schräg halb knick"
+ ],
+ "wall-corner-edge": [
+  "Steinwand Ecke stumpf",
+  "bauteile",
+  "stein ecke kante stumpf"
+ ],
+ "wall-curved": [
+  "Steinwand Kurve",
+  "bauteile",
+  "stein kurve rund gebogen"
+ ],
+ "wall-detail-cross": [
+  "Steinwand mit Kreuzbalken",
+  "bauteile",
+  "stein kreuz balken fachwerk"
+ ],
+ "wall-detail-diagonal": [
+  "Steinwand mit Schrägbalken",
+  "bauteile",
+  "stein schrägbalken balken fachwerk"
+ ],
+ "wall-detail-horizontal": [
+  "Steinwand mit Querbalken",
+  "bauteile",
+  "stein querbalken balken fachwerk"
+ ],
+ "wall-diagonal": [
+  "Steinwand schräg",
+  "bauteile",
+  "stein schräg diagonal"
+ ],
+ "wall-door": [
+  "Steinwand mit Tür",
+  "bauteile",
+  "stein tür eingang haus"
+ ],
+ "wall-doorway-base": [
+  "Steinwand Türöffnung unten",
+  "bauteile",
+  "stein tür öffnung eingang unten"
+ ],
+ "wall-doorway-round": [
+  "Steinwand mit Rundbogen-Tor",
+  "bauteile",
+  "stein tor bogen rund eingang durchgang"
+ ],
+ "wall-doorway-square": [
+  "Steinwand mit eckigem Tor",
+  "bauteile",
+  "stein tor eckig eingang durchgang"
+ ],
+ "wall-doorway-square-wide": [
+  "Steinwand mit breitem Tor",
+  "bauteile",
+  "stein tor breit eckig eingang durchgang"
+ ],
+ "wall-doorway-square-wide-curved": [
+  "Steinwand mit breitem Tor rund",
+  "bauteile",
+  "stein tor breit rund bogen durchgang"
+ ],
+ "wall-half": [
+  "Steinwand halb",
+  "bauteile",
+  "stein halb niedrig"
+ ],
+ "wall-rounded": [
+  "Steinwand S-Kurve",
+  "bauteile",
+  "stein kurve rund geschwungen"
+ ],
+ "wall-side": [
+  "Steinwand schmal",
+  "bauteile",
+  "stein schmal pfosten seite"
+ ],
+ "wall-slope": [
+  "Steinwand Schräge",
+  "bauteile",
+  "stein schräge abgeschrägt dach giebel"
+ ],
+ "wall-window-glass": [
+  "Steinwand mit Fenster",
+  "bauteile",
+  "stein fenster glas haus"
+ ],
+ "wall-window-round": [
+  "Steinwand mit Rundfenster",
+  "bauteile",
+  "stein fenster rund bogen haus"
+ ],
+ "wall-window-shutters": [
+  "Steinwand mit Fensterläden",
+  "bauteile",
+  "stein fenster läden haus"
+ ],
+ "wall-window-small": [
+  "Steinwand kleines Fenster",
+  "bauteile",
+  "stein fenster klein haus wand"
+ ],
+ "wall-window-stone": [
+  "Steinwand mit Fenster grau",
+  "bauteile",
+  "stein fenster schlitz grau haus"
+ ],
+ "wall-wood": [
+  "Holzwand",
+  "bauteile",
+  "holz wand mauer haus"
+ ],
+ "wall-wood-arch": [
+  "Holzwand Bogenpfosten",
+  "bauteile",
+  "holz bogen pfosten rahmen"
+ ],
+ "wall-wood-arch-top": [
+  "Holzwand Bogen oben",
+  "bauteile",
+  "holz bogen schräg dach oben"
+ ],
+ "wall-wood-arch-top-detail": [
+  "Holzwand Bogen mit Klötzen",
+  "bauteile",
+  "holz bogen klötze dekor"
+ ],
+ "wall-wood-block": [
+  "Holzwand Block",
+  "bauteile",
+  "holz block würfel kasten raum"
+ ],
+ "wall-wood-block-half": [
+  "Holzwand Block niedrig",
+  "bauteile",
+  "holz block halb niedrig kasten"
+ ],
+ "wall-wood-broken": [
+  "Holzwand kaputt",
+  "bauteile",
+  "holz kaputt ruine zerstört loch"
+ ],
+ "wall-wood-corner": [
+  "Holzwand Ecke",
+  "bauteile",
+  "holz ecke winkel"
+ ],
+ "wall-wood-corner-diagonal": [
+  "Holzwand Ecke schräg",
+  "bauteile",
+  "holz ecke schräg knick"
+ ],
+ "wall-wood-corner-diagonal-half": [
+  "Holzwand Ecke schräg halb",
+  "bauteile",
+  "holz ecke schräg halb knick"
+ ],
+ "wall-wood-corner-edge": [
+  "Holzwand Ecke stumpf",
+  "bauteile",
+  "holz ecke kante stumpf"
+ ],
+ "wall-wood-curved": [
+  "Holzwand Kurve",
+  "bauteile",
+  "holz kurve rund gebogen"
+ ],
+ "wall-wood-detail-cross": [
+  "Holzwand mit Kreuzbalken",
+  "bauteile",
+  "holz kreuz balken fachwerk"
+ ],
+ "wall-wood-detail-diagonal": [
+  "Holzwand mit Schrägbalken",
+  "bauteile",
+  "holz schrägbalken balken fachwerk"
+ ],
+ "wall-wood-detail-horizontal": [
+  "Holzwand mit Querbalken",
+  "bauteile",
+  "holz querbalken balken fachwerk"
+ ],
+ "wall-wood-diagonal": [
+  "Holzwand schräg",
+  "bauteile",
+  "holz schräg diagonal"
+ ],
+ "wall-wood-door": [
+  "Holzwand mit Tür",
+  "bauteile",
+  "holz tür eingang haus"
+ ],
+ "wall-wood-doorway-base": [
+  "Holzwand Türöffnung unten",
+  "bauteile",
+  "holz tür öffnung eingang unten"
+ ],
+ "wall-wood-doorway-round": [
+  "Holzwand mit Rundbogen-Tor",
+  "bauteile",
+  "holz tor bogen rund eingang durchgang"
+ ],
+ "wall-wood-doorway-square": [
+  "Holzwand mit eckigem Tor",
+  "bauteile",
+  "holz tor eckig eingang durchgang"
+ ],
+ "wall-wood-doorway-square-wide": [
+  "Holzwand mit breitem Tor",
+  "bauteile",
+  "holz tor breit eckig eingang durchgang"
+ ],
+ "wall-wood-doorway-square-wide-curved": [
+  "Holzwand mit breitem Tor rund",
+  "bauteile",
+  "holz tor breit rund bogen durchgang"
+ ],
+ "wall-wood-half": [
+  "Holzwand halb",
+  "bauteile",
+  "holz halb niedrig"
+ ],
+ "wall-wood-rounded": [
+  "Holzwand S-Kurve",
+  "bauteile",
+  "holz kurve rund geschwungen"
+ ],
+ "wall-wood-side": [
+  "Holzwand schmal",
+  "bauteile",
+  "holz schmal pfosten seite"
+ ],
+ "wall-wood-slope": [
+  "Holzwand Schräge",
+  "bauteile",
+  "holz schräge abgeschrägt dach giebel"
+ ],
+ "wall-wood-window-glass": [
+  "Holzwand mit Fenster",
+  "bauteile",
+  "holz fenster glas haus"
+ ],
+ "wall-wood-window-round": [
+  "Holzwand mit Rundfenster",
+  "bauteile",
+  "holz fenster rund bogen haus"
+ ],
+ "wall-wood-window-shutters": [
+  "Holzwand mit Fensterläden",
+  "bauteile",
+  "holz fenster läden haus"
+ ],
+ "wall-wood-window-small": [
+  "Holzwand kleines Fenster",
+  "bauteile",
+  "holz fenster klein haus wand"
+ ],
+ "wall-wood-window-stone": [
+  "Holzwand mit Steinfenster",
+  "bauteile",
+  "holz fenster stein schlitz haus wand"
+ ],
+ "wall-corner-detail": [
+  "Steinwand Eckpfosten",
+  "bauteile",
+  "ecke pfosten säule stein turm"
+ ],
+ "watermill": [
+  "Wasserrad",
+  "gegenstaende",
+  "wasserrad mühle wasser rad holz"
+ ],
+ "watermill-wide": [
+  "Wasserrad breit",
+  "gegenstaende",
+  "wasserrad mühle wasser rad holz breit"
+ ],
+ "wheel": [
+  "Steinrad",
+  "gegenstaende",
+  "rad mühle stein zahnrad"
+ ],
+ "windmill": [
+  "Windmühlen-Flügelrad",
+  "gegenstaende",
+  "windmühle flügel mühle wind kreuz"
+ ]
+}

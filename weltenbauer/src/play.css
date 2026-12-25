@@ -1,3 +1,4 @@
+@import "./credits.css";
 :root{--ink:#2B2659;--ink2:#5F5A82;--ink3:#8D88A8;--paper:#F6F1E6;--card:#FFFDF7;--sand:#EBE3D2;--line:#D8CFBC;--mint:#2DB49B;--mintd:#1C7F6D;--amber:#F7B23B;--amberd:#C6861A;--coral:#E2654F;--corald:#B24433;--head:"Gabarito","Figtree",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45;overscroll-behavior:none}
@@ -71,3 +72,14 @@ html{touch-action:manipulation}body[data-scr=play],body[data-scr=play] *{touch-a
 .wb-run>.blocklyPath{stroke:#FFB400!important;stroke-width:5px!important;filter:brightness(1.18) drop-shadow(0 0 5px #FFC53D)}.wb-warn>.blocklyPath{stroke:#E2654F!important;stroke-width:6px!important}
 @media(max-width:360px){.rt-top{gap:5px;left:calc(8px + var(--sl));right:calc(8px + var(--sr))}.rt-b{width:42px;height:42px}.rt-m{font-size:19px}.rt-m i{margin-left:7px}}
 @media(max-width:400px){.rt-top{flex-wrap:wrap}.rt-m{order:9;flex:1 0 100%;padding:0}.rt-l{min-width:90px}}
+.rt-hand{position:absolute;right:calc(18px + var(--sr));bottom:calc(20px + var(--sb));display:flex;gap:10px;align-items:center;justify-content:flex-end;max-width:calc(100% - 36px);pointer-events:none}
+.hb{pointer-events:auto;touch-action:none;display:flex;align-items:center;gap:8px;min-height:48px;min-width:48px;padding:0 14px;border-radius:16px;background:rgba(43,38,89,.72);box-shadow:inset 0 0 0 3px rgba(255,253,247,.55);color:#fff;font:700 16px/1.1 var(--head)}.hb[hidden]{display:none}.hb svg{width:26px;height:26px;flex:none}.hb.dn{transform:scale(.94);background:rgba(43,38,89,.9)}
+.hb span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:170px}.hb kbd{font:800 14px/22px var(--head);min-width:22px;padding:0 5px;border-radius:6px;background:#FFFDF7;color:#2B2659;text-align:center}.hb[data-h=nimm]{background:rgba(45,166,141,.92)}
+.rt-hand.tt kbd{display:none}.rt-hand.tt [data-h=weg] span{display:none}.rt-hand.tt [data-h=nutz],.rt-hand.tt [data-h=weg]{width:56px;height:56px;padding:0;justify-content:center;border-radius:18px}.rt-hand.tt [data-h=nutz]{width:68px;height:68px}
+@media(max-width:480px){.rt-hand span{max-width:120px}}.rt-ui.live .rt-hand{right:calc(28px + var(--sr) + min(380px,40%))}.rt-ui.vr .rt-hand{display:none}
+@media(orientation:portrait){.rt-ui.live .rt-hand{right:calc(18px + var(--sr));bottom:calc(36% + 22px + var(--sb))}}
+.hb[data-h=fz].ein{background:rgba(45,166,141,.92)}.rt-hand.tt [data-h=fz]{min-height:52px}
+@media(max-width:345px){.m-car .pl{gap:8px}.m-car .pl .pb{width:56px}}
+
+/* Tauchen erscheint nur beim Schwimmen */
+.rt-pad .tau{display:none}.rt-pad.schwimmt .tau{display:grid}

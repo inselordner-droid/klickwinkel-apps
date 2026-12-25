@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { NodeIO } from '@gltf-transform/core';
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
-import { weld, dedup, prune, quantize, resample, getBounds } from '@gltf-transform/functions';
+import { weld, dedup, prune, quantize, resample, getBounds, simplify } from '@gltf-transform/functions';
+import { MeshoptSimplifier } from 'meshoptimizer';
 import sharp from 'sharp';
 import { Logger } from '@gltf-transform/core';
 import { PACKS, findSources, ASSETS, WORK } from './packs.mjs';
@@ -133,13 +134,22 @@ function buildMesh(doc, buffer, name, groups) {
 }
 
 // ---------- Texturen ----------
-function collectTextures(doc, texRec, packId) {
+function collectTextures(doc, texRec, pack) {
   // Material-Name -> Bildbytes; Texturen aus den Materialien lösen
   const map = {};
   for (const mat of doc.getRoot().listMaterials()) {
     const t = mat.getBaseColorTexture();
+    if (pack.sauber) {
+      if (mat.getEmissiveTexture()) mat.setEmissiveFactor([0, 0, 0]);
+      mat.setMetallicFactor(0).setRoughnessFactor(Math.max(.6, mat.getRoughnessFactor()));
+      /* Blätter und Gräser: Alphatest, beidseitig. FBX-Farbflächen sind immer deckend; Glas ohne Bild bleibt durchsichtig. */
+      if (t && mat.getAlphaMode() !== 'OPAQUE') mat.setAlphaMode('MASK').setAlphaCutoff(.5).setDoubleSided(true);
+      else if (!t && mat.getAlphaMode() === 'MASK') mat.setAlphaMode('OPAQUE');
+    }
     if (t && t.getImage()) {
-      const nm = mat.getName();
+      /* gleicher Materialname mit anderem Bild bekommt einen eigenen Namen */
+      let nm = mat.getName();
+      if (pack.sauber) { for (let n = 2; texRec.has(nm) && !texRec.get(nm).equals(Buffer.from(t.getImage())); n++) nm = mat.getName() + '_' + n; mat.setName(nm); }
       map[nm] = true;
       if (!texRec.has(nm)) texRec.set(nm, Buffer.from(t.getImage()));
     }
@@ -153,9 +163,9 @@ const texFileName = (nm) => nm.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace
 async function writeTextures(pack, texRec, report) {
   for (const [nm, buf] of texRec) {
     const meta = await sharp(buf).metadata();
-    const size = Math.min(1024, Math.max(meta.width, meta.height));
+    const max = pack.texMax || 1024, size = Math.min(max, Math.max(meta.width, meta.height));
     let img = sharp(buf).ensureAlpha();
-    if (meta.width > 1024 || meta.height > 1024) img = img.resize(1024, 1024, { fit: 'inside' });
+    if (meta.width > max || meta.height > max) img = img.resize(max, max, { fit: 'inside' });
     const lossless = await img.clone().webp({ lossless: true, effort: 6 }).toBuffer();
     const lossy = await img.clone().webp({ quality: 90, effort: 6 }).toBuffer();
     // Paletten-Atlanten: verlustfrei, wenn nicht viel größer (sonst scharfe Farbkanten verwaschen)
@@ -207,9 +217,12 @@ function convertStatic(doc, pack, base) {
   let S = pack.scaleFor ? pack.scaleFor(base) : pack.scale;
   if (pack.fit && pack.fit[base]) S = pack.fit[base] / w;
   const cx = (bb.min[0] + bb.max[0]) / 2, cz = (bb.min[2] + bb.max[2]) / 2;
-  const keepY = pack.keepY === true || (pack.keepY instanceof RegExp && pack.keepY.test(base));
+  /* boden: Teile, die mehr als 30 cm unter dem Boden lägen, werden auf den Boden gestellt (sonst wären sie im Editor unsichtbar) */
+  const keepY = (pack.keepY === true || (pack.keepY instanceof RegExp && pack.keepY.test(base))) && !(pack.boden && bb.min[1] * S < -.3);
   const center = pack.centerXZ && pack.centerXZ.test(base);
-  const ox = center ? -cx : 0, oz = center ? -cz : 0, oy = keepY ? 0 : -bb.min[1];
+  /* mitte(base) → [x, z] in Metern: Punkt des Originals, der zum Ursprung wird (Baukästen, deren Kacheln neben dem Nullpunkt liegen) */
+  const mi = pack.mitte && pack.mitte(base);
+  const ox = center ? -cx : mi ? -mi[0] / S : 0, oz = center ? -cz : mi ? -mi[1] / S : 0, oy = keepY ? 0 : -bb.min[1];
   const M = mul(scal(S), trans(ox, oy, oz));
 
   for (const n of old) n.dispose();
@@ -352,6 +365,7 @@ async function main() {
   const packId = process.argv[2];
   const pack = PACKS.find((p) => p.id === packId);
   if (!pack) throw new Error('unbekanntes Paket ' + packId);
+  if (pack.kind === 'tier') throw new Error(packId + ': Tiere laufen über tiere-blender.py und tiere.mjs');
   const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
   const outDir = path.join(ASSETS, pack.id);
   fs.mkdirSync(outDir, { recursive: true }); fs.mkdirSync(WORK, { recursive: true });
@@ -361,17 +375,24 @@ async function main() {
   for (const s of srcs) {
     try {
       const doc = await io.read(s.file); doc.setLogger(QUIET);
-      const texMap = collectTextures(doc, texRec, pack.id);
+      const texMap = collectTextures(doc, texRec, pack);
+      if (pack.ohneFarbe) for (const m of doc.getRoot().listMeshes()) for (const p of m.listPrimitives()) for (const a of p.listSemantics()) if (/^COLOR/.test(a)) p.setAttribute(a, null);
+      /* zweite UV-Lage braucht die App nicht */
+      if (pack.sauber) for (const m of doc.getRoot().listMeshes()) for (const p of m.listPrimitives()) for (const a of p.listSemantics()) if (/^TEXCOORD_[1-9]/.test(a) || (a === 'TEXCOORD_0' && p.getMaterial() && !texMap[p.getMaterial().getName()])) p.setAttribute(a, null);
       let info, kind = 'static';
       if (pack.rigChars && pack.rigChars.test(s.base)) { kind = 'rig'; info = convertRig(doc, pack, s.base, report.log); }
       else if (pack.animated && pack.animated.test(s.base)) { kind = 'animated'; info = convertAnimated(doc, pack, s.base); }
       else info = convertStatic(doc, pack, s.base);
       const steps = [];
       if (kind === 'static') steps.push(weld({ tolerance: 0.00001, toleranceNormal: 0.05 }));
-      steps.push(dedup(), prune({ keepAttributes: true, keepLeaves: kind !== 'static' }));
+      steps.push(dedup({ keepUniqueNames: !!pack.sauber }), prune({ keepAttributes: true, keepLeaves: kind !== 'static' }));
       if (kind === 'static') steps.push(quantize({ quantizeTexcoord: 16, quantizePosition: 14, quantizeNormal: 8 }));
       else steps.push(quantize({ pattern: /^(NORMAL|TEXCOORD_\d+|COLOR_\d+|WEIGHTS_\d+)$/, quantizeTexcoord: 16, quantizeNormal: 8, quantizeWeight: 8 }));
       await doc.transform(...steps);
+      if (pack.maxTri) {
+        const zahl = () => doc.getRoot().listMeshes().flatMap((m) => m.listPrimitives()).reduce((a, p) => a + (p.getIndices() || p.getAttribute('POSITION')).getCount() / 3, 0), n = zahl();
+        if (n > pack.maxTri) { await MeshoptSimplifier.ready; await doc.transform(weld(), simplify({ simplifier: MeshoptSimplifier, ratio: pack.maxTri / n, error: .004 }), prune({ keepAttributes: true }), quantize({ quantizeTexcoord: 16, quantizePosition: 14, quantizeNormal: 8 })); report.log.push(`${s.base}: ${Math.round(n)} → ${Math.round(zahl())} Dreiecke`); }
+      }
       const root = doc.getRoot();
       if (root.listTextures().length) throw new Error('Textur übrig');
       const scene = root.getDefaultScene() || root.listScenes()[0];

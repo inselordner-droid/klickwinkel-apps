@@ -1,0 +1,402 @@
+{
+ "barrel": [
+  "Rotes Fass",
+  "gegenstaende",
+  "fass tonne rot lager camping"
+ ],
+ "barrel-open": [
+  "Rotes Fass offen",
+  "gegenstaende",
+  "fass tonne rot offen camping"
+ ],
+ "bedroll": [
+  "Schlafsack ausgerollt",
+  "moebel",
+  "schlafsack bett schlafen camping zelt"
+ ],
+ "bedroll-frame": [
+  "Schlafsack-Gestell aus Stöcken",
+  "gegenstaende",
+  "gestell stöcke holz schlafsack camping"
+ ],
+ "bedroll-packed": [
+  "Schlafsack zusammengerollt",
+  "gegenstaende",
+  "schlafsack rolle camping schlafen"
+ ],
+ "bottle": [
+  "Grüne Flasche",
+  "gegenstaende",
+  "flasche glas getränk grün"
+ ],
+ "bottle-large": [
+  "Braune Flasche",
+  "gegenstaende",
+  "flasche glas getränk braun"
+ ],
+ "box": [
+  "Pappkiste",
+  "gegenstaende",
+  "kiste karton box paket lager"
+ ],
+ "box-large": [
+  "Lange Pappkiste",
+  "gegenstaende",
+  "kiste karton box paket lang"
+ ],
+ "box-large-open": [
+  "Lange Pappkiste offen",
+  "gegenstaende",
+  "kiste karton box offen lang"
+ ],
+ "box-open": [
+  "Pappkiste offen",
+  "gegenstaende",
+  "kiste karton box offen paket"
+ ],
+ "bucket": [
+  "Eimer",
+  "gegenstaende",
+  "eimer wasser behälter henkel"
+ ],
+ "campfire-fishing-stand": [
+  "Angelgestell am Feuer",
+  "gegenstaende",
+  "lagerfeuer gestell angeln grillen camping"
+ ],
+ "campfire-pit": [
+  "Feuerstelle",
+  "gegenstaende",
+  "lagerfeuer feuerstelle holz steine camping"
+ ],
+ "campfire-stand": [
+  "Grillgestell",
+  "gegenstaende",
+  "lagerfeuer gestell grillen kochen camping"
+ ],
+ "chest": [
+  "Truhe",
+  "gegenstaende",
+  "truhe kiste schatz holz"
+ ],
+ "fence": [
+  "Holzzaun",
+  "bauteile",
+  "zaun holz gatter weide"
+ ],
+ "fence-doorway": [
+  "Zaun mit Durchgang",
+  "bauteile",
+  "zaun tor durchgang holz eingang"
+ ],
+ "fence-fortified": [
+  "Palisadenzaun",
+  "bauteile",
+  "zaun palisade holz bretter schutz"
+ ],
+ "fish": [
+  "Orange Fisch",
+  "tiere",
+  "fisch wasser angeln orange"
+ ],
+ "fish-large": [
+  "Grauer Fisch",
+  "tiere",
+  "fisch wasser angeln grau groß"
+ ],
+ "floor": [
+  "Holzboden",
+  "bauteile",
+  "boden holz bretter plattform"
+ ],
+ "floor-hole": [
+  "Holzboden mit Loch",
+  "bauteile",
+  "boden holz loch bretter"
+ ],
+ "floor-old": [
+  "Alter Holzboden",
+  "bauteile",
+  "boden holz bretter alt"
+ ],
+ "grass": [
+  "Grasbüschel",
+  "natur",
+  "gras pflanze büschel grün wiese"
+ ],
+ "grass-large": [
+  "Großes Grasbüschel",
+  "natur",
+  "gras pflanze büschel grün wiese"
+ ],
+ "metal-panel": [
+  "Wellblechwand",
+  "bauteile",
+  "wand wellblech metall blech"
+ ],
+ "metal-panel-narrow": [
+  "Wellblechwand schmal",
+  "bauteile",
+  "wand wellblech metall schmal"
+ ],
+ "metal-panel-screws": [
+  "Wellblechwand mit Schrauben",
+  "bauteile",
+  "wand wellblech metall schrauben"
+ ],
+ "metal-panel-screws-half": [
+  "Rote Wellblechwand halbhoch",
+  "bauteile",
+  "wand wellblech rot niedrig"
+ ],
+ "metal-panel-screws-narrow": [
+  "Rote Wellblechwand schmal",
+  "bauteile",
+  "wand wellblech rot schmal"
+ ],
+ "patch-grass": [
+  "Grasfleck",
+  "natur",
+  "gras wiese boden fleck grün"
+ ],
+ "patch-grass-large": [
+  "Großer Grasfleck",
+  "natur",
+  "gras wiese boden fleck groß"
+ ],
+ "resource-planks": [
+  "Brettermaterial",
+  "gegenstaende",
+  "bretter holz planken material"
+ ],
+ "resource-stone": [
+  "Steinbrocken",
+  "gegenstaende",
+  "stein brocken material fels"
+ ],
+ "resource-stone-large": [
+  "Steinhaufen",
+  "gegenstaende",
+  "steine haufen brocken material"
+ ],
+ "resource-wood": [
+  "Ast",
+  "gegenstaende",
+  "ast holz zweig material"
+ ],
+ "rock-a": [
+  "Grauer Fels hoch",
+  "natur",
+  "fels stein grau berg"
+ ],
+ "rock-b": [
+  "Grauer Fels breit",
+  "natur",
+  "fels stein grau breit"
+ ],
+ "rock-c": [
+  "Grauer Fels spitz",
+  "natur",
+  "fels stein grau spitz"
+ ],
+ "rock-flat": [
+  "Flache Felsplatte",
+  "natur",
+  "fels platte sand boden flach"
+ ],
+ "rock-flat-grass": [
+  "Flache Felsplatte mit Gras",
+  "natur",
+  "fels platte gras boden flach"
+ ],
+ "rock-sand-a": [
+  "Sandfels hoch",
+  "natur",
+  "fels stein sand wüste"
+ ],
+ "rock-sand-b": [
+  "Sandfels breit",
+  "natur",
+  "fels stein sand wüste breit"
+ ],
+ "rock-sand-c": [
+  "Sandfels spitz",
+  "natur",
+  "fels stein sand wüste spitz"
+ ],
+ "signpost": [
+  "Wegweiser zwei Schilder",
+  "stadt",
+  "schild wegweiser holz richtung"
+ ],
+ "signpost-single": [
+  "Wegweiser ein Schild",
+  "stadt",
+  "schild wegweiser holz richtung"
+ ],
+ "structure": [
+  "Holzgestell",
+  "bauteile",
+  "gestell holz pfosten rahmen"
+ ],
+ "structure-canvas": [
+  "Holzgestell mit Stoffdach",
+  "bauteile",
+  "gestell holz stoff dach unterstand"
+ ],
+ "structure-floor": [
+  "Holzgestell mit Boden",
+  "bauteile",
+  "gestell holz boden plattform"
+ ],
+ "structure-metal": [
+  "Metallgestell",
+  "bauteile",
+  "gestell metall pfosten rahmen"
+ ],
+ "structure-metal-doorway": [
+  "Metallgestell Torrahmen",
+  "bauteile",
+  "gestell metall tor tür rahmen"
+ ],
+ "structure-metal-floor": [
+  "Metallgestell mit Platte",
+  "bauteile",
+  "gestell metall boden platte"
+ ],
+ "structure-metal-roof": [
+  "Metallgestell Wellblechdach",
+  "bauteile",
+  "gestell metall dach wellblech"
+ ],
+ "structure-metal-wall": [
+  "Metallgestell mit Stangen",
+  "bauteile",
+  "gestell metall wand stangen"
+ ],
+ "structure-roof": [
+  "Holzgestell mit Dach",
+  "bauteile",
+  "gestell holz dach unterstand"
+ ],
+ "tent": [
+  "Zeltgestell",
+  "gebaeude",
+  "zelt gestell holz camping"
+ ],
+ "tent-canvas": [
+  "Zelt mit Plane",
+  "gebaeude",
+  "zelt plane stoff camping"
+ ],
+ "tent-canvas-half": [
+  "Zelt halb bespannt",
+  "gebaeude",
+  "zelt plane stoff halb camping"
+ ],
+ "tool-axe": [
+  "Axt",
+  "gegenstaende",
+  "axt werkzeug holz hacken"
+ ],
+ "tool-axe-upgraded": [
+  "Axt mit Metallstiel",
+  "gegenstaende",
+  "axt werkzeug metall hacken"
+ ],
+ "tool-hammer": [
+  "Holzhammer",
+  "gegenstaende",
+  "hammer werkzeug hämmern"
+ ],
+ "tool-hammer-upgraded": [
+  "Großer Hammer mit Metallstiel",
+  "gegenstaende",
+  "hammer werkzeug metall hämmern"
+ ],
+ "tool-hoe": [
+  "Hacke",
+  "gegenstaende",
+  "hacke werkzeug garten graben"
+ ],
+ "tool-hoe-upgraded": [
+  "Hacke mit Metallstiel",
+  "gegenstaende",
+  "hacke werkzeug metall garten"
+ ],
+ "tool-pickaxe": [
+  "Spitzhacke",
+  "gegenstaende",
+  "spitzhacke werkzeug bergbau graben"
+ ],
+ "tool-pickaxe-upgraded": [
+  "Spitzhacke mit Metallstiel",
+  "gegenstaende",
+  "spitzhacke werkzeug metall bergbau"
+ ],
+ "tool-shovel": [
+  "Schaufel",
+  "gegenstaende",
+  "schaufel werkzeug graben garten"
+ ],
+ "tool-shovel-upgraded": [
+  "Schaufel mit Metallstiel",
+  "gegenstaende",
+  "schaufel werkzeug metall graben"
+ ],
+ "tree": [
+  "Grüne Tanne",
+  "natur",
+  "baum tanne nadelbaum wald grün"
+ ],
+ "tree-autumn": [
+  "Orange Tanne",
+  "natur",
+  "baum tanne herbst orange wald"
+ ],
+ "tree-autumn-tall": [
+  "Hohe orange Tanne",
+  "natur",
+  "baum tanne herbst orange hoch"
+ ],
+ "tree-autumn-trunk": [
+  "Orangener Baumstumpf",
+  "natur",
+  "baumstumpf stumpf holz herbst"
+ ],
+ "tree-log": [
+  "Langer Baumstamm",
+  "gegenstaende",
+  "baumstamm holz stamm lang"
+ ],
+ "tree-log-small": [
+  "Kurzer Baumstamm",
+  "gegenstaende",
+  "baumstamm holz stamm kurz"
+ ],
+ "tree-tall": [
+  "Hohe grüne Tanne",
+  "natur",
+  "baum tanne nadelbaum hoch grün"
+ ],
+ "tree-trunk": [
+  "Baumstumpf",
+  "natur",
+  "baumstumpf stumpf holz baum"
+ ],
+ "workbench": [
+  "Werkbank mit Hammer",
+  "gegenstaende",
+  "werkbank tisch werkzeug hammer"
+ ],
+ "workbench-anvil": [
+  "Werkbank mit Amboss",
+  "gegenstaende",
+  "werkbank amboss schmied werkzeug"
+ ],
+ "workbench-grind": [
+  "Schleifstein-Gestell",
+  "gegenstaende",
+  "schleifstein schleifen werkbank werkzeug"
+ ]
+}

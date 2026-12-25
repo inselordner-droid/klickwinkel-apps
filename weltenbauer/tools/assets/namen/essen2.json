@@ -1,0 +1,1002 @@
+{
+ "advocado-half": [
+  "Avocado halbiert",
+  "essen",
+  "avocado frucht obst halb gruen"
+ ],
+ "apple": [
+  "Roter Apfel",
+  "essen",
+  "apfel obst frucht rot"
+ ],
+ "apple-half": [
+  "Apfel halbiert",
+  "essen",
+  "apfel obst frucht halb kerngehaeuse"
+ ],
+ "avocado": [
+  "Avocado",
+  "essen",
+  "frucht obst gemuese dunkel"
+ ],
+ "bacon": [
+  "Gebratener Speck",
+  "essen",
+  "speck bacon fleisch fruehstueck"
+ ],
+ "bacon-raw": [
+  "Roher Speck",
+  "essen",
+  "speck bacon fleisch roh"
+ ],
+ "bag": [
+  "Papiertüte hoch",
+  "gegenstaende",
+  "tuete tasche papier einkaufen"
+ ],
+ "bag-flat": [
+  "Papiertüte flach",
+  "gegenstaende",
+  "tuete tasche papier einkaufen"
+ ],
+ "banana": [
+  "Banane",
+  "essen",
+  "obst frucht gelb"
+ ],
+ "barrel": [
+  "Holzfass",
+  "gegenstaende",
+  "fass tonne holz getraenk"
+ ],
+ "beet": [
+  "Rote Bete",
+  "essen",
+  "gemuese rueben knolle"
+ ],
+ "bottle-ketchup": [
+  "Ketchupflasche",
+  "essen",
+  "ketchup tomatensosse sosse flasche"
+ ],
+ "bottle-musterd": [
+  "Senfflasche",
+  "essen",
+  "senf sosse flasche gelb"
+ ],
+ "bottle-oil": [
+  "Ölflasche",
+  "gegenstaende",
+  "oel flasche kochen olivenoel"
+ ],
+ "bowl": [
+  "Leere Schüssel",
+  "gegenstaende",
+  "schale schuessel geschirr"
+ ],
+ "bowl-broth": [
+  "Schüssel mit Brühe",
+  "essen",
+  "suppe bruehe schale geschirr"
+ ],
+ "bowl-cereal": [
+  "Müslischale",
+  "essen",
+  "muesli fruehstueck schale"
+ ],
+ "bowl-soup": [
+  "Suppenschüssel",
+  "essen",
+  "suppe eintopf schale"
+ ],
+ "bread": [
+  "Brotscheibe",
+  "essen",
+  "brot toast scheibe fruehstueck"
+ ],
+ "broccoli": [
+  "Brokkoli",
+  "essen",
+  "gemuese gruen baum"
+ ],
+ "burger": [
+  "Burger mit Salat",
+  "essen",
+  "hamburger fastfood broetchen"
+ ],
+ "burger-cheese": [
+  "Käseburger",
+  "essen",
+  "hamburger fastfood kaese"
+ ],
+ "burger-cheese-double": [
+  "Doppelter Käseburger",
+  "essen",
+  "hamburger fastfood kaese doppelt"
+ ],
+ "burger-double": [
+  "Doppelburger mit Salat",
+  "essen",
+  "hamburger fastfood doppelt"
+ ],
+ "cabbage": [
+  "Kohlkopf",
+  "essen",
+  "kohl gemuese gruen"
+ ],
+ "cake": [
+  "Torte mit Erdbeeren",
+  "essen",
+  "kuchen torte erdbeere suess"
+ ],
+ "cake-birthday": [
+  "Geburtstagstorte",
+  "essen",
+  "kuchen torte kerzen geburtstag suess"
+ ],
+ "cake-slicer": [
+  "Tortenheber",
+  "gegenstaende",
+  "kuchen heber besteck kueche"
+ ],
+ "can": [
+  "Rote Dose",
+  "gegenstaende",
+  "konserve dose blech"
+ ],
+ "can-open": [
+  "Offene grüne Dose",
+  "gegenstaende",
+  "konserve dose blech offen"
+ ],
+ "can-small": [
+  "Kleine Dose",
+  "gegenstaende",
+  "konserve dose blech klein"
+ ],
+ "candy-bar": [
+  "Schokoriegel",
+  "essen",
+  "suessigkeit schokolade riegel"
+ ],
+ "candy-bar-wrapper": [
+  "Schokoriegel mit Papier",
+  "essen",
+  "suessigkeit schokolade riegel"
+ ],
+ "carrot": [
+  "Karotte",
+  "essen",
+  "moehre gemuese orange"
+ ],
+ "carton": [
+  "Milchtüte",
+  "essen",
+  "milch karton getraenk"
+ ],
+ "carton-small": [
+  "Kleine Saftpackung",
+  "essen",
+  "saft karton getraenk klein"
+ ],
+ "cauliflower": [
+  "Blumenkohl",
+  "essen",
+  "kohl gemuese weiss"
+ ],
+ "celery-stick": [
+  "Selleriestange",
+  "essen",
+  "sellerie gemuese gruen"
+ ],
+ "cheese": [
+  "Käserad",
+  "essen",
+  "kaese rund gelb"
+ ],
+ "cheese-cut": [
+  "Käsescheibe",
+  "essen",
+  "kaese scheibe loecher"
+ ],
+ "cheese-slicer": [
+  "Käsehobel",
+  "gegenstaende",
+  "kaese hobel kueche werkzeug"
+ ],
+ "cherries": [
+  "Kirschen",
+  "essen",
+  "obst frucht rot"
+ ],
+ "chinese": [
+  "Nudelbox",
+  "essen",
+  "nudeln asiatisch essen staebchen"
+ ],
+ "chocolate": [
+  "Schokoladentafel",
+  "essen",
+  "schokolade suessigkeit tafel"
+ ],
+ "chocolate-wrapper": [
+  "Schokolade mit Papier",
+  "essen",
+  "schokolade suessigkeit verpackt"
+ ],
+ "chopstic-decorative": [
+  "Verzierte Essstäbchen",
+  "gegenstaende",
+  "essstaebchen besteck asiatisch"
+ ],
+ "chopstick": [
+  "Essstäbchen",
+  "gegenstaende",
+  "essstaebchen besteck asiatisch"
+ ],
+ "cocktail": [
+  "Cocktailglas",
+  "essen",
+  "cocktail getraenk glas"
+ ],
+ "coconut": [
+  "Kokosnuss",
+  "essen",
+  "nuss frucht braun"
+ ],
+ "coconut-half": [
+  "Kokosnuss halbiert",
+  "essen",
+  "nuss frucht halb"
+ ],
+ "cookie": [
+  "Keks mit Schokostückchen",
+  "essen",
+  "plaetzchen kekse suess"
+ ],
+ "cookie-chocolate": [
+  "Schokokeks",
+  "essen",
+  "plaetzchen kekse schokolade suess"
+ ],
+ "cooking-fork": [
+  "Kochgabel",
+  "gegenstaende",
+  "gabel kueche besteck"
+ ],
+ "cooking-knife": [
+  "Küchenmesser",
+  "gegenstaende",
+  "messer kueche schneiden"
+ ],
+ "cooking-knife-chopping": [
+  "Hackbeil",
+  "gegenstaende",
+  "messer beil kueche schneiden"
+ ],
+ "cooking-spatula": [
+  "Pfannenwender",
+  "gegenstaende",
+  "wender kueche kochen"
+ ],
+ "cooking-spoon": [
+  "Kochlöffel",
+  "gegenstaende",
+  "loeffel kueche kochen holz"
+ ],
+ "corn": [
+  "Maiskolben",
+  "essen",
+  "mais gemuese gelb"
+ ],
+ "corn-dog": [
+  "Würstchen am Stiel",
+  "essen",
+  "wurst fastfood spiess"
+ ],
+ "croissant": [
+  "Croissant",
+  "essen",
+  "hoernchen gebaeck fruehstueck"
+ ],
+ "cup": [
+  "Weiße Tasse",
+  "gegenstaende",
+  "tasse becher geschirr"
+ ],
+ "cup-coffee": [
+  "Kaffeetasse",
+  "essen",
+  "kaffee tasse getraenk"
+ ],
+ "cup-saucer": [
+  "Untertasse",
+  "gegenstaende",
+  "teller geschirr tasse"
+ ],
+ "cup-tea": [
+  "Teetasse",
+  "essen",
+  "tee tasse getraenk"
+ ],
+ "cupcake": [
+  "Cupcake mit Kirsche",
+  "essen",
+  "kuchen muffin suess kirsche"
+ ],
+ "cutting-board": [
+  "Schneidebrett eckig",
+  "gegenstaende",
+  "brett kueche schneiden holz"
+ ],
+ "cutting-board-japanese": [
+  "Langes Schneidebrett",
+  "gegenstaende",
+  "brett kueche schneiden holz"
+ ],
+ "cutting-board-round": [
+  "Rundes Schneidebrett",
+  "gegenstaende",
+  "brett kueche schneiden holz rund"
+ ],
+ "dim-sum": [
+  "Dim Sum",
+  "essen",
+  "teigtasche asiatisch knoedel"
+ ],
+ "donut": [
+  "Donut",
+  "essen",
+  "krapfen suess gebaeck"
+ ],
+ "donut-chocolate": [
+  "Schokodonut",
+  "essen",
+  "krapfen suess schokolade"
+ ],
+ "donut-sprinkles": [
+  "Donut mit Streuseln",
+  "essen",
+  "krapfen suess streusel rosa"
+ ],
+ "egg": [
+  "Ei",
+  "essen",
+  "huehnerei fruehstueck schale"
+ ],
+ "egg-cooked": [
+  "Spiegelei",
+  "essen",
+  "ei gebraten fruehstueck"
+ ],
+ "egg-cup": [
+  "Eierbecher",
+  "gegenstaende",
+  "ei becher fruehstueck geschirr"
+ ],
+ "egg-half": [
+  "Gekochtes Ei aufgeschlagen",
+  "essen",
+  "ei eigelb fruehstueck"
+ ],
+ "eggplant": [
+  "Aubergine",
+  "essen",
+  "gemuese lila violett"
+ ],
+ "fish": [
+  "Fisch",
+  "essen",
+  "fisch graeten meer"
+ ],
+ "fish-bones": [
+  "Fischgräte",
+  "essen",
+  "fisch graete skelett"
+ ],
+ "frappe": [
+  "Eiskaffee mit Sahne",
+  "essen",
+  "getraenk kaffee sahne becher"
+ ],
+ "fries": [
+  "Pommes",
+  "essen",
+  "kartoffel fastfood fritten"
+ ],
+ "fries-empty": [
+  "Leere Pommestüte",
+  "gegenstaende",
+  "pommes tuete verpackung fastfood"
+ ],
+ "frikandel-speciaal": [
+  "Wurst mit Soße",
+  "essen",
+  "wurst fastfood sosse"
+ ],
+ "frying-pan": [
+  "Bratpfanne",
+  "gegenstaende",
+  "pfanne kochen kueche"
+ ],
+ "frying-pan-lid": [
+  "Pfannendeckel",
+  "gegenstaende",
+  "deckel pfanne kueche"
+ ],
+ "ginger-bread": [
+  "Lebkuchenmännchen",
+  "essen",
+  "lebkuchen plaetzchen weihnachten"
+ ],
+ "ginger-bread-cutter": [
+  "Ausstechform Männchen",
+  "gegenstaende",
+  "ausstecher backen plaetzchen form"
+ ],
+ "glass": [
+  "Trinkglas",
+  "gegenstaende",
+  "glas becher getraenk"
+ ],
+ "glass-wine": [
+  "Weinglas",
+  "gegenstaende",
+  "glas wein getraenk"
+ ],
+ "grapes": [
+  "Trauben",
+  "essen",
+  "weintrauben obst frucht lila"
+ ],
+ "honey": [
+  "Honigglas",
+  "essen",
+  "honig glas suess"
+ ],
+ "hot-dog": [
+  "Hotdog",
+  "essen",
+  "wurst broetchen fastfood senf"
+ ],
+ "hot-dog-raw": [
+  "Hotdog Brötchen mit Wurst",
+  "essen",
+  "wurst broetchen fastfood"
+ ],
+ "ice-cream": [
+  "Eis in der Waffel",
+  "essen",
+  "eis eiscreme waffel rosa"
+ ],
+ "ice-cream-cne": [
+  "Eiswaffel",
+  "essen",
+  "eis waffel tuete leer"
+ ],
+ "ice-cream-cup": [
+  "Eisbecher leer",
+  "gegenstaende",
+  "eis becher waffel"
+ ],
+ "ice-cream-scoop-chocolate": [
+  "Schokoeiskugel",
+  "essen",
+  "eis kugel schokolade"
+ ],
+ "ice-cream-scoop-mint": [
+  "Minzeiskugel",
+  "essen",
+  "eis kugel minze gruen"
+ ],
+ "knife-block": [
+  "Messerblock",
+  "gegenstaende",
+  "messer kueche holz"
+ ],
+ "leek": [
+  "Lauch",
+  "essen",
+  "porree gemuese gruen"
+ ],
+ "lemon": [
+  "Zitrone",
+  "essen",
+  "obst frucht gelb sauer"
+ ],
+ "lemon-half": [
+  "Zitrone halbiert",
+  "essen",
+  "obst frucht gelb halb"
+ ],
+ "loaf": [
+  "Kastenbrot",
+  "essen",
+  "brot laib broetchen"
+ ],
+ "loaf-baguette": [
+  "Baguette",
+  "essen",
+  "brot stangenbrot franzoesisch"
+ ],
+ "loaf-round": [
+  "Rundes Brot",
+  "essen",
+  "brot laib rund"
+ ],
+ "lollypop": [
+  "Lutscher",
+  "essen",
+  "lolli suessigkeit bonbon"
+ ],
+ "maki-roe": [
+  "Maki mit Fischrogen",
+  "essen",
+  "sushi reis japanisch"
+ ],
+ "maki-salmon": [
+  "Maki mit Ei",
+  "essen",
+  "sushi reis japanisch"
+ ],
+ "maki-vegetable": [
+  "Maki mit Gemüse",
+  "essen",
+  "sushi reis japanisch"
+ ],
+ "meat-cooked": [
+  "Gebratenes Fleisch",
+  "essen",
+  "fleisch steak braten"
+ ],
+ "meat-patty": [
+  "Hacksteak",
+  "essen",
+  "fleisch frikadelle burger"
+ ],
+ "meat-raw": [
+  "Rohes Fleisch",
+  "essen",
+  "fleisch steak roh"
+ ],
+ "meat-ribs": [
+  "Rippchen",
+  "essen",
+  "fleisch rippen grill"
+ ],
+ "meat-sausage": [
+  "Bratwurst",
+  "essen",
+  "wurst fleisch grill"
+ ],
+ "meat-tenderizer": [
+  "Fleischklopfer",
+  "gegenstaende",
+  "hammer kueche fleisch werkzeug"
+ ],
+ "mincemeat-pie": [
+  "Fleischpastete",
+  "essen",
+  "pastete kuchen pie"
+ ],
+ "mortar": [
+  "Mörserschale",
+  "gegenstaende",
+  "moerser schale kueche"
+ ],
+ "mortar-pestle": [
+  "Mörserstößel",
+  "gegenstaende",
+  "stoessel moerser kueche"
+ ],
+ "muffin": [
+  "Muffin",
+  "essen",
+  "kuchen gebaeck suess"
+ ],
+ "mug": [
+  "Holzkrug",
+  "gegenstaende",
+  "krug becher bierkrug holz"
+ ],
+ "mushroom": [
+  "Pilz",
+  "essen",
+  "champignon gemuese braun"
+ ],
+ "mushroom-half": [
+  "Pilz halbiert",
+  "essen",
+  "champignon gemuese halb"
+ ],
+ "mussel": [
+  "Geschlossene Muschel",
+  "essen",
+  "meer meeresfruechte schale"
+ ],
+ "mussel-open": [
+  "Offene Muschel",
+  "essen",
+  "meer meeresfruechte schale"
+ ],
+ "onion": [
+  "Zwiebel",
+  "essen",
+  "gemuese knolle kochen"
+ ],
+ "onion-half": [
+  "Zwiebel halbiert",
+  "essen",
+  "gemuese knolle halb"
+ ],
+ "orange": [
+  "Orange",
+  "essen",
+  "obst frucht apfelsine"
+ ],
+ "pan": [
+  "Graue Kochpfanne",
+  "gegenstaende",
+  "pfanne kochen kueche topf"
+ ],
+ "pan-stew": [
+  "Pfanne mit Eintopf",
+  "essen",
+  "pfanne eintopf kochen"
+ ],
+ "pancakes": [
+  "Pfannkuchenstapel",
+  "essen",
+  "pfannkuchen pancakes butter fruehstueck"
+ ],
+ "paprika": [
+  "Paprika",
+  "essen",
+  "gemuese rot schote"
+ ],
+ "paprika-slice": [
+  "Paprikaring",
+  "essen",
+  "gemuese rot scheibe"
+ ],
+ "peanut-butter": [
+  "Erdnussbutterglas",
+  "essen",
+  "erdnuss aufstrich glas"
+ ],
+ "pear": [
+  "Birne",
+  "essen",
+  "obst frucht gruen"
+ ],
+ "pear-half": [
+  "Birne halbiert",
+  "essen",
+  "obst frucht halb"
+ ],
+ "pepper": [
+  "Rote Peperoni",
+  "essen",
+  "chili scharf gemuese"
+ ],
+ "pepper-mill": [
+  "Pfeffermühle",
+  "gegenstaende",
+  "pfeffer gewuerz muehle"
+ ],
+ "pie": [
+  "Apfelkuchen",
+  "essen",
+  "kuchen torte gebaeck"
+ ],
+ "pineapple": [
+  "Ananas",
+  "essen",
+  "obst frucht tropisch"
+ ],
+ "pizza": [
+  "Pizza",
+  "essen",
+  "pizza italienisch fastfood"
+ ],
+ "pizza-box": [
+  "Pizzakarton",
+  "gegenstaende",
+  "pizza karton schachtel"
+ ],
+ "pizza-cutter": [
+  "Pizzaschneider",
+  "gegenstaende",
+  "pizza schneiden kueche"
+ ],
+ "plate": [
+  "Weißer Teller flach",
+  "gegenstaende",
+  "teller geschirr essen"
+ ],
+ "plate-broken": [
+  "Zerbrochener Teller",
+  "gegenstaende",
+  "teller geschirr kaputt"
+ ],
+ "plate-deep": [
+  "Tiefer Teller",
+  "gegenstaende",
+  "teller geschirr suppe"
+ ],
+ "plate-dinner": [
+  "Teller mit Hackbällchen",
+  "essen",
+  "teller mittagessen essen"
+ ],
+ "plate-rectangle": [
+  "Eckiger Teller",
+  "gegenstaende",
+  "teller geschirr platte"
+ ],
+ "plate-sauerkraut": [
+  "Teller mit Sauerkraut",
+  "essen",
+  "teller sauerkraut wurst"
+ ],
+ "popsicle": [
+  "Gelbes Eis am Stiel",
+  "essen",
+  "eis stiel lolli"
+ ],
+ "popsicle-chocolate": [
+  "Schokoeis am Stiel",
+  "essen",
+  "eis stiel schokolade"
+ ],
+ "popsicle-stick": [
+  "Eisstiel",
+  "gegenstaende",
+  "stiel holz eis stab"
+ ],
+ "pot": [
+  "Kochtopf",
+  "gegenstaende",
+  "topf kochen kueche"
+ ],
+ "pot-lid": [
+  "Topfdeckel",
+  "gegenstaende",
+  "deckel topf kueche"
+ ],
+ "pot-stew": [
+  "Topf mit Eintopf",
+  "essen",
+  "topf eintopf suppe kochen"
+ ],
+ "pot-stew-lid": [
+  "Topfdeckel mit Henkel",
+  "gegenstaende",
+  "deckel topf kueche"
+ ],
+ "pudding": [
+  "Pudding",
+  "essen",
+  "nachtisch dessert suess karamell"
+ ],
+ "pumpkin": [
+  "Kürbis geteilt",
+  "essen",
+  "gemuese orange herbst"
+ ],
+ "pumpkin-basic": [
+  "Kürbis rund",
+  "essen",
+  "gemuese orange herbst"
+ ],
+ "radish": [
+  "Radieschen",
+  "essen",
+  "gemuese rettich rot"
+ ],
+ "rice-ball": [
+  "Reisbällchen",
+  "essen",
+  "reis onigiri japanisch"
+ ],
+ "rollingpin": [
+  "Nudelholz",
+  "gegenstaende",
+  "teig backen kueche holz"
+ ],
+ "salad": [
+  "Salatschüssel",
+  "essen",
+  "salat gemuese gesund"
+ ],
+ "sandwich": [
+  "Sandwich",
+  "essen",
+  "brot belegt dreieck"
+ ],
+ "sausage": [
+  "Wurst",
+  "essen",
+  "wurst fleisch grillen"
+ ],
+ "sausage-half": [
+  "Wurst angeschnitten",
+  "essen",
+  "wurst fleisch aufgeschnitten"
+ ],
+ "shaker-pepper": [
+  "Weißer Streuer",
+  "gegenstaende",
+  "streuer gewuerz pfeffer"
+ ],
+ "shaker-salt": [
+  "Brauner Streuer",
+  "gegenstaende",
+  "streuer gewuerz salz"
+ ],
+ "skewer": [
+  "Fleischspieß",
+  "essen",
+  "spiess grill fleisch"
+ ],
+ "skewer-vegetables": [
+  "Gemüsespieß",
+  "essen",
+  "spiess grill gemuese"
+ ],
+ "soda": [
+  "Limo im Becher",
+  "essen",
+  "getraenk limonade strohhalm"
+ ],
+ "soda-bottle": [
+  "Colaflasche",
+  "essen",
+  "getraenk limonade flasche"
+ ],
+ "soda-can": [
+  "Getränkedose",
+  "essen",
+  "getraenk limonade dose"
+ ],
+ "soda-can-crushed": [
+  "Zerdrückte Dose",
+  "gegenstaende",
+  "dose muell getraenk"
+ ],
+ "soda-glass": [
+  "Limo im Glas",
+  "essen",
+  "getraenk limonade zitrone"
+ ],
+ "soy": [
+  "Sojasoße",
+  "essen",
+  "sosse schale asiatisch"
+ ],
+ "steamer": [
+  "Dampfkorb",
+  "gegenstaende",
+  "daempfer bambus kochen"
+ ],
+ "strawberry": [
+  "Erdbeere",
+  "essen",
+  "obst beere rot"
+ ],
+ "styrofoam": [
+  "Leere Essensbox",
+  "gegenstaende",
+  "box verpackung essen schachtel"
+ ],
+ "styrofoam-dinner": [
+  "Essensbox mit Essen",
+  "essen",
+  "box essen mitnehmen mittagessen"
+ ],
+ "sub": [
+  "Langes Sandwich",
+  "essen",
+  "broetchen belegt fastfood"
+ ],
+ "sundae": [
+  "Eisbecher mit Sahne",
+  "essen",
+  "eis becher sahne kirsche"
+ ],
+ "sushi-egg": [
+  "Sushi mit Ei",
+  "essen",
+  "sushi reis japanisch"
+ ],
+ "sushi-salmon": [
+  "Sushi mit Lachs",
+  "essen",
+  "sushi reis fisch japanisch"
+ ],
+ "taco": [
+  "Taco",
+  "essen",
+  "mexikanisch fastfood tortilla"
+ ],
+ "tajine": [
+  "Tajine-Schale",
+  "gegenstaende",
+  "schale topf marokko kochen"
+ ],
+ "tajine-lid": [
+  "Tajine-Deckel",
+  "gegenstaende",
+  "deckel topf marokko kochen"
+ ],
+ "tomato": [
+  "Tomate",
+  "essen",
+  "gemuese rot salat"
+ ],
+ "tomato-slice": [
+  "Tomatenscheibe",
+  "essen",
+  "gemuese rot scheibe"
+ ],
+ "turkey": [
+  "Brathähnchen",
+  "essen",
+  "huhn truthahn braten fleisch"
+ ],
+ "utensil-fork": [
+  "Gabel",
+  "gegenstaende",
+  "besteck essen tisch"
+ ],
+ "utensil-knife": [
+  "Tischmesser",
+  "gegenstaende",
+  "besteck essen messer"
+ ],
+ "utensil-spoon": [
+  "Löffel",
+  "gegenstaende",
+  "besteck essen tisch"
+ ],
+ "waffle": [
+  "Waffel",
+  "essen",
+  "gebaeck suess fruehstueck"
+ ],
+ "watermelon": [
+  "Wassermelone",
+  "essen",
+  "obst frucht gruen sommer"
+ ],
+ "whipped-cream": [
+  "Sahnehäubchen",
+  "essen",
+  "sahne suess nachtisch"
+ ],
+ "whisk": [
+  "Schneebesen",
+  "gegenstaende",
+  "ruehrgeraet kueche backen"
+ ],
+ "whole-ham": [
+  "Schinken angeschnitten",
+  "essen",
+  "fleisch keule schwein"
+ ],
+ "wholer-ham": [
+  "Ganzer Schinken",
+  "essen",
+  "fleisch keule braten"
+ ],
+ "wine-red": [
+  "Rotweinflasche",
+  "essen",
+  "wein flasche getraenk"
+ ],
+ "wine-white": [
+  "Weißweinflasche",
+  "essen",
+  "wein flasche getraenk"
+ ]
+}

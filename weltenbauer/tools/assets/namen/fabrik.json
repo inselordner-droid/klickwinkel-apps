@@ -1,0 +1,717 @@
+{
+ "arrow": [
+  "Gelber Pfeil",
+  "gegenstaende",
+  "pfeil richtung gelb zeichen markierung"
+ ],
+ "arrow-basic": [
+  "Gelber Eckpfeil",
+  "gegenstaende",
+  "pfeil ecke abbiegen gelb richtung"
+ ],
+ "arrow-basic-rounded": [
+  "Blauer Eckpfeil rund",
+  "gegenstaende",
+  "pfeil ecke kurve blau abbiegen richtung"
+ ],
+ "arrow-rounded": [
+  "Blauer Pfeil",
+  "gegenstaende",
+  "pfeil richtung blau zeichen"
+ ],
+ "box-large": [
+  "Große Kiste",
+  "gegenstaende",
+  "kiste karton paket box orange groß"
+ ],
+ "box-long": [
+  "Lange Kiste",
+  "gegenstaende",
+  "kiste karton paket box lang orange"
+ ],
+ "box-small": [
+  "Kleine Kiste",
+  "gegenstaende",
+  "kiste karton paket box klein orange"
+ ],
+ "box-wide": [
+  "Breite Kiste",
+  "gegenstaende",
+  "kiste karton paket box breit orange"
+ ],
+ "button-floor-round": [
+  "Runder Bodenknopf",
+  "gegenstaende",
+  "knopf schalter taster boden rund"
+ ],
+ "button-floor-round-small": [
+  "Kleiner runder Bodenknopf",
+  "gegenstaende",
+  "knopf schalter taster boden rund klein"
+ ],
+ "button-floor-square": [
+  "Eckiger Bodenknopf",
+  "gegenstaende",
+  "knopf schalter taster boden eckig quadrat"
+ ],
+ "button-floor-square-small": [
+  "Kleiner eckiger Bodenknopf",
+  "gegenstaende",
+  "knopf schalter taster boden eckig klein"
+ ],
+ "catwalk-corner": [
+  "Laufsteg Ecke",
+  "bauteile",
+  "laufsteg gitter steg ecke geländer fabrik"
+ ],
+ "catwalk-cross": [
+  "Laufsteg Kreuzung",
+  "bauteile",
+  "laufsteg steg kreuzung platte fabrik"
+ ],
+ "catwalk-junction": [
+  "Laufsteg Abzweigung",
+  "bauteile",
+  "laufsteg steg abzweigung geländer fabrik"
+ ],
+ "catwalk-stairs": [
+  "Laufsteg Treppe lang",
+  "bauteile",
+  "laufsteg treppe stufen geländer fabrik"
+ ],
+ "catwalk-stairs-loop": [
+  "Laufsteg Treppe",
+  "bauteile",
+  "laufsteg treppe stufen geländer fabrik"
+ ],
+ "catwalk-straight": [
+  "Laufsteg gerade",
+  "bauteile",
+  "laufsteg steg gerade geländer fabrik"
+ ],
+ "cog-a": [
+  "Zahnrad mit sechs Zähnen",
+  "gegenstaende",
+  "zahnrad rad maschine technik"
+ ],
+ "cog-b": [
+  "Zahnrad mit großem Loch",
+  "gegenstaende",
+  "zahnrad rad maschine technik ring"
+ ],
+ "cog-c": [
+  "Zahnrad dick",
+  "gegenstaende",
+  "zahnrad rad maschine technik"
+ ],
+ "cog-d": [
+  "Zahnrad mit sieben Zähnen",
+  "gegenstaende",
+  "zahnrad rad maschine technik"
+ ],
+ "cog-e": [
+  "Zahnrad mit fünf Zähnen",
+  "gegenstaende",
+  "zahnrad rad maschine technik"
+ ],
+ "cone": [
+  "Verkehrshütchen",
+  "gegenstaende",
+  "hütchen pylone kegel warnung orange straße"
+ ],
+ "conveyor": [
+  "Förderband dunkel",
+  "strasse",
+  "foerderband band fabrik dunkel"
+ ],
+ "conveyor-bars": [
+  "Förderband mit Rollen",
+  "strasse",
+  "foerderband band fabrik rollen walzen"
+ ],
+ "conveyor-bars-fence": [
+  "Rollenband mit Zaun",
+  "strasse",
+  "foerderband band fabrik rollen zaun absperrung"
+ ],
+ "conveyor-bars-fence-slope": [
+  "Rollenband Rampe mit Zaun",
+  "strasse",
+  "foerderband band fabrik rollen zaun rampe schräg"
+ ],
+ "conveyor-bars-high": [
+  "Rollenband hoch",
+  "strasse",
+  "foerderband band fabrik rollen walzen hoch"
+ ],
+ "conveyor-bars-high-slope": [
+  "Rollenband hoch Rampe",
+  "strasse",
+  "foerderband band fabrik rollen rampe schräg hoch"
+ ],
+ "conveyor-bars-sides": [
+  "Rollenband mit Seitenwand",
+  "strasse",
+  "foerderband band fabrik rollen seitenwand rand"
+ ],
+ "conveyor-bars-stripe": [
+  "Rollenband gestreift",
+  "strasse",
+  "foerderband band fabrik rollen streifen"
+ ],
+ "conveyor-bars-stripe-fence": [
+  "Rollenband gestreift mit Zaun",
+  "strasse",
+  "foerderband band fabrik rollen streifen zaun"
+ ],
+ "conveyor-bars-stripe-fence-slope": [
+  "Rollenband Streifen Zaun Rampe",
+  "strasse",
+  "foerderband band fabrik rollen streifen zaun rampe"
+ ],
+ "conveyor-bars-stripe-high": [
+  "Rollenband gestreift hoch",
+  "strasse",
+  "foerderband band fabrik rollen streifen hoch"
+ ],
+ "conveyor-bars-stripe-high-slope": [
+  "Rollenband Streifen hoch Rampe",
+  "strasse",
+  "foerderband band fabrik rollen streifen rampe schräg"
+ ],
+ "conveyor-bars-stripe-side": [
+  "Rollenband Streifen Seitenwand",
+  "strasse",
+  "foerderband band fabrik rollen streifen seitenwand"
+ ],
+ "conveyor-corner": [
+  "Förderband Kurve",
+  "strasse",
+  "foerderband band fabrik kurve ecke"
+ ],
+ "conveyor-cross": [
+  "Förderband Kreuzung dunkel",
+  "strasse",
+  "foerderband band fabrik kreuzung dunkel"
+ ],
+ "conveyor-junction-t": [
+  "Förderband T-Kreuzung dunkel",
+  "strasse",
+  "foerderband band fabrik abzweigung kreuzung dunkel"
+ ],
+ "conveyor-long": [
+  "Förderband lang dunkel",
+  "strasse",
+  "foerderband band fabrik lang dunkel"
+ ],
+ "conveyor-long-part-end": [
+  "Förderband lang dunkel Ende",
+  "strasse",
+  "foerderband band fabrik lang ende stück"
+ ],
+ "conveyor-long-part-middle": [
+  "Förderband lang dunkel Mitte",
+  "strasse",
+  "foerderband band fabrik lang mitte stück"
+ ],
+ "conveyor-long-sides": [
+  "Förderband lang mit Seitenwand",
+  "strasse",
+  "foerderband band fabrik lang seitenwand rand"
+ ],
+ "conveyor-long-sides-part-end": [
+  "Förderband lang Wand Ende",
+  "strasse",
+  "foerderband band fabrik lang seitenwand ende stück"
+ ],
+ "conveyor-long-sides-part-middle": [
+  "Förderband lang Wand Mitte",
+  "strasse",
+  "foerderband band fabrik lang seitenwand mitte stück"
+ ],
+ "conveyor-long-stripe": [
+  "Förderband lang dunkel gerahmt",
+  "strasse",
+  "foerderband band fabrik lang rahmen dunkel"
+ ],
+ "conveyor-long-stripe-sides": [
+  "Förderband lang Streifen Wand",
+  "strasse",
+  "foerderband band fabrik lang streifen seitenwand"
+ ],
+ "conveyor-long-stripe-sides-part-end": [
+  "Förderband lang Streifen Ende",
+  "strasse",
+  "foerderband band fabrik lang streifen ende stück"
+ ],
+ "conveyor-long-stripe-sides-part-middle": [
+  "Förderband lang Streifen Mitte",
+  "strasse",
+  "foerderband band fabrik lang streifen mitte stück"
+ ],
+ "conveyor-sides": [
+  "Förderband mit Seitenwand",
+  "strasse",
+  "foerderband band fabrik seitenwand rand"
+ ],
+ "conveyor-sides-cross": [
+  "Förderband Kreuzung hell",
+  "strasse",
+  "foerderband band fabrik kreuzung hell"
+ ],
+ "conveyor-sides-junction-t": [
+  "Förderband T-Kreuzung hell",
+  "strasse",
+  "foerderband band fabrik abzweigung kreuzung hell"
+ ],
+ "conveyor-stripe": [
+  "Förderband gestreift",
+  "strasse",
+  "foerderband band fabrik streifen dunkel rand"
+ ],
+ "conveyor-stripe-corner": [
+  "Förderband Kurve gestreift",
+  "strasse",
+  "foerderband band fabrik kurve ecke streifen"
+ ],
+ "conveyor-stripe-cross": [
+  "Förderband Kreuzung gestreift",
+  "strasse",
+  "foerderband band fabrik kreuzung streifen"
+ ],
+ "conveyor-stripe-junction-t": [
+  "Förderband Streifen T-Stück",
+  "strasse",
+  "foerderband band fabrik abzweigung kreuzung streifen"
+ ],
+ "conveyor-stripe-part-end": [
+  "Förderband gestreift Endstück",
+  "strasse",
+  "foerderband band fabrik streifen ende stück"
+ ],
+ "conveyor-stripe-part-middle": [
+  "Förderband Streifen Mitte",
+  "strasse",
+  "foerderband band fabrik streifen mitte stück"
+ ],
+ "conveyor-stripe-sides": [
+  "Förderband Streifen Wand",
+  "strasse",
+  "foerderband band fabrik streifen seitenwand"
+ ],
+ "conveyor-stripe-sides-cross": [
+  "Förderband Streifen Wand Kreuz",
+  "strasse",
+  "foerderband band fabrik kreuzung streifen seitenwand"
+ ],
+ "conveyor-stripe-sides-junction-t": [
+  "Förderband Streifen Wand T",
+  "strasse",
+  "foerderband band fabrik abzweigung streifen seitenwand"
+ ],
+ "crane": [
+  "Baukran",
+  "gegenstaende",
+  "kran hebe fabrik baustelle ausleger"
+ ],
+ "crane-lift": [
+  "Kran mit Greifer",
+  "gegenstaende",
+  "kran lift greifer hebe fabrik"
+ ],
+ "crane-magnet": [
+  "Kran mit Magnet",
+  "gegenstaende",
+  "kran magnet greifer hebe fabrik"
+ ],
+ "door": [
+  "Fabriktür",
+  "bauteile",
+  "tür eingang fabrik tor"
+ ],
+ "door-wide-closed": [
+  "Rolltor geschlossen",
+  "bauteile",
+  "tor rolltor garage tür zu fabrik"
+ ],
+ "door-wide-half": [
+  "Rolltor halb offen",
+  "bauteile",
+  "tor rolltor garage tür halb fabrik"
+ ],
+ "door-wide-open": [
+  "Rolltor offen",
+  "bauteile",
+  "tor rolltor garage tür auf offen fabrik"
+ ],
+ "floor": [
+  "Bodenplatte",
+  "strasse",
+  "boden platte fliese fabrik"
+ ],
+ "floor-large": [
+  "Bodenplatte groß",
+  "strasse",
+  "boden platte fliese groß fabrik"
+ ],
+ "hopper-high-round": [
+  "Runder Trichter hoch",
+  "gegenstaende",
+  "trichter fülltrichter rund hoch fabrik"
+ ],
+ "hopper-high-square": [
+  "Eckiger Trichter hoch",
+  "gegenstaende",
+  "trichter fülltrichter eckig hoch fabrik"
+ ],
+ "hopper-round": [
+  "Runder Trichter",
+  "gegenstaende",
+  "trichter fülltrichter rund fabrik"
+ ],
+ "hopper-square": [
+  "Eckiger Trichter",
+  "gegenstaende",
+  "trichter fülltrichter eckig fabrik"
+ ],
+ "indicator-special-area": [
+  "Bodenmarkierung Fläche",
+  "strasse",
+  "markierung boden gelb warnung fläche"
+ ],
+ "indicator-special-arrow": [
+  "Bodenmarkierung Pfeil",
+  "strasse",
+  "markierung boden gelb pfeil richtung"
+ ],
+ "indicator-special-cross": [
+  "Bodenmarkierung Kreuz",
+  "strasse",
+  "markierung boden gelb kreuz verboten"
+ ],
+ "indicator-special-lines": [
+  "Bodenmarkierung Streifen",
+  "strasse",
+  "markierung boden gelb streifen warnung"
+ ],
+ "lever-double": [
+  "Doppelhebel",
+  "gegenstaende",
+  "hebel schalter griff maschine"
+ ],
+ "lever-single": [
+  "Hebel",
+  "gegenstaende",
+  "hebel schalter joystick griff maschine"
+ ],
+ "machine": [
+  "Maschine mit Fenster",
+  "gegenstaende",
+  "maschine fabrik gerät blau"
+ ],
+ "machine-bed": [
+  "Maschine rund",
+  "gegenstaende",
+  "maschine fabrik gerät blau rund"
+ ],
+ "machine-connection-hole": [
+  "Maschine mit Öffnung oben",
+  "gegenstaende",
+  "maschine fabrik gerät blau loch"
+ ],
+ "machine-connection-pipe": [
+  "Maschine mit Rohr oben",
+  "gegenstaende",
+  "maschine fabrik gerät blau rohr"
+ ],
+ "machine-fortified": [
+  "Maschine mit Panzerband",
+  "gegenstaende",
+  "maschine fabrik gerät blau stark"
+ ],
+ "machine-window": [
+  "Maschine mit großem Fenster",
+  "gegenstaende",
+  "maschine fabrik gerät blau fenster"
+ ],
+ "machine-window-bar": [
+  "Maschine mit Gitterfenster",
+  "gegenstaende",
+  "maschine fabrik gerät blau fenster gitter"
+ ],
+ "oopi": [
+  "Weißes Ei-Wesen",
+  "figuren",
+  "wesen monster figur ei weiß niedlich"
+ ],
+ "pipe-glass-large": [
+  "Glasrohr",
+  "gegenstaende",
+  "rohr glas durchsichtig leitung"
+ ],
+ "pipe-glass-large-bend": [
+  "Glasrohr Bogen",
+  "gegenstaende",
+  "rohr glas bogen kurve leitung"
+ ],
+ "pipe-glass-large-bump": [
+  "Glasrohr mit Wulst",
+  "gegenstaende",
+  "rohr glas wulst leitung"
+ ],
+ "pipe-glass-large-cross": [
+  "Glasrohr Kreuzstück",
+  "gegenstaende",
+  "rohr glas kreuz leitung"
+ ],
+ "pipe-glass-large-curve": [
+  "Glasrohr Knie",
+  "gegenstaende",
+  "rohr glas knie kurve leitung"
+ ],
+ "pipe-glass-large-junction": [
+  "Glasrohr schräger Abzweig",
+  "gegenstaende",
+  "rohr glas abzweig leitung"
+ ],
+ "pipe-glass-large-long": [
+  "Glasrohr lang",
+  "gegenstaende",
+  "rohr glas lang leitung"
+ ],
+ "pipe-glass-large-side": [
+  "Glasrohr T-Stück",
+  "gegenstaende",
+  "rohr glas abzweig leitung"
+ ],
+ "pipe-glass-large-valve": [
+  "Glasrohr mit Ventil",
+  "gegenstaende",
+  "rohr glas ventil hahn leitung"
+ ],
+ "pipe-large": [
+  "Rohr",
+  "gegenstaende",
+  "rohr leitung metall fabrik"
+ ],
+ "pipe-large-bend": [
+  "Rohr Bogen",
+  "gegenstaende",
+  "rohr bogen kurve leitung"
+ ],
+ "pipe-large-bump": [
+  "Rohr mit Wulst",
+  "gegenstaende",
+  "rohr wulst leitung"
+ ],
+ "pipe-large-cross": [
+  "Rohr Kreuzstück",
+  "gegenstaende",
+  "rohr kreuz leitung"
+ ],
+ "pipe-large-curve": [
+  "Rohr Knie",
+  "gegenstaende",
+  "rohr knie kurve leitung"
+ ],
+ "pipe-large-junction": [
+  "Rohr schräger Abzweig",
+  "gegenstaende",
+  "rohr abzweig leitung"
+ ],
+ "pipe-large-long": [
+  "Rohr lang",
+  "gegenstaende",
+  "rohr lang leitung"
+ ],
+ "pipe-large-side": [
+  "Rohr T-Stück",
+  "gegenstaende",
+  "rohr abzweig leitung"
+ ],
+ "pipe-large-valve": [
+  "Rohr mit Ventil",
+  "gegenstaende",
+  "rohr ventil hahn leitung"
+ ],
+ "piston-round": [
+  "Runder Kolben",
+  "gegenstaende",
+  "kolben stempel presse maschine rund"
+ ],
+ "piston-square": [
+  "Eckiger Kolben",
+  "gegenstaende",
+  "kolben stempel presse maschine eckig"
+ ],
+ "piston-thin-round": [
+  "Dünner runder Kolben",
+  "gegenstaende",
+  "kolben stempel presse maschine rund dünn"
+ ],
+ "piston-thin-square": [
+  "Dünner eckiger Kolben",
+  "gegenstaende",
+  "kolben stempel presse maschine eckig dünn"
+ ],
+ "robot-arm-a": [
+  "Roboterarm mit Greifzange",
+  "gegenstaende",
+  "roboter arm greifer maschine fabrik"
+ ],
+ "robot-arm-b": [
+  "Roboterarm mit gelben Gelenken",
+  "gegenstaende",
+  "roboter arm greifer maschine gelb fabrik"
+ ],
+ "scanner-high": [
+  "Scanner-Bogen hoch",
+  "gegenstaende",
+  "scanner bogen sensor tor fabrik"
+ ],
+ "scanner-low": [
+  "Scanner-Bogen niedrig",
+  "gegenstaende",
+  "scanner bogen sensor tor fabrik"
+ ],
+ "screen-flat": [
+  "Flacher Tischbildschirm",
+  "gegenstaende",
+  "bildschirm monitor computer flach pult"
+ ],
+ "screen-hanging-small": [
+  "Kleiner hängender Bildschirm",
+  "gegenstaende",
+  "bildschirm monitor hängend klein"
+ ],
+ "screen-hanging-wide": [
+  "Breiter hängender Bildschirm",
+  "gegenstaende",
+  "bildschirm monitor hängend breit"
+ ],
+ "screen-panel-flat": [
+  "Flaches Bedienpult",
+  "gegenstaende",
+  "bildschirm monitor pult bedienfeld"
+ ],
+ "screen-panel-small": [
+  "Kleines Bedienpult",
+  "gegenstaende",
+  "bildschirm monitor pult bedienfeld klein"
+ ],
+ "screen-panel-wide": [
+  "Breites Bedienpult",
+  "gegenstaende",
+  "bildschirm monitor pult bedienfeld breit"
+ ],
+ "screen-small": [
+  "Kleiner Bildschirm",
+  "gegenstaende",
+  "bildschirm monitor computer klein"
+ ],
+ "screen-wide": [
+  "Breiter Bildschirm",
+  "gegenstaende",
+  "bildschirm monitor computer breit"
+ ],
+ "structure-corner-inner": [
+  "Fabrikwand Ecke innen",
+  "bauteile",
+  "wand ecke innen fabrik halle"
+ ],
+ "structure-corner-outer": [
+  "Fabrikwand Ecke außen",
+  "bauteile",
+  "wand ecke außen fabrik halle"
+ ],
+ "structure-doorway": [
+  "Fabrikwand mit Durchgang",
+  "bauteile",
+  "wand durchgang tür öffnung fabrik halle"
+ ],
+ "structure-doorway-wide": [
+  "Fabrikwand breiter Durchgang",
+  "bauteile",
+  "wand durchgang breit tor fabrik halle"
+ ],
+ "structure-high": [
+  "Stützpfeiler hoch",
+  "bauteile",
+  "pfeiler säule stütze stange hoch"
+ ],
+ "structure-medium": [
+  "Stützpfeiler mittel",
+  "bauteile",
+  "pfeiler säule stütze stange mittel"
+ ],
+ "structure-short": [
+  "Stützpfeiler kurz",
+  "bauteile",
+  "pfeiler säule stütze stange kurz"
+ ],
+ "structure-tall": [
+  "Stützpfeiler sehr hoch",
+  "bauteile",
+  "pfeiler säule stütze stange hoch"
+ ],
+ "structure-wall": [
+  "Fabrikwand",
+  "bauteile",
+  "wand mauer fabrik halle"
+ ],
+ "structure-window": [
+  "Fabrikwand mit Fenster",
+  "bauteile",
+  "wand fenster fabrik halle"
+ ],
+ "structure-window-wide": [
+  "Fabrikwand mit breitem Fenster",
+  "bauteile",
+  "wand fenster breit fabrik halle"
+ ],
+ "structure-yellow-high": [
+  "Gelber Stützpfeiler hoch",
+  "bauteile",
+  "pfeiler säule stütze gelb hoch"
+ ],
+ "structure-yellow-medium": [
+  "Gelber Stützpfeiler mittel",
+  "bauteile",
+  "pfeiler säule stütze gelb mittel"
+ ],
+ "structure-yellow-short": [
+  "Gelber Stützpfeiler kurz",
+  "bauteile",
+  "pfeiler säule stütze gelb kurz"
+ ],
+ "structure-yellow-tall": [
+  "Gelber Stützpfeiler sehr hoch",
+  "bauteile",
+  "pfeiler säule stütze gelb hoch"
+ ],
+ "top": [
+  "Deckenplatte",
+  "bauteile",
+  "decke dach platte fabrik"
+ ],
+ "top-large": [
+  "Deckenplatte groß",
+  "bauteile",
+  "decke dach platte groß fabrik"
+ ],
+ "top-large-checkerboard": [
+  "Deckenplatte groß kariert",
+  "bauteile",
+  "decke dach platte groß kariert"
+ ],
+ "warning-orange": [
+  "Orange Warnlampe",
+  "gegenstaende",
+  "warnlampe licht leuchte orange signal"
+ ],
+ "warning-traffic": [
+  "Ampel-Warnlampe",
+  "gegenstaende",
+  "ampel warnlampe licht signal rot gelb grün"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+"astronaut_bee": ["Astronautin Biene", "figuren", "astronaut raumfahrt weltall anzug"],
+"astronaut_flamingo": ["Astronaut Flamingo", "figuren", "astronaut raumfahrt weltall anzug"],
+"astronaut_frog": ["Astronaut Frosch", "figuren", "astronaut raumfahrt weltall anzug"],
+"mech_bee": ["Laufroboter Biene", "figuren", "roboter mech weltall maschine"],
+"mech_frog": ["Laufroboter Frosch", "figuren", "roboter mech weltall maschine"],
+"mech_flamingo": ["Laufroboter Flamingo", "figuren", "roboter mech weltall maschine"],
+"mech_panda": ["Laufroboter Panda", "figuren", "roboter mech weltall maschine roter"],
+"alien_large": ["Großer Außerirdischer", "figuren", "alien monster weltall gegner"],
+"alien_flying": ["Schwebender Außerirdischer", "figuren", "alien monster weltall fliegen gegner"],
+"alien_small": ["Kleiner Außerirdischer", "figuren", "alien monster weltall fliegen gegner"]
+}

@@ -1,0 +1,197 @@
+{
+ "corridor": [
+  "Kerkergang",
+  "bauteile",
+  "kerker verlies burg stein gang flur"
+ ],
+ "corridor-corner": [
+  "Kerkergang Kurve",
+  "bauteile",
+  "kerker verlies burg stein gang kurve"
+ ],
+ "corridor-end": [
+  "Kerkergang Ende",
+  "bauteile",
+  "kerker verlies burg stein gang sackgasse ende"
+ ],
+ "corridor-intersection": [
+  "Kerkergang Kreuzung",
+  "bauteile",
+  "kerker verlies burg stein gang kreuzung"
+ ],
+ "corridor-junction": [
+  "Kerkergang Abzweigung",
+  "bauteile",
+  "kerker verlies burg stein gang abzweigung"
+ ],
+ "corridor-transition": [
+  "Kerkergang Übergang breit",
+  "bauteile",
+  "kerker verlies burg stein gang übergang breit"
+ ],
+ "corridor-wide": [
+  "Breiter Kerkergang",
+  "bauteile",
+  "kerker verlies burg stein gang breit flur"
+ ],
+ "corridor-wide-corner": [
+  "Breiter Kerkergang Kurve",
+  "bauteile",
+  "kerker verlies burg stein gang breit kurve"
+ ],
+ "corridor-wide-end": [
+  "Breiter Kerkergang Ende",
+  "bauteile",
+  "kerker verlies burg stein gang breit ende"
+ ],
+ "corridor-wide-intersection": [
+  "Breite Kerkerkreuzung",
+  "bauteile",
+  "kerker verlies burg stein gang breit kreuzung"
+ ],
+ "corridor-wide-junction": [
+  "Breiter Gang Abzweigung",
+  "bauteile",
+  "kerker verlies burg stein gang breit abzweigung"
+ ],
+ "gate": [
+  "Steinbogen",
+  "bauteile",
+  "kerker verlies burg stein bogen tor eingang"
+ ],
+ "gate-door": [
+  "Tor mit Holztür",
+  "bauteile",
+  "kerker verlies burg stein tor tür holz"
+ ],
+ "gate-door-window": [
+  "Tor mit Tür und Fenster",
+  "bauteile",
+  "kerker verlies burg stein tor tür fenster holz"
+ ],
+ "gate-metal-bars": [
+  "Tor mit Gitter",
+  "bauteile",
+  "kerker verlies burg stein tor gitter gefängnis"
+ ],
+ "room-corner": [
+  "Kerkerraum Ecke",
+  "bauteile",
+  "kerker verlies burg stein raum ecke zelle"
+ ],
+ "room-large": [
+  "Großer Kerkerraum",
+  "bauteile",
+  "kerker verlies burg stein raum saal groß"
+ ],
+ "room-large-variation": [
+  "Großer Kerkerraum eckig",
+  "bauteile",
+  "kerker verlies burg stein raum saal groß eckig"
+ ],
+ "room-small": [
+  "Kleiner Kerkerraum",
+  "bauteile",
+  "kerker verlies burg stein raum zelle klein"
+ ],
+ "room-small-variation": [
+  "Kleiner Kerkerraum eckig",
+  "bauteile",
+  "kerker verlies burg stein raum zelle klein eckig"
+ ],
+ "room-wide": [
+  "Langer Kerkerraum",
+  "bauteile",
+  "kerker verlies burg stein raum saal lang breit"
+ ],
+ "room-wide-variation": [
+  "Langer Kerkerraum eckig",
+  "bauteile",
+  "kerker verlies burg stein raum saal lang eckig"
+ ],
+ "stairs": [
+  "Kerkertreppe",
+  "bauteile",
+  "kerker verlies burg stein treppe stufen aufwärts"
+ ],
+ "stairs-wide": [
+  "Kerkertreppe breit",
+  "bauteile",
+  "kerker verlies burg stein treppe stufen breit"
+ ],
+ "template-corner": [
+  "Kerkerwand Kurve",
+  "bauteile",
+  "kerker verlies burg stein wand kurve rund"
+ ],
+ "template-detail": [
+  "Steinsäule",
+  "bauteile",
+  "kerker verlies burg stein säule pfeiler"
+ ],
+ "template-floor": [
+  "Kerkerboden",
+  "bauteile",
+  "kerker verlies burg stein boden platte fußboden"
+ ],
+ "template-floor-big": [
+  "Kerkerboden mit Säule",
+  "bauteile",
+  "kerker verlies burg stein boden platte säule"
+ ],
+ "template-floor-detail": [
+  "Kerkerboden mit Steinen",
+  "bauteile",
+  "kerker verlies burg stein boden platte steine"
+ ],
+ "template-floor-detail-a": [
+  "Kerkerboden mit Platte",
+  "bauteile",
+  "kerker verlies burg stein boden platte steine"
+ ],
+ "template-floor-layer": [
+  "Holzboden",
+  "bauteile",
+  "verlies holz boden bretter plattform"
+ ],
+ "template-floor-layer-hole": [
+  "Holzgerüst mit Loch",
+  "bauteile",
+  "verlies holz gerüst loch plattform"
+ ],
+ "template-floor-layer-raised": [
+  "Holzgerüst Plattform",
+  "bauteile",
+  "verlies holz gerüst plattform hoch"
+ ],
+ "template-wall": [
+  "Kerkerwand",
+  "bauteile",
+  "kerker verlies burg stein wand mauer"
+ ],
+ "template-wall-corner": [
+  "Steinpfosten",
+  "bauteile",
+  "kerker verlies burg stein pfosten pfeiler säule"
+ ],
+ "template-wall-detail-a": [
+  "Kerkerwand mit Stein",
+  "bauteile",
+  "kerker verlies burg stein wand mauer stein"
+ ],
+ "template-wall-half": [
+  "Kerkerwand halb",
+  "bauteile",
+  "kerker verlies burg stein wand halb niedrig"
+ ],
+ "template-wall-stairs": [
+  "Kerkerwand Dreieck",
+  "bauteile",
+  "kerker verlies burg stein wand dreieck treppe"
+ ],
+ "template-wall-top": [
+  "Kerkerwand glatt",
+  "bauteile",
+  "kerker verlies burg stein wand glatt mauer"
+ ]
+}

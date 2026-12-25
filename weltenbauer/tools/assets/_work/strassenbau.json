@@ -1,0 +1,6989 @@
+{
+ "pack": "strassenbau",
+ "items": [
+  {
+   "base": "bridge-high",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    4.5,
+    4.56,
+    6
+   ],
+   "min": [
+    -2.25,
+    0,
+    -3
+   ],
+   "bytes": 4560,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-high-corner",
+   "kind": "static",
+   "tri": 456,
+   "s": [
+    5.25,
+    4.56,
+    5.25
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.625
+   ],
+   "bytes": 12316,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-long-high",
+   "kind": "static",
+   "tri": 524,
+   "s": [
+    30,
+    4.56,
+    4.5
+   ],
+   "min": [
+    -15,
+    0,
+    -2.25
+   ],
+   "bytes": 15804,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-long-high-railing",
+   "kind": "static",
+   "tri": 932,
+   "s": [
+    30,
+    5.53,
+    4.5
+   ],
+   "min": [
+    -15,
+    0.001,
+    -2.25
+   ],
+   "bytes": 29796,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-long-low",
+   "kind": "static",
+   "tri": 524,
+   "s": [
+    30,
+    2.52,
+    4.5
+   ],
+   "min": [
+    -15,
+    0,
+    -2.25
+   ],
+   "bytes": 15800,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-long-low-railing",
+   "kind": "static",
+   "tri": 796,
+   "s": [
+    30,
+    3.49,
+    4.5
+   ],
+   "min": [
+    -15,
+    0.001,
+    -2.25
+   ],
+   "bytes": 25392,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-low",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    4.5,
+    2.52,
+    6
+   ],
+   "min": [
+    -2.25,
+    0,
+    -3
+   ],
+   "bytes": 4556,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-low-corner",
+   "kind": "static",
+   "tri": 456,
+   "s": [
+    5.25,
+    2.52,
+    5.25
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.625
+   ],
+   "bytes": 12316,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "bridge-short-railing",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    2.23,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 6644,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "corners",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4604,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-bump",
+   "kind": "static",
+   "tri": 116,
+   "s": [
+    6,
+    1.41,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4616,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-bump-down",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3948,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-corner",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4308,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-corner-wide",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4564,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-crossing",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5996,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-end",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4300,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-hill",
+   "kind": "static",
+   "tri": 110,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4740,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-junction",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5276,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "dirt-path-straight",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4556,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    1.26,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3572,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-bridge-bridge-block",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    4.5,
+    3.46,
+    6
+   ],
+   "min": [
+    -2.25,
+    0,
+    -3
+   ],
+   "bytes": 3808,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-bridge-bridge-overhang",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    4.5,
+    3.46,
+    6
+   ],
+   "min": [
+    -2.25,
+    0,
+    -3
+   ],
+   "bytes": 6060,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-bridge-bridge-overhang-large",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    4.5,
+    3.46,
+    6
+   ],
+   "min": [
+    -2.25,
+    0,
+    -3
+   ],
+   "bytes": 5840,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-bridge-walls",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    2.52,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-bridge-walls-transition",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    2.52,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3948,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-bump",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    6,
+    1.5,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 4556,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-corner",
+   "kind": "static",
+   "tri": 424,
+   "s": [
+    5.25,
+    1.26,
+    5.25
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.625
+   ],
+   "bytes": 11352,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-corner-inner-round",
+   "kind": "static",
+   "tri": 244,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7480,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-corner-inner-square",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4088,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-corner-large",
+   "kind": "static",
+   "tri": 488,
+   "s": [
+    11.25,
+    1.26,
+    11.25
+   ],
+   "min": [
+    -5.625,
+    0,
+    -5.625
+   ],
+   "bytes": 12816,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-corner-large-open",
+   "kind": "static",
+   "tri": 276,
+   "s": [
+    11.25,
+    1.26,
+    11.25
+   ],
+   "min": [
+    -6,
+    0,
+    -5.25
+   ],
+   "bytes": 8200,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-crossing",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7920,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-end",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    5.25,
+    1.26,
+    4.5
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.25
+   ],
+   "bytes": 3356,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-end-round",
+   "kind": "static",
+   "tri": 240,
+   "s": [
+    5.25,
+    1.26,
+    4.5
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.25
+   ],
+   "bytes": 7024,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-hill",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3764,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-hill-low",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    2.36,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3600,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-hill-low-open",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    2.36,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3616,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-hill-open",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3604,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-hill-variant-a",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 4100,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-hill-variant-b",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3860,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-hill-variant-c",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 5060,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-junction",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    5.25,
+    1.26,
+    6
+   ],
+   "min": [
+    -2.625,
+    0,
+    -3
+   ],
+   "bytes": 5760,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-junction-small",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    6,
+    1.26,
+    5.25
+   ],
+   "min": [
+    -3,
+    0,
+    -2.625
+   ],
+   "bytes": 5776,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-low",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3584,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-low-bridge",
+   "kind": "static",
+   "tri": 204,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7524,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-low-corner",
+   "kind": "static",
+   "tri": 424,
+   "s": [
+    5.25,
+    3.46,
+    5.25
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.625
+   ],
+   "bytes": 11368,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-low-hill",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3424,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-low-transition",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5188,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-open-corner",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    5.25,
+    1.26,
+    5.25
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.625
+   ],
+   "bytes": 3292,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-open-corner-round",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    5.25,
+    1.2,
+    5.25
+   ],
+   "min": [
+    -2.25,
+    0,
+    -3
+   ],
+   "bytes": 5504,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-open-junction",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5356,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-open-side",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    5.25,
+    1.26,
+    6
+   ],
+   "min": [
+    -2.625,
+    0,
+    -3
+   ],
+   "bytes": 3184,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-overhang",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3600,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-overhang-open",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    2.2,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 3856,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-overhang-walls",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    3.46,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 4404,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-parking-crossing",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7240,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-parking-junction",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    1.26,
+    5.25
+   ],
+   "min": [
+    -3,
+    0,
+    -2.625
+   ],
+   "bytes": 5432,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-pedestrian",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.26,
+    4.5
+   ],
+   "min": [
+    -3,
+    0,
+    -2.25
+   ],
+   "bytes": 5012,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-roundabout",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    5.15,
+    1.26,
+    6
+   ],
+   "min": [
+    -2.576,
+    0,
+    -3
+   ],
+   "bytes": 6904,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-roundabout-assembled",
+   "kind": "static",
+   "tri": 1600,
+   "s": [
+    18,
+    1.26,
+    18
+   ],
+   "min": [
+    -9,
+    0,
+    -9
+   ],
+   "bytes": 45948,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-roundabout-corner",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    4.5,
+    1.26,
+    4.5
+   ],
+   "min": [
+    -2.252,
+    0,
+    -2.252
+   ],
+   "bytes": 4668,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-roundabout-exit",
+   "kind": "static",
+   "tri": 256,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8372,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    1.26,
+    3.75
+   ],
+   "min": [
+    -3,
+    0,
+    -1.875
+   ],
+   "bytes": 3588,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small-corner",
+   "kind": "static",
+   "tri": 424,
+   "s": [
+    4.88,
+    1.26,
+    4.88
+   ],
+   "min": [
+    -2.437,
+    0,
+    -2.437
+   ],
+   "bytes": 11408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small-crossing",
+   "kind": "static",
+   "tri": 216,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7940,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small-end",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    4.88,
+    1.26,
+    3.75
+   ],
+   "min": [
+    -2.438,
+    0,
+    -1.875
+   ],
+   "bytes": 3376,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small-end-round",
+   "kind": "static",
+   "tri": 240,
+   "s": [
+    4.88,
+    1.26,
+    3.75
+   ],
+   "min": [
+    -2.438,
+    0,
+    -1.875
+   ],
+   "bytes": 7012,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small-junction",
+   "kind": "static",
+   "tri": 348,
+   "s": [
+    6,
+    1.26,
+    4.88
+   ],
+   "min": [
+    -3,
+    0,
+    -2.437
+   ],
+   "bytes": 10140,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small-split",
+   "kind": "static",
+   "tri": 688,
+   "s": [
+    4.88,
+    1.26,
+    6
+   ],
+   "min": [
+    -2.437,
+    0,
+    -3
+   ],
+   "bytes": 17612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-small-split-straight",
+   "kind": "static",
+   "tri": 644,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 17120,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-transition",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3956,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-wall-corner",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    5.25,
+    3.46,
+    5.25
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.625
+   ],
+   "bytes": 3292,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-wall-corner-inner",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4084,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-wall-corner-inner-round",
+   "kind": "static",
+   "tri": 244,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7496,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-wall-corner-round",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    5.25,
+    3.46,
+    5.25
+   ],
+   "min": [
+    -2.625,
+    0,
+    -2.625
+   ],
+   "bytes": 6704,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-wall-side",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    6,
+    3.46,
+    5.25
+   ],
+   "min": [
+    -3,
+    0,
+    -2.625
+   ],
+   "bytes": 3188,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "empty-road-wall-transition",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    6,
+    3.46,
+    5.25
+   ],
+   "min": [
+    -3,
+    0,
+    -2.625
+   ],
+   "bytes": 3204,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass",
+   "kind": "static",
+   "tri": 144,
+   "s": [
+    2.18,
+    1.32,
+    2.28
+   ],
+   "min": [
+    -1.089,
+    0,
+    -1.142
+   ],
+   "bytes": 4680,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3700,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-bridge",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8092,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-bridge-hill",
+   "kind": "static",
+   "tri": 284,
+   "s": [
+    6,
+    1.95,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 9496,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-corner",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7596,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-crossing",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 13044,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-end",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-end-round",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-hill",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3720,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-junction",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8388,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-junction-corner",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4900,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-junction-corners",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7628,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-low",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3716,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-low-bridge",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7628,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-low-corner",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-low-transition",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3748,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-split",
+   "kind": "static",
+   "tri": 360,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10380,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-river-water",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7464,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5140,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-bridge-walls",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    2.52,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5180,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-bridge-walls-transition",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    2.52,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5516,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-bump",
+   "kind": "static",
+   "tri": 156,
+   "s": [
+    6,
+    1.5,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6196,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-corner",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 12908,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-corner-inner-round",
+   "kind": "static",
+   "tri": 260,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8024,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-corner-inner-square",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4632,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-corner-large",
+   "kind": "static",
+   "tri": 536,
+   "s": [
+    12,
+    1.26,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 14336,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-corner-large-open",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    12,
+    1.26,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 9204,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-crossing",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10096,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-end",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4608,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-end-round",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8244,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-hill",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-hill-low",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    2.36,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5168,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-hill-low-open",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    2.36,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5184,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-hill-open",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5172,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-hill-variant-a",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5668,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-hill-variant-b",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5428,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-hill-variant-c",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7108,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-junction",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7632,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-junction-small",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7652,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-low",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5152,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-low-bridge",
+   "kind": "static",
+   "tri": 288,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10024,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-low-corner",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 12924,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-low-hill",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4992,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-low-transition",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5188,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-open-corner",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4304,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-open-corner-round",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    6,
+    1.2,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6508,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-open-junction",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6444,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-open-side",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3968,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-overhang",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5168,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-overhang-open",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    2.2,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5424,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-overhang-walls",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6404,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-parking-crossing",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 9416,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-parking-junction",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7304,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-pedestrian",
+   "kind": "static",
+   "tri": 184,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6584,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-roundabout",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7992,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-roundabout-assembled",
+   "kind": "static",
+   "tri": 1944,
+   "s": [
+    18,
+    1.26,
+    18
+   ],
+   "min": [
+    -9,
+    0,
+    -9
+   ],
+   "bytes": 55692,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-roundabout-corner",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5640,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-roundabout-exit",
+   "kind": "static",
+   "tri": 296,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 9764,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small-corner",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 12928,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small-crossing",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10116,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small-end",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4624,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small-end-round",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8260,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small-junction",
+   "kind": "static",
+   "tri": 404,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 12012,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small-split",
+   "kind": "static",
+   "tri": 744,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 19484,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-small-split-straight",
+   "kind": "static",
+   "tri": 712,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 19384,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-transition",
+   "kind": "static",
+   "tri": 128,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5476,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-wall-corner",
+   "kind": "static",
+   "tri": 92,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4304,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-wall-corner-inner",
+   "kind": "static",
+   "tri": 100,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4628,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-wall-corner-inner-round",
+   "kind": "static",
+   "tri": 260,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8040,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-wall-corner-round",
+   "kind": "static",
+   "tri": 252,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7716,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-wall-corner-smooth",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4904,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-wall-side",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3972,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-road-wall-transition",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3988,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-water-corner",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4876,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-water-side",
+   "kind": "static",
+   "tri": 48,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2928,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-waterfall",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2624,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "grass-waterfall-edge",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5600,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5280,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-bridge",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10360,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-bridge-hill",
+   "kind": "static",
+   "tri": 380,
+   "s": [
+    6,
+    1.95,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 12384,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-corner",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 13048,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-crossing",
+   "kind": "static",
+   "tri": 920,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 23940,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-end",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4684,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-end-round",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 8320,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-hill",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4816,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-junction",
+   "kind": "static",
+   "tri": 520,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 14624,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-junction-corner",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7632,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-junction-corners",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 13080,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-low",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5292,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-low-bridge",
+   "kind": "static",
+   "tri": 288,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10164,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-low-corner",
+   "kind": "static",
+   "tri": 472,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 13064,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-low-transition",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5328,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-split",
+   "kind": "static",
+   "tri": 712,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 18968,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-river-water",
+   "kind": "static",
+   "tri": 488,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 13268,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3580,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-bridge-bridge-block",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3820,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-bridge-bridge-overhang",
+   "kind": "static",
+   "tri": 176,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-bridge-bridge-overhang-large",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5848,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-bridge-walls",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    2.52,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3620,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-bridge-walls-transition",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    2.52,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3960,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-bump",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    6,
+    1.5,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4616,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-corner",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7476,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-corner-inner-round",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5308,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-corner-inner-square",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3616,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-corner-large",
+   "kind": "static",
+   "tri": 272,
+   "s": [
+    12,
+    1.26,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 7956,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-corner-large-open",
+   "kind": "static",
+   "tri": 180,
+   "s": [
+    12,
+    1.26,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 6140,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-crossing",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6008,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-end",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3352,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-end-round",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5180,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-hill",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3596,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-hill-low",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    2.36,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3608,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-hill-low-open",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    2.36,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3624,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-hill-open",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-hill-variant-a",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4108,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-hill-variant-b",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3868,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-hill-variant-c",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-junction",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4808,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-junction-small",
+   "kind": "static",
+   "tri": 112,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4824,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-low",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3596,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-low-bridge",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6064,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-low-corner",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7488,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-low-hill",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3432,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-low-transition",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3628,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-open-corner",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-open-corner-round",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5004,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-open-junction",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-open-side",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3196,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-overhang",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3608,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-overhang-open",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    2.2,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3864,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-overhang-walls",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4412,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-parking",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4564,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-parking-crossing",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5328,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-parking-junction",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4480,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-parking-smooth",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5032,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-parkings",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5528,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-parkings-smooth",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6448,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-pedestrian",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5020,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-roundabout",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5020,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-roundabout-assembled",
+   "kind": "static",
+   "tri": 1112,
+   "s": [
+    18,
+    1.26,
+    18
+   ],
+   "min": [
+    -9,
+    0,
+    -9
+   ],
+   "bytes": 32936,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-roundabout-corner",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4340,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-roundabout-exit",
+   "kind": "static",
+   "tri": 168,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6064,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3600,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small-corner",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7492,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small-crossing",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6024,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small-end",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3372,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small-end-round",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5196,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small-junction",
+   "kind": "static",
+   "tri": 224,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small-split",
+   "kind": "static",
+   "tri": 392,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10916,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-small-split-straight",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 10848,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-transition",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-wall-corner",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3292,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-wall-corner-inner",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-wall-corner-inner-round",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5328,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-wall-corner-round",
+   "kind": "static",
+   "tri": 140,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5004,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-wall-corner-smooth",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3600,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-wall-side",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3196,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-road-wall-transition",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3216,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-water-corner",
+   "kind": "static",
+   "tri": 248,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7608,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-water-side",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3728,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-waterfall",
+   "kind": "static",
+   "tri": 56,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3116,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pavement-waterfall-edge",
+   "kind": "static",
+   "tri": 208,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7180,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pillar-long",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    2.4,
+    6.3,
+    2.4
+   ],
+   "min": [
+    -1.2,
+    0,
+    -1.2
+   ],
+   "bytes": 4044,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "pillar-short",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    2.4,
+    3.3,
+    2.4
+   ],
+   "min": [
+    -1.2,
+    0,
+    -1.2
+   ],
+   "bytes": 4048,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-bend",
+   "kind": "static",
+   "tri": 504,
+   "s": [
+    12,
+    1.26,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 13204,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-corner",
+   "kind": "static",
+   "tri": 440,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 11804,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-corners",
+   "kind": "static",
+   "tri": 856,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 21472,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-crossing",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 9824,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-end",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4044,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-hill",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4052,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-junction",
+   "kind": "static",
+   "tri": 448,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 12624,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-junctions",
+   "kind": "static",
+   "tri": 792,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 20196,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-junctions-straight",
+   "kind": "static",
+   "tri": 824,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 21824,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-road",
+   "kind": "static",
+   "tri": 136,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5488,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-road-center",
+   "kind": "static",
+   "tri": 108,
+   "s": [
+    6,
+    1.2,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4828,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-road-crossing",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7436,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-road-offset",
+   "kind": "static",
+   "tri": 120,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5092,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-road-side",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6048,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-straight",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4060,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rail-straight-junction",
+   "kind": "static",
+   "tri": 720,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 19212,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rocks",
+   "kind": "static",
+   "tri": 880,
+   "s": [
+    5.47,
+    3.1,
+    5.27
+   ],
+   "min": [
+    -2.608,
+    0,
+    -2.542
+   ],
+   "bytes": 18096,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rocks-grey",
+   "kind": "static",
+   "tri": 880,
+   "s": [
+    5.45,
+    3.1,
+    5.29
+   ],
+   "min": [
+    -2.606,
+    0,
+    -2.546
+   ],
+   "bytes": 18108,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rocks-grey-large",
+   "kind": "static",
+   "tri": 1056,
+   "s": [
+    9.95,
+    5.96,
+    9.21
+   ],
+   "min": [
+    -5.089,
+    0,
+    -4.486
+   ],
+   "bytes": 21488,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "rocks-large",
+   "kind": "static",
+   "tri": 1056,
+   "s": [
+    10.08,
+    5.96,
+    9.04
+   ],
+   "min": [
+    -5.117,
+    0,
+    -4.357
+   ],
+   "bytes": 21472,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2132,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-block",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-corner-a",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-corner-b",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-corner-c",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-corners",
+   "kind": "static",
+   "tri": 152,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6004,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-hill",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2152,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-hill-round-corner",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3892,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-hill-round-corner-flat",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3240,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-round-corner",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3876,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-grass-round-corner-block",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3896,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-road",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    6,
+    1.2,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2744,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2132,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-block",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2152,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-corner-a",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2224,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-corner-b",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2224,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-corner-c",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2224,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-hill",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    3.46,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2148,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-hill-round-corner",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3888,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-hill-round-corner-flat",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-round-corner",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3872,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "terrain-sand-round-corner-block",
+   "kind": "static",
+   "tri": 104,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3892,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree",
+   "kind": "static",
+   "tri": 164,
+   "s": [
+    2.4,
+    4.2,
+    2.4
+   ],
+   "min": [
+    -1.2,
+    0,
+    -1.2
+   ],
+   "bytes": 4288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-forest",
+   "kind": "static",
+   "tri": 2448,
+   "s": [
+    8.28,
+    7.2,
+    9.28
+   ],
+   "min": [
+    -4.142,
+    0,
+    -4.638
+   ],
+   "bytes": 45712,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-forest-pine",
+   "kind": "static",
+   "tri": 3388,
+   "s": [
+    9.52,
+    7.55,
+    10.08
+   ],
+   "min": [
+    -4.759,
+    0,
+    -5.033
+   ],
+   "bytes": 63908,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-pine",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    2.64,
+    5.33,
+    2.64
+   ],
+   "min": [
+    -1.32,
+    0,
+    -1.32
+   ],
+   "bytes": 6956,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-pine-tall",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    2.9,
+    7.55,
+    2.9
+   ],
+   "min": [
+    -1.452,
+    0,
+    -1.452
+   ],
+   "bytes": 6976,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tree-tall",
+   "kind": "static",
+   "tri": 404,
+   "s": [
+    2.88,
+    7.2,
+    2.88
+   ],
+   "min": [
+    -1.44,
+    0,
+    -1.44
+   ],
+   "bytes": 8304,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    4.4,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3608,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-assembled-a",
+   "kind": "static",
+   "tri": 864,
+   "s": [
+    30,
+    3.3,
+    6
+   ],
+   "min": [
+    -30,
+    0,
+    0.001
+   ],
+   "bytes": 21156,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-assembled-b",
+   "kind": "static",
+   "tri": 776,
+   "s": [
+    30,
+    3.3,
+    6
+   ],
+   "min": [
+    -30,
+    0,
+    0.001
+   ],
+   "bytes": 19700,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-corner",
+   "kind": "static",
+   "tri": 260,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 7592,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-low",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3620,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-open",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5640,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-opening",
+   "kind": "static",
+   "tri": 96,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4112,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-opening-walls-a",
+   "kind": "static",
+   "tri": 72,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3608,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-opening-walls-b",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4088,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-round",
+   "kind": "static",
+   "tri": 220,
+   "s": [
+    6,
+    3.3,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6772,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "tunnel-transition",
+   "kind": "static",
+   "tri": 80,
+   "s": [
+    6,
+    4.4,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3640,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water",
+   "kind": "static",
+   "tri": 24,
+   "s": [
+    6,
+    0.91,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 2112,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-corner",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6388,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-corner-large",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    12,
+    1.1,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 6408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-corner-outer",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 6408,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-corner-outer-large",
+   "kind": "static",
+   "tri": 196,
+   "s": [
+    12,
+    1.1,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 6424,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-side",
+   "kind": "static",
+   "tri": 64,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3476,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-side-bank",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4812,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-side-pier",
+   "kind": "static",
+   "tri": 556,
+   "s": [
+    6,
+    1.69,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 13748,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-transition",
+   "kind": "static",
+   "tri": 60,
+   "s": [
+    6,
+    1.1,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 3344,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-corner",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 9124,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-corner-large",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    12,
+    1.26,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 9144,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-corner-outer",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 9144,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-corner-outer-large",
+   "kind": "static",
+   "tri": 308,
+   "s": [
+    12,
+    1.26,
+    12
+   ],
+   "min": [
+    -6,
+    0,
+    -6
+   ],
+   "bytes": 9160,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-side",
+   "kind": "static",
+   "tri": 88,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4276,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-side-bank",
+   "kind": "static",
+   "tri": 148,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 5612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-side-pier",
+   "kind": "static",
+   "tri": 548,
+   "s": [
+    6,
+    1.69,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 13844,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "water-coast-wall-transition",
+   "kind": "static",
+   "tri": 84,
+   "s": [
+    6,
+    1.26,
+    6
+   ],
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "bytes": 4144,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 6,
+   "dir": "Models/GLB format",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/strassenbau/colormap.webp",
+   "bytes": 1808,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

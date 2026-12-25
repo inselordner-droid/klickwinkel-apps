@@ -1,0 +1,164 @@
+{
+ "pack": "dinos",
+ "items": [
+  {
+   "base": "trex",
+   "kind": "tier",
+   "tri": 1820,
+   "s": [
+    2.64,
+    5,
+    9.99
+   ],
+   "min": [
+    -1.321,
+    0,
+    -4.996
+   ],
+   "bytes": 180856,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+   ],
+   "scale": 0.3319
+  },
+  {
+   "base": "velociraptor",
+   "kind": "tier",
+   "tri": 1248,
+   "s": [
+    0.78,
+    1.8,
+    3.74
+   ],
+   "min": [
+    -0.388,
+    0,
+    -1.872
+   ],
+   "bytes": 152584,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+   ],
+   "scale": 0.2944
+  },
+  {
+   "base": "triceratops",
+   "kind": "tier",
+   "tri": 1334,
+   "s": [
+    1.98,
+    3,
+    7.09
+   ],
+   "min": [
+    -0.989,
+    0,
+    -3.547
+   ],
+   "bytes": 162940,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+   ],
+   "scale": 0.3381
+  },
+  {
+   "base": "stegosaurus",
+   "kind": "tier",
+   "tri": 2290,
+   "s": [
+    1.76,
+    3.6,
+    7.86
+   ],
+   "min": [
+    -0.879,
+    0,
+    -3.931
+   ],
+   "bytes": 222704,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+   ],
+   "scale": 0.3427
+  },
+  {
+   "base": "apatosaurus",
+   "kind": "tier",
+   "tri": 1442,
+   "s": [
+    3.05,
+    6,
+    25.86
+   ],
+   "min": [
+    -1.523,
+    0,
+    -12.93
+   ],
+   "bytes": 174192,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+   ],
+   "scale": 0.5317
+  },
+  {
+   "base": "parasaurolophus",
+   "kind": "tier",
+   "tri": 1414,
+   "s": [
+    1.36,
+    4,
+    8.19
+   ],
+   "min": [
+    -0.68,
+    0,
+    -4.095
+   ],
+   "bytes": 162304,
+   "texNames": [],
+   "anim": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+   ],
+   "scale": 0.6949
+  }
+ ],
+ "textures": {},
+ "log": [],
+ "errors": []
+}

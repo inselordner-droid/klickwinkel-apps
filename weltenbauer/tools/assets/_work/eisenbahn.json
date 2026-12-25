@@ -1,0 +1,2281 @@
+{
+ "pack": "eisenbahn",
+ "items": [
+  {
+   "base": "railroad-corner-large",
+   "kind": "static",
+   "tri": 568,
+   "s": [
+    11.22,
+    0.25,
+    11.22
+   ],
+   "min": [
+    -10,
+    0,
+    0
+   ],
+   "bytes": 16140,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-corner-large-ramp",
+   "kind": "static",
+   "tri": 568,
+   "s": [
+    11.22,
+    2.75,
+    11.22
+   ],
+   "min": [
+    -10,
+    0,
+    0
+   ],
+   "bytes": 16152,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-corner-small",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    6.23,
+    0.25,
+    6.23
+   ],
+   "min": [
+    -5,
+    0,
+    0
+   ],
+   "bytes": 11340,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-corner-small-ramp",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    6.23,
+    2.78,
+    6.22
+   ],
+   "min": [
+    -5,
+    0,
+    0
+   ],
+   "bytes": 11360,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-curve",
+   "kind": "static",
+   "tri": 452,
+   "s": [
+    7.46,
+    0.25,
+    10
+   ],
+   "min": [
+    -6.23,
+    0,
+    0
+   ],
+   "bytes": 13468,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-corner-large",
+   "kind": "static",
+   "tri": 568,
+   "s": [
+    11.22,
+    0.25,
+    11.2
+   ],
+   "min": [
+    -10,
+    0,
+    0
+   ],
+   "bytes": 17056,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-corner-large-ramp",
+   "kind": "static",
+   "tri": 568,
+   "s": [
+    11.2,
+    2.76,
+    11.22
+   ],
+   "min": [
+    -10,
+    0,
+    0
+   ],
+   "bytes": 17072,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-corner-small",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    6.23,
+    0.25,
+    6.26
+   ],
+   "min": [
+    -5,
+    0,
+    -0.026
+   ],
+   "bytes": 11880,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-corner-small-ramp",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    6.23,
+    2.77,
+    6.23
+   ],
+   "min": [
+    -5,
+    0,
+    0
+   ],
+   "bytes": 11892,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-curve",
+   "kind": "static",
+   "tri": 452,
+   "s": [
+    7.42,
+    0.25,
+    10
+   ],
+   "min": [
+    -6.218,
+    0,
+    0
+   ],
+   "bytes": 14068,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.57,
+    0.25,
+    10
+   ],
+   "min": [
+    -1.285,
+    0,
+    0
+   ],
+   "bytes": 11904,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-bend",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.57,
+    5.02,
+    5.02
+   ],
+   "min": [
+    -1.284,
+    0,
+    0
+   ],
+   "bytes": 11888,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-bend-large",
+   "kind": "static",
+   "tri": 568,
+   "s": [
+    2.56,
+    10,
+    10
+   ],
+   "min": [
+    -1.283,
+    0,
+    0
+   ],
+   "bytes": 17084,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-bump-down",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.57,
+    1.51,
+    10
+   ],
+   "min": [
+    -1.285,
+    0,
+    0
+   ],
+   "bytes": 12880,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-bump-up",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.57,
+    1.5,
+    10
+   ],
+   "min": [
+    -1.283,
+    0,
+    0
+   ],
+   "bytes": 12872,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-hill-beginning",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.56,
+    2.68,
+    10
+   ],
+   "min": [
+    -1.283,
+    0,
+    0
+   ],
+   "bytes": 12920,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-hill-complete",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.56,
+    2.75,
+    10
+   ],
+   "min": [
+    -1.279,
+    0,
+    0
+   ],
+   "bytes": 12892,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-hill-complete-half",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.57,
+    1.5,
+    10
+   ],
+   "min": [
+    -1.283,
+    0,
+    0
+   ],
+   "bytes": 12904,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-hill-end",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.57,
+    2.75,
+    10.18
+   ],
+   "min": [
+    -1.285,
+    0,
+    -0.177
+   ],
+   "bytes": 12864,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-skew-left",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.56,
+    1.82,
+    10
+   ],
+   "min": [
+    -1.276,
+    0,
+    0
+   ],
+   "bytes": 12020,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-skew-left-side",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.56,
+    2.5,
+    10
+   ],
+   "min": [
+    -1.268,
+    0,
+    0
+   ],
+   "bytes": 12020,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-skew-right",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.57,
+    1.81,
+    10
+   ],
+   "min": [
+    -1.288,
+    0,
+    0
+   ],
+   "bytes": 12020,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-damaged-straight-skew-right-side",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.53,
+    2.54,
+    10
+   ],
+   "min": [
+    -1.277,
+    0,
+    0
+   ],
+   "bytes": 12020,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-corner-large",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    10.88,
+    0.25,
+    10.88
+   ],
+   "min": [
+    -10,
+    0,
+    0
+   ],
+   "bytes": 7512,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-corner-large-ramp",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    10.88,
+    2.75,
+    10.88
+   ],
+   "min": [
+    -10,
+    0,
+    0
+   ],
+   "bytes": 7528,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-corner-small",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    5.88,
+    0.25,
+    5.88
+   ],
+   "min": [
+    -5,
+    0,
+    0
+   ],
+   "bytes": 4872,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-corner-small-ramp",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    5.88,
+    2.75,
+    5.88
+   ],
+   "min": [
+    -5,
+    0,
+    0
+   ],
+   "bytes": 4888,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-curve",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    6.75,
+    0.25,
+    10
+   ],
+   "min": [
+    -5.875,
+    0,
+    0
+   ],
+   "bytes": 5904,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.75,
+    0.25,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 4964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-bend",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.75,
+    5,
+    5
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 4884,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-bend-large",
+   "kind": "static",
+   "tri": 280,
+   "s": [
+    1.75,
+    10,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 7536,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-bump-down",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    1.75,
+    1.5,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 5748,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-bump-up",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    1.75,
+    1.5,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 5740,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-hill-beginning",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    1.75,
+    2.68,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 5784,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-hill-complete",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    1.75,
+    2.75,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 5760,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-hill-complete-half",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    1.75,
+    1.5,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 5760,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-hill-end",
+   "kind": "static",
+   "tri": 200,
+   "s": [
+    1.75,
+    2.75,
+    10.18
+   ],
+   "min": [
+    -0.875,
+    0,
+    -0.177
+   ],
+   "bytes": 5736,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-skew-left",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.78,
+    1.41,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 5076,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-skew-left-side",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.78,
+    1.78,
+    10
+   ],
+   "min": [
+    -0.875,
+    0,
+    0
+   ],
+   "bytes": 5076,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-skew-right",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.78,
+    1.41,
+    10
+   ],
+   "min": [
+    -0.91,
+    0,
+    0
+   ],
+   "bytes": 5080,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-rail-straight-skew-right-side",
+   "kind": "static",
+   "tri": 160,
+   "s": [
+    1.78,
+    1.78,
+    10
+   ],
+   "min": [
+    -0.909,
+    0,
+    0
+   ],
+   "bytes": 5080,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.5,
+    0.25,
+    10
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 11432,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-bend",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.5,
+    5,
+    5
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 11352,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-bend-large",
+   "kind": "static",
+   "tri": 568,
+   "s": [
+    2.5,
+    10,
+    10
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 16164,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-bump-down",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.5,
+    1.5,
+    10
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 12216,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-bump-up",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.5,
+    1.5,
+    10
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 12208,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-hill-beginning",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.5,
+    2.68,
+    10
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 12252,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-hill-complete",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.5,
+    2.75,
+    10
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 12228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-hill-complete-half",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.5,
+    1.5,
+    10
+   ],
+   "min": [
+    -1.25,
+    0,
+    0
+   ],
+   "bytes": 12228,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-hill-end",
+   "kind": "static",
+   "tri": 416,
+   "s": [
+    2.5,
+    2.75,
+    10.18
+   ],
+   "min": [
+    -1.25,
+    0,
+    -0.177
+   ],
+   "bytes": 12200,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-skew-left",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.5,
+    1.78,
+    10
+   ],
+   "min": [
+    -1.249,
+    0,
+    0
+   ],
+   "bytes": 11548,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-skew-left-side",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.49,
+    2.49,
+    10
+   ],
+   "min": [
+    -1.234,
+    0,
+    0
+   ],
+   "bytes": 11544,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-skew-right",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.5,
+    1.78,
+    10
+   ],
+   "min": [
+    -1.254,
+    0,
+    0
+   ],
+   "bytes": 11552,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "railroad-straight-skew-right-side",
+   "kind": "static",
+   "tri": 376,
+   "s": [
+    2.49,
+    2.49,
+    10
+   ],
+   "min": [
+    -1.254,
+    0,
+    0
+   ],
+   "bytes": 11548,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "spline-segment",
+   "kind": "static",
+   "tri": 36,
+   "s": [
+    2.5,
+    0.19,
+    0.63
+   ],
+   "min": [
+    -1.25,
+    0,
+    -0.313
+   ],
+   "bytes": 2304,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "spline-track",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    1.75,
+    0.25,
+    2.5
+   ],
+   "min": [
+    -0.875,
+    0,
+    -1.25
+   ],
+   "bytes": 2288,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "spline-track-damaged",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    1.75,
+    0.25,
+    2.5
+   ],
+   "min": [
+    -0.875,
+    0,
+    -1.25
+   ],
+   "bytes": 2376,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "track",
+   "kind": "static",
+   "tri": 76,
+   "s": [
+    2.5,
+    0.38,
+    2.5
+   ],
+   "min": [
+    -1.25,
+    0,
+    -1.25
+   ],
+   "bytes": 3448,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "track-detailed",
+   "kind": "static",
+   "tri": 124,
+   "s": [
+    2.5,
+    0.38,
+    2.5
+   ],
+   "min": [
+    -1.25,
+    0,
+    -1.25
+   ],
+   "bytes": 5108,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "track-single",
+   "kind": "static",
+   "tri": 52,
+   "s": [
+    2.5,
+    0.38,
+    2.5
+   ],
+   "min": [
+    -1.25,
+    0,
+    -1.25
+   ],
+   "bytes": 2684,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "track-single-detailed",
+   "kind": "static",
+   "tri": 68,
+   "s": [
+    2.5,
+    0.38,
+    2.5
+   ],
+   "min": [
+    -1.25,
+    0,
+    -1.25
+   ],
+   "bytes": 3256,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "train-carriage-box",
+   "kind": "static",
+   "tri": 760,
+   "s": [
+    3,
+    3.24,
+    6.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -3.375
+   ],
+   "bytes": 21892,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-coal",
+   "kind": "static",
+   "tri": 868,
+   "s": [
+    3,
+    4.11,
+    6.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -3.375
+   ],
+   "bytes": 24464,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-container-blue",
+   "kind": "static",
+   "tri": 926,
+   "s": [
+    2.5,
+    3.4,
+    6.75
+   ],
+   "min": [
+    -1.25,
+    0,
+    -3.375
+   ],
+   "bytes": 27328,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-container-green",
+   "kind": "static",
+   "tri": 926,
+   "s": [
+    2.5,
+    3.4,
+    6.75
+   ],
+   "min": [
+    -1.25,
+    0,
+    -3.375
+   ],
+   "bytes": 27336,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-container-red",
+   "kind": "static",
+   "tri": 926,
+   "s": [
+    2.5,
+    3.4,
+    6.75
+   ],
+   "min": [
+    -1.25,
+    0,
+    -3.375
+   ],
+   "bytes": 27328,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-dirt",
+   "kind": "static",
+   "tri": 868,
+   "s": [
+    3,
+    4.11,
+    6.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -3.375
+   ],
+   "bytes": 24464,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-flatbed",
+   "kind": "static",
+   "tri": 754,
+   "s": [
+    2.75,
+    2.9,
+    6.75
+   ],
+   "min": [
+    -1.375,
+    0,
+    -3.375
+   ],
+   "bytes": 22284,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-flatbed-wood",
+   "kind": "static",
+   "tri": 778,
+   "s": [
+    2.75,
+    2.9,
+    6.75
+   ],
+   "min": [
+    -1.375,
+    0,
+    -3.375
+   ],
+   "bytes": 23236,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-lumber",
+   "kind": "static",
+   "tri": 854,
+   "s": [
+    2.75,
+    2.9,
+    6.75
+   ],
+   "min": [
+    -1.375,
+    0,
+    -3.375
+   ],
+   "bytes": 24820,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-tank",
+   "kind": "static",
+   "tri": 830,
+   "s": [
+    3.46,
+    4.38,
+    6.75
+   ],
+   "min": [
+    -1.733,
+    0,
+    -3.375
+   ],
+   "bytes": 23772,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-tank-large",
+   "kind": "static",
+   "tri": 830,
+   "s": [
+    3.46,
+    4.38,
+    6.75
+   ],
+   "min": [
+    -1.733,
+    0,
+    -3.375
+   ],
+   "bytes": 23804,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-carriage-wood",
+   "kind": "static",
+   "tri": 820,
+   "s": [
+    3,
+    3.94,
+    6.75
+   ],
+   "min": [
+    -1.5,
+    0,
+    -3.375
+   ],
+   "bytes": 23412,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-connector",
+   "kind": "static",
+   "tri": 40,
+   "s": [
+    2.25,
+    2.25,
+    0.5
+   ],
+   "min": [
+    -1.125,
+    0,
+    -0.25
+   ],
+   "bytes": 2364,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 0
+  },
+  {
+   "base": "train-diesel-a",
+   "kind": "static",
+   "tri": 1426,
+   "s": [
+    3,
+    3.99,
+    6
+   ],
+   "min": [
+    -1.5,
+    0,
+    -3
+   ],
+   "bytes": 38808,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-diesel-b",
+   "kind": "static",
+   "tri": 928,
+   "s": [
+    2.5,
+    3.71,
+    6
+   ],
+   "min": [
+    -1.25,
+    0,
+    -3
+   ],
+   "bytes": 26672,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-diesel-box-a",
+   "kind": "static",
+   "tri": 1410,
+   "s": [
+    3.38,
+    4.19,
+    6.56
+   ],
+   "min": [
+    -1.687,
+    0,
+    -2.875
+   ],
+   "bytes": 38732,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-diesel-box-b",
+   "kind": "static",
+   "tri": 912,
+   "s": [
+    3.25,
+    4.12,
+    6.5
+   ],
+   "min": [
+    -1.625,
+    0,
+    -2.875
+   ],
+   "bytes": 26248,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-diesel-box-c",
+   "kind": "static",
+   "tri": 1188,
+   "s": [
+    3.38,
+    4.12,
+    6.5
+   ],
+   "min": [
+    -1.688,
+    0,
+    -2.875
+   ],
+   "bytes": 33284,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-diesel-c",
+   "kind": "static",
+   "tri": 947,
+   "s": [
+    2.5,
+    3.65,
+    6
+   ],
+   "min": [
+    -1.25,
+    0,
+    -3
+   ],
+   "bytes": 27216,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-bullet-a",
+   "kind": "static",
+   "tri": 945,
+   "s": [
+    3.3,
+    4.09,
+    7
+   ],
+   "min": [
+    -1.65,
+    0,
+    -3.499
+   ],
+   "bytes": 26284,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-bullet-b",
+   "kind": "static",
+   "tri": 1078,
+   "s": [
+    3.25,
+    4.09,
+    6.5
+   ],
+   "min": [
+    -1.625,
+    0,
+    -3.25
+   ],
+   "bytes": 29776,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-bullet-c",
+   "kind": "static",
+   "tri": 822,
+   "s": [
+    3.25,
+    4.09,
+    6.5
+   ],
+   "min": [
+    -1.625,
+    0,
+    -3.25
+   ],
+   "bytes": 23584,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-city-a",
+   "kind": "static",
+   "tri": 814,
+   "s": [
+    2.75,
+    4.21,
+    6
+   ],
+   "min": [
+    -1.375,
+    0,
+    -3
+   ],
+   "bytes": 23816,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-city-b",
+   "kind": "static",
+   "tri": 1184,
+   "s": [
+    3.25,
+    5.55,
+    6.75
+   ],
+   "min": [
+    -1.625,
+    0,
+    -3.375
+   ],
+   "bytes": 32948,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-city-c",
+   "kind": "static",
+   "tri": 1020,
+   "s": [
+    2.75,
+    4.21,
+    6.75
+   ],
+   "min": [
+    -1.375,
+    0,
+    -3.375
+   ],
+   "bytes": 28620,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-double-a",
+   "kind": "static",
+   "tri": 1129,
+   "s": [
+    3.21,
+    4.81,
+    6.25
+   ],
+   "min": [
+    -1.606,
+    0,
+    -3.125
+   ],
+   "bytes": 31576,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-double-b",
+   "kind": "static",
+   "tri": 1146,
+   "s": [
+    3.21,
+    4.81,
+    6.59
+   ],
+   "min": [
+    -1.606,
+    0,
+    -3.297
+   ],
+   "bytes": 31704,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-double-c",
+   "kind": "static",
+   "tri": 946,
+   "s": [
+    3.21,
+    4.81,
+    6.59
+   ],
+   "min": [
+    -1.606,
+    0,
+    -3.297
+   ],
+   "bytes": 26632,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-square-a",
+   "kind": "static",
+   "tri": 1300,
+   "s": [
+    2.82,
+    5.8,
+    6.5
+   ],
+   "min": [
+    -1.41,
+    0,
+    -3.125
+   ],
+   "bytes": 36104,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-square-b",
+   "kind": "static",
+   "tri": 1102,
+   "s": [
+    3.25,
+    4.46,
+    6.5
+   ],
+   "min": [
+    -1.625,
+    0,
+    -3.25
+   ],
+   "bytes": 30756,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-square-c",
+   "kind": "static",
+   "tri": 1046,
+   "s": [
+    2.75,
+    4.46,
+    6.5
+   ],
+   "min": [
+    -1.375,
+    0,
+    -3.25
+   ],
+   "bytes": 29200,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-subway-a",
+   "kind": "static",
+   "tri": 1228,
+   "s": [
+    3.38,
+    3.93,
+    6.5
+   ],
+   "min": [
+    -1.906,
+    0,
+    -3.25
+   ],
+   "bytes": 33596,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-subway-b",
+   "kind": "static",
+   "tri": 994,
+   "s": [
+    2.75,
+    3.93,
+    6.5
+   ],
+   "min": [
+    -1.375,
+    0,
+    -3.25
+   ],
+   "bytes": 27932,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-electric-subway-c",
+   "kind": "static",
+   "tri": 1238,
+   "s": [
+    3.38,
+    3.93,
+    6.5
+   ],
+   "min": [
+    -1.688,
+    0,
+    -3.25
+   ],
+   "bytes": 33940,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-locomotive-a",
+   "kind": "static",
+   "tri": 1666,
+   "s": [
+    3.57,
+    4.15,
+    6.5
+   ],
+   "min": [
+    -1.787,
+    0,
+    -3.25
+   ],
+   "bytes": 47796,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 5
+  },
+  {
+   "base": "train-locomotive-b",
+   "kind": "static",
+   "tri": 1456,
+   "s": [
+    3.29,
+    4.15,
+    6.5
+   ],
+   "min": [
+    -1.645,
+    0,
+    -3.25
+   ],
+   "bytes": 41060,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 5
+  },
+  {
+   "base": "train-locomotive-c",
+   "kind": "static",
+   "tri": 1700,
+   "s": [
+    3.57,
+    4.15,
+    7
+   ],
+   "min": [
+    -1.879,
+    0,
+    -3.5
+   ],
+   "bytes": 48612,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 5
+  },
+  {
+   "base": "train-locomotive-passenger-a",
+   "kind": "static",
+   "tri": 992,
+   "s": [
+    2.98,
+    4.12,
+    6.5
+   ],
+   "min": [
+    -1.492,
+    0,
+    -2.875
+   ],
+   "bytes": 28064,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-locomotive-passenger-b",
+   "kind": "static",
+   "tri": 1100,
+   "s": [
+    3.12,
+    4.12,
+    6.5
+   ],
+   "min": [
+    -1.492,
+    0,
+    -2.875
+   ],
+   "bytes": 30972,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-tram-classic",
+   "kind": "static",
+   "tri": 1332,
+   "s": [
+    3.13,
+    6.3,
+    6.53
+   ],
+   "min": [
+    -1.5,
+    0,
+    -3.125
+   ],
+   "bytes": 36964,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-tram-modern",
+   "kind": "static",
+   "tri": 1182,
+   "s": [
+    2.82,
+    5.75,
+    6.72
+   ],
+   "min": [
+    -1.41,
+    0,
+    -3.358
+   ],
+   "bytes": 32828,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  },
+  {
+   "base": "train-tram-round",
+   "kind": "static",
+   "tri": 1628,
+   "s": [
+    3.13,
+    6.24,
+    6.5
+   ],
+   "min": [
+    -1.505,
+    0,
+    -3.125
+   ],
+   "bytes": 41888,
+   "texNames": [
+    "colormap"
+   ],
+   "scale": 2.5,
+   "dir": "Models/GLB format",
+   "parts": 2
+  }
+ ],
+ "textures": {
+  "colormap": {
+   "file": "assets/eisenbahn/colormap.webp",
+   "bytes": 9854,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [],
+ "errors": []
+}

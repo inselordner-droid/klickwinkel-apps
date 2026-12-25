@@ -1,0 +1,607 @@
+{
+ "arch_blue": [
+  "Blauer Bogen",
+  "plattformen",
+  "bogen tor blau rohr spiel hindernis"
+ ],
+ "arch_tall_blue": [
+  "Blauer Bogen hoch",
+  "plattformen",
+  "bogen tor blau hoch rohr spiel"
+ ],
+ "arch_wide_blue": [
+  "Blauer Bogen breit",
+  "plattformen",
+  "bogen tor blau breit rohr spiel"
+ ],
+ "ball": [
+  "Strandball rot",
+  "gegenstaende",
+  "ball strandball spielzeug rot ballspiel"
+ ],
+ "ball_blue": [
+  "Strandball blau",
+  "gegenstaende",
+  "ball strandball spielzeug blau ballspiel"
+ ],
+ "barrier_1x1x1": [
+  "Polster weiß 1 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_1x1x1_blue": [
+  "Polster blau 1 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_1x1x2": [
+  "Polster weiß 1 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_1x1x2_blue": [
+  "Polster blau 1 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_1x1x4": [
+  "Polster weiß 1 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_1x1x4_blue": [
+  "Polster blau 1 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_2x1x1": [
+  "Polster weiß 2 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_2x1x1_blue": [
+  "Polster blau 2 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_2x1x2": [
+  "Polster weiß 2 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_2x1x2_blue": [
+  "Polster blau 2 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_2x1x4": [
+  "Polster weiß 2 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_2x1x4_blue": [
+  "Polster blau 2 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_3x1x1": [
+  "Polster weiß 3 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_3x1x1_blue": [
+  "Polster blau 3 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_3x1x2": [
+  "Polster weiß 3 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_3x1x2_blue": [
+  "Polster blau 3 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_3x1x4": [
+  "Polster weiß 3 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_3x1x4_blue": [
+  "Polster blau 3 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_4x1x1": [
+  "Polster weiß 4 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_4x1x1_blue": [
+  "Polster blau 4 breit 1 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_4x1x2": [
+  "Polster weiß 4 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_4x1x2_blue": [
+  "Polster blau 4 breit 2 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "barrier_4x1x4": [
+  "Polster weiß 4 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich weiß mauer"
+ ],
+ "barrier_4x1x4_blue": [
+  "Polster blau 4 breit 4 hoch",
+  "plattformen",
+  "polster block hindernis weich blau mauer"
+ ],
+ "bomb": [
+  "Bombe schwarz",
+  "gegenstaende",
+  "bombe kugel schwarz explosion spiel"
+ ],
+ "bomb_a_blue": [
+  "Bombe blau",
+  "gegenstaende",
+  "bombe kugel blau explosion spiel"
+ ],
+ "bomb_b_blue": [
+  "Bombe schwarz-blau",
+  "gegenstaende",
+  "bombe kugel schwarz blau explosion spiel"
+ ],
+ "bracing_large_blue": [
+  "Schraubplatte blau groß",
+  "bauteile",
+  "platte schrauben blau halterung metall"
+ ],
+ "bracing_medium_blue": [
+  "Schraubplatte blau mittel",
+  "bauteile",
+  "platte schrauben blau halterung metall"
+ ],
+ "bracing_small_blue": [
+  "Schraubplatte blau schmal",
+  "bauteile",
+  "platte schrauben blau halterung schmal"
+ ],
+ "button_base_blue": [
+  "Druckschalter blau",
+  "plattformen",
+  "schalter knopf druckplatte blau spiel"
+ ],
+ "cone": [
+  "Hütchen orange",
+  "gegenstaende",
+  "hütchen pylone kegel orange straße"
+ ],
+ "cone_blue": [
+  "Hütchen blau",
+  "gegenstaende",
+  "hütchen pylone kegel blau straße"
+ ],
+ "diamond_blue": [
+  "Blauer Diamant",
+  "gegenstaende",
+  "diamant edelstein kristall blau schatz"
+ ],
+ "flag_a_blue": [
+  "Fahne blau niedrig",
+  "gegenstaende",
+  "fahne flagge stange blau ziel"
+ ],
+ "flag_b_blue": [
+  "Fahne blau mittel",
+  "gegenstaende",
+  "fahne flagge stange blau ziel"
+ ],
+ "flag_c_blue": [
+  "Fahne blau hoch",
+  "gegenstaende",
+  "fahne flagge stange blau ziel"
+ ],
+ "floor_wood_1x1": [
+  "Holzplatte winzig",
+  "plattformen",
+  "holz platte brett braun klein"
+ ],
+ "floor_wood_2x2": [
+  "Holzplatte klein",
+  "plattformen",
+  "holz platte brett braun boden"
+ ],
+ "floor_wood_2x6": [
+  "Holzplatte lang",
+  "plattformen",
+  "holz platte brett braun steg lang"
+ ],
+ "floor_wood_4x4": [
+  "Holzplatte groß",
+  "plattformen",
+  "holz platte brett braun boden groß"
+ ],
+ "heart_blue": [
+  "Herz blau",
+  "gegenstaende",
+  "herz blau leben liebe sammeln"
+ ],
+ "hoop_angled_blue": [
+  "Blauer Ring schräg",
+  "plattformen",
+  "ring reifen blau schräg durchfliegen"
+ ],
+ "hoop_blue": [
+  "Blauer Ring auf Stab",
+  "plattformen",
+  "ring reifen blau stab durchfliegen"
+ ],
+ "lever_floor_base_blue": [
+  "Hebel am Boden",
+  "plattformen",
+  "hebel schalter joystick boden rot"
+ ],
+ "lever_wall_base_a_blue": [
+  "Hebel Wand mit Kugel",
+  "plattformen",
+  "hebel schalter wand kugel rot"
+ ],
+ "lever_wall_base_b_blue": [
+  "Hebel Wand mit Stange",
+  "plattformen",
+  "hebel schalter wand stange rot"
+ ],
+ "pillar_1x1x1": [
+  "Stütze grau dünn niedrig",
+  "bauteile",
+  "stütze säule pfeiler grau metall träger"
+ ],
+ "pillar_1x1x2": [
+  "Stütze grau dünn mittel",
+  "bauteile",
+  "stütze säule pfeiler grau metall träger"
+ ],
+ "pillar_1x1x4": [
+  "Stütze grau dünn hoch",
+  "bauteile",
+  "stütze säule pfeiler grau metall träger"
+ ],
+ "pillar_1x1x8": [
+  "Stütze grau dünn sehr hoch",
+  "bauteile",
+  "stütze säule pfeiler grau metall träger"
+ ],
+ "pillar_2x2x2": [
+  "Stütze grau dick mittel",
+  "bauteile",
+  "stütze säule pfeiler grau metall träger"
+ ],
+ "pillar_2x2x4": [
+  "Stütze grau dick hoch",
+  "bauteile",
+  "stütze säule pfeiler grau metall träger"
+ ],
+ "pillar_2x2x8": [
+  "Stütze grau dick sehr hoch",
+  "bauteile",
+  "stütze säule pfeiler grau metall träger"
+ ],
+ "pipe_180_a_blue": [
+  "Rohr blau Halbkreis glatt",
+  "plattformen",
+  "rohr röhre blau bogen halbkreis"
+ ],
+ "pipe_180_b_blue": [
+  "Rohr blau Halbkreis Ring",
+  "plattformen",
+  "rohr röhre blau bogen halbkreis ring"
+ ],
+ "pipe_90_a_blue": [
+  "Rohr blau Kurve A",
+  "plattformen",
+  "rohr röhre blau kurve knick"
+ ],
+ "pipe_90_b_blue": [
+  "Rohr blau Kurve B",
+  "plattformen",
+  "rohr röhre blau kurve knick"
+ ],
+ "pipe_end_blue": [
+  "Rohrende blau",
+  "plattformen",
+  "rohr röhre blau ende öffnung"
+ ],
+ "pipe_straight_a_blue": [
+  "Rohr blau gerade",
+  "plattformen",
+  "rohr röhre blau gerade zylinder"
+ ],
+ "pipe_straight_b_blue": [
+  "Rohr blau gerade mit Naht",
+  "plattformen",
+  "rohr röhre blau gerade zylinder naht"
+ ],
+ "platform_1x1x1_blue": [
+  "Podest blau winzig",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_2x2x1_blue": [
+  "Podest blau klein flach",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_2x2x2_blue": [
+  "Podest blau klein halbhoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_2x2x4_blue": [
+  "Podest blau klein hoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_4x2x1_blue": [
+  "Podest blau lang flach",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_4x2x2_blue": [
+  "Podest blau lang halbhoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_4x2x4_blue": [
+  "Podest blau lang hoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_4x4x1_blue": [
+  "Podest blau groß flach",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_4x4x2_blue": [
+  "Podest blau groß halbhoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_4x4x4_blue": [
+  "Podest blau groß hoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_6x2x1_blue": [
+  "Podest blau Steg flach",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_6x2x2_blue": [
+  "Podest blau Steg halbhoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_6x2x4_blue": [
+  "Podest blau Steg hoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_6x6x1_blue": [
+  "Podest blau riesig flach",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_6x6x2_blue": [
+  "Podest blau riesig halbhoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_6x6x4_blue": [
+  "Podest blau riesig hoch",
+  "plattformen",
+  "podest plattform block blau hüpfen springen"
+ ],
+ "platform_arrow_2x2x1_blue": [
+  "Pfeilplatte blau klein",
+  "plattformen",
+  "plattform pfeil blau richtung hüpfen"
+ ],
+ "platform_arrow_4x4x1_blue": [
+  "Pfeilplatte blau groß",
+  "plattformen",
+  "plattform pfeil blau richtung hüpfen"
+ ],
+ "platform_decorative_1x1x1_blue": [
+  "Schraubenwürfel blau klein",
+  "plattformen",
+  "würfel block schraube blau plattform"
+ ],
+ "platform_decorative_2x2x2_blue": [
+  "Schraubenwürfel blau groß",
+  "plattformen",
+  "würfel block schraube blau plattform"
+ ],
+ "platform_hole_6x6x1_blue": [
+  "Podest blau riesig mit Loch",
+  "plattformen",
+  "podest plattform loch blau hüpfen"
+ ],
+ "platform_slope_2x2x2_blue": [
+  "Rampe blau klein",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_2x4x4_blue": [
+  "Rampe blau schmal steil",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_2x6x4_blue": [
+  "Rampe blau schmal lang",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_4x2x2_blue": [
+  "Rampe blau breit flach",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_4x4x4_blue": [
+  "Rampe blau groß",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_4x6x4_blue": [
+  "Rampe blau groß lang",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_6x2x2_blue": [
+  "Rampe blau extrabreit",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_6x4x4_blue": [
+  "Rampe blau extrabreit hoch",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_slope_6x6x4_blue": [
+  "Rampe blau riesig",
+  "plattformen",
+  "rampe schräge schiefe ebene blau hüpfen"
+ ],
+ "platform_wood_1x1x1": [
+  "Holzblock Plattform",
+  "plattformen",
+  "holz block würfel kiste braun plattform"
+ ],
+ "power_blue": [
+  "Blitz blau",
+  "gegenstaende",
+  "blitz energie kraft blau sammeln"
+ ],
+ "railing_corner_double_blue": [
+  "Geländer blau Ecke doppelt",
+  "bauteile",
+  "geländer reling zaun blau stange"
+ ],
+ "railing_corner_padded_blue": [
+  "Geländer blau Ecke weich",
+  "bauteile",
+  "geländer reling zaun blau stange"
+ ],
+ "railing_corner_single_blue": [
+  "Geländer blau Ecke einfach",
+  "bauteile",
+  "geländer reling zaun blau stange"
+ ],
+ "railing_straight_double_blue": [
+  "Geländer blau gerade doppelt",
+  "bauteile",
+  "geländer reling zaun blau stange"
+ ],
+ "railing_straight_padded_blue": [
+  "Geländer blau gerade weich",
+  "bauteile",
+  "geländer reling zaun blau stange"
+ ],
+ "railing_straight_single_blue": [
+  "Geländer blau gerade einfach",
+  "bauteile",
+  "geländer reling zaun blau stange"
+ ],
+ "sign": [
+  "Warnschild gelb",
+  "stadt",
+  "schild warnschild gelb vorsicht aufsteller"
+ ],
+ "signage_arrow_stand_blue": [
+  "Pfeilschild blau auf Pfosten",
+  "stadt",
+  "schild pfeil blau pfosten richtung"
+ ],
+ "signage_arrow_wall_blue": [
+  "Pfeilschild blau groß",
+  "stadt",
+  "schild pfeil blau richtung wand"
+ ],
+ "signage_arrows_left": [
+  "Pfeiltafel gelb links",
+  "stadt",
+  "schild pfeile kurve gelb links"
+ ],
+ "signage_arrows_left_blue": [
+  "Pfeiltafel blau links",
+  "stadt",
+  "schild pfeile kurve blau links"
+ ],
+ "signage_arrows_right": [
+  "Pfeiltafel gelb rechts",
+  "stadt",
+  "schild pfeile kurve gelb rechts"
+ ],
+ "signage_arrows_right_blue": [
+  "Pfeiltafel blau rechts",
+  "stadt",
+  "schild pfeile kurve blau rechts"
+ ],
+ "signage_finish": [
+  "Zielbogen schmal",
+  "plattformen",
+  "ziel zielbogen rennen karo flagge"
+ ],
+ "signage_finish_wide": [
+  "Zielbogen breit",
+  "plattformen",
+  "ziel zielbogen rennen karo flagge breit"
+ ],
+ "spring": [
+  "Metallfeder grau",
+  "gegenstaende",
+  "feder spirale metall grau"
+ ],
+ "spring_pad_blue": [
+  "Sprungfeder blau",
+  "plattformen",
+  "sprungfeder trampolin feder blau hüpfen"
+ ],
+ "star_blue": [
+  "Stern blau",
+  "gegenstaende",
+  "stern blau sammeln bonus"
+ ],
+ "structure_a": [
+  "Metallrahmen flach",
+  "bauteile",
+  "rahmen gestell metall rohr quadrat"
+ ],
+ "structure_b": [
+  "Gestell mit Streben",
+  "bauteile",
+  "gestell rahmen metall streben"
+ ],
+ "structure_c": [
+  "Gestell mit X-Streben",
+  "bauteile",
+  "gestell gitter metall streben kreuz"
+ ],
+ "strut_horizontal": [
+  "Metallstange liegend",
+  "bauteile",
+  "stange balken träger metall grau"
+ ],
+ "strut_vertical": [
+  "Metallstange stehend",
+  "bauteile",
+  "stange pfosten träger metall grau"
+ ]
+}

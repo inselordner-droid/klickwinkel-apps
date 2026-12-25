@@ -1,0 +1,61 @@
+{
+ "pack": "schiffe2",
+ "items": [
+  {
+   "base": "ship",
+   "kind": "static",
+   "tri": 12000,
+   "s": [
+    5.3,
+    11.48,
+    15.43
+   ],
+   "min": [
+    -2.65,
+    0,
+    -7.716
+   ],
+   "bytes": 341968,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1,
+   "dir": ".",
+   "parts": 0
+  },
+  {
+   "base": "ship-small",
+   "kind": "static",
+   "tri": 5578,
+   "s": [
+    4.32,
+    2.39,
+    6.18
+   ],
+   "min": [
+    -2.161,
+    0,
+    -3.089
+   ],
+   "bytes": 135532,
+   "texNames": [
+    "Atlas"
+   ],
+   "scale": 1.2,
+   "dir": ".",
+   "parts": 0
+  }
+ ],
+ "textures": {
+  "Atlas": {
+   "file": "assets/schiffe2/atlas.webp",
+   "bytes": 3790,
+   "lossless": true,
+   "px": 512
+  }
+ },
+ "log": [
+  "ship: 20632 → 12000 Dreiecke"
+ ],
+ "errors": []
+}

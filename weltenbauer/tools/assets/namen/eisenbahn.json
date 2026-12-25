@@ -1,0 +1,517 @@
+{
+ "railroad-corner-large": [
+  "Gleis Kurve groß",
+  "strasse",
+  "kurve rund groß gleis schienen eisenbahn zug"
+ ],
+ "railroad-corner-large-ramp": [
+  "Gleis Kurve groß Rampe",
+  "strasse",
+  "kurve rampe hoch groß gleis schienen eisenbahn zug"
+ ],
+ "railroad-corner-small": [
+  "Gleis Kurve klein",
+  "strasse",
+  "kurve rund klein gleis schienen eisenbahn zug"
+ ],
+ "railroad-corner-small-ramp": [
+  "Gleis Kurve klein Rampe",
+  "strasse",
+  "kurve rampe hoch klein gleis schienen eisenbahn zug"
+ ],
+ "railroad-curve": [
+  "Gleis Bogen",
+  "strasse",
+  "bogen kurve gleis schienen eisenbahn zug"
+ ],
+ "railroad-damaged-corner-large": [
+  "Altes Gleis Kurve groß",
+  "strasse",
+  "kurve rund groß kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-corner-large-ramp": [
+  "Altes Gleis Kurve groß Rampe",
+  "strasse",
+  "kurve rampe hoch groß kaputt gleis schienen alt"
+ ],
+ "railroad-damaged-corner-small": [
+  "Altes Gleis Kurve klein",
+  "strasse",
+  "kurve rund klein kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-corner-small-ramp": [
+  "Altes Gleis Kurve klein Rampe",
+  "strasse",
+  "kurve rampe hoch klein kaputt gleis schienen alt"
+ ],
+ "railroad-damaged-curve": [
+  "Altes Gleis Bogen",
+  "strasse",
+  "bogen kurve kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight": [
+  "Altes Gleis gerade",
+  "strasse",
+  "gerade kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight-bend": [
+  "Altes Gleis Knick hoch klein",
+  "strasse",
+  "knick steil hoch senkrecht klein kaputt gleis schienen"
+ ],
+ "railroad-damaged-straight-bend-large": [
+  "Altes Gleis Knick hoch groß",
+  "strasse",
+  "knick steil hoch senkrecht groß kaputt gleis schienen"
+ ],
+ "railroad-damaged-straight-bump-down": [
+  "Altes Gleis Senke",
+  "strasse",
+  "senke tal runter kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight-bump-up": [
+  "Altes Gleis Buckel",
+  "strasse",
+  "buckel hügel hoch kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight-hill-beginning": [
+  "Altes Gleis Hügel Anfang",
+  "strasse",
+  "hügel anfang berg hoch kaputt gleis schienen alt"
+ ],
+ "railroad-damaged-straight-hill-complete": [
+  "Altes Gleis Hügel ganz",
+  "strasse",
+  "hügel berg hoch kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight-hill-complete-half": [
+  "Altes Gleis Hügel halb",
+  "strasse",
+  "hügel halb berg kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight-hill-end": [
+  "Altes Gleis Hügel Ende",
+  "strasse",
+  "hügel ende berg runter kaputt gleis schienen alt"
+ ],
+ "railroad-damaged-straight-skew-left": [
+  "Altes Gleis links gekippt",
+  "strasse",
+  "links schräg kippen kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight-skew-left-side": [
+  "Altes Gleis links Hang",
+  "strasse",
+  "links hang schräg seite kaputt gleis schienen alt"
+ ],
+ "railroad-damaged-straight-skew-right": [
+  "Altes Gleis rechts gekippt",
+  "strasse",
+  "rechts schräg kippen kaputt gleis schienen alt eisenbahn"
+ ],
+ "railroad-damaged-straight-skew-right-side": [
+  "Altes Gleis rechts Hang",
+  "strasse",
+  "rechts hang schräg seite kaputt gleis schienen alt"
+ ],
+ "railroad-rail-corner-large": [
+  "Schienen Kurve groß",
+  "strasse",
+  "kurve rund groß schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-corner-large-ramp": [
+  "Schienen Kurve groß Rampe",
+  "strasse",
+  "kurve rampe hoch groß schienen gleis eisenbahn zug"
+ ],
+ "railroad-rail-corner-small": [
+  "Schienen Kurve klein",
+  "strasse",
+  "kurve rund klein schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-corner-small-ramp": [
+  "Schienen Kurve klein Rampe",
+  "strasse",
+  "kurve rampe hoch klein schienen gleis eisenbahn zug"
+ ],
+ "railroad-rail-curve": [
+  "Schienen Bogen",
+  "strasse",
+  "bogen kurve schienen gleis eisenbahn zug ohne schwellen"
+ ],
+ "railroad-rail-straight": [
+  "Schienen gerade",
+  "strasse",
+  "gerade schienen gleis eisenbahn zug ohne schwellen"
+ ],
+ "railroad-rail-straight-bend": [
+  "Schienen Knick hoch klein",
+  "strasse",
+  "knick steil hoch senkrecht klein schienen gleis eisenbahn"
+ ],
+ "railroad-rail-straight-bend-large": [
+  "Schienen Knick hoch groß",
+  "strasse",
+  "knick steil hoch senkrecht groß schienen gleis eisenbahn"
+ ],
+ "railroad-rail-straight-bump-down": [
+  "Schienen Senke",
+  "strasse",
+  "senke tal runter schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-straight-bump-up": [
+  "Schienen Buckel",
+  "strasse",
+  "buckel hügel hoch schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-straight-hill-beginning": [
+  "Schienen Hügel Anfang",
+  "strasse",
+  "hügel anfang berg hoch schienen gleis eisenbahn zug"
+ ],
+ "railroad-rail-straight-hill-complete": [
+  "Schienen Hügel ganz",
+  "strasse",
+  "hügel berg hoch schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-straight-hill-complete-half": [
+  "Schienen Hügel halb",
+  "strasse",
+  "hügel halb berg schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-straight-hill-end": [
+  "Schienen Hügel Ende",
+  "strasse",
+  "hügel ende berg runter schienen gleis eisenbahn zug"
+ ],
+ "railroad-rail-straight-skew-left": [
+  "Schienen links gekippt",
+  "strasse",
+  "links schräg kippen schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-straight-skew-left-side": [
+  "Schienen links Hang",
+  "strasse",
+  "links hang schräg seite schienen gleis eisenbahn zug"
+ ],
+ "railroad-rail-straight-skew-right": [
+  "Schienen rechts gekippt",
+  "strasse",
+  "rechts schräg kippen schienen gleis eisenbahn zug ohne"
+ ],
+ "railroad-rail-straight-skew-right-side": [
+  "Schienen rechts Hang",
+  "strasse",
+  "rechts hang schräg seite schienen gleis eisenbahn zug"
+ ],
+ "railroad-straight": [
+  "Gleis gerade",
+  "strasse",
+  "gerade gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-bend": [
+  "Gleis Knick hoch klein",
+  "strasse",
+  "knick steil hoch senkrecht klein gleis schienen eisenbahn"
+ ],
+ "railroad-straight-bend-large": [
+  "Gleis Knick hoch groß",
+  "strasse",
+  "knick steil hoch senkrecht groß gleis schienen eisenbahn"
+ ],
+ "railroad-straight-bump-down": [
+  "Gleis Senke",
+  "strasse",
+  "senke tal runter gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-bump-up": [
+  "Gleis Buckel",
+  "strasse",
+  "buckel hügel hoch gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-hill-beginning": [
+  "Gleis Hügel Anfang",
+  "strasse",
+  "hügel anfang berg hoch gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-hill-complete": [
+  "Gleis Hügel ganz",
+  "strasse",
+  "hügel berg hoch gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-hill-complete-half": [
+  "Gleis Hügel halb",
+  "strasse",
+  "hügel halb berg gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-hill-end": [
+  "Gleis Hügel Ende",
+  "strasse",
+  "hügel ende berg runter gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-skew-left": [
+  "Gleis links gekippt",
+  "strasse",
+  "links schräg kippen gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-skew-left-side": [
+  "Gleis links Hang",
+  "strasse",
+  "links hang schräg seite gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-skew-right": [
+  "Gleis rechts gekippt",
+  "strasse",
+  "rechts schräg kippen gleis schienen eisenbahn zug"
+ ],
+ "railroad-straight-skew-right-side": [
+  "Gleis rechts Hang",
+  "strasse",
+  "rechts hang schräg seite gleis schienen eisenbahn zug"
+ ],
+ "spline-segment": [
+  "Holzschwelle",
+  "strasse",
+  "schwelle holz gleis eisenbahn bretter"
+ ],
+ "spline-track": [
+  "Schienenpaar",
+  "strasse",
+  "schienen paar gleis eisenbahn"
+ ],
+ "spline-track-damaged": [
+  "Schienenpaar kaputt",
+  "strasse",
+  "schienen kaputt gleis eisenbahn alt"
+ ],
+ "track": [
+  "Gleisstück zwei Schwellen",
+  "strasse",
+  "gleis stück schienen schwellen eisenbahn"
+ ],
+ "track-detailed": [
+  "Gleisstück Schwellen Platten",
+  "strasse",
+  "gleis stück schienen schwellen platten eisenbahn"
+ ],
+ "track-single": [
+  "Gleisstück eine Schwelle",
+  "strasse",
+  "gleis stück schienen schwelle eisenbahn"
+ ],
+ "track-single-detailed": [
+  "Gleisstück Schwelle Platten",
+  "strasse",
+  "gleis stück schienen schwelle platten eisenbahn"
+ ],
+ "train-carriage-box": [
+  "Waggon offen grau",
+  "fahrzeuge",
+  "waggon wagen zug güterwagen offen"
+ ],
+ "train-carriage-coal": [
+  "Waggon mit Kohle",
+  "fahrzeuge",
+  "waggon wagen zug kohle güterwagen"
+ ],
+ "train-carriage-container-blue": [
+  "Containerwaggon blau",
+  "fahrzeuge",
+  "waggon wagen zug container blau güterwagen"
+ ],
+ "train-carriage-container-green": [
+  "Containerwaggon grün",
+  "fahrzeuge",
+  "waggon wagen zug container grün güterwagen"
+ ],
+ "train-carriage-container-red": [
+  "Containerwaggon rot",
+  "fahrzeuge",
+  "waggon wagen zug container rot güterwagen"
+ ],
+ "train-carriage-dirt": [
+  "Waggon mit Erde",
+  "fahrzeuge",
+  "waggon wagen zug erde steine güterwagen"
+ ],
+ "train-carriage-flatbed": [
+  "Flachwagen leer",
+  "fahrzeuge",
+  "waggon wagen zug flachwagen plattform güterwagen"
+ ],
+ "train-carriage-flatbed-wood": [
+  "Flachwagen mit Holzbrettern",
+  "fahrzeuge",
+  "waggon wagen zug flachwagen holz brett"
+ ],
+ "train-carriage-lumber": [
+  "Waggon mit Baumstämmen",
+  "fahrzeuge",
+  "waggon wagen zug baumstämme holz güterwagen"
+ ],
+ "train-carriage-tank": [
+  "Kesselwagen rot",
+  "fahrzeuge",
+  "waggon wagen zug kessel tank rot güterwagen"
+ ],
+ "train-carriage-tank-large": [
+  "Kesselwagen gelb",
+  "fahrzeuge",
+  "waggon wagen zug kessel tank gelb güterwagen"
+ ],
+ "train-carriage-wood": [
+  "Waggon mit Holzstämmen",
+  "fahrzeuge",
+  "waggon wagen zug holz stämme güterwagen"
+ ],
+ "train-connector": [
+  "Waggon-Verbinder Rahmen",
+  "gegenstaende",
+  "verbinder rahmen kupplung übergang zug waggon"
+ ],
+ "train-diesel-a": [
+  "Diesellok gelb",
+  "fahrzeuge",
+  "lok lokomotive diesel zug gelb"
+ ],
+ "train-diesel-b": [
+  "Diesellok rot-grau",
+  "fahrzeuge",
+  "lok lokomotive diesel zug rot grau"
+ ],
+ "train-diesel-box-a": [
+  "Dieselzug grün Kopf",
+  "fahrzeuge",
+  "lok lokomotive diesel zug grün"
+ ],
+ "train-diesel-box-b": [
+  "Dieselzug grün Waggon",
+  "fahrzeuge",
+  "waggon wagen diesel zug grün personenwagen"
+ ],
+ "train-diesel-box-c": [
+  "Dieselzug grün Waggon Tür",
+  "fahrzeuge",
+  "waggon wagen diesel zug grün tür"
+ ],
+ "train-diesel-c": [
+  "Diesellok klein gelb-grau",
+  "fahrzeuge",
+  "lok lokomotive diesel zug klein rangierlok"
+ ],
+ "train-electric-bullet-a": [
+  "Schnellzug blau Lok",
+  "fahrzeuge",
+  "schnellzug hochgeschwindigkeit zug lok blau"
+ ],
+ "train-electric-bullet-b": [
+  "Schnellzug blau Waggon",
+  "fahrzeuge",
+  "schnellzug waggon zug wagen blau"
+ ],
+ "train-electric-bullet-c": [
+  "Schnellzug blau Waggon Fenster",
+  "fahrzeuge",
+  "schnellzug waggon zug wagen blau fenster"
+ ],
+ "train-electric-city-a": [
+  "Stadtzug rot-weiß Lok",
+  "fahrzeuge",
+  "stadtzug elektrozug zug lok rot weiß"
+ ],
+ "train-electric-city-b": [
+  "Stadtzug mit Stromabnehmer",
+  "fahrzeuge",
+  "stadtzug elektrozug zug stromabnehmer rot weiß"
+ ],
+ "train-electric-city-c": [
+  "Stadtzug rot-weiß Waggon",
+  "fahrzeuge",
+  "stadtzug elektrozug zug waggon wagen rot weiß"
+ ],
+ "train-electric-double-a": [
+  "Doppelzug blau-gelb Lok",
+  "fahrzeuge",
+  "zug lok blau gelb elektrozug"
+ ],
+ "train-electric-double-b": [
+  "Doppelzug blau-gelb Waggon",
+  "fahrzeuge",
+  "zug waggon wagen blau gelb elektrozug"
+ ],
+ "train-electric-double-c": [
+  "Doppelzug blau-gelb Fenster",
+  "fahrzeuge",
+  "zug waggon wagen blau gelb fenster elektrozug"
+ ],
+ "train-electric-square-a": [
+  "Elektrozug grün mit Bügel",
+  "fahrzeuge",
+  "elektrozug zug stromabnehmer grün weiß lok"
+ ],
+ "train-electric-square-b": [
+  "Elektrozug grün Waggon Bügel",
+  "fahrzeuge",
+  "elektrozug zug waggon wagen bügel grün weiß"
+ ],
+ "train-electric-square-c": [
+  "Elektrozug grün Waggon",
+  "fahrzeuge",
+  "elektrozug zug waggon wagen grün weiß"
+ ],
+ "train-electric-subway-a": [
+  "U-Bahn rot Lok",
+  "fahrzeuge",
+  "u-bahn untergrundbahn zug lok rot"
+ ],
+ "train-electric-subway-b": [
+  "U-Bahn rot Waggon",
+  "fahrzeuge",
+  "u-bahn untergrundbahn zug waggon wagen rot"
+ ],
+ "train-electric-subway-c": [
+  "U-Bahn rot Waggon Tür",
+  "fahrzeuge",
+  "u-bahn untergrundbahn zug waggon wagen tür"
+ ],
+ "train-locomotive-a": [
+  "Dampflok grün",
+  "fahrzeuge",
+  "dampflok lokomotive zug dampf grün"
+ ],
+ "train-locomotive-b": [
+  "Dampflok rot",
+  "fahrzeuge",
+  "dampflok lokomotive zug dampf rot"
+ ],
+ "train-locomotive-c": [
+  "Dampflok blau",
+  "fahrzeuge",
+  "dampflok lokomotive zug dampf blau"
+ ],
+ "train-locomotive-passenger-a": [
+  "Personenwagen orange",
+  "fahrzeuge",
+  "personenwagen waggon wagen zug orange"
+ ],
+ "train-locomotive-passenger-b": [
+  "Personenwagen orange Tür",
+  "fahrzeuge",
+  "personenwagen waggon wagen zug orange tür"
+ ],
+ "train-tram-classic": [
+  "Straßenbahn klassisch",
+  "fahrzeuge",
+  "straßenbahn tram bahn bügel stadt"
+ ],
+ "train-tram-modern": [
+  "Straßenbahn modern",
+  "fahrzeuge",
+  "straßenbahn tram bahn bügel stadt blau"
+ ],
+ "train-tram-round": [
+  "Straßenbahn rund rot",
+  "fahrzeuge",
+  "straßenbahn tram bahn bügel stadt rot"
+ ]
+}

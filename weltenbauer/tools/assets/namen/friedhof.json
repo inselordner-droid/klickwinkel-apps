@@ -1,0 +1,457 @@
+{
+ "altar-stone": [
+  "Steinaltar",
+  "grusel",
+  "altar stein opfer"
+ ],
+ "altar-wood": [
+  "Altar mit Holz",
+  "grusel",
+  "altar opfer tisch"
+ ],
+ "bench": [
+  "Holzbank",
+  "stadt",
+  "bank sitzen park"
+ ],
+ "bench-damaged": [
+  "Kaputte Holzbank",
+  "stadt",
+  "bank sitzen kaputt"
+ ],
+ "border-pillar": [
+  "Randpfeiler",
+  "bauteile",
+  "saeule pfosten pfeiler stein"
+ ],
+ "brick-wall": [
+  "Backsteinmauer",
+  "bauteile",
+  "mauer wand ziegel rot"
+ ],
+ "brick-wall-curve": [
+  "Backsteinmauer Kurve",
+  "bauteile",
+  "mauer wand ziegel kurve"
+ ],
+ "brick-wall-curve-small": [
+  "Backsteinmauer Kurve klein",
+  "bauteile",
+  "mauer wand ziegel kurve"
+ ],
+ "brick-wall-end": [
+  "Backsteinmauer mit Pfeiler",
+  "bauteile",
+  "mauer wand ziegel ende"
+ ],
+ "candle": [
+  "Dicke Kerze",
+  "gegenstaende",
+  "kerze licht wachs"
+ ],
+ "candle-multiple": [
+  "Drei Kerzen",
+  "gegenstaende",
+  "kerzen licht wachs"
+ ],
+ "character-ghost": [
+  "Geist",
+  "grusel",
+  "gespenst geist halloween spuk"
+ ],
+ "character-keeper": [
+  "Friedhofswärter",
+  "figuren",
+  "waerter mann hut mensch"
+ ],
+ "character-skeleton": [
+  "Skelett",
+  "grusel",
+  "knochen gerippe halloween"
+ ],
+ "character-vampire": [
+  "Vampir",
+  "grusel",
+  "dracula halloween monster"
+ ],
+ "character-zombie": [
+  "Zombie",
+  "grusel",
+  "untoter halloween monster gruen"
+ ],
+ "coffin": [
+  "Sarg",
+  "grusel",
+  "sarg tod holz begraebnis"
+ ],
+ "coffin-old": [
+  "Alter offener Sarg",
+  "grusel",
+  "sarg tod kaputt offen"
+ ],
+ "column-large": [
+  "Dicke Säule mit Bändern",
+  "bauteile",
+  "saeule pfeiler stein"
+ ],
+ "cross": [
+  "Steinkreuz schief",
+  "grusel",
+  "kreuz grab stein"
+ ],
+ "cross-column": [
+  "Kreuz auf Säule",
+  "grusel",
+  "kreuz grab saeule stein"
+ ],
+ "cross-wood": [
+  "Holzkreuz",
+  "grusel",
+  "kreuz grab holz"
+ ],
+ "crypt": [
+  "Gruft mit Dach",
+  "gebaeude",
+  "gruft grab haus stein"
+ ],
+ "crypt-a": [
+  "Gruft flach A",
+  "gebaeude",
+  "gruft grab stein"
+ ],
+ "crypt-b": [
+  "Gruft flach B",
+  "gebaeude",
+  "gruft grab stein"
+ ],
+ "crypt-door": [
+  "Gruft-Türbogen",
+  "bauteile",
+  "tuer tor bogen gruft"
+ ],
+ "crypt-large": [
+  "Große Gruft Mauern",
+  "gebaeude",
+  "gruft haus mauern stein"
+ ],
+ "crypt-large-door": [
+  "Große Gruft Gittertür",
+  "bauteile",
+  "tuer tor gitter gruft"
+ ],
+ "crypt-large-roof": [
+  "Großes Gruftdach",
+  "bauteile",
+  "dach gruft stein"
+ ],
+ "crypt-small": [
+  "Kleine Gruft Mauern",
+  "gebaeude",
+  "gruft haus mauern stein"
+ ],
+ "crypt-small-roof": [
+  "Kleines Gruftdach",
+  "bauteile",
+  "dach gruft totenkopf"
+ ],
+ "debris": [
+  "Steinschutt",
+  "gegenstaende",
+  "truemmer steine schutt"
+ ],
+ "debris-wood": [
+  "Holztrümmer",
+  "gegenstaende",
+  "bretter holz truemmer"
+ ],
+ "detail-bowl": [
+  "Opferschale",
+  "gegenstaende",
+  "schale becher gold"
+ ],
+ "detail-chalice": [
+  "Kelch",
+  "gegenstaende",
+  "becher pokal gold"
+ ],
+ "detail-plate": [
+  "Flache Schale",
+  "gegenstaende",
+  "schale teller gold"
+ ],
+ "fence": [
+  "Holzzaun",
+  "bauteile",
+  "zaun gatter holz"
+ ],
+ "fence-damaged": [
+  "Kaputter Holzzaun",
+  "bauteile",
+  "zaun gatter holz kaputt"
+ ],
+ "fence-gate": [
+  "Holztor",
+  "bauteile",
+  "tor zaun gatter holz"
+ ],
+ "fire-basket": [
+  "Feuerschale grün",
+  "gegenstaende",
+  "feuer schale licht"
+ ],
+ "grave": [
+  "Grabhügel",
+  "grusel",
+  "grab erde friedhof"
+ ],
+ "grave-border": [
+  "Grab mit Steinrand",
+  "grusel",
+  "grab erde friedhof steine"
+ ],
+ "gravestone-bevel": [
+  "Grabstein mit Fenster",
+  "grusel",
+  "grab stein friedhof"
+ ],
+ "gravestone-broken": [
+  "Zerbrochener Grabstein",
+  "grusel",
+  "grab stein kaputt friedhof"
+ ],
+ "gravestone-cross": [
+  "Grabstein mit Kreuz",
+  "grusel",
+  "grab stein kreuz friedhof"
+ ],
+ "gravestone-cross-large": [
+  "Grabstein Kreuz groß",
+  "grusel",
+  "grab stein kreuz friedhof"
+ ],
+ "gravestone-debris": [
+  "Eingestürzter Grabstein",
+  "grusel",
+  "grab stein kaputt friedhof"
+ ],
+ "gravestone-decorative": [
+  "Verzierter Grabstein",
+  "grusel",
+  "grab stein friedhof"
+ ],
+ "gravestone-roof": [
+  "Grabstein mit Totenkopf",
+  "grusel",
+  "grab stein totenkopf friedhof"
+ ],
+ "gravestone-round": [
+  "Runder Grabstein",
+  "grusel",
+  "grab stein rund friedhof"
+ ],
+ "gravestone-wide": [
+  "Breiter Grabstein",
+  "grusel",
+  "grab stein breit friedhof"
+ ],
+ "hay-bale": [
+  "Strohballen",
+  "gegenstaende",
+  "stroh heu ballen bauernhof"
+ ],
+ "hay-bale-bundled": [
+  "Strohballen mit Band",
+  "gegenstaende",
+  "stroh heu ballen rot"
+ ],
+ "iron-fence": [
+  "Eisenzaun grün",
+  "bauteile",
+  "zaun gitter eisen"
+ ],
+ "iron-fence-bar": [
+  "Einzelne Zaunstange",
+  "bauteile",
+  "zaun stange eisen gitter"
+ ],
+ "iron-fence-border": [
+  "Eisenzaun mit Sockel",
+  "bauteile",
+  "zaun gitter eisen stein"
+ ],
+ "iron-fence-border-column": [
+  "Eisenzaun Sockel Pfeiler",
+  "bauteile",
+  "zaun gitter pfeiler ende"
+ ],
+ "iron-fence-border-curve": [
+  "Eisenzaun Sockel Kurve",
+  "bauteile",
+  "zaun gitter kurve"
+ ],
+ "iron-fence-border-gate": [
+  "Eisentor mit Pfeilern",
+  "bauteile",
+  "tor zaun gitter pfeiler"
+ ],
+ "iron-fence-curve": [
+  "Eisenzaun Kurve",
+  "bauteile",
+  "zaun gitter eisen kurve"
+ ],
+ "iron-fence-damaged": [
+  "Kaputter Eisenzaun",
+  "bauteile",
+  "zaun gitter eisen kaputt"
+ ],
+ "lantern-candle": [
+  "Laterne mit Kerze",
+  "stadt",
+  "laterne licht kerze"
+ ],
+ "lantern-glass": [
+  "Laterne mit Glas",
+  "stadt",
+  "laterne licht glas"
+ ],
+ "lightpost-all": [
+  "Vierfache Straßenlaterne",
+  "stadt",
+  "laterne lampe licht strasse"
+ ],
+ "lightpost-double": [
+  "Doppelte Straßenlaterne",
+  "stadt",
+  "laterne lampe licht strasse"
+ ],
+ "lightpost-single": [
+  "Einfache Straßenlaterne",
+  "stadt",
+  "laterne lampe licht strasse"
+ ],
+ "pillar-large": [
+  "Pfeiler mit Kugel",
+  "bauteile",
+  "saeule pfeiler stein"
+ ],
+ "pillar-obelisk": [
+  "Obelisk",
+  "grusel",
+  "obelisk spitze stein denkmal"
+ ],
+ "pillar-small": [
+  "Kleiner Spitzpfeiler",
+  "bauteile",
+  "saeule pfeiler spitze"
+ ],
+ "pillar-square": [
+  "Eckige Steinsäule",
+  "bauteile",
+  "saeule pfeiler stein"
+ ],
+ "pine": [
+  "Grüne Tanne",
+  "natur",
+  "baum tanne nadelbaum wald"
+ ],
+ "pine-crooked": [
+  "Grüne Tanne schief",
+  "natur",
+  "baum tanne nadelbaum schief"
+ ],
+ "pine-fall": [
+  "Orange Herbsttanne",
+  "natur",
+  "baum tanne herbst orange"
+ ],
+ "pine-fall-crooked": [
+  "Orange Herbsttanne schief",
+  "natur",
+  "baum tanne herbst schief"
+ ],
+ "pumpkin": [
+  "Kürbis flach",
+  "natur",
+  "gemuese halloween orange herbst"
+ ],
+ "pumpkin-carved": [
+  "Kürbisgesicht flach",
+  "grusel",
+  "kuerbis halloween gesicht laterne"
+ ],
+ "pumpkin-tall": [
+  "Kürbis hoch",
+  "natur",
+  "gemuese halloween orange herbst"
+ ],
+ "pumpkin-tall-carved": [
+  "Kürbisgesicht hoch",
+  "grusel",
+  "kuerbis halloween gesicht laterne"
+ ],
+ "road": [
+  "Steinweg",
+  "strasse",
+  "weg pflaster steine pfad"
+ ],
+ "rocks": [
+  "Felsen flach",
+  "natur",
+  "steine felsen brocken"
+ ],
+ "rocks-tall": [
+  "Felsen hoch",
+  "natur",
+  "steine felsen brocken"
+ ],
+ "shovel": [
+  "Schaufel",
+  "gegenstaende",
+  "spaten werkzeug graben"
+ ],
+ "shovel-dirt": [
+  "Schaufel im Erdhaufen",
+  "gegenstaende",
+  "spaten erde graben haufen"
+ ],
+ "stone-wall": [
+  "Steinmauer glatt",
+  "bauteile",
+  "mauer wand stein"
+ ],
+ "stone-wall-column": [
+  "Steinmauer mit Pfeiler",
+  "bauteile",
+  "mauer wand stein pfeiler"
+ ],
+ "stone-wall-curve": [
+  "Steinmauer Kurve",
+  "bauteile",
+  "mauer wand stein kurve"
+ ],
+ "stone-wall-damaged": [
+  "Kaputte Steinmauer",
+  "bauteile",
+  "mauer wand stein kaputt"
+ ],
+ "trunk": [
+  "Baumstumpf",
+  "natur",
+  "holz stamm stumpf baum"
+ ],
+ "trunk-long": [
+  "Hoher Baumstumpf",
+  "natur",
+  "holz stamm stumpf baum"
+ ],
+ "urn-round": [
+  "Runde Urne",
+  "gegenstaende",
+  "vase urne stein"
+ ],
+ "urn-square": [
+  "Eckige Urne",
+  "gegenstaende",
+  "vase urne stein"
+ ]
+}

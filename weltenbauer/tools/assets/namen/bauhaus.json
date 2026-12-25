@@ -1,0 +1,542 @@
+{
+ "building-block": [
+  "Hauswand glatt",
+  "bauteile",
+  "haus wand mauer glatt ohne fenster"
+ ],
+ "building-corner": [
+  "Hauswand Ecke",
+  "bauteile",
+  "haus wand mauer ecke"
+ ],
+ "building-corner-bottom": [
+  "Hauswand Ecke Sockel",
+  "bauteile",
+  "haus wand mauer ecke sockel unten"
+ ],
+ "building-corner-top": [
+  "Hauswand Ecke Decke",
+  "bauteile",
+  "haus wand mauer ecke decke oben"
+ ],
+ "building-corner-window": [
+  "Eckwand mit Fenster",
+  "bauteile",
+  "haus wand mauer ecke fenster"
+ ],
+ "building-corner-window-middle": [
+  "Eckwand Fenster Mitte",
+  "bauteile",
+  "haus wand mauer ecke fenster mitte"
+ ],
+ "building-corner-window-narrow": [
+  "Eckwand Fenster schmal",
+  "bauteile",
+  "haus wand mauer ecke fenster schmal"
+ ],
+ "building-corner-window-sill": [
+  "Eckwand Fenster mit Sims",
+  "bauteile",
+  "haus wand mauer ecke fenster sims"
+ ],
+ "building-corner-window-top-round": [
+  "Eckwand Fenster rund",
+  "bauteile",
+  "haus wand mauer ecke fenster rund bogen"
+ ],
+ "building-corner-window-top-square": [
+  "Eckwand Fenster eckig",
+  "bauteile",
+  "haus wand mauer ecke fenster eckig"
+ ],
+ "building-door": [
+  "Hauswand mit Tür",
+  "bauteile",
+  "haus wand mauer tür eingang"
+ ],
+ "building-door-window": [
+  "Hauswand Tür und Fenster",
+  "bauteile",
+  "haus wand mauer tür fenster"
+ ],
+ "building-door-window-narrow": [
+  "Hauswand Tür, Fenster schmal",
+  "bauteile",
+  "haus wand mauer tür fenster schmal"
+ ],
+ "building-edges-door": [
+  "Eckwand mit Tür",
+  "bauteile",
+  "haus wand mauer ecke tür eingang"
+ ],
+ "building-sample-house-a": [
+  "Kleines Haus schwarzes Dach",
+  "gebaeude",
+  "haus häuschen wohnhaus schwarz dach"
+ ],
+ "building-sample-house-b": [
+  "Stadthaus mit zwei Giebeln",
+  "gebaeude",
+  "haus stadthaus giebel wohnhaus"
+ ],
+ "building-sample-house-c": [
+  "Großes Stadthaus",
+  "gebaeude",
+  "haus stadthaus groß giebel wohnhaus"
+ ],
+ "building-sample-tower-a": [
+  "Turmhaus grüne Markisen",
+  "gebaeude",
+  "haus turmhaus hochhaus markise"
+ ],
+ "building-sample-tower-b": [
+  "Turmhaus mit Dachterrasse",
+  "gebaeude",
+  "haus turmhaus hochhaus terrasse balkon"
+ ],
+ "building-sample-tower-c": [
+  "Turmhaus grünes Vordach",
+  "gebaeude",
+  "haus turmhaus hochhaus schmal vordach"
+ ],
+ "building-sample-tower-d": [
+  "Turmhaus sehr hoch",
+  "gebaeude",
+  "haus turmhaus hochhaus hoch schmal"
+ ],
+ "building-steps-narrow": [
+  "Hauswand Treppe und Tür",
+  "bauteile",
+  "haus wand mauer treppe tür stufen"
+ ],
+ "building-steps-narrow-windows": [
+  "Hauswand Treppe, 3 Fenster",
+  "bauteile",
+  "haus wand mauer treppe fenster stufen"
+ ],
+ "building-steps-narrow-windows-round": [
+  "Hauswand Treppe, Rundbögen",
+  "bauteile",
+  "haus wand mauer treppe fenster rund bogen"
+ ],
+ "building-steps-wide": [
+  "Hauswand Treppe breit",
+  "bauteile",
+  "haus wand mauer treppe breit stufen tür"
+ ],
+ "building-window": [
+  "Hauswand mit Fenster",
+  "bauteile",
+  "haus wand mauer fenster"
+ ],
+ "building-window-awnings": [
+  "Hauswand Fenster Markisen",
+  "bauteile",
+  "haus wand mauer fenster markise grün"
+ ],
+ "building-window-balcony": [
+  "Hauswand Fenster Balkon",
+  "bauteile",
+  "haus wand mauer fenster balkon"
+ ],
+ "building-window-door-window": [
+  "Hauswand Fenster Tür Fenster",
+  "bauteile",
+  "haus wand mauer fenster tür"
+ ],
+ "building-window-door-window-round": [
+  "Hauswand Rundbogen Fenster Tür",
+  "bauteile",
+  "haus wand mauer fenster tür rund bogen"
+ ],
+ "building-window-large": [
+  "Hauswand großes Fenster",
+  "bauteile",
+  "haus wand mauer fenster groß schaufenster"
+ ],
+ "building-window-large-left": [
+  "Hauswand Großfenster links",
+  "bauteile",
+  "haus wand mauer fenster groß links"
+ ],
+ "building-window-large-middle": [
+  "Hauswand Großfenster Mitte",
+  "bauteile",
+  "haus wand mauer fenster groß mitte"
+ ],
+ "building-window-large-right": [
+  "Hauswand Großfenster rechts",
+  "bauteile",
+  "haus wand mauer fenster groß rechts"
+ ],
+ "building-window-left": [
+  "Hauswand Fenster links",
+  "bauteile",
+  "haus wand mauer fenster links"
+ ],
+ "building-window-left-sill": [
+  "Hauswand Fenster links Sims",
+  "bauteile",
+  "haus wand mauer fenster links sims"
+ ],
+ "building-window-right": [
+  "Hauswand Fenster rechts",
+  "bauteile",
+  "haus wand mauer fenster rechts"
+ ],
+ "building-window-right-sill": [
+  "Hauswand Fenster rechts Sims",
+  "bauteile",
+  "haus wand mauer fenster rechts sims"
+ ],
+ "building-window-sill": [
+  "Hauswand Fenster mit Sims",
+  "bauteile",
+  "haus wand mauer fenster sims brett"
+ ],
+ "building-window-wide": [
+  "Hauswand Fenster breit",
+  "bauteile",
+  "haus wand mauer fenster breit"
+ ],
+ "building-window-wide-sill": [
+  "Hauswand Fenster breit Sims",
+  "bauteile",
+  "haus wand mauer fenster breit sims"
+ ],
+ "building-windows": [
+  "Hauswand zwei Fenster",
+  "bauteile",
+  "haus wand mauer fenster zwei"
+ ],
+ "building-windows-high-middle": [
+  "Hauswand hohe Fenster Mitte",
+  "bauteile",
+  "haus wand mauer fenster hoch mitte"
+ ],
+ "building-windows-high-top-round": [
+  "Hauswand hohe Rundbogenfenster",
+  "bauteile",
+  "haus wand mauer fenster hoch rund bogen"
+ ],
+ "building-windows-high-top-square": [
+  "Hauswand hohe Fenster eckig",
+  "bauteile",
+  "haus wand mauer fenster hoch eckig"
+ ],
+ "building-windows-round": [
+  "Hauswand zwei Rundfenster",
+  "bauteile",
+  "haus wand mauer fenster zwei rund bogen"
+ ],
+ "building-windows-sills": [
+  "Hauswand zwei Fenster mit Sims",
+  "bauteile",
+  "haus wand mauer fenster zwei sims"
+ ],
+ "building-windows-sills-round": [
+  "Hauswand Rundfenster mit Sims",
+  "bauteile",
+  "haus wand mauer fenster zwei rund sims"
+ ],
+ "detail-ac-a": [
+  "Klimaanlage flach",
+  "gegenstaende",
+  "klimaanlage lüfter dach technik weiß"
+ ],
+ "detail-ac-b": [
+  "Klimaanlage Wand",
+  "gegenstaende",
+  "klimaanlage lüfter wand technik weiß"
+ ],
+ "door-brown": [
+  "Tür braun",
+  "bauteile",
+  "tür haustür eingang braun holz"
+ ],
+ "door-brown-glass": [
+  "Tür braun mit Glas",
+  "bauteile",
+  "tür haustür eingang braun glas"
+ ],
+ "door-brown-window": [
+  "Tür braun mit Fenster",
+  "bauteile",
+  "tür haustür eingang braun fenster"
+ ],
+ "door-white": [
+  "Tür weiß",
+  "bauteile",
+  "tür haustür eingang weiß"
+ ],
+ "door-white-glass": [
+  "Tür weiß mit Glas",
+  "bauteile",
+  "tür haustür eingang weiß glas"
+ ],
+ "door-white-window": [
+  "Tür weiß mit Fenster",
+  "bauteile",
+  "tür haustür eingang weiß fenster"
+ ],
+ "roof-flat-awning-a": [
+  "Flachdach Markise grün kurz",
+  "bauteile",
+  "dach flachdach markise grün"
+ ],
+ "roof-flat-awning-b": [
+  "Flachdach Markise grün lang",
+  "bauteile",
+  "dach flachdach markise grün"
+ ],
+ "roof-flat-awning-c": [
+  "Flachdach Markise gestreift",
+  "bauteile",
+  "dach flachdach markise streifen bunt"
+ ],
+ "roof-flat-border-center": [
+  "Flachdach mit Rand rundum",
+  "bauteile",
+  "dach flachdach rand terrasse"
+ ],
+ "roof-flat-border-center-corner": [
+  "Flachdach Rand rundum Ecke",
+  "bauteile",
+  "dach flachdach rand ecke"
+ ],
+ "roof-flat-border-corner": [
+  "Flachdach Rand Ecke",
+  "bauteile",
+  "dach flachdach rand ecke"
+ ],
+ "roof-flat-border-corner-slanted": [
+  "Flachdach Rand Ecke schräg",
+  "bauteile",
+  "dach flachdach rand ecke schräg"
+ ],
+ "roof-flat-border-corner-slanted-passage": [
+  "Flachdach Ecke schräg Kamin",
+  "bauteile",
+  "dach flachdach rand ecke schräg kamin"
+ ],
+ "roof-flat-border-end": [
+  "Flachdach Rand dreiseitig",
+  "bauteile",
+  "dach flachdach rand ende"
+ ],
+ "roof-flat-border-side": [
+  "Flachdach Rand einseitig",
+  "bauteile",
+  "dach flachdach rand seite"
+ ],
+ "roof-flat-border-straight": [
+  "Flachdach Rand zweiseitig",
+  "bauteile",
+  "dach flachdach rand gerade"
+ ],
+ "roof-flat-center": [
+  "Flachdach Mitte",
+  "bauteile",
+  "dach flachdach platte mitte"
+ ],
+ "roof-flat-corner": [
+  "Flachdach Ecke",
+  "bauteile",
+  "dach flachdach ecke"
+ ],
+ "roof-flat-corner-high": [
+  "Flachdach Ecke dick",
+  "bauteile",
+  "dach flachdach ecke hoch"
+ ],
+ "roof-flat-detail-a": [
+  "Flachdach hell mit Kante",
+  "bauteile",
+  "dach flachdach hell kante"
+ ],
+ "roof-flat-detail-b": [
+  "Flachdach orange doppelt",
+  "bauteile",
+  "dach flachdach orange schicht"
+ ],
+ "roof-flat-detail-c": [
+  "Flachdach orange gestuft",
+  "bauteile",
+  "dach flachdach orange stufe"
+ ],
+ "roof-flat-detail-d": [
+  "Flachdach hell glatt",
+  "bauteile",
+  "dach flachdach hell glatt"
+ ],
+ "roof-flat-top": [
+  "Flachdach orange rund",
+  "bauteile",
+  "dach flachdach orange abgerundet"
+ ],
+ "roof-gable": [
+  "Satteldach",
+  "bauteile",
+  "dach satteldach giebel schwarz"
+ ],
+ "roof-gable-corner": [
+  "Satteldach Ecke",
+  "bauteile",
+  "dach satteldach ecke schwarz"
+ ],
+ "roof-gable-end": [
+  "Satteldach Ende",
+  "bauteile",
+  "dach satteldach ende spitze schwarz"
+ ],
+ "roof-slanted": [
+  "Schrägdach schwarz",
+  "bauteile",
+  "dach schrägdach schwarz"
+ ],
+ "roof-slanted-corner-a": [
+  "Schrägdach Ecke Dreieck",
+  "bauteile",
+  "dach schrägdach schwarz ecke"
+ ],
+ "roof-slanted-corner-b": [
+  "Schrägdach Ecke spitz",
+  "bauteile",
+  "dach schrägdach schwarz ecke spitz"
+ ],
+ "roof-slanted-corner-c": [
+  "Schrägdach Ecke hoch",
+  "bauteile",
+  "dach schrägdach schwarz ecke hoch"
+ ],
+ "roof-slanted-corner-inner": [
+  "Schrägdach Ecke innen",
+  "bauteile",
+  "dach schrägdach schwarz ecke innen"
+ ],
+ "roof-slanted-detail": [
+  "Schrägdach mit Giebelloch",
+  "bauteile",
+  "dach schrägdach schwarz giebel"
+ ],
+ "roof-slanted-flat": [
+  "Dach flach schwarz",
+  "bauteile",
+  "dach flach schwarz platte"
+ ],
+ "roof-slanted-window": [
+  "Schrägdach mit Dachfenster",
+  "bauteile",
+  "dach schrägdach schwarz dachfenster"
+ ],
+ "window-brown": [
+  "Fenster braun",
+  "bauteile",
+  "fenster rahmen braun"
+ ],
+ "window-brown-detailed": [
+  "Fenster braun mit Quersprosse",
+  "bauteile",
+  "fenster rahmen braun sprosse"
+ ],
+ "window-brown-large": [
+  "Fenster braun groß",
+  "bauteile",
+  "fenster rahmen braun groß"
+ ],
+ "window-brown-narrow": [
+  "Fenster braun schmal",
+  "bauteile",
+  "fenster rahmen braun schmal"
+ ],
+ "window-brown-round-low": [
+  "Fenster braun rund niedrig",
+  "bauteile",
+  "fenster rahmen braun rund bogen"
+ ],
+ "window-brown-round-middle": [
+  "Fensterstäbe braun",
+  "bauteile",
+  "fenster rahmen braun stäbe stange"
+ ],
+ "window-brown-round-narrow": [
+  "Fenster braun rund schmal",
+  "bauteile",
+  "fenster rahmen braun rund bogen schmal"
+ ],
+ "window-brown-round-top": [
+  "Fenster braun Bogen offen",
+  "bauteile",
+  "fenster rahmen braun rund bogen"
+ ],
+ "window-brown-round-wide": [
+  "Fenster braun rund breit",
+  "bauteile",
+  "fenster rahmen braun rund bogen breit"
+ ],
+ "window-brown-tall": [
+  "Fenster braun hoch",
+  "bauteile",
+  "fenster rahmen braun hoch"
+ ],
+ "window-brown-wide": [
+  "Fenster braun breit",
+  "bauteile",
+  "fenster rahmen braun breit"
+ ],
+ "window-white": [
+  "Fenster weiß",
+  "bauteile",
+  "fenster rahmen weiß"
+ ],
+ "window-white-detailed": [
+  "Fenster weiß mit Quersprosse",
+  "bauteile",
+  "fenster rahmen weiß sprosse"
+ ],
+ "window-white-large": [
+  "Fenster weiß groß",
+  "bauteile",
+  "fenster rahmen weiß groß"
+ ],
+ "window-white-narrow": [
+  "Fenster weiß schmal",
+  "bauteile",
+  "fenster rahmen weiß schmal"
+ ],
+ "window-white-round-low": [
+  "Fenster weiß rund niedrig",
+  "bauteile",
+  "fenster rahmen weiß rund bogen"
+ ],
+ "window-white-round-middle": [
+  "Fensterstäbe weiß",
+  "bauteile",
+  "fenster rahmen weiß stäbe stange"
+ ],
+ "window-white-round-narrow": [
+  "Fenster weiß rund schmal",
+  "bauteile",
+  "fenster rahmen weiß rund bogen schmal"
+ ],
+ "window-white-round-top": [
+  "Fenster weiß Bogen offen",
+  "bauteile",
+  "fenster rahmen weiß rund bogen"
+ ],
+ "window-white-round-wide": [
+  "Fenster weiß rund breit",
+  "bauteile",
+  "fenster rahmen weiß rund bogen breit"
+ ],
+ "window-white-tall": [
+  "Fenster weiß hoch",
+  "bauteile",
+  "fenster rahmen weiß hoch"
+ ],
+ "window-white-wide": [
+  "Fenster weiß breit",
+  "bauteile",
+  "fenster rahmen weiß breit"
+ ]
+}

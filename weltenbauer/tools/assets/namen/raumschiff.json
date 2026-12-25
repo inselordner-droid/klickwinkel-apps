@@ -1,0 +1,202 @@
+{
+ "cables": [
+  "Kabel gelb und blau",
+  "weltraum",
+  "raumschiff weltraum raumstation metall kabel leitung strom"
+ ],
+ "corridor": [
+  "Raumschiffgang",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang flur"
+ ],
+ "corridor-corner": [
+  "Raumschiffgang Kurve",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang kurve"
+ ],
+ "corridor-end": [
+  "Raumschiffgang Ende",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang sackgasse ende"
+ ],
+ "corridor-intersection": [
+  "Raumschiffgang Kreuzung",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang kreuzung"
+ ],
+ "corridor-junction": [
+  "Raumschiffgang Abzweigung",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang abzweigung"
+ ],
+ "corridor-transition": [
+  "Gang Übergang breit",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang übergang breit"
+ ],
+ "corridor-wide": [
+  "Breiter Raumschiffgang",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang breit flur"
+ ],
+ "corridor-wide-corner": [
+  "Breiter Gang Kurve",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang breit kurve"
+ ],
+ "corridor-wide-end": [
+  "Breiter Gang Ende",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang breit ende"
+ ],
+ "corridor-wide-intersection": [
+  "Breite Raumschiffkreuzung",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang breit kreuzung"
+ ],
+ "corridor-wide-junction": [
+  "Breiter Gang Abzweigung",
+  "weltraum",
+  "raumschiff weltraum raumstation metall gang breit abzweigung"
+ ],
+ "gate": [
+  "Tor offen",
+  "weltraum",
+  "raumschiff weltraum raumstation metall tor tür eingang rahmen"
+ ],
+ "gate-door": [
+  "Tor mit oranger Tür",
+  "weltraum",
+  "raumschiff weltraum raumstation metall tor tür orange schiebetür"
+ ],
+ "gate-door-window": [
+  "Tor Tür mit Fenster",
+  "weltraum",
+  "raumschiff weltraum raumstation metall tor tür fenster orange"
+ ],
+ "gate-lasers": [
+  "Lasertor",
+  "weltraum",
+  "raumschiff weltraum raumstation metall tor laser gitter sperre"
+ ],
+ "room-corner": [
+  "Raumschiffraum Ecke",
+  "weltraum",
+  "raumschiff weltraum raumstation metall raum ecke kabine"
+ ],
+ "room-large": [
+  "Großer Raumschiffraum",
+  "weltraum",
+  "raumschiff weltraum raumstation metall raum halle groß"
+ ],
+ "room-large-variation": [
+  "Großer Raumschiffraum eckig",
+  "weltraum",
+  "raumschiff weltraum raumstation metall raum halle groß eckig"
+ ],
+ "room-small": [
+  "Kleiner Raumschiffraum",
+  "weltraum",
+  "raumschiff weltraum raumstation metall raum kabine klein"
+ ],
+ "room-small-variation": [
+  "Kleiner Raumschiffraum eckig",
+  "weltraum",
+  "raumschiff weltraum raumstation metall raum kabine klein eckig"
+ ],
+ "room-wide": [
+  "Langer Raumschiffraum",
+  "weltraum",
+  "raumschiff weltraum raumstation metall raum halle lang breit"
+ ],
+ "room-wide-variation": [
+  "Langer Raumschiffraum eckig",
+  "weltraum",
+  "raumschiff weltraum raumstation metall raum halle lang eckig"
+ ],
+ "stairs": [
+  "Raumschifftreppe",
+  "weltraum",
+  "raumschiff weltraum raumstation metall treppe stufen rampe"
+ ],
+ "stairs-wide": [
+  "Raumschifftreppe breit",
+  "weltraum",
+  "raumschiff weltraum raumstation metall treppe stufen breit"
+ ],
+ "template-corner": [
+  "Raumschiffwand Kurve",
+  "weltraum",
+  "raumschiff weltraum raumstation metall wand kurve rund"
+ ],
+ "template-detail": [
+  "Weiße Säule",
+  "weltraum",
+  "raumschiff weltraum raumstation metall säule pfeiler stütze"
+ ],
+ "template-floor": [
+  "Metallboden",
+  "weltraum",
+  "raumschiff weltraum raumstation metall boden platte fußboden"
+ ],
+ "template-floor-big": [
+  "Metallboden mit Säule",
+  "weltraum",
+  "raumschiff weltraum raumstation metall boden platte säule"
+ ],
+ "template-floor-detail": [
+  "Metallboden mit Luke",
+  "weltraum",
+  "raumschiff weltraum raumstation metall boden platte luke klappe"
+ ],
+ "template-floor-detail-a": [
+  "Metallboden mit Gitter",
+  "weltraum",
+  "raumschiff weltraum raumstation metall boden platte gitter"
+ ],
+ "template-floor-layer": [
+  "Plattform mit Rahmen",
+  "weltraum",
+  "raumschiff weltraum raumstation metall plattform boden rahmen"
+ ],
+ "template-floor-layer-hole": [
+  "Gerüst Plattform mit Loch",
+  "weltraum",
+  "raumschiff weltraum raumstation metall plattform loch gerüst hoch"
+ ],
+ "template-floor-layer-raised": [
+  "Gerüst Plattform hoch",
+  "weltraum",
+  "raumschiff weltraum raumstation metall plattform gerüst hoch"
+ ],
+ "template-wall": [
+  "Raumschiffwand",
+  "weltraum",
+  "raumschiff weltraum raumstation metall wand mauer"
+ ],
+ "template-wall-corner": [
+  "Wandpfosten",
+  "weltraum",
+  "raumschiff weltraum raumstation metall pfosten pfeiler säule"
+ ],
+ "template-wall-detail-a": [
+  "Raumschiffwand mit Lichtern",
+  "weltraum",
+  "raumschiff weltraum raumstation metall wand lichter lampen"
+ ],
+ "template-wall-half": [
+  "Raumschiffwand halb",
+  "weltraum",
+  "raumschiff weltraum raumstation metall wand halb niedrig"
+ ],
+ "template-wall-stairs": [
+  "Raumschiffwand Dreieck",
+  "weltraum",
+  "raumschiff weltraum raumstation metall wand dreieck treppe"
+ ],
+ "template-wall-top": [
+  "Raumschiffwand glatt",
+  "weltraum",
+  "raumschiff weltraum raumstation metall wand glatt mauer hoch"
+ ]
+}

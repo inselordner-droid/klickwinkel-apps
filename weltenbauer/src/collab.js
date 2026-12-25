@@ -2,7 +2,7 @@
    Änderungen gehen als kleine Unterschiede (Objekte, Einstellungen, Gelände) hin und her. Der Gastgeber prüft Grenzen
    und verteilt alles weiter. Eigene Modelle werden einmal mitgeschickt. */
 import { Peer, b64, unb64 } from './rtc.js';
-import { pack, unpack, limits, uid } from './world.js';
+import { pack, unpack, limits, uid, modelle, zahl } from './world.js';
 import { Store } from './store.js';
 
 const SKIP = new Set(['id', 'name', 'thumb', 'limit', 'objs', 'terrain']);
@@ -46,7 +46,7 @@ export class Collab {
   async connect(p, answer, ms = 15000) {
     await p.accept(answer); if (!await p.wait(ms)) { p.end(); return false; }
     const info = { name: '' }; this.peers.set(p, info); p.onmsg = m => this.queue(() => this.fromGuest(p, info, m)); p.onclose = () => { if (!this.peers.has(p)) return; this.peers.delete(p); if (this.open) { this.H.toast((info.name || 'Ein Gerät') + ' ist nicht mehr verbunden.'); this.who(); } };
-    const W = this.H.W(), used = new Set(W.objs.map(o => o.m)); if (!this.t0) this.t0 = copyT(W.terrain); for (const it of W.own || []) if (used.has(it.id)) await this.model(it, [p]);
+    const W = this.H.W(), used = modelle(W.objs); if (!this.t0) this.t0 = copyT(W.terrain); for (const it of W.own || []) if (used.has(it.id)) await this.model(it, [p]);
     p.send({ t: 'welt', W: pack(W), host: this.name }); return true;
   }
   async fromGuest(p, info, m) {
@@ -54,7 +54,7 @@ export class Collab {
     if (m.t === 'model') { await this.store(m); this.sent.add(m.it.id); for (const q of this.peers.keys()) if (q !== p) q.send(m); return; }
     if (m.t !== 'd' || !m.d) return; const d = m.d, W = this.H.W(); if (d.r) delete d.r.limit;
     /* Grenze für die Anzahl der Objekte */
-    if (d.set) { const have = new Set(W.objs.map(o => o.id)), gone = new Set(d.del || []), max = limits(W).maxObj; let n = W.objs.filter(o => !gone.has(o.id)).length; const keep = [], no = []; for (const o of d.set) { if (have.has(o.id)) keep.push(o); else if (n < max) { keep.push(o); n++; } else no.push(o.id); } d.set = keep; if (no.length) p.send({ t: 'd', d: { del: no }, why: 'Mehr Objekte sind in dieser Welt nicht erlaubt.' }); }
+    if (d.set) { const have = new Set(W.objs.map(o => o.id)), gone = new Set(d.del || []), max = limits(W).maxObj; let n = zahl(W.objs.filter(o => !gone.has(o.id))); const keep = [], no = []; for (const o of d.set) { const k = Array.isArray(o.teile) ? zahl([o]) : 1; if (have.has(o.id)) keep.push(o); else if (n + k <= max) { keep.push(o); n += k; } else no.push(o.id); } d.set = keep; if (no.length) p.send({ t: 'd', d: { del: no }, why: 'Mehr Objekte sind in dieser Welt nicht erlaubt.' }); }
     this.H.applied(d, info.name); for (const q of this.peers.keys()) q.send({ t: 'd', d });   /* auch zurück an den Absender: so landen alle in derselben Reihenfolge */
   }
   who() { const n = this.names; for (const p of this.peers.keys()) p.send({ t: 'who', n }); this.H.who(n); }
