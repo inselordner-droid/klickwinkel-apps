@@ -2,7 +2,8 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { serve, launch, page, sleep, shot, open, helpOff } from './lib.mjs';
 const srv = await serve(), br = await launch(); let bad = 0; const ok = (n, v) => { const g = v === true; if (!g) bad++; console.log(g ? 'ok    ' : 'FEHLER', n, g ? '' : '→ ' + JSON.stringify(v)); };
-const p = await page(br, 'pc', srv.url); await open(p, 'leer'); await helpOff(p); const ev = (f, ...a) => p.evaluate(f, ...a), NUR = process.argv.slice(2), teil = t => !NUR.length || NUR.includes(t);
+const p = await page(br, 'pc', srv.url); await open(p, 'leer'); await helpOff(p); const ev = (f, ...a) => p.evaluate(f, ...a), NUR = process.argv.slice(2).flatMap(a => a.split(',')).filter(Boolean), teil = t => !NUR.length || NUR.includes(t);
+{ const T = ['bauen', 'export', 'spielen'], x = NUR.filter(n => !T.includes(n)); if (x.length) { console.log('FEHLER unbekannter Testteil: ' + x + ' (möglich: ' + T + ')'); process.exit(2); } }
 /* Summe über die Bodenarten: gleich = Byte für Byte unverändert; Bild lesen */
 await ev(() => { globalThis.summe = c => { let h = 7; for (const v of c) h = Math.imul(h ^ v, 16777619) >>> 0; return h; }; globalThis.warte = ms => new Promise(r => setTimeout(r, ms));
   globalThis.punkte = v => { v.render(); const g = v.r.getContext(), w = g.drawingBufferWidth, h = g.drawingBufferHeight, d = new Uint8Array(w * h * 4); g.readPixels(0, 0, w, h, g.RGBA, g.UNSIGNED_BYTE, d); return d; };

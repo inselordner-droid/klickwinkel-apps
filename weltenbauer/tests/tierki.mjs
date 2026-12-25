@@ -2,7 +2,8 @@
    Aufruf: node tests/tierki.mjs [alle] [wand] [zaun] [flucht] [reich] [voegel] [programm] [bloecke] [tempo] – ohne Angabe alles.
    Durchdringung wird hier unabhängig von tier-ki.js gemessen: gedrehter Kasten des Modells in Ruhe gegen bekannte Quader. Schritte laufen beschleunigt über R.substep. */
 import path from 'node:path'; import { build } from 'esbuild'; import { serve, launch, page, sleep, open, helpOff } from './lib.mjs';
-let bad = 0; const ok = (n, v) => { const g = v === true; if (!g) bad++; console.log(g ? 'ok    ' : 'FEHLER', n, g ? '' : '→ ' + JSON.stringify(v).slice(0, 1500)); }, NUR = process.argv.slice(2), teil = t => !NUR.length || NUR.includes(t);
+let bad = 0; const ok = (n, v) => { const g = v === true; if (!g) bad++; console.log(g ? 'ok    ' : 'FEHLER', n, g ? '' : '→ ' + JSON.stringify(v).slice(0, 1500)); }, NUR = process.argv.slice(2).flatMap(a => a.split(',')).filter(Boolean), teil = t => !NUR.length || NUR.includes(t);
+{ const T = ['alle', 'bloecke', 'flucht', 'programm', 'reich', 'tempo', 'voegel', 'wand', 'zaun'], x = NUR.filter(n => !T.includes(n)); if (x.length) { console.log('FEHLER unbekannter Testteil: ' + x + ' (möglich: ' + T + ')'); process.exit(2); } }
 const srv = await serve(), br = await launch(), p = await page(br, 'pc', srv.url); await open(p, 'leer'); await helpOff(p); const ev = (f, ...a) => p.evaluate(f, ...a);
 /* Höhe und Tiertabelle aus den Quellen, nur zum Nachmessen */
 const HILF = (await build({ stdin: { contents: "import { heightAt } from './src/world.js'; import { TIER } from './src/tier-anim.js'; globalThis.HILF = { heightAt, TIER };", resolveDir: path.join(import.meta.dirname, '..'), loader: 'js' }, bundle: true, write: false, format: 'iife', platform: 'browser', logLevel: 'error', external: ['fs', 'path'] })).outputFiles[0].text; await p.addScriptTag({ content: HILF }); await ev(() => { HILF.tierVon = i => HILF.TIER[i] || (WB.Cat.by[i] || {}).tier || null; });

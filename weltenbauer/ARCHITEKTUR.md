@@ -30,6 +30,7 @@ Statische PWA ohne Server. Quelltext in `src/` (ES-Module), `npm run build` bün
 | `src/live.js` | Blöcke beim Spielen, laufender Block leuchtet |
 | `src/waffen.js`, `src/waffen-griff.js`, `-pose`, `-schau`, `-bruch` | Halten und Waffen: Ablauf, Waffenarten und Griffpunkte, Arme und Ich-Ansicht, Effekte und Klänge, Trümmer. Der Gegenstand bleibt in der Szene, seine Lage folgt jedes Bild der Hand |
 | `src/themen-verhalten.js` | fertige Verhalten je Themenwelt (nur Daten, Feld `th`), hängt an `BEH` in `behaviors.js` |
+| `src/krake.js` | Krakenarme: Takt und Ziel je Arm (`e.arme`), Schlag-Ablauf für `b_jagd` „bleibe hier und schlage zu“, Schwimmtakt `schub`; gebogen werden die Arme im Shader `krake` in `tier-anim.js` |
 | `src/proc-meer.js` | Modelle: Kraken, Haie, Delfin, Wal, Rochen, Qualle, Fischschwärme, Vögel, Vogelschwärme; Zusatzwerte `aT`/`aU` je Ecke für den Shader |
 | `src/tier-anim.js` | `TIER`-Tabelle, `tierVon(id)` (Tabelle oder `tier` im Katalog), Bewegung im Shader oder über Clips, immer passend zum wirklichen Tempo von `e.pos`; Klasse `Bahn` (Kreise um einen Platz), Klasse `Tiere` (hängt in `leben.js`, Schalter `tiere`) |
 | `src/raeder.js` | Speichen und Profil für glatte Räder, abgetrennte Räder für Modelle aus einem Guss (läuft beim Laden); gedreht wird in `leben.js` |

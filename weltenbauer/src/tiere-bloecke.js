@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { heightAt } from './world.js';
 import { tierVon } from './tier-anim.js';
+import { schlaegt } from './krake.js';
 const V3 = THREE.Vector3, clamp = (v, a, b) => Math.max(a, Math.min(b, v)), fld = (b, n, d = '') => b.fields && b.fields[n] != null ? b.fields[n] : d, fn = (b, n, d = 0) => { const v = +fld(b, n, d); return Number.isFinite(v) ? v : d; };
 const dreh = (a, b) => { let d = (b - a) % (Math.PI * 2); if (d > Math.PI) d -= Math.PI * 2; if (d < -Math.PI) d += Math.PI * 2; return d; };
 const lebt = e => e && !e.dead && !e.dying, flach = (a, b) => Math.hypot(a.x - b.x, a.z - b.z), GISCHT = ['#FFFFFF', '#CDEBFA', '#8FD0F0'];
@@ -31,7 +32,7 @@ export const TX = {
   },
   *b_jagd(b, e) {
     const R = this.rt, a = fld(b, 'A', 'j'), ref = String(fld(b, 'O', '@player')), V = fn(b, 'V', 5), S = fn(b, 'S', 18), D = fn(b, 'D', 1), tier = tierVon(e.o.m); e.foe = true; e.hp = e.maxHp = fn(b, 'H', 3); e.sinkt = !!tier && (tier.reich === 'wasser' || /vogel/.test(tier.art || ''));
-    if (a === 's') return yield* schlaegt(R, e, ref, S, D);
+    if (a === 's') return yield* schlaegt(R, e, ref, S, D, { lebt, rand, gross, flach, GISCHT });
     const d = artVon(e, tier ? 'a' : R.W.env.water != null && e.pos.y < R.W.env.water ? 's' : 'f', R), nass = d.reich === 'wasser' && R.W.env.water != null, land = d.reich === 'land', K = R.tki; while (!K.da) yield; const x = K.agent(e, d, { durch: e.o.solid === 'durch' }), B = x.B, wy = nass ? R.W.env.water : 1e9, wu = new V3(); let ab = 0, ruf = 0;
     e.flyer = true; x.frech = true; x.wend = Math.max(x.wend, 2.6); if (!land) { x.fliegt = true; e.hebt = d.reich === 'luft'; }
     while (lebt(e)) {
@@ -47,17 +48,3 @@ export const TX = {
     }
   }
 };
-/* Riesenkrake: dreht sich zum Ziel, hebt die Arme (Warnung!), schlägt aufs Wasser */
-function* schlaegt(R, e, ref, S, D) {
-  const reich = () => Math.min(S, gross(e) * 1.12 + 1), wy = R.W.env.water; let cool = 1.2; const warte = function* (s, f) { let t = 0; while (t < s && lebt(e)) { t += R.dt; f && f(t); yield; } };
-  const ziel = () => { const p = R.one(ref, e); return R.state === 'play' && !(R.count > 0) && lebt(p) && flach(p.pos, e.pos) < S && p.pos.y < e.pos.y + e.half.y * 2.6 * e.size && p.pos.y > e.pos.y - 4 ? p : null; }, schau = (p, v) => { const g = dreh(e.yaw, Math.atan2(p.pos.x - e.pos.x, p.pos.z - e.pos.z)); if (Math.abs(g) > .02) { e.yaw += clamp(g, -v * R.dt, v * R.dt); e.moved = true; } };
-  while (lebt(e)) {
-    if (e.holt > R.time) { yield; continue; } const p = ziel(); cool -= R.dt; if (!p) { e.wut = 0; yield; continue; } schau(p, 1.1); e.wut = .25;
-    if (cool <= 0 && rand(p, e.pos) < reich()) {
-      e.wut = 1; R.sound('enemy_hurt'); yield* warte(.95, () => schau(p, .8)); if (!lebt(e)) return; e.wut = -1; yield* warte(.16);
-      const r = gross(e) * .62, o = new V3(e.pos.x + Math.sin(e.yaw) * r, wy != null ? Math.max(wy, e.pos.y) + .1 : e.pos.y + .4, e.pos.z + Math.cos(e.yaw) * r); R.burst(o, wy != null ? GISCHT : ['#D8D3CC', '#FFFFFF'], 40, 9, { s: .32, t: .9, r: 2 }); R.sound('splash'); R.sound('boom'); R.shake = Math.max(R.shake, .28);
-      /* wer noch vor ihr in Reichweite ist, wird getroffen; hinter ihr ist man sicher */
-      if (lebt(p) && rand(p, e.pos) < reich() && Math.abs(dreh(e.yaw, Math.atan2(p.pos.x - e.pos.x, p.pos.z - e.pos.z))) < 1.15) R.hurt(p, D, e); yield* warte(.35); e.wut = 0; cool = 2.4;
-    } yield;
-  }
-}

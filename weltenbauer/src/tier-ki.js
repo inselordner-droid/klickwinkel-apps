@@ -6,6 +6,7 @@ import * as THREE from 'three';
 import RAPIER from '@dimforge/rapier3d-compat';
 import { heightAt } from './world.js';
 import { TIER, tierVon, Bahn } from './tier-anim.js';
+import { schub } from './krake.js';
 import { OHNE_TRUEMMER } from './waffen-bruch.js';
 const V3 = THREE.Vector3, PI = Math.PI, clamp = (v, a, b) => Math.max(a, Math.min(b, v)), dreh = (a, b) => { let d = (b - a) % (PI * 2); if (d > PI) d -= PI * 2; if (d < -PI) d += PI * 2; return d; };
 const WINKEL = [.35, -.35, .7, -.7, 1.1, -1.1, 1.6, -1.6, 2.3, -2.3, PI], STEIL = Math.tan(42 * PI / 180), RAUB = /wolf|trex|raptor|shark|dragon/, LUFT = .04;
@@ -24,6 +25,8 @@ export function makeTierKI(R) {
     const e = a.e, b = e.tpl.box, s = e.size, d = a.d, k = [e.bs.x * s, e.bs.y * s, e.bs.z * s], m = { x: (b.max.x - b.min.x) / 2, y0: b.min.y, y1: b.max.y, z: (b.max.z - b.min.z) / 2, mx: (b.max.x + b.min.x) / 2, mz: (b.max.z + b.min.z) / 2, rund: false };
     if (/schwarm/.test(d.art || '')) { const w = (d.u && d.u.uWeg) || 0; if (w) { m.x += 3 * w; m.z += 3.6 * w; m.y0 -= 2.1 * w; m.y1 += 2.1 * w; } else { m.rund = true; m.x = m.z = Math.max(m.x, m.z) * 1.28; m.mx = m.mz = 0; m.y0 -= .32; m.y1 += .32; } }
     else if (d.reich === 'luft') { if (d.art === 'vogel') { if (flug) { m.y0 = Math.min(m.y0, .0) - m.x * .3; m.y1 += m.x * .3; } else m.x = Math.min(m.x, m.z * .55); } else if (d.art === 'lauf' && flug) { const f = spanne(e.o.m, e.tpl); m.x = Math.max(m.x, f.x); m.y0 = Math.min(m.y0, f.u); m.y1 = Math.max(m.y1, f.o); } }
+    /* Kraken schwimmen liegend und mit biegsamen Armen: niedriger und schmaler als in Ruhe; im Flachen schaut der Rücken heraus */
+    if (d.art === 'krake') { m.x *= .6; m.z *= .6; const w = wy(), t = w == null ? 1e9 : (w - heightAt(W, e.pos.x, e.pos.z)) / k[1] - .3; m.y1 = Math.min(m.y1 * .55, Math.max(m.y1 * .3, t)); }
     m.x *= k[0]; m.mx *= k[0]; m.y0 *= k[1]; m.y1 *= k[1]; m.z *= k[2]; m.mz *= k[2]; if (a.land) { a.stufe = Math.min(.35, .28 * m.y1); m.y0 += a.stufe; } else if (!flug && d.reich === 'luft') m.y0 += Math.min(.14, m.y1 * .3);
     if (m.y1 - m.y0 < .06) m.y1 = m.y0 + .06; m.hy = (m.y1 - m.y0) / 2; m.my = (m.y1 + m.y0) / 2; m.S = m.rund ? new RAPIER.Cylinder(m.hy + LUFT, m.x + LUFT) : new RAPIER.Cuboid(Math.max(.02, m.x) + LUFT, m.hy + LUFT, Math.max(.02, m.z) + LUFT); m.r = m.rund ? m.x : Math.max(m.x, m.z); return m;
   };
@@ -91,7 +94,7 @@ export function makeTierKI(R) {
   };
   /* ---- Bewegen: weich drehen, bremsen, prüfen; geht es nicht, Ersatzbewegungen ---- */
   const bewege = (a, dt, v, dy) => {
-    const e = a.e, d = a.d; let dk = dreh(a.kurs, a.soll); const mx = a.wend * (a.eilt ? 1.7 : 1) * dt, ab = Math.abs(dk); dk = clamp(dk, -mx, mx); if (e.slow > R.time) v *= .45;
+    const e = a.e, d = a.d; /* Kraken schwimmen mit Rückstoß: Schub, Gleiten, Schub */ if (d.art === 'krake') { const f = clamp(v / Math.max(.1, a.gang), 0, 2); e.puls = (e.puls ?? a.s * 6.28) + dt * d.f * (f > .05 ? 2.6 + 1.7 * f : 0); if (v > .05) v *= schub(e.puls); } let dk = dreh(a.kurs, a.soll); const mx = a.wend * (a.eilt ? 1.7 : 1) * dt, ab = Math.abs(dk); dk = clamp(dk, -mx, mx); if (e.slow > R.time) v *= .45;
     if (ab > .9) v *= a.land ? .3 : .55; v = Math.min(v, Math.max(0, (a.platz ?? 9) - .12) * 2.2 + (a.land ? 0 : .15)); a.v += clamp(v - a.v, -dt * Math.max(6, a.v * 5), dt * (a.eilt ? 14 : 3 + a.run * .6)); if (a.v < .01) a.v = 0; let s = a.v; if (a.rueck > 0) { a.rueck -= dt; s = -Math.min(.8, (d.v || 1) * .7); }
     /* Neigung: Nase folgt der Steigung, in Kurven legt es sich hinein */
     const ganz = /schwarm|qualle/.test(d.art || ''), f = Math.min(1, dt * 3.5); a.rx1 = a.land ? e.rx : e.rx + ((ganz || !a.fliegt && d.reich === 'luft' ? 0 : clamp(-Math.atan2(dy, Math.max(.6, Math.abs(s))) * .8, -.6, .6)) - e.rx) * f; a.rz1 = e.rz + ((ganz || a.land || a.quer ? 0 : clamp(-dk / Math.max(dt, 1e-4) * (a.wasser ? .16 : .3), -.6, .6)) - e.rz) * f;
@@ -162,7 +165,7 @@ export function makeTierKI(R) {
         a.zt += dt; const l = Math.hypot(a.ziel[0] - e.pos.x, a.ziel[1] - e.pos.z); if (l < .35 + a.len * .35 || a.zt > a.r * 3 / a.gang + 6) return this.ruhe(a, 1.5 + a.rnd() * 5); if (a.steckt > .7) { a.steckt = 0; a.rueck = .5; a.plan = 0; this.neuesZiel(a); a.zt = 0; if (!a.ziel) return this.steh(a, dt); }
         return this.hin(a, dt, a.ziel[0], 0, a.ziel[1], a.gang);
       }
-      if (a.wasser) { if (F) return this.flieh(a, dt, a.vor, e.pos.distanceTo(a.vor.pos) > 12 + a.len ? a.gang : a.run); return this.zieh(a, dt, a.bleibt ? 0 : a.gang); }
+      if (a.wasser) { if (F && d.art === 'krake' && !(a.tinte > R.time)) { /* erschreckt: Tintenwolke */ a.tinte = R.time + 9; R.burst(tv.copy(e.pos).setY(e.pos.y + a.hoch * .4).clone(), ['#2B2659', '#3B3570', '#1D1A40'], 26, 1.1 + a.len * .3, { g: -.25, t: 2.2, s: .16 + a.len * .12, r: a.len * .4 }); a.rast = 6; } if (F) return this.flieh(a, dt, a.vor, e.pos.distanceTo(a.vor.pos) > 12 + a.len ? a.gang : a.run); /* Kraken: mal schwimmen, mal mit offenen Armen im Wasser stehen */ if (d.art === 'krake') { a.rast = (a.rast ?? 6 + a.rnd() * 8) - dt; if (a.rast < -(2.5 + a.s * 3)) a.rast = 9 + a.rnd() * 12; if (a.rast < 0) return this.zieh(a, dt, 0); } return this.zieh(a, dt, a.bleibt ? 0 : a.gang); }
       /* Luft: sitzen, fliegen, landen */
       if (!a.zu) { a.zu = a.boden && a.kannSitzen ? 'sitzt' : 'fliegt'; a.zuT = a.zu === 'sitzt' ? 1 + a.rnd() * 5 : 14 + a.rnd() * 24; }
       a.zuT -= dt; if (F && a.zu !== 'fliegt') { a.zu = 'fliegt'; a.zuT = a.warten ? 7 : 12 + a.rnd() * 8; a.nieder = .8; if (a.warten) R.sound('jump'); if (e.sitzt) R.burst(tv.copy(e.pos).setY(e.pos.y + .3).clone(), '#FFFFFF', 4, 1.6, { g: 1 }); }

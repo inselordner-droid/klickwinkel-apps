@@ -13,7 +13,7 @@ const V3 = THREE.Vector3, clamp = (v, a, b) => Math.max(a, Math.min(b, v)), weic
    Landtiere (reich land): v Schritt, run Rennen, b Höhe der Hüfte in m (daraus folgt der Takt der Beine), hop Sprungweite in m statt Schritten, nass: so tief liegt es im Wasser (fehlt = geht nicht hinein), frisst: 1.
    scheu: 0 zahm, 1 vorsichtig, 2 scheu; raub: andere Tiere fliehen davor; sitzt: landet und ruht am Boden; dreh: Winkel zwischen Laufrichtung und Vorderseite (Krabbe läuft seitwärts) */
 export const TIER = {
-  'proc/riesenkrake': { art: 'krake', reich: 'wasser', r: 5, v: .35, run: .6, t: 1.7, f: 1, raub: 1, u: { uAmp: 1 } }, 'proc/krake': { art: 'krake', reich: 'wasser', r: 3, v: .45, run: 2.4, scheu: 2, t: 1.2, f: 1.5, u: { uAmp: 1, uL: .12 } },
+  'proc/riesenkrake': { art: 'krake', reich: 'wasser', r: 10, v: 1.5, run: 3, t: 1.7, f: 1, raub: 1, dreh: Math.PI, welle: .8, u: { uAmp: 1 } }, 'proc/krake': { art: 'krake', reich: 'wasser', r: 4, v: .8, run: 3, scheu: 2, t: 1.2, f: 1.5, dreh: Math.PI, welle: .35, u: { uAmp: 1, uL: .12 } },
   'proc/hai': { art: 'koerper', reich: 'wasser', r: 9, v: 2.6, run: 5.5, raub: 1, t: 1.18, f: 4.2, u: { uL: 4.6, uAmp: .1, uK: 4.2 } }, 'proc/hammerhai': { art: 'koerper', reich: 'wasser', r: 8, v: 2.3, run: 5, raub: 1, t: 1.18, f: 3.8, u: { uL: 4.3, uAmp: .1, uK: 4.2 } },
   'proc/delfin': { art: 'koerper', reich: 'wasser', r: 8, v: 3.6, run: 7, scheu: 0, t: .85, f: 5, welle: .5, u: { uL: 2.3, uAmp: .12, uK: 3.4, uHoch: 1 } }, 'proc/wal': { art: 'koerper', reich: 'wasser', r: 16, v: 2, run: 3.2, scheu: 0, t: 2.9, f: 1.5, u: { uL: 8.9, uAmp: .07, uK: 3, uHoch: 1 } },
   'proc/rochen': { art: 'rochen', reich: 'wasser', r: 7, v: 1.7, run: 4, scheu: 2, t: 1.4, f: 2.6, u: { uL: 1.22, uAmp: .3 } }, 'proc/qualle': { art: 'qualle', reich: 'wasser', r: 1.5, v: .25, run: .5, scheu: 0, t: 1.7, f: 2.2, welle: .35, u: { uL: 1.07, uAmp: .13 } },
@@ -70,12 +70,24 @@ const FORM = {
   rochen: `float r = abs(p.x) / uL, a = uP + uP0 - r * 1.9 + p.z * .7; p.y += uL * uAmp * pow(r, 1.6) * sin(a) - uL * uAmp * .16 * sin(uP + uP0); p.x *= 1. - .07 * r * (.5 + .5 * sin(a)); if (p.z < -.6) p.x += (p.z + .6) * .22 * sin(uP * .7 + p.z * 2.); return p;`,
   qualle: `float t = uP + uP0; if (aT.x > .5) { float w = aU.x; p.x += w * w * .1 * sin(t * .8 + aT.y - w * 3.) * 1.4; p.z += w * w * .12 * cos(t * .7 + aT.y * 2. - w * 3.); p.y += .07 * sin(t); return p; }
     float h = clamp((p.y / uL - .55) / .45, 0., 1.), q = 1. + uAmp * sin(t - 1. + h * 1.6) * (1. - h * .7); p.xz *= q; p.y += .07 * sin(t) - (q - 1.) * .3 * h; return p;`,
-  krake: `float s = aT.x, t = uP + uP0, atem = sin(t * .8);
-    if (s > 0.) { float L = aU.x, w = s * (.25 + .75 * s), v = 1. + .6 * uWut * uWut; vec2 d = aT.zw, q = vec2(-d.y, d.x);
-      p.xz += q * (sin(t * 1.1 * 1. + aT.y - s * 5.) * .115 * v) * w * L * uAmp + d * cos(t * .7 + aT.y * 1.3 - s * 2.5) * .05 * w * L * uAmp; p.y += sin(t * .85 + aT.y * 1.7 - s * 4.) * .075 * w * L * uAmp;
-      /* Schlag: erst hoch und nach hinten, dann nach vorn aufs Wasser */
-      float g = uWut * aU.y * s; p.y += g * L * (uWut > 0. ? .42 : .3); p.xz += d * L * s * aU.y * (uWut > 0. ? -.14 * uWut : -.34 * uWut); }
-    else { float h = p.y / (6.7 * uL); p.xz *= 1. + .02 * atem * h; p.x += .05 * h * h * sin(t * .5) * uL; p.y += .04 * atem * h * uL; p.z += h * h * uWut * -.35 * uL; }
+  /* Krake: jeder Arm folgt einer Mittellinie (aV, Richtung aW). Vier Haltungen werden gemischt: Ruhe (schlängelt), Schwimmen (Arme strömen hinterher, Rückstoß im Takt uS), Ausholen und Schlag (uArm, uZiel je Arm).
+     Zuletzt kippt das ganze Tier mit dem Mantel voran in die Schwimmrichtung uRicht. */
+  krake: `float s = aT.x, t = uP + uP0, atem = sin(t * .8), g = uGang, zu = kzug(uS);
+    if (s > 0.) { float L = aU.x, w = s * (.25 + .75 * s), v = (1. + .6 * uWut * uWut) * (1. - .55 * g); vec3 d = vec3(aT.z, 0., aT.w), q = vec3(-aT.w, 0., aT.z), B = vec3(aU.z, aW.w, aU.w), c = aV.xyz, T = normalize(aW.xyz), o = p - c, n = c, N = T, sq = q;
+      n += q * sin(t * 1.1 + aT.y - s * 5.) * .15 * v * w * L * uAmp + d * cos(t * .7 + aT.y * 1.3 - s * 2.5) * .07 * w * L * uAmp; n.y += sin(t * .85 + aT.y * 1.7 - s * 4.) * .09 * w * L * uAmp;
+      /* Schwimmen: die Welle läuft vom Ansatz zur Spitze */
+      if (g > .001) { float k = kzug(uS - s * 1.3), a = mix(.78, .12, k), wl = sin(t * 1.6 + aT.y - s * 5.) * .06 * w * L; vec3 C = B + d * L * (sin(a) * s + .16 * s * (1. - s)) - vec3(0., 1., 0.) * L * cos(a) * s * .94 + q * wl, M = d * (sin(a) + .16 * (1. - 2. * s)) - vec3(0., 1., 0.) * cos(a); float m = g * smoothstep(0., .12, s); n = mix(n, C, m); N = normalize(mix(N, M, m) + 1e-4); }
+      /* Schlag: hebt sich, biegt sich zurück und peitscht nach vorn; die Spitze kommt immer etwas später */
+      int nr = int(aV.w + .5); float A = nr < 8 ? uArm[nr] : 0.;
+      if (A > 0.) { vec3 Z = uZiel[nr], h = vec3(Z.x - B.x, 0., Z.z - B.z); float D = length(h); h = D > .01 ? h / D : d; vec3 Y = vec3(0., 1., 0.), S = vec3(-h.z, 0., h.x); float ein = smoothstep(0., .8, A - .2 * s), hau = smoothstep(1., 1.72, A - .28 * s), aus = smoothstep(2.4, 3.2, A - .2 * s);
+        vec3 P1 = B + h * L * .16 + Y * L * .5, P2 = B - h * L * .3 + Y * L * .86, R = kbez(B, P1, P2, s) + S * sin(t * 5. - s * 6. + aT.y) * .035 * L * s, RT = kbet(B, P1, P2, s); /* Spitze rollt sich beim Ausholen ein */ float r = max(0., s - .72) / .28; R += (-h * .1 - Y * .16) * L * r * r; RT -= Y * r * L * .8;
+        vec3 Q1 = B + h * D * .55 + Y * (L * .3 + max(0., Z.y - B.y)), H = kbez(B, Q1, Z, s), HT = kbet(B, Q1, Z, s);
+        vec3 E = mix(R, H, hau), ET = normalize(mix(normalize(RT), normalize(HT), hau) + 1e-4); float m = ein * (1. - aus) * smoothstep(0., .1, s); n = mix(n, E, m); N = normalize(mix(N, ET, m) + 1e-4); sq = mix(q, S, m); }
+      p = n + kdreh(o, T, q, N, sq); }
+    else { float h = p.y / (6.7 * uL); p.xz *= 1. + .02 * atem * h - g * h * .15 * zu; p.y *= 1. + g * .1 * zu; p.x += .05 * h * h * sin(t * .5) * uL; p.y += .04 * atem * h * uL; p.z += h * h * uWut * -.35 * uL; }
+    /* treiben: leicht auf und ab und hin und her */
+    p.y += (.5 + .5 * sin(t * .6)) * .16 * uL; { float a = .035 * sin(t * .45); p.xy = tdreh(p.xy, a); }
+    if (uKipp > .001) { float h0 = 2.4 * uL, c = cos(uKipp), n = sin(uKipp), y = p.y - h0, l = dot(p.xz, uRicht); p.xz += uRicht * (l * c + y * n - l); p.y = h0 + y * c - l * n; }
     return p;`,
   vogel: `float t = uP + uP0, gl = uGl * smoothstep(.05, .5, sin(uP * uK * .02 + uP0 * 1.7)), A = uAmp * (1. - gl) * (1. - uFalt), wo = sin(t);
     if (aT.x > 2.5) { /* Beine: im Flug nach hinten angelegt */ vec2 b = vec2(p.y - aT.w, p.z - aU.y); float w = 1.25 * (1. - uFalt), c = cos(w), s = sin(w); p.y = aT.w + b.x * c - b.y * s * .3; p.z = aU.y + b.x * s + b.y * c; }
@@ -88,16 +100,23 @@ const FORM = {
   schwarm: SCHWARM + `float s = aU.x, z = aU.w * (.1 + s * s) * sin(uP * 9. + ph * 3. - s * 3.4) - aU.w * .1 * sin(ph * 3. - s * 3.4) * 0.; vec2 q = om == 0. ? vec2(1., 0.) : normalize(c.xz + vec2(1e-4, 0.)); l.xz += q * z; return c + l;`,
   vogelschwarm: SCHWARM + `float r = aU.x, gl = smoothstep(.35, .8, sin(uP * .45 + ph * .8)), A = aU.w * (1. - gl * .85), a = sin(uP * uF + ph * 1.9) * A + .12 * gl; l.y += r * sin(a) * step(.03, r) - .05 * sin(uP * uF + ph * 1.9) * A * step(r, .03); return c + l;`
 };
+const ZUSATZ = { krake: `attribute vec4 aV, aW; uniform float uArm[8], uKipp; uniform vec3 uZiel[8]; uniform vec2 uRicht;
+float kzug(float f) { float k = fract(f / 6.2831853); return smoothstep(0., .2, k) * (1. - smoothstep(.4, 1., k)); }
+/* Querschnitt o von Richtung a (Seite q) nach Richtung b (Seite r) mitnehmen, ohne Verdrehen */
+vec3 kdreh(vec3 o, vec3 a, vec3 q, vec3 b, vec3 r) { q = normalize(q - a * dot(a, q)); r = normalize(r - b * dot(b, r) + 1e-4); return b * dot(o, a) + r * dot(o, q) + cross(b, r) * dot(o, cross(a, q)); }
+vec3 kbez(vec3 a, vec3 b, vec3 c, float s) { return mix(mix(a, b, s), mix(b, c, s), s); }
+vec3 kbet(vec3 a, vec3 b, vec3 c, float s) { return mix(b - a, c - b, s) + 1e-4; }
+` };
 const verdrahte = (m, art, U) => {
-  m.onBeforeCompile = sh => { Object.assign(sh.uniforms, U); sh.vertexShader = KOPF + FORM[art] + '\n}\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed = tier(position);'); };
-  m.customProgramCacheKey = () => 'tier-' + art + '-2'; return m;
+  m.onBeforeCompile = sh => { Object.assign(sh.uniforms, U); sh.vertexShader = (ZUSATZ[art] || '') + KOPF + FORM[art] + '\n}\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed = tier(position);'); };
+  m.customProgramCacheKey = () => 'tier-' + art + '-3'; return m;
 };
 /* Kopien (Färben, Treffer) behalten die Bewegung und die Zeit: clone() verdrahtet neu */
 function lebend(src, art, U) { const roh = src, m = verdrahte(roh.clone(), art, U); m.flatShading = true; m.userData = { ...roh.userData, tier: art }; m.clone = () => { const n = lebend(roh, art, U); n.color.copy(m.color); n.transparent = m.transparent; n.opacity = m.opacity; return n; }; return m; }
 let tiefe = null; const schatten = (art, U) => verdrahte((tiefe ??= new THREE.MeshDepthMaterial()).clone(), art, U);
 /** Gibt einem Tier-Knoten bewegte Materialien. Liefert die Regler { uP, uWut, uFalt, … } */
 export function tierify(node, id, saat = 0) {
-  const d = TIER[id], U = {}; for (const k in VORGABE) U[k] = { value: (d.u[k] ?? VORGABE[k]) }; U.uP = { value: 0 }; U.uP0.value = saat * 6.2832; const z = schatten(d.art, U);
+  const d = TIER[id], U = {}; for (const k in VORGABE) U[k] = { value: (d.u[k] ?? VORGABE[k]) }; if (d.art === 'krake') Object.assign(U, { uArm: { value: new Float32Array(8) }, uZiel: { value: Array.from({ length: 8 }, () => new V3()) }, uRicht: { value: new THREE.Vector2(0, 1) }, uKipp: { value: 0 } }); U.uP = { value: 0 }; U.uP0.value = saat * 6.2832; const z = schatten(d.art, U);
   node.traverse(x => { if (!x.isMesh || x.isSkinnedMesh) return; const wie = x.userData.m0; x.material = lebend(x.material, d.art, U); if (wie) { x.userData.m0 = lebend(wie, d.art, U); } x.customDepthMaterial = z; const g = x.geometry; if (!g.boundingSphere) g.computeBoundingSphere(); if (!g.userData.weit) { g.userData.weit = 1; g.boundingSphere.radius *= 1.3; }
     /* Schwarm antippen: der ganze Kasten zählt, denn die Fische schwimmen woanders als in der Ruhelage. Senkrecht nach unten (Boden suchen) zählt er nicht. */
     if (/schwarm/.test(d.art)) x.raycast = kasten; });
@@ -146,6 +165,8 @@ export const versinke = (e, dt) => { e.pos.y -= dt * e.half.y * e.size * .75; e.
 
 /* ---- Verwaltung für leben.js: Takt, Flügel, Beine und Clips folgen dem Weg, den e.pos wirklich zurücklegt ---- */
 const nah = (e, W) => e.pos.y - heightAt(W, e.pos.x, e.pos.z) < .5;
+/* Bewegt ein Programm sein Objekt? Punkte, Texte oder Töne halten eine Krake nicht vom Schwimmen ab, ein Weg oder Angriff schon */
+const bewegtSich = bl => /"type":"(b_|p_|m_(?!solid|boost|send|bob))/.test(JSON.stringify(bl || {}));
 export class Tiere {
   constructor(leb) { this.leb = leb; this.map = new Map(); }
   get size() { return this.map.size; }
@@ -154,7 +175,7 @@ export class Tiere {
     /* beim Bauen (und in Gruppen) atmet ein Tier mit Skelett am Platz */
     if (clip && (!ent || key.teil)) load(it.id).then(t => { const c = this.map.get(key) === q && (t.clips.find(c => c.name === 'idle') || t.clips.find(c => /idle/i.test(c.name))); if (c) { q.mix = new THREE.AnimationMixer(node); q.mix.clipAction(c).play(); q.mix.update(s * 2); } });
     if (ent && !key.teil) { if (clip) ent.klip = true; else if (d.art === 'lauf' || d.art === 'schlange') ent.beine = true;
-      ent.kiTier = !!d.reich && !ent.scripted && !o.tpl; /* wer von selbst umherzieht, bekommt einen beweglichen Körper; Schwimmer und Flieger sind ohne Einstellung keine Wand */
+      ent.kiTier = !!d.reich && (!ent.scripted || d.art === 'krake' && !bewegtSich(o.bl)) && !o.tpl; /* wer von selbst umherzieht, bekommt einen beweglichen Körper; Schwimmer und Flieger sind ohne Einstellung keine Wand */
       if (ent.solid === 'auto' && (/schwarm|qualle/.test(d.art) || (/wasser|luft/.test(d.reich) && d.art !== 'krake' && !ent.scripted))) { ent.solid = 'durch'; ent.tierD = true; /* nur für andere durchlässig; selbst weicht es weiter aus */ } }
   }
   drop(key) { const q = this.map.get(key); if (!q) return; this.map.delete(key); if (q.mix) q.mix.stopAllAction(); q.node.traverse(x => { if (x.isMesh && x.customDepthMaterial) { x.customDepthMaterial.dispose(); for (const m of [].concat(x.material)) m.dispose(); } }); }
@@ -162,6 +183,7 @@ export class Tiere {
   tick(dt, an) {
     /* die Warnung vor dem Schlag ist immer zu sehen, auch wenn der Schalter aus ist */
     for (const { e, U } of this.map.values()) if (e && U) U.uWut.value += ((e.wut || 0) - U.uWut.value) * Math.min(1, dt * (e.wut < 0 ? 16 : 5));
+    for (const { e, U, node } of this.map.values()) if (e && U && U.uArm && (e.arme || U.uArm.value.an)) { const F = U.uArm.value; F.an = false; if (e.arme && !e.dead) { node.updateMatrixWorld(); I4.copy(node.matrixWorld).invert(); e.arme.forEach((a, i) => { if (i > 7) return; F[i] = e.dying ? 0 : a.A; if (F[i] > 0) { F.an = true; U.uZiel.value[i].copy(a.ziel).applyMatrix4(I4); } }); } else F.fill(0); }
     const W = this.leb.W, R = this.R; let weg = dt; if (R) { weg = R.time - (this.zeit ?? R.time - dt); this.zeit = R.time; } /* im schnellen Vorlauf vergeht mehr Spielzeit als dt */
     for (const q of this.map.values()) {
       const e = q.e, U = q.U, d = q.d; if (e && e.dead) continue; let v = 0, dy = 0;
@@ -175,8 +197,18 @@ export class Tiere {
         if (d.art === 'vogel') { falt = e.sitzt || (!e.hebt && q.ruhe > .4 && nah(e, W)) ? 1 : 0; tempo = (q.vy || 0) > .8 ? 1.35 : 1; } else if (d.art === 'krake') tempo = 1 + Math.abs(e.wut || 0) * .8 + Math.min(1, q.v * .5); else if (/schwarm|qualle/.test(d.art)) tempo = clamp(.8 + q.v / (d.v || 1) * .25, .8, 1.9); else tempo = clamp(.55 + q.v / (d.v || 2) * .5, .55, 2.2);
       }
       if (lauf) this.beine(q, e, d, dt, G, W);
+      if (d.art === 'krake') this.krake(q, e, d, dt);
       U.uFalt.value += (falt - U.uFalt.value) * Math.min(1, dt * 7); if (Math.abs(falt - U.uFalt.value) < .002) U.uFalt.value = falt; U.uP.value += dt * d.f * tempo;
     }
+  }
+  /* Krake: schwimmt sie, kippt der Mantel in die Richtung, in die sie sich wirklich bewegt, und die Arme strömen hinterher */
+  krake(q, e, d, dt) {
+    const U = q.U, frei = e && !e.dying && !q.teil && !(e.arme && e.arme.some(a => a.A > 0)), l = q.lage ??= q.node.position.clone(), n = q.node.position, dx = n.x - l.x, dz = n.z - l.z, h = Math.hypot(dx, dz), G = e ? e.size * Math.max(e.bs.x, e.bs.z) : 1; l.copy(n); if (h > 5) return;
+    /* über die Schübe hinweg gemittelt, sonst richtet sie sich in jeder Gleitphase auf */
+    const f = Math.min(1, dt * 1.6); q.sm = (q.sm || 0) + ((frei ? q.v : 0) - (q.sm || 0)) * f; q.vs = (q.vs || 0) + ((q.vy || 0) - (q.vs || 0)) * f; const gang = clamp(q.sm / (d.v * Math.sqrt(G) * .55) - .25, 0, 1);
+    U.uGang.value += (gang - U.uGang.value) * Math.min(1, dt * 3); if (gang === 0 && U.uGang.value < .002) U.uGang.value = 0; const steil = clamp(q.vs / Math.max(.3, q.sm), 0, 1); U.uKipp.value = U.uGang.value * (1.2 - .6 * steil);
+    if (h > 1e-4) { const y = q.node.rotation.y, s = Math.sin(y), c = Math.cos(y), x = (dx * c - dz * s) / h, z = (dx * s + dz * c) / h, r = U.uRicht.value, k = U.uGang.value < .05 ? 1 : Math.min(1, dt * 4); r.x += (x - r.x) * k; r.y += (z - r.y) * k; const m = Math.hypot(r.x, r.y); if (m > .05) r.multiplyScalar(1 / m); else r.set(x, z); }
+    if (e && e.puls != null) U.uS.value = e.puls; else U.uS.value += dt * (1.5 + 3.5 * clamp(q.v / (d.run || 3), 0, 1)) * U.uGang.value * d.f;
   }
   /* Beine: die Phase wächst mit dem zurückgelegten Weg, darum rutschen die Füße nicht */
   beine(q, e, d, dt, G, W) {

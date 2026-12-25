@@ -63,7 +63,7 @@ Schiff und Raumschiff gibt es auch direkt als Spielfigur. Das Schiff braucht Was
 
 Unter „Objekte“ → „Tiere“ gibt es über 80 animierte Tiere: Haustiere, Waldtiere, Vögel, Fische, Haie, Wale, Kraken, Schwärme, Dinos und Drachen. Im Spiel leben sie von selbst: Sie laufen, schwimmen, tauchen oder fliegen umher, fressen und ruhen sich aus. Sie gehen Hindernissen aus dem Weg, und scheue Tiere fliehen, wenn deine Figur oder ein Raubtier kommt. Unter „Welt“ lässt sich das abschalten. Durch feste Objekte kommen sie nie hindurch, nur wenn du bei ihnen „durchlässig“ einstellst.
 
-Unter „Fertiges Verhalten“ gibt es dazu „Läuft umher“, „Bleibt stehen“, „Rennt weg“, „Folgt mir“, den jagenden Hai, die Krake, die mit den Armen schlägt, und den Adler, der angreift.
+Unter „Fertiges Verhalten“ gibt es dazu „Läuft umher“, „Bleibt stehen“, „Rennt weg“, „Folgt mir“, den jagenden Hai, die Riesenkrake, die mit einzelnen Armen ausholt und nach dir schlägt (ohne dieses Verhalten schwimmt sie friedlich durchs Meer), und den Adler, der angreift.
 
 ## Böden und Lava
 

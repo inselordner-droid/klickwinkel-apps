@@ -40,16 +40,16 @@ export function makeAI(R) {
     *follow(e, w, v, L, H, Rd, P0 = null, neig = 1) {
       const P = (P0 || R.paths[w] || []).map(p => p.clone()); if (P.length < 2) { R.title(wegName(R.W, w) + ' fehlt (mindestens 2 Wegpunkte)', 3); return; }
       const loop = L === 'r', air = H === 'h'; let C; if (Rd === 'w') C = new THREE.CatmullRomCurve3(P, loop, 'centripetal', .5); else { C = new THREE.CurvePath(); for (let i = 0; i < P.length - 1; i++) C.add(new THREE.LineCurve3(P[i], P[i + 1])); if (loop) C.add(new THREE.LineCurve3(P[P.length - 1], P[0])); }
-      const len = C.getLength(); if (len < .05) return; e.y0 = null; e.onPath = true; const start = C.getPointAt(0);
+      const len = C.getLength(); if (len < .05) return; e.y0 = null; e.onPath = true; const start = C.getPointAt(0), krake = (tierVon(e.o.m) || {}).art === 'krake', quer = krake ? Math.PI : 0; /* Kraken schwimmen mit dem Mantel voran und schauen zurück; das Neigen macht ihre eigene Bewegung */ if (krake) neig = 0;
       /* erst zum Anfang des Weges */
-      while (alive(e) && e.pos.distanceTo(air ? start : new V3(start.x, e.pos.y, start.z)) > .3) { if (R.count > 0) { yield; continue; } const d = new V3().subVectors(start, e.pos); if (!air) d.y = 0; const l = d.length(), k = Math.min(v * R.dt, l) / l; if (e.walker && !air) { R.stepTo(e, start, v); } else { e.pos.addScaledVector(d, k); if (!air) e.pos.y = R.floor(e.pos.x, e.pos.y + 1.5, e.pos.z, e); e.yaw += clamp(angDiff(e.yaw, Math.atan2(d.x, d.z)), -6 * R.dt, 6 * R.dt); e.moved = true; } yield; }
+      while (alive(e) && e.pos.distanceTo(air ? start : new V3(start.x, e.pos.y, start.z)) > .3) { if (R.count > 0) { yield; continue; } const d = new V3().subVectors(start, e.pos); if (!air) d.y = 0; const l = d.length(), k = Math.min(v * R.dt, l) / l; if (e.walker && !air) { R.stepTo(e, start, v); } else { e.pos.addScaledVector(d, k); if (!air) e.pos.y = R.floor(e.pos.x, e.pos.y + 1.5, e.pos.z, e); e.yaw += clamp(angDiff(e.yaw, Math.atan2(d.x, d.z) - quer), -6 * R.dt, 6 * R.dt); e.moved = true; } yield; }
       let s = 0, dir = 1, py = e.yaw; const tg = new V3();
       while (alive(e)) {
         if (R.count > 0) { yield; continue; } const vv = v * (e.slow > R.time ? .45 : 1); s += dir * vv * R.dt;
         if (s >= len) { if (loop) s -= len; else if (L === 'h') { s = 2 * len - s; dir = -1; } else { s = len; } } if (s < 0) { s = -s; dir = 1; }
         const u = clamp(s / len, 0, 1), p = C.getPointAt(u); C.getTangentAt(u, tg).multiplyScalar(dir);
         if (e.walker && !air) R.stepTo(e, p, vv * 1.2); else { e.pos.copy(p); if (!air) e.pos.y = R.floor(p.x, Math.max(p.y, e.pos.y) + 1.5, p.z, e); }
-        if (Math.hypot(tg.x, tg.z) > .01) { const ny = Math.atan2(tg.x, tg.z); if (!(e.walker && !air)) e.yaw += clamp(angDiff(e.yaw, ny), -7 * R.dt, 7 * R.dt); }
+        if (Math.hypot(tg.x, tg.z) > .01) { const ny = Math.atan2(tg.x, tg.z) - quer; if (!(e.walker && !air)) e.yaw += clamp(angDiff(e.yaw, ny), -7 * R.dt, 7 * R.dt); }
         if (air) { const tl = tg.length() || 1; e.rx += (-Math.asin(clamp(tg.y / tl, -1, 1)) * (neig ? 1 : 0) - e.rx) * Math.min(1, R.dt * 5); const turn = angDiff(py, e.yaw) / Math.max(R.dt, 1e-3); e.rz += (clamp(turn * .22, -.6, .6) * neig - e.rz) * Math.min(1, R.dt * 3); }
         py = e.yaw; if (e.mix && !e.atkT) R.anim(e, vv > 4 ? 'run' : 'walk'); e.moved = true;
         if (L === 'o' && s >= len) { if (e.mix) R.anim(e, 'idle'); e.onPath = false; return; } yield;

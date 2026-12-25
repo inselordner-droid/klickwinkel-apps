@@ -5,16 +5,16 @@ import { tb, eb, kl, kp, cn, ey, sf } from './proc-tiere.js';
 const W = 0xffffff, B = 0x23242c, O = 0xff9a2e, H = PI / 2, F = [H, 0, 0];
 let TG = [];
 /* merkt sich für alle Ecken aus fn() die Werte v(x, y, z) → [8 Zahlen]; x, y, z in cm wie im Bauplan. m(x, y, z) rechnet einen Punkt in fertige Meter um */
-const tag = (v, fn) => { const a = vn(); fn(); TG.push([a, vn(), v]); };
+const tag = (v, fn, arm) => { const a = vn(); fn(); TG.push([a, vn(), v, arm]); };
 function TI(id, n, t, th, fn, f = {}) {
   D(id, n, 'tiere', t, () => { at([0, 0, 0], 0, .01, () => { TG = []; kl(1e-3, 1e-3, 1e-3, 0, 0, 0, W, 0, 4, 2); fn(); }); }, f);
   const e = L.at(-1), bau = e.build; e.th = th;
   e.build = T => {
     const g = bau(T), p = g.attributes.position, N = p.count; if (!TG.length) return g; const S = f.fx ? [0, 0, 0] : null, tag = TG;
     /* Verschiebung beim Zentrieren: die erste Ecke lag (fast) im Nullpunkt */
-    const d = S || [p.getX(0), p.getY(0), p.getZ(0)], m = (x, y, z) => [x * .01 + d[0], y * .01 + d[1], z * .01 + d[2]], aT = new Float32Array(N * 4), aU = new Float32Array(N * 4);
-    for (const [a, b, v] of tag) for (let i = a; i < b && i < N; i++) { const r = v((p.getX(i) - d[0]) * 100, (p.getY(i) - d[1]) * 100, (p.getZ(i) - d[2]) * 100, m); aT.set(r.slice(0, 4), i * 4); aU.set(r.slice(4, 8), i * 4); }
-    g.setAttribute('aT', new T.BufferAttribute(aT, 4)); g.setAttribute('aU', new T.BufferAttribute(aU, 4)); return g;
+    const d = S || [p.getX(0), p.getY(0), p.getZ(0)], m = (x, y, z) => [x * .01 + d[0], y * .01 + d[1], z * .01 + d[2]], aT = new Float32Array(N * 4), aU = new Float32Array(N * 4), arm = tag.some(t => t[3]), aV = arm && new Float32Array(N * 4), aW = arm && new Float32Array(N * 4);
+    for (const [a, b, v] of tag) for (let i = a; i < b && i < N; i++) { const r = v((p.getX(i) - d[0]) * 100, (p.getY(i) - d[1]) * 100, (p.getZ(i) - d[2]) * 100, m); aT.set(r.slice(0, 4), i * 4); aU.set(r.slice(4, 8), i * 4); if (r.length > 8) { aV.set(r.slice(8, 12), i * 4); aW.set(r.slice(12, 16), i * 4); } }
+    g.setAttribute('aT', new T.BufferAttribute(aT, 4)); g.setAttribute('aU', new T.BufferAttribute(aU, 4)); if (arm) { g.setAttribute('aV', new T.BufferAttribute(aV, 4)); g.setAttribute('aW', new T.BufferAttribute(aW, 4)); } return g;
   };
 }
 /* weiche Kurve durch Punkte [a, b, …], n Schritte je Abschnitt */
@@ -24,7 +24,7 @@ const fl = (P, h, x, y, z, c, r) => mir(() => ex(P, h, x, y, z, c, { r }));
 /* böse Augenbraue */
 const br = (x, y, z, a, b, w, c, s = 1) => mir(() => kl(9 * s, 3.2 * s, 6 * s, x, y, z, c, [b, a, w], 6, 3));
 
-/* ---- Kraken: aT = (Stelle am Arm 0…1, Phase, Richtung x, Richtung z), aU = (Armlänge in m, Gewicht beim Schlagen) ---- */
+/* ---- Kraken: aT = (Stelle am Arm 0…1, Phase, Richtung x, Richtung z), aU = (Armlänge in m, Gewicht beim Schlagen, Ansatz x und z), aV = (Mittellinie x, y, z, Nummer des Arms), aW = (Richtung der Mittellinie, Ansatz y) ---- */
 function krake(c, c2, hell, arme, kopf, fein = 3) {
   kopf();
   arme.forEach(([a, P, r0, ph, wucht], nr) => {
@@ -32,11 +32,12 @@ function krake(c, c2, hell, arme, kopf, fein = 3) {
     const Q = K.map(([R, y, q], i) => { const t = i / n; return [dx * R - dz * q, y, dz * R + dx * q, r0 * (1 - t) ** .75 + r0 * .1]; });
     /* zu welchem Ring des Schlauchs gehört die Ecke? Abstand = Ringradius und in der Ringebene (auch in der eingerollten Spitze eindeutig) */
     const T = Q.map((_, i) => { const A = Q[Math.max(0, i - 1)], C = Q[Math.min(n, i + 1)], t = [0, 1, 2].map(k => C[k] - A[k]), l = Math.hypot(...t) || 1; return t.map(v => v / l); });
-    const wo = (x, y, z) => { let b = 0, bd = 1e9; for (let i = 0; i <= n; i++) { const [a, c, e, r] = Q[i], u = x - a, v = y - c, w = z - e, d = Math.abs(Math.hypot(u, v, w) - r) + Math.abs(u * T[i][0] + v * T[i][1] + w * T[i][2]); if (d < bd) { bd = d; b = i / n; } } return b; }, werte = s => [Math.max(.002, s), ph, dx, dz, len * .01, wucht, 0, 0];
-    tag((x, y, z) => werte(wo(x, y, z)), () => tb(Q, (z, y, x, i) => (i + nr) % 5 === 2 ? c2 : c, 7)); {
+    const wo = (x, y, z) => { let b = 0, bd = 1e9; for (let i = 0; i <= n; i++) { const [a, c, e, r] = Q[i], u = x - a, v = y - c, w = z - e, d = Math.abs(Math.hypot(u, v, w) - r) + Math.abs(u * T[i][0] + v * T[i][1] + w * T[i][2]); if (d < bd) { bd = d; b = i / n; } } return b; };
+    const werte = (s, m) => { const i = Math.round(s * n), c = m(...Q[i].slice(0, 3)), b = m(...Q[0].slice(0, 3)); return [Math.max(.002, s), ph, dx, dz, len * .01, wucht, b[0], b[2], ...c, nr, ...T[i], b[1]]; };
+    tag((x, y, z, m) => werte(wo(x, y, z), m), () => tb(Q, (z, y, x, i) => (i + nr) % 5 === 2 ? c2 : c, 7), true); {
       /* Saugnäpfe auf der Innenseite, zwei Reihen */
       for (let i = 2; i < n - 1; i++) { const A = K[i - 1], C = K[i + 1], tx = C[0] - A[0], ty = C[1] - A[1], l = Math.hypot(tx, ty) || 1; let nx = -ty / l, ny = tx / l; const r = Q[i][3], w = Math.atan2(nx, ny), s = i % 2 ? 1 : -1;
-        const R = K[i][0] + nx * r * .8, y = K[i][1] + ny * r * .8, q = K[i][2] + s * r * .4; tag(() => werte(i / n), () => lt([[r * .42, 0], [r * .32, r * .34], [0, r * .34], [0, 0]].slice(0, 3), 5, dx * R - dz * q, y, dz * R + dx * q, hell, { r: [0, -a, -w], v: .05 })); }
+        const R = K[i][0] + nx * r * .8, y = K[i][1] + ny * r * .8, q = K[i][2] + s * r * .4; tag((x, y, z, m) => werte(i / n, m), () => lt([[r * .42, 0], [r * .32, r * .34], [0, r * .34], [0, 0]].slice(0, 3), 5, dx * R - dz * q, y, dz * R + dx * q, hell, { r: [0, -a, -w], v: .05 }), true); }
     }
   });
 }

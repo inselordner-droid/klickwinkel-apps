@@ -17,7 +17,7 @@ export const wellenHoehe = (x, z) => { const t = NATUR.time.value; return (welle
 
 export class Unterwasser {
   constructor(view, WAVES, FEIN) {
-    this.view = view; this.WAVES = WAVES; this.FEIN = FEIN; this.an = false; this.lava = false; this.taucher = null; this.unten = null;
+    this.view = view; this.WAVES = WAVES; this.FEIN = FEIN; this.an = false; this.lava = false; this.seite = 0; this.wunsch = 0; /* Wunsch der Spielkamera: -1 unter, 1 über Wasser */ this.taucher = null; this.unten = null;
     this.u = { uT: NATUR.time, uLevel: { value: 0 }, uCol: { value: new THREE.Color() }, uHell: { value: new THREE.Color() }, uK: { value: 1 } };
     this.ruhig = still();
     this.dry = { fog: C(0), a: C(0), b: C(0), sun: C(0), hemi: C(0), ground: C(0), near: 0, far: 0, s: 0, si: 0, hi: 0 };
@@ -81,8 +81,16 @@ export class Unterwasser {
     if (this.unten) { this.unten.removeFromParent(); this.unten.material.dispose(); this.unten = null; }
   }
   drin(p) {
-    const w = this.view.water; if (!w || this.lava) return false; const a = w.userData.area; if (p.x < a.x0 || p.x > a.x0 + a.w || p.z < a.z0 || p.z > a.z0 + a.d) return false;
-    const d = w.position.y - p.y; if (d < -.2) return false; return d + wellenHoehe(p.x, p.z) > (this.an ? 0 : .08);
+    const w = this.view.water; if (!w || this.lava) return false; const a = w.userData.area; /* wer am Weltrand taucht, hat die Kamera schon außerhalb: auch dort ist dann Wasser */ if (this.wunsch >= 0 && (p.x < a.x0 || p.x > a.x0 + a.w || p.z < a.z0 || p.z > a.z0 + a.d)) return false;
+    const d = w.position.y - p.y; if (d < -.2) return false; return d + wellenHoehe(p.x, p.z) > 0;
+  }
+  /* Genau in der Wasserfläche schneidet die vordere Bildebene das Wasser an: dann wäre nur ein Teil des Bildes blau.
+     Darum steht die Kamera beim Zeichnen immer ganz darüber oder ganz darunter. Ergebnis: so weit muss sie dafür nach oben oder unten.
+     Gewechselt wird erst, wenn sie den Streifen verlassen hat, sonst würde es an der Fläche flackern. */
+  linie(cam) {
+    const w = this.view.water, p = cam.position, a = w && w.userData.area; if (!w || this.lava || !this.wunsch && (p.x < a.x0 || p.x > a.x0 + a.w || p.z < a.z0 || p.z > a.z0 + a.d)) { this.seite = 0; return 0; }
+    const d = p.y - w.position.y - wellenHoehe(p.x, p.z), t = Math.tan(cam.fov * Math.PI / 360), m = cam.near * Math.sqrt(1 + t * t * (1 + cam.aspect * cam.aspect)) * 1.1 + .015;
+    if (Math.abs(d) >= m) { this.seite = Math.sign(d); return 0; } const s = this.wunsch || this.seite || (d < 0 ? -1 : 1); this.seite = s; return s * m - d;
   }
   merke() { const v = this.view, d = this.dry, f = v.scene.fog, u = v.sky.material.uniforms; d.fog.copy(f.color); d.near = f.near; d.far = f.far; d.a.copy(u.a.value); d.b.copy(u.b.value); d.s = u.s.value; d.sun.copy(v.sun.color); d.si = v.sun.intensity; d.hemi.copy(v.hemi.color); d.ground.copy(v.hemi.groundColor); d.hi = v.hemi.intensity; }
   zurueck() { const v = this.view, d = this.dry, f = v.scene.fog, u = v.sky.material.uniforms; f.color.copy(d.fog); f.near = d.near; f.far = d.far; u.a.value.copy(d.a); u.b.value.copy(d.b); u.s.value = d.s; v.sun.color.copy(d.sun); v.sun.intensity = d.si; v.hemi.color.copy(d.hemi); v.hemi.groundColor.copy(d.ground); v.hemi.intensity = d.hi; }
@@ -92,6 +100,7 @@ export class Unterwasser {
     if (rein !== this.an) {
       this.an = rein; this.gruppe.visible = rein;
       if (rein) { this.merke(); if (!this.unten) this.unten = this.macheUnten(v.water); this.unten.visible = true; } else { this.zurueck(); if (this.unten) this.unten.visible = false; }
+      const a = v.water && v.water.userData.area, x = rein ? 80 : 0; if (a) v.waterU.uArea.value.set(a.x0 - x, a.z0 - x, a.x0 + a.w + x, a.z0 + a.d + x); /* von unten gesehen reicht die Wasserfläche über den Rand hinaus */
     }
     if (!rein) return;
     const d = this.dry, p = cam.position, level = v.water.position.y, tiefe = weich((level - p.y) / 7), f = v.scene.fog, u = v.sky.material.uniforms;
