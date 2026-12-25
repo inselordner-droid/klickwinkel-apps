@@ -1,8 +1,8 @@
 /* BEATLAB · klickwinkel apps – Offline-Speicher (Service Worker)
-   Version fc5e07b332. Beim ersten Öffnen wird alles auf dem Gerät gespeichert.
+   Version 38a3cb34de. Beim ersten Öffnen wird alles auf dem Gerät gespeichert.
    Danach startet BEATLAB sofort aus dem Speicher – auch ohne Internet.
    Gibt es online eine neue Version, wird sie im Hintergrund geladen und gilt ab dem nächsten Start. */
-const CACHE = 'beatlab-fc5e07b332';
+const CACHE = 'beatlab-38a3cb34de';
 const FILES = ["./","index.html","manifest.webmanifest","icons/icon-1024.png","icons/icon-120.png","icons/icon-152.png","icons/icon-167.png","icons/icon-180.png","icons/icon-192.png","icons/icon-32.png","icons/icon-512.png"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
