@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1d2436">
+<title>WUUUU! · klickwinkel apps</title>
+<meta name="description" content="WUUUU! von klickwinkel – das Hüpfspiel, das du mit deiner Stimme steuerst. Offline, ohne Konto, ohne Tracking.">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="apple-touch-icon" sizes="152x152" href="icons/icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="icons/icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="WUUUU!">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="application-name" content="WUUUU!">
+<style>
+  :root { color-scheme: dark; }
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #141a28;
+    background-image: radial-gradient(circle at 50% 18%, #2b3550 0%, #141a28 70%);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: none; user-select: none; -webkit-user-select: none;
+  }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas#game {
+    display: block; background: #7ec8f2;
+    border-radius: 6px;
+    box-shadow: 0 0 0 3px rgba(255,255,255,.12), 0 16px 48px rgba(0,0,0,.65);
+    cursor: pointer;
+  }
+  #rotate {
+    position: fixed; inset: 0; display: none; z-index: 20; gap: 14px;
+    align-items: center; justify-content: center; flex-direction: column;
+    background: #141a28; color: #ffd447; text-align: center;
+    font-size: 20px; font-weight: bold; letter-spacing: 1px;
+  }
+  #rotate span { font-size: 54px; animation: tip 1.6s ease-in-out infinite; }
+  @keyframes tip { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(90deg); } }
+  @media (prefers-reduced-motion: reduce) { #rotate span { animation: none; } }
+
+  /* ---------- Startbildschirm klickwinkel apps ----------
+     Schrift: Gabarito – SIL Open Font License */
+  @font-face { font-family: "Gabarito"; font-weight: 800; font-display: block; src: url(fonts/gabarito-800.woff2) format("woff2"); }
+  #splash {
+    --t: clamp(44px, 11vh, 84px); --m: min(38vh, 44vw);
+    position: fixed; inset: 0; z-index: 1000; overflow: hidden; cursor: pointer; color: #2B2659;
+    background: linear-gradient(#7ec8f2, #cdeefb 78%); transition: opacity .45s ease, visibility .45s;
+    font-family: "Gabarito", "Trebuchet MS", sans-serif; font-weight: 800;
+  }
+  #splash.out { opacity: 0; visibility: hidden; pointer-events: none; }
+  #splash .sp-cloud { position: absolute; height: 11vh; opacity: .95; }
+  #splash .sp-txt { position: absolute; top: calc(7vh + env(safe-area-inset-top)); left: 0; right: 0; text-align: center; line-height: 1; }
+  #splash .sp-k { font-size: clamp(14px, 3.4vh, 26px); letter-spacing: .04em; }
+  #splash .sp-w { font-size: min(17vh, 19vw); letter-spacing: .02em; margin-top: 1vh; color: #ffd447; -webkit-text-stroke: .1em #2B2659; paint-order: stroke fill; }
+  #splash .sp-w span { display: inline-block; animation: spUp .45s ease-out both; }
+  #splash .sp-land { position: absolute; bottom: 0; height: calc(var(--t) * 2); width: calc(50% - var(--m) * .56);
+    background: url(assets/grassMid.png) left top / var(--t) var(--t) repeat-x, url(assets/grassCenter.png) left var(--t) / var(--t) var(--t) repeat-x; }
+  #splash .sp-land.l { left: 0; background-position: right top, right var(--t); }
+  #splash .sp-land.r { right: 0; }
+  #splash .sp-sea { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--t) * 1.25);
+    background: url(assets/liquidWaterTop_mid.png) center top / var(--t) var(--t) repeat-x, linear-gradient(transparent calc(var(--t) * .9), #96e3ec 0); }
+  #splash .sp-fig { position: absolute; bottom: calc(var(--t) * 2 - 2px); height: calc(var(--t) * 1.35); }
+  #splash .sp-fig.a { left: calc(50% - var(--m) * .56 - var(--t) * 1.15 - var(--m) * .2); }
+  #splash .sp-fig.b { right: calc(50% - var(--m) * .56 - var(--t) * 1.5); transform: scaleX(-1); }
+  #splash .sp-mark { position: absolute; left: 50%; width: var(--m); margin-left: calc(var(--m) / -2); bottom: calc(var(--t) * 1.75);
+    animation: spRise 1.5s cubic-bezier(.3, 1.25, .5, 1) .15s both; }
+  #splash .sp-mark svg { display: block; width: 100%; overflow: visible; }
+  #splash .sp-mouth { transform-box: fill-box; transform-origin: center; animation: spWuu .5s ease-in-out .2s 3 alternate both; }
+  #splash .sp-wave { animation: spWave .7s ease-out .4s 2 both; }
+  #splash .sp-bar { position: absolute; left: 50%; bottom: calc(var(--t) * .5 + env(safe-area-inset-bottom)); width: calc(var(--m) * .6); height: 10px; margin-left: calc(var(--m) * -.3);
+    border-radius: 5px; background: rgba(43,38,89,.25); overflow: hidden; }
+  #splash .sp-bar i { display: block; height: 100%; width: 0; border-radius: 5px; background: #2DB49B; animation: spBar 1.9s ease-out forwards; }
+  @keyframes spBar { to { width: 100%; } }
+  @keyframes spUp { 0% { transform: translateY(40%); opacity: 0; } 100% { transform: none; opacity: 1; } }
+  @keyframes spRise { 0% { transform: translateY(75%); } 100% { transform: none; } }
+  @keyframes spWuu { 0% { transform: scale(.55, .3); } 100% { transform: none; } }
+  @keyframes spWave { 0% { opacity: 0; } 60%, 100% { opacity: 1; } }
+  #splash.still * { animation: none !important; }
+  #splash.still .sp-bar i { width: 100%; }
+</style>
+</head>
+<body>
+<div id="splash" role="img" aria-label="klickwinkel apps – WUUUU!">
+  <img class="sp-cloud" style="left:7%;top:14%" src="assets/cloud1.png" alt=""><img class="sp-cloud" style="right:8%;top:24%" src="assets/cloud2.png" alt="">
+  <div class="sp-sea"></div>
+  <div class="sp-mark"><svg viewBox="0 0 524 524" aria-hidden="true">
+<rect y="16" width="524" height="524" rx="112" fill="#1D5F7A" opacity=".28"/><rect width="524" height="524" rx="112" fill="#FFFBF2"/>
+<g transform="translate(262 262) scale(2.02) translate(-101 -95)"><path d="M182 108V46a32 32 0 0 0-32-32H46a32 32 0 0 0-32 32v94a32 32 0 0 0 32 32h62" fill="none" stroke="#2DB49B" stroke-width="27" stroke-linecap="round"/>
+<circle cx="70" cy="70" r="10.5" fill="#2B2659"/><circle cx="129" cy="67" r="10.5" fill="#2B2659"/>
+<circle cx="53" cy="95" r="8.5" fill="#F7B23B"/><circle cx="148" cy="89" r="8.5" fill="#F7B23B"/>
+<g class="sp-mouth"><ellipse cx="101" cy="109" rx="18" ry="23" fill="#2B2659"/><path d="M87 121q14-13 28 0a18 23 0 0 1-28 0z" fill="#EE6A4C"/></g>
+<rect x="130" y="121" width="64" height="55" rx="12" fill="#F7B23B" transform="rotate(-12 162 149)"/></g>
+<g class="sp-wave" fill="none" stroke="#2B2659" stroke-width="20" stroke-linecap="round"><path d="M-44 190q-34 62 0 124M-100 150q-58 102 0 204M568 190q34 62 0 124M624 150q58 102 0 204"/></g>
+  </svg></div>
+  <div class="sp-land l"></div><div class="sp-land r"></div>
+  <img class="sp-fig a" src="assets/p1_stand.png" alt=""><img class="sp-fig b" src="assets/p3_stand.png" alt="">
+  <div class="sp-txt"><div class="sp-k">klickwinkel apps</div><div class="sp-w"><span style="animation-delay:0.25s">W</span><span style="animation-delay:0.34s">U</span><span style="animation-delay:0.43s">U</span><span style="animation-delay:0.52s">U</span><span style="animation-delay:0.61s">U</span><span style="animation-delay:0.70s">!</span></div></div>
+  <div class="sp-bar"><i></i></div>
+</div>
+<div id="wrap"><canvas id="game" width="1440" height="810"></canvas></div>
+<div id="rotate"><span>▭</span>Dreh dein Tablet</div>
+<script>
+/* Startbildschirm: bleibt mindestens kurz stehen und wartet, bis das Spiel geladen ist. */
+(function () {
+  const el = document.getElementById('splash'), t0 = performance.now();
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still) el.classList.add('still');
+  const min = still ? 700 : 2100;
+  let skip = false;
+  const hide = () => { clearInterval(iv); el.classList.add('out'); setTimeout(() => el.remove(), 450); };
+  const iv = setInterval(() => {
+    const t = performance.now() - t0;
+    if ((window.WUUU && (skip || t > min)) || t > 15000) hide();
+  }, 50);
+  el.addEventListener('pointerup', () => { skip = true; });
+  addEventListener('keydown', () => { skip = true; }, { once: true });
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol))
+    addEventListener('load', () => navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => { }));
+})();
+</script>
+<script src="wuuu.js"></script>
+</body>
+</html>

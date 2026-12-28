@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FC0EE"/><stop offset="1" stop-color="#D3F0FB"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#h)"/>
+<g fill="#fff" opacity=".9"><path d="M70 214a44 44 0 0 1 50-60 62 62 0 0 1 112 8 40 40 0 0 1 14 78H104a36 36 0 0 1-34-26z"/><path d="M806 150a36 36 0 0 1 42-48 52 52 0 0 1 94 8 33 33 0 0 1 10 64H834a30 30 0 0 1-28-24z"/></g>
+<path d="M0 760q150-150 330-60t360-20 334 40v304H0z" fill="#A9DC8B"/>
+<!-- Wasser -->
+<path d="M200 880q52-34 104 0t104 0 104 0 104 0 104 0 104 0v144H200z" fill="#5CC3DF"/>
+<path d="M200 880q52-34 104 0t104 0 104 0 104 0 104 0 104 0" fill="none" stroke="#C9F2F8" stroke-width="16"/>
+<!-- Klippen -->
+<g id="k"><path d="M-40 716h244a26 26 0 0 1 26 26v322H-40z" fill="#C98F5A"/><path d="M-40 672h250a42 42 0 0 1 42 42v26q-22 44-47 6-24 44-50 4-25 42-50 0-25 40-50 0-25 42-50-4l-45 0z" fill="#6FBB3A"/><path d="M-40 672h250a42 42 0 0 1 40 30H-40z" fill="#93D85C"/><g fill="#A8733F"><rect x="40" y="826" width="58" height="30" rx="12"/><rect x="138" y="900" width="50" height="28" rx="12"/><rect x="26" y="958" width="66" height="30" rx="12"/></g></g>
+<use href="#k" transform="matrix(-1 0 0 1 1024 0)"/>
+<!-- Schwung nach oben -->
+<g stroke="#fff" stroke-width="24" stroke-linecap="round" opacity=".95"><path d="M392 742v74M512 752v96M632 742v74"/></g>
+<!-- Klickwinkel-Kachel als Brückenwesen -->
+<g transform="translate(512 446) rotate(-4)">
+<rect x="-262" y="-246" width="524" height="524" rx="112" fill="#1D5F7A" opacity=".28"/>
+<rect x="-262" y="-262" width="524" height="524" rx="112" fill="#FFFBF2"/>
+<g transform="scale(2.02) translate(-101 -95)">
+<path d="M182 108V46a32 32 0 0 0-32-32H46a32 32 0 0 0-32 32v94a32 32 0 0 0 32 32h62" fill="none" stroke="#2DB49B" stroke-width="27" stroke-linecap="round"/>
+<circle cx="70" cy="70" r="10.5" fill="#2B2659"/><circle cx="129" cy="67" r="10.5" fill="#2B2659"/>
+<circle cx="53" cy="95" r="8.5" fill="#F7B23B"/><circle cx="148" cy="89" r="8.5" fill="#F7B23B"/>
+<ellipse cx="101" cy="109" rx="18" ry="23" fill="#2B2659"/><path d="M87 121q14-13 28 0a18 23 0 0 1-28 0z" fill="#EE6A4C"/>
+<rect x="130" y="121" width="64" height="55" rx="12" fill="#F7B23B" transform="rotate(-12 162 149)"/>
+</g></g>
+<!-- Schallwellen: WUUUU! -->
+<g fill="none" stroke="#2B2659" stroke-width="22" stroke-linecap="round"><path d="M196 384q-34 62 0 124"/><path d="M134 344q-58 102 0 204"/><path d="M828 384q34 62 0 124"/><path d="M890 344q58 102 0 204"/></g>
+</svg>
