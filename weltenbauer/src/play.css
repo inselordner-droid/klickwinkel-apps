@@ -83,3 +83,8 @@ html{touch-action:manipulation}body[data-scr=play],body[data-scr=play] *{touch-a
 
 /* Tauchen erscheint nur beim Schwimmen */
 .rt-pad .tau{display:none}.rt-pad.schwimmt .tau{display:grid}
+
+/* Linkshänder: Steuerkreuz rechts, Knöpfe links */
+.links .rt-pad .joy{left:auto;right:calc(18px + var(--sr))}.links .rt-pad .pr{right:auto;left:calc(18px + var(--sl));flex-direction:row-reverse}.links .rt-pad .pl{left:auto;right:calc(18px + var(--sr))}.links .rt-hand{right:auto;left:calc(18px + var(--sl));justify-content:flex-start}
+@media(max-width:480px){.links .rt-pad .pr{flex-direction:row}}
+.links .rt-ui.live .rt-pad .joy,.links .rt-ui.live .rt-pad .pl{right:calc(28px + var(--sr) + min(380px,40%))}.links .rt-ui.live .rt-pad .pr{right:auto}@media(orientation:portrait){.links .rt-ui.live .rt-pad .joy,.links .rt-ui.live .rt-pad .pl{right:calc(18px + var(--sr))}}

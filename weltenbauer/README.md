@@ -25,6 +25,22 @@ Lebendige Welt (Bereich „Welt“): Bäume und Pflanzen im Wind, wehende Fahnen
 
 Die Baufläche wächst bis 600 × 600 m.
 
+## Einstieg, Aufgaben, Ideen
+
+- **Zeig mir, wie es geht**: Klicki führt durch die erste Welt (Baum, Figur, Spielen). Startet beim ersten Öffnen von selbst.
+- **Aufgaben** (Pokal): 17 Karten in drei Stufen mit Tipp und Abzeichen. Die App merkt selbst, wann eine Aufgabe geschafft ist.
+- **Ideen**: drei Vorschläge, was das gewählte Objekt können könnte.
+- **Vorlesen** (Lautsprecher): Danach liest jeder Tipp vor, auch auf Blöcke. Einführung und Aufgaben haben eine aufgenommene Stimme, alles andere spricht die deutsche Stimme des Geräts. Stimmen aus dem Internet werden nicht benutzt.
+- **Einstellungen**: Linkshänder, starker Kontrast, Gamepad-Belegung.
+
+## Für Erwachsene und Lehrkräfte
+
+Startseite → Einstellungen → **Für Erwachsene** (mit PIN): „Ohne Ego-Shooter“, „Ohne Waffen“, Größe neuer Welten, Abzeichen zurücksetzen. Die PIN schützt vor versehentlichem Umstellen, sie ist kein Schutz gegen Profis: Wer die Browserdaten löscht, löscht auch PIN und Welten.
+
+## Sichern und Papierkorb
+
+**Alle Welten sichern** legt alle Welten mit eigenen Modellen und Aufnahmen in eine Datei. Zurück kommen sie über **Welt öffnen**; dabei wird nie eine vorhandene Welt überschrieben. Gelöschte Welten liegen 30 Tage im **Papierkorb**. Nach zwei Wochen ohne Sicherung erinnert die Startseite daran.
+
 ## Bauteile einrasten
 
 Wände, Dächer, Straßen, Gleise und Kacheln aus demselben Paket passen wie Bausteine aneinander: Ein neues Teil rastet am nächsten Nachbarn ein und dreht sich passend. Der Knopf mit den Ziegeln unten schaltet das aus und an; am PC setzt die Umschalt- oder Alt-Taste kurz frei.
@@ -132,6 +148,7 @@ Braucht Google Chrome.
 | `node tests/leben.mjs` | Bewegungen und ihre Schalter; Teile `bauen`, `spielen`, `export` einzeln startbar | 1,5 min |
 | `node tests/musik.mjs` | Musik: Noten, berechneter Klang jedes Stücks, Wechsel und Vorhören (`noten`, `klang`, `bedienung`) | 2 min |
 | `node tests/credits.mjs` | Credits in der App und im weitergegebenen Spiel | 1 min |
+| `node tests/hilfe.mjs` | Einstieg, Erwachsenen-Bereich, Sicherung, Vorlesen, Aufgaben, Ideen, Bedienhilfen, Gamepad (Teile einzeln: `tour,schutz,sichern,vorlesen,aufgaben,ideen,bedienung,pad`) | 2 min |
 | `node tests/layout.mjs` | alle Ansichten in allen Größen: nichts abgeschnitten oder verdeckt | 2 min |
 | `node tests/import/run.mjs` | 52 Importfälle | 10 s |
 | `node tests/bilder.mjs` | Bilder aller Ansichten in fünf Größen nach `tests/out/` | 1 min |

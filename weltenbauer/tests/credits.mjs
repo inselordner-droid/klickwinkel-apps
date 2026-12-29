@@ -12,7 +12,7 @@ for (const size of ['pc', 'handyh', 'klein']) {
   const t = await p.evaluate(() => ({ text: document.querySelector('.dlg .dbox').innerText, links: [...document.querySelectorAll('.dlg .cr a')].map(a => [a.href, a.target, a.rel]), bogen: new Set([...document.querySelectorAll('.dlg .cr-th i')].map(i => i.style.backgroundImage)).size, th: document.querySelector('.dlg .cr-th i').getBoundingClientRect().width }));
   ok(size + ': alle Pakete aus dem Katalog mit Namen', kat.packs.every(x => t.text.includes(x.name)), kat.packs.filter(x => !t.text.includes(x.name)).map(x => x.name));
   ok(size + ': Ersteller, Musik, Schriften, Technik', ['Kay Lousberg', 'Kenney', 'Klickwinkel', 'selbst komponiert', 'Atkinson', 'three.js', 'Danke'].every(w => t.text.includes(w)));
-  ok(size + ': Quellen als sichere Links', t.links.length === kat.packs.length && t.links.every(l => l[0].startsWith('https://') && l[1] === '_blank' && l[2].includes('noopener')), t.links.length);
+  ok(size + ': Quellen als sichere Links', t.links.length === kat.packs.filter(p => p.quelle).length && kat.packs.every(p => p.quelle || p.autor === 'Klickwinkel') && t.links.every(l => l[0].startsWith('https://') && l[1] === '_blank' && l[2].includes('noopener')), t.links.length);
   ok(size + ': Vorschaubilder aus wenigen Bildbögen', t.bogen >= 3 && t.bogen <= 6 && t.th > 20, [t.bogen, t.th]);
   ok(size + ': nichts ragt seitlich heraus', (await quer(p)).every(Boolean), await quer(p));
   await p.evaluate(() => { const d = document.querySelector('.dlg .dbox'); d.scrollTop = 500; }); await sleep(300); await shot(p, `credits-mitte-${size}`);

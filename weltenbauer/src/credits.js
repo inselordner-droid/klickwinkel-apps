@@ -35,7 +35,7 @@ export function creditsHTML() {
   const G = ersteller(Object.values(Cat.packs).map(p => ({ ...p, n: Cat.items.filter(i => i.p === p.id).length })));
   return `<h2>${ic('heart')} Credits</h2><p class="cr-d">Danke an alle, deren Arbeit in dieser App steckt. Ohne euch gäbe es diese Spielwelten nicht!</p><div class="cr">${G.map(g => teil(g, true)).join('')}
   <section class="cr-a"><h3>Eigene Figur</h3><p>Die Zusatzteile stammen aus den KayKit-Paketen (Kay Lousberg, CC0 1.0). Die übrigen Hüte, Kleider und Gegenstände sind für diese App selbst gebaut.</p></section>
-  <section class="cr-a"><h3>Musik und Klänge</h3>${liste([['Musik', 'selbst komponiert, Klickwinkel'], ['Münze, Sprung, Blaster, Treffer', 'Kenney, Starter-Kits, CC0 1.0'], ['Alle anderen Klänge', 'eigens für diese App berechnet, Klickwinkel']])}</section>
+  <section class="cr-a"><h3>Musik und Klänge</h3>${liste([['Musik', 'selbst komponiert, Klickwinkel'], ['Münze, Sprung, Blaster, Treffer', 'Kenney, Starter-Kits, CC0 1.0'], ['Vorlesestimme, Abzeichen-Klang, Plopp', 'mit ElevenLabs erzeugt, Stimme „Carlotta“'], ['Alle anderen Klänge', 'eigens für diese App berechnet, Klickwinkel']])}</section>
   <section class="cr-a"><h3>Schriften</h3>${liste([['Gabarito', 'SIL Open Font License 1.1'], ['Atkinson Hyperlegible', 'SIL Open Font License 1.1']])}</section>
   <section class="cr-a"><h3>Technik</h3>${liste(TECHNIK)}</section></div>
   <p class="hint">CC0 heißt: frei nutzbar, auch ohne Namensnennung. Wir nennen die Ersteller trotzdem, aus Dank. Bei CC BY (beim großen Drachen) muss der Ersteller genannt werden. Die Modelle wurden für die App verkleinert, einheitlich skaliert und deutsch benannt. Alle Einzelheiten: LIZENZEN.md im Projekt.</p>`;

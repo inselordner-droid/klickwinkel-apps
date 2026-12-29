@@ -20,6 +20,11 @@ Statische PWA ohne Server. Quelltext in `src/` (ES-Module), `npm run build` bün
 | `src/unterwasser.js` | Kamera unter der Wasserfläche (nicht Lava): blauer Nebel, Himmel, Licht, Schleier, Fläche von unten, Lichtstrahlen, Luftblasen; je `View` als `view.uw` (`env()` nach `View.env`, `frame(cam)` vor jedem Bild, auch in `vr.js`) |
 | `src/natur-anim.js` | Wind und Fahnen im Shader; `NATUR.wind/flag/wave` = 0 schaltet ohne Neuübersetzen aus |
 | `src/editor.js`, `src/ui.js` | Bauen |
+| `src/aufgaben.js` | nur Daten: Aufgabenkarten mit Zähler `f(W)`, Texte der Einführung und Lob. Wer einen Text ändert, braucht eine neue Aufnahme (`tools/stimme.mjs`), sonst liest das Gerät vor |
+| `src/tour.js` | Klickis Hinweisblase und das Leuchten am Ziel; Ablauf (`fuehrung`, `aufgPruefen`) in `main.js` |
+| `src/vorlesen.js` | Aufnahme, sonst lokale Gerätestimme; Vorlese-Modus fängt Tipps ab |
+| `src/ideen.js` | Muster aus Name und Kategorie → passende Verhalten |
+| `src/schutz.js` | was mit „ohne Waffen“ und „ohne Ego-Shooter“ verschwindet; neue Waffen-Blöcke und -Verhalten hier prüfen |
 | `src/blocks.js` | Block-Programmierung (Blockly, Zelos-Optik) |
 | `src/interp.js` | führt Block-JSON direkt aus (Generatoren, kein eval) |
 | `src/runtime.js` | Spielen: Physik (Rapier), Steuerung, HUD |

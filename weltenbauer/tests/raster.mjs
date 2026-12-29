@@ -3,7 +3,7 @@ import fs from 'node:fs'; import path from 'node:path';
 import { PAKETE, teil, raste, drehe, doppelt, daneben } from '../src/raster.js';
 let bad = 0; const ok = (n, v) => { const g = v === true; if (!g) bad++; console.log(g ? 'ok    ' : 'FEHLER', n, g ? '' : '→ ' + JSON.stringify(v)); };
 const ROOT = path.join(import.meta.dirname, '..'), kat = JSON.parse(fs.readFileSync(ROOT + '/assets/katalog.json')), W = {};
-const box = id => { const [p, b] = id.split('/'); W[p] ??= Object.fromEntries(JSON.parse(fs.readFileSync(`${ROOT}/tools/assets/_work/${p}.json`)).items.map(i => [i.base, i])); const x = W[p][b]; return x && [x.min, x.min.map((v, i) => v + x.s[i])]; };
+const box = id => { const [p, b] = id.split('/'); W[p] ??= p === 'klickwinkel' ? {} /* eigene Modelle aus Blender, kein Bausatz */ : Object.fromEntries(JSON.parse(fs.readFileSync(`${ROOT}/tools/assets/_work/${p}.json`)).items.map(i => [i.base, i])); const x = W[p][b]; return x && [x.min, x.min.map((v, i) => v + x.s[i])]; };
 const info = id => { const b = box(id); return b && teil(id, ...b); };
 const nah = (a, b) => Math.abs(a - b) < .02, an = (q, x, y, z, r) => !!q && nah(q.x, x) && nah(q.y, y) && nah(q.z, z) && (r == null || nah(q.r, r)) || q;
 

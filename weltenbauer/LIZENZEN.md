@@ -57,6 +57,7 @@
 | Zauberwald | 68 | Quaternius | CC0 1.0 | https://quaternius.com |
 | Mittelalterdorf-Baukasten | 176 | Quaternius | CC0 1.0 | https://quaternius.com |
 | Planeten und Mondbasis | 76 | Quaternius | CC0 1.0 | https://quaternius.com |
+| Klickwinkel (`klickwinkel/…`): Klicki, Pokale, Medaille, Siegertreppchen, Schatztruhe | 7 | eigens für diese App in Blender gebaut (`tools/assets/klickwinkel-blender.py`) | eigene | – |
 | Klickwinkel-Modelle (`proc/…`) | 205 | eigens für diese App programmiert (`src/proc-*.js`) | eigene | – |
 
 Die Zusatzteile der „Eigenen Figur“ (`assets/figuren2/teile.glb`) stammen aus den KayKit-Paketen in dieser Liste (Kay Lousberg, CC0 1.0). Die übrigen Hüte, Kleider und Gegenstände der Figuren sind für diese App selbst gebaut.
@@ -75,6 +76,9 @@ CC0 heißt: frei nutzbar, auch in eigenen Spielen, ohne Namensnennung. Die Model
 |---|---|
 | coin, jump, blaster, enemy_hurt | Kenney, Starter-Kits (Quellen wie oben), CC0 1.0 |
 | boom, boost, break, cheer, door, engine, power, skid, splash, warp | eigens für diese App berechnet (`tools/klaenge.mjs`), keine fremden Aufnahmen |
+| abzeichen, plopp | mit ElevenLabs erzeugt (`eleven_text_to_sound_v3`), Creator-Tarif mit Recht zur kommerziellen Nutzung |
+
+**Vorlesestimme (`assets/stimme/`, 43 Dateien): mit ElevenLabs erzeugt**, Stimme „Carlotta – Children's Stories“, Modell `eleven_multilingual_v2`, Creator-Tarif mit Recht zur kommerziellen Nutzung. Die Texte stehen in `src/aufgaben.js` und stammen von Klickwinkel. Die App selbst fragt ElevenLabs nie an: Es sind fertige Dateien. Alles andere liest die Stimme des Geräts.
 
 **Musik: selbst komponiert, Klickwinkel.** Alle Stücke stehen als Noten in `src/musik.js` und werden im Browser berechnet; dafür gibt es keine Dateien, keine fremden Melodien und keine Dienste.
 
