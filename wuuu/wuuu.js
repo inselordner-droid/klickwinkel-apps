@@ -27,6 +27,21 @@ const CONFIG = {
   art: { playerH: 17 }       // sichtbare Figurenhoehe (Kollisionsbox ist 15)
 };
 
+/* Sichtbarer Ausschnitt in Spieleinheiten. Die Bühne (480x270) liegt immer
+   ganz darin; ist der Bildschirm breiter oder höher, wird mehr Welt gezeigt.
+   l/r/t/b: Rand für Anzeigen und Knöpfe, frei von Kamera-Aussparungen. */
+const VIEW = { x: 0, y: 0, w: 480, h: 270, l: 8, r: 472, t: 8, b: 262 };
+
+/* Farben und Schrift wie im Startbildschirm (index.html, #splash) */
+const UI = {
+  ink: '#2B2659', cream: '#FFFBF2', yellow: '#ffd447', amber: '#F7B23B',
+  mint: '#2DB49B', mintDark: '#1c7f6d', coral: '#EE6A4C',
+  keys: typeof matchMedia !== 'undefined' && matchMedia('(hover: hover) and (pointer: fine)').matches,
+  font: (px) => '800 ' + px + 'px Gabarito, "Trebuchet MS", sans-serif',
+  // GRÜNI -> Grüni, SUPER SCHWER -> Super schwer
+  nice: (s) => s.charAt(0) + s.slice(1).toLowerCase()
+};
+
 /* ------------------------------ 2. UTILS ---------------------------- */
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -281,8 +296,8 @@ class InputManager {
     const pos = (ev) => {
       const r = canvas.getBoundingClientRect();
       const t = ev.touches && ev.touches[0] ? ev.touches[0] : ev;
-      this.pointer.x = ((t.clientX - r.left) / r.width) * CONFIG.game.W;
-      this.pointer.y = ((t.clientY - r.top) / r.height) * CONFIG.game.H;
+      this.pointer.x = VIEW.x + ((t.clientX - r.left) / r.width) * VIEW.w;
+      this.pointer.y = VIEW.y + ((t.clientY - r.top) / r.height) * VIEW.h;
     };
     const down = (ev) => { pos(ev); this.pointer.down = true; this.pointer.downFrame = true; this.touchHeld = true; ev.preventDefault(); };
     const up = (ev) => { this.pointer.down = false; this.pointer.upFrame = true; this.pointer.clicked = true; this.touchHeld = false; if (ev.cancelable) ev.preventDefault(); };
@@ -665,8 +680,13 @@ class Level {
     this.bridges = data.bridges.map((b) => new Bridge(b));
     // Boden und Flüssigkeit reichen bis deutlich unter den Bildrand,
     // damit bei tiefem Kamerastand unten kein Himmel durchscheint
-    const FLOOR = 360;
+    const FLOOR = 720;
     this.ground = data.ground.map((g) => Object.assign({}, g, { h: Math.max(g.h, FLOOR - g.y) }));
+    // nur gezeichnet: Anfang und Ende laufen weiter, falls der Bildschirm breiter ist als das Level
+    this.land = this.ground.map((g) => {
+      const l = g.x <= 0 ? 240 : 0, e = g.x + g.w >= data.width ? 240 : 0;
+      return Object.assign({}, g, { x: g.x - l, w: g.w + l + e });
+    });
     this.water = (data.water || []).map((w) => Object.assign({}, w, { h: Math.max(w.h, FLOOR - w.y) }));
     this.spikes = (data.spikes || []).map((s) => Object.assign({}, s));
     this.decor = buildDecor(data.id * 7717 + 3, data.ground, data.width, data.theme,
@@ -710,7 +730,8 @@ class Camera {
   constructor() { this.x = 0; this.y = 0; }
   target(p, level) {
     return {
-      x: clamp(p.x - CONFIG.game.W * 0.34, 0, Math.max(0, level.data.width - CONFIG.game.W)),
+      x: VIEW.w >= level.data.width ? (level.data.width - CONFIG.game.W) / 2
+        : clamp(p.x - CONFIG.game.W * 0.34, -VIEW.x, level.data.width - VIEW.w - VIEW.x),
       y: clamp(p.y - CONFIG.game.H * 0.56, -50, 60)
     };
   }
@@ -952,7 +973,9 @@ class EndlessScene {
 const TILE = CONFIG.game.tile;
 
 class Renderer {
-  constructor(ctx) { this.x = ctx; this.t = 0; }
+  constructor(ctx) { this.x = ctx; this.t = 0; this.setCut({ x: 0, y: 0 }); }
+  // sichtbarer Teil der Welt bei dieser Kamera
+  setCut(cam) { this.cut = { x0: cam.x + VIEW.x, x1: cam.x + VIEW.x + VIEW.w, y0: cam.y + VIEW.y, y1: cam.y + VIEW.y + VIEW.h }; }
 
   /* --- Grundlagen ---------------------------------------------------- */
   img(im, x, y, w, h) {
@@ -987,13 +1010,14 @@ class Renderer {
       this.x.drawImage(im, 0, 0, w, height); this.x.restore();
     } else this.x.drawImage(im, cx - w / 2, baseY - height, w, height);
   }
+  // Schrift und Farben wie im Startbildschirm (siehe UI)
   text(s, x, y, size, col, align, plain) {
     const c = this.x;
-    c.font = 'bold ' + (size || 10) + 'px "Trebuchet MS", "Segoe UI", sans-serif';
+    c.font = UI.font(size || 10);
     c.textAlign = align || 'left'; c.textBaseline = 'top';
     if (!plain) {
-      c.lineWidth = Math.max(2, size * 0.28); c.lineJoin = 'round';
-      c.strokeStyle = 'rgba(28,22,40,0.92)'; c.strokeText(s, x, y);
+      c.lineWidth = Math.max(1.8, size * (size > 30 ? 0.11 : 0.18)); c.lineJoin = 'round';
+      c.strokeStyle = UI.ink; c.strokeText(s, x, y);
     }
     c.fillStyle = col || '#ffffff'; c.fillText(s, x, y);
   }
@@ -1005,27 +1029,27 @@ class Renderer {
     c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r);
     c.closePath();
   }
+  // helle Karte mit weichem Schatten nach unten
   panel(x, y, w, h, light) {
-    const c = this.x;
-    this.roundRect(x, y, w, h, 5);
-    c.fillStyle = 'rgba(28,22,40,0.86)'; c.fill();
-    c.lineWidth = 1.6; c.strokeStyle = light ? '#ffd447' : 'rgba(255,255,255,0.45)'; c.stroke();
-    this.roundRect(x + 2, y + 2, w - 4, (h - 4) * 0.42, 4);
-    c.fillStyle = light ? 'rgba(255,212,71,0.22)' : 'rgba(255,255,255,0.10)'; c.fill();
+    const c = this.x, r = Math.min(12, h * 0.32);
+    this.card = [x, y, w, h];
+    this.roundRect(x, y + 3, w, h, r); c.fillStyle = 'rgba(29,95,122,0.30)'; c.fill();
+    this.roundRect(x, y, w, h, r); c.fillStyle = UI.cream; c.fill();
+    if (light) { c.lineWidth = 2.6; c.strokeStyle = UI.mint; c.stroke(); }
   }
   plate(x, y, w, h, a) {
-    this.roundRect(x, y, w, h, 4);
-    this.x.fillStyle = 'rgba(28,22,40,' + (a === undefined ? 0.6 : a) + ')';
+    this.roundRect(x, y, w, h, Math.min(h / 2, 10));
+    this.x.fillStyle = 'rgba(255,251,242,' + (a === undefined ? 0.92 : a) + ')';
     this.x.fill();
   }
 
   /* --- Ebene 1: Himmel, Wolken, Huegel -------------------------------- */
   background(themeKey, cam) {
-    const c = this.x, W = CONFIG.game.W, H = CONFIG.game.H;
+    const c = this.x, X = VIEW.x, W = VIEW.w, B = VIEW.y + VIEW.h;
     const T = THEME_DEFS[themeKey] || THEME_DEFS.wald;
-    const g = c.createLinearGradient(0, 0, 0, H);
+    const g = c.createLinearGradient(0, VIEW.y, 0, B);
     g.addColorStop(0, T.sky[0]); g.addColorStop(0.72, T.sky[1]); g.addColorStop(1, T.haze);
-    c.fillStyle = g; c.fillRect(0, 0, W, H);
+    c.fillStyle = g; c.fillRect(X, VIEW.y, W, VIEW.h);
     // Jede Ebene steht auf ihrem eigenen Farbband, das bis unter den Bildrand
     // reicht - so kann keine Silhouette in der Luft haengen.
     const row = (name, span, baseY, hgt, par, alpha, bandCol) => {
@@ -1034,16 +1058,21 @@ class Renderer {
       if (im && im.width) {
         const w = im.width / im.height * hgt;
         c.globalAlpha = alpha;
-        let x = ((-cam.x * par) % span + span) % span - span;
-        while (x < W + span) { this.img(im, x, base - hgt + 1, w, hgt); x += span; }
+        let x = X + ((-cam.x * par - X) % span + span) % span - span;
+        while (x < X + W + span) { this.img(im, x, base - hgt + 1, w, hgt); x += span; }
         c.globalAlpha = 1;
       }
       c.fillStyle = bandCol;
-      c.fillRect(0, base, W, Math.max(0, 400 - base));
+      c.fillRect(X, base, W, Math.max(0, B - base));
     };
     row(T.hills[0], 96, 204, 58, 0.12, 0.6, T.haze);
     row(T.hills[1], 74, 214, 38, 0.22, 0.85, T.band);
-    if (T.hillTint) { c.fillStyle = T.hillTint; c.fillRect(0, 118, W, 100); }
+    if (T.hillTint) {
+      // läuft oben weich aus, damit im Himmel keine Kante steht
+      const tint = c.createLinearGradient(0, 96, 0, 170);
+      tint.addColorStop(0, T.hillTint.replace(/[\d.]+\)$/, '0)')); tint.addColorStop(1, T.hillTint);
+      c.fillStyle = tint; c.fillRect(X, 96, W, 122);
+    }
   }
   clouds(level, cam) {
     const c = this.x;
@@ -1052,9 +1081,9 @@ class Renderer {
       if (!im || !im.width) return;
       const span = level.data.width + 340;
       let x = cl.x - cam.x * cl.s + Math.sin(this.t * 0.1 + cl.x) * 3;
-      x = ((x % span) + span) % span - 130;
+      x = ((x % span) + span) % span - 130 + VIEW.x;
       c.globalAlpha = 0.85;
-      this.img(im, x, cl.y - cam.y * 0.08, im.width * 0.28, im.height * 0.28);
+      this.img(im, x, cl.y + VIEW.y * 0.7 - cam.y * 0.08, im.width * 0.28, im.height * 0.28);
       c.globalAlpha = 1;
     });
   }
@@ -1074,14 +1103,16 @@ class Renderer {
       return;
     }
     const rows = Math.max(1, Math.ceil(g.h / TILE));
+    const cut = this.cut, bottom = cut.y1;
     for (let i = 0; i < cols; i++) {
       const x = g.x + i * TILE, w = colW(i);
+      if (x + TILE < cut.x0 || x > cut.x1) continue;
       // Oberkante: einzige Reihe mit Randkacheln
       this.tile(IMG[set + (i === 0 ? 'Left' : i === cols - 1 ? 'Right' : 'Mid')], x, g.y, w, TILE);
       // darunter nur deckende Füllung, sonst sieht man hindurch
       for (let ry = 1; ry < rows; ry++) {
         const y = g.y + ry * TILE, h = Math.min(TILE, g.y + g.h - y);
-        if (h <= 0) break;
+        if (h <= 0 || y > bottom) break;
         this.tile(IMG[set + 'Center'], x, y, w, h);
       }
     }
@@ -1105,8 +1136,9 @@ class Renderer {
     c.save();
     c.beginPath(); c.rect(w.x, w.y - 3, w.w, w.h + 3); c.clip();
     for (let x = w.x - TILE + flow; x < w.x + w.w + TILE; x += TILE) {
+      if (x + TILE < this.cut.x0 || x > this.cut.x1) continue;
       this.img(L.top, x, w.y + bob, TILE + 0.4, TILE + 0.4);
-      for (let y = w.y + TILE; y < w.y + w.h; y += TILE) this.img(L.body, x, y, TILE + 0.4, TILE + 0.4);
+      for (let y = w.y + TILE; y < Math.min(w.y + w.h, this.cut.y1); y += TILE) this.img(L.body, x, y, TILE + 0.4, TILE + 0.4);
     }
     c.restore();
   }
@@ -1116,6 +1148,8 @@ class Renderer {
     const spH = s.h - barH;
     for (let x = s.x; x < s.x + s.w; x += TILE) {
       const w = Math.min(TILE, s.x + s.w - x);
+      if (x + TILE < this.cut.x0 || x > this.cut.x1) continue;
+      for (let y = s.y - TILE; s.y <= 4 && y + TILE > this.cut.y0; y -= TILE) this.tile(IMG[(T && T.set ? T.set : 'stone') + 'Center'], x, y, w, TILE);
       for (let y = s.y; y < s.y + barH; y += TILE) {
         this.tile(IMG[(T && T.set ? T.set : 'stone') + 'Center'], x, y, w, Math.min(TILE, s.y + barH - y));
       }
@@ -1132,10 +1166,10 @@ class Renderer {
     const wob = Math.sin(b.wob) * CONFIG.bridge.wobble * 0.5;
     const top = b.y;
     c.save();
-    c.beginPath(); c.rect(b.x - 1, 28, b.w + 2, 320 - 28); c.clip();
+    c.beginPath(); c.rect(b.x - 1, 28, b.w + 2, 720 - 28); c.clip();
     for (let x = b.x; x < b.x + b.w; x += TILE) {
       const w = Math.min(TILE, b.x + b.w - x);
-      for (let y = top; y < 320; y += TILE) this.tile(IMG.blockerBody, x + wob, y, w, TILE);
+      for (let y = top; y < Math.max(320, this.cut.y1); y += TILE) this.tile(IMG.blockerBody, x + wob, y, w, TILE);
     }
     // Gesicht in der Mitte der Oberkante
     const face = (b.blinking > 0 || n < 0.12) ? IMG.blockerSad : IMG.blockerMad;
@@ -1148,7 +1182,7 @@ class Renderer {
   }
   props(list, cam) {
     list.forEach((d) => {
-      if (d.x - cam.x < -90 || d.x - cam.x > CONFIG.game.W + 90) return;
+      if (d.x - cam.x < VIEW.x - 90 || d.x - cam.x > VIEW.x + VIEW.w + 90) return;
       const im = ASSETS.prop(d.t, this.t);
       if (!im || !im.width) return;
       const h = TILE * d.s;
@@ -1171,9 +1205,10 @@ class Renderer {
   plane(level, cam, player, n, dt) {
     const c = this.x, T = THEME_DEFS[level.data.theme] || THEME_DEFS.wald;
     c.save(); c.translate(-cam.x, -cam.y);
+    this.setCut(cam);
     level.bridges.forEach((b) => this.bridge(b, n));
     level.water.forEach((w) => this.liquid(T, w));
-    level.ground.forEach((g) => this.ground(T, g));
+    level.land.forEach((g) => this.ground(T, g));
     this.props(level.decor.plane, cam);
     level.spikes.forEach((s) => this.spikes(T, s));
     level.stars.forEach((s) => {
@@ -1198,17 +1233,13 @@ class Renderer {
     const c = this.x, T = THEME_DEFS[level.data.theme] || THEME_DEFS.wald;
     level.decor.motes.forEach((m) => {
       const px = m.x - cam.x * 1.15, py = m.y - cam.y * 0.4 + Math.sin(this.t * 1.6 + m.p) * 6;
-      if (px < -10 || px > CONFIG.game.W + 10) return;
+      if (px < VIEW.x - 10 || px > VIEW.x + VIEW.w + 10) return;
       c.globalAlpha = 0.25 + 0.4 * (0.5 + 0.5 * Math.sin(this.t * 3 + m.p));
       c.fillStyle = T.night ? '#bdf5d0' : '#ffffff';
       c.fillRect(px, py, m.r > 1 ? 1.6 : 1, m.r > 1 ? 1.6 : 1);
       c.globalAlpha = 1;
     });
-    if (T.night) { c.fillStyle = 'rgba(18,16,48,' + T.night + ')'; c.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H); }
-    const g = c.createLinearGradient(0, 0, 0, CONFIG.game.H);
-    g.addColorStop(0, 'rgba(20,14,30,0.20)'); g.addColorStop(0.35, 'rgba(20,14,30,0)');
-    g.addColorStop(0.82, 'rgba(20,14,30,0)'); g.addColorStop(1, 'rgba(20,14,30,0.28)');
-    c.fillStyle = g; c.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
+    if (T.night) { c.fillStyle = 'rgba(18,16,48,' + T.night + ')'; c.fillRect(VIEW.x, VIEW.y, VIEW.w, VIEW.h); }
   }
   world(level, cam, player, n, dt) {
     this.t += dt;
@@ -1223,6 +1254,7 @@ class Renderer {
     this.t += dt;
     const c = this.x, cam = { x: 0, y: 0 };
     const T = THEME_DEFS[scene.data.theme] || THEME_DEFS.wald;
+    this.setCut(cam);
     this.background(scene.data.theme, cam);
     this.clouds(scene, cam);
     this.bridge(scene.bridge, n);
@@ -1251,14 +1283,67 @@ class Renderer {
     });
     c.globalAlpha = 1;
     this.props(scene.decor.front || [], cam);
-    this.liquid(T, { x: 0, y: END_WATER, w: CONFIG.game.W, h: CONFIG.game.H - END_WATER });
-    this.spikes(T, { x: 0, y: 0, w: CONFIG.game.W, h: 28 });
+    const xl = Math.floor(VIEW.x / TILE) * TILE;
+    this.liquid(T, { x: xl, y: END_WATER, w: VIEW.w + 2 * TILE, h: VIEW.y + VIEW.h - END_WATER });
+    this.spikes(T, { x: xl, y: 0, w: VIEW.w + 2 * TILE, h: 28 });
     if (scene.flashT > 0 && scene.flash) {
       c.globalAlpha = clamp(scene.flashT, 0, 1);
       this.text(scene.flash.text, scene.flash.x, scene.flash.y - (1.2 - scene.flashT) * 10, 13, scene.flash.col, 'center');
       c.globalAlpha = 1;
     }
     this.foreground(scene, cam);
+  }
+  // dunkle Schrift ohne Kontur, für helle Karten; schrumpft auf maxW
+  ink(s, x, y, size, align, maxW, col) {
+    const c = this.x; let z = size;
+    c.font = UI.font(z);
+    if (maxW) { const w = c.measureText(s).width; if (w > maxW) z = size * maxW / w; }
+    this.text(s, x, y + (size - z) / 2, z, col || UI.ink, align, true);
+  }
+  title(s, x, y, size) { this.text(s, x, y, size, UI.yellow, 'center'); }
+  dim(a) { this.x.fillStyle = 'rgba(43,38,89,' + a + ')'; this.x.fillRect(VIEW.x, VIEW.y, VIEW.w, VIEW.h); }
+  // klickwinkel-Gesicht als Brückenwesen; open 0..1 öffnet den Mund
+  mark(cx, top, size, open) {
+    const c = this.x, k = size / 524;
+    c.save(); c.translate(cx - size / 2, top); c.scale(k, k);
+    this.roundRect(0, 16, 524, 524, 112); c.fillStyle = 'rgba(29,95,122,0.28)'; c.fill();
+    this.roundRect(0, 0, 524, 524, 112); c.fillStyle = UI.cream; c.fill();
+    c.translate(262, 262); c.scale(2.02, 2.02); c.translate(-101, -95);
+    c.lineCap = 'round'; c.lineWidth = 27; c.strokeStyle = UI.mint;
+    c.stroke(new Path2D('M182 108V46a32 32 0 0 0-32-32H46a32 32 0 0 0-32 32v94a32 32 0 0 0 32 32h62'));
+    const dot = (x, y, r, col) => { c.beginPath(); c.arc(x, y, r, 0, 6.3); c.fillStyle = col; c.fill(); };
+    dot(70, 70, 10.5, UI.ink); dot(129, 67, 10.5, UI.ink); dot(53, 95, 8.5, UI.amber); dot(148, 89, 8.5, UI.amber);
+    if (open < 0.08) {
+      c.lineWidth = 7.5; c.strokeStyle = UI.ink; c.stroke(new Path2D('M87 97q14 13 29-1'));
+    } else {
+      c.save(); c.translate(101, 107); c.scale(0.6 + 0.4 * open, 0.35 + 0.65 * open);
+      c.beginPath(); c.ellipse(0, 0, 18, 23, 0, 0, 6.3); c.fillStyle = UI.ink; c.fill();
+      c.fillStyle = UI.coral; c.fill(new Path2D('M-14 12q14-13 28 0a18 23 0 0 1-28 0z'));
+      c.restore();
+    }
+    c.translate(162, 149); c.rotate(-0.209); this.roundRect(-32, -28, 64, 55, 12); c.fillStyle = UI.amber; c.fill();
+    c.restore();
+  }
+  // Dieselbe Szene wie im Startbildschirm (Maße dort in vh/vw, hier aus VIEW)
+  scene(n, withMark) {
+    const c = this.x, V = VIEW, t = V.h * 0.11, m = Math.min(V.h * 0.38, V.w * 0.44);
+    const bottom = V.y + V.h, land = bottom - 2 * t, mid = V.x + V.w / 2, gap = m * 0.56;
+    const g = c.createLinearGradient(0, V.y, 0, bottom);
+    g.addColorStop(0, '#7ec8f2'); g.addColorStop(0.78, '#cdeefb');
+    c.fillStyle = g; c.fillRect(V.x, V.y, V.w, V.h);
+    const cl = (im, x, y) => { if (im && im.width) this.img(im, x + Math.sin(this.t * 0.25 + y) * 5, y, im.width / im.height * V.h * 0.11, V.h * 0.11); };
+    cl(IMG.cloud1, V.x + V.w * 0.07, V.y + V.h * 0.14); cl(IMG.cloud2, V.x + V.w * 0.80, V.y + V.h * 0.24);
+    const sea = bottom - t * 1.25, flow = (this.t * 5) % t;
+    c.fillStyle = '#96e3ec'; c.fillRect(mid - gap - 2, sea + t * 0.62, gap * 2 + 4, bottom - sea);
+    c.save(); c.beginPath(); c.rect(mid - gap - 2, sea - 4, gap * 2 + 4, t * 3); c.clip();
+    for (let x = mid - gap - t + flow - 2; x < mid + gap + t; x += t) this.img(IMG.liquidWaterTop_mid, x, sea + Math.sin(this.t * 2), t + 0.4, t + 0.4);
+    c.restore();
+    if (withMark) this.mark(mid, land + t * 0.35 - n * t * 1.15, t * 2.1, n);
+    for (let i = 0; mid - gap - i * t > V.x; i++) {
+      const xl = mid - gap - (i + 1) * t, xr = mid + gap + i * t;
+      [xl, xr].forEach((x) => { this.img(IMG.grassMid, x, land, t + 0.4, t + 0.4); this.img(IMG.grassCenter, x, land + t, t + 0.4, t + 0.4); });
+    }
+    return { t: t, land: land, mid: mid, figL: mid - gap - m * 0.2 - t * 0.7, figR: mid + gap + m * 0.2 + t * 0.7 };
   }
 }
 /* ------------------- 16. SPIEL ----------------------------------------- */
@@ -1295,7 +1380,6 @@ class Game {
     if (Save.data.settings) Snd.settings = Object.assign(Snd.settings, Save.data.settings);
     if (Save.data.calib) { this.voice.noiseFloor = Save.data.calib.n; this.voice.maximumReference = Save.data.calib.m; }
     if (Save.data.sensitivity) CONFIG.voice.sensitivity = Save.data.sensitivity;
-    this.menuLevel = new Level(LEVELS[0]);
   }
   voiceLevel() {
     const mic = this.voice.active && !Snd.talking(1500) ? this.voice.getNormalizedVolume() : 0;
@@ -1435,9 +1519,9 @@ class Game {
   draw(dt) {
     const c = this.ctx;
     const S = CONFIG.game.scale;
-    c.setTransform(S, 0, 0, S, 0, 0);
+    c.setTransform(S, 0, 0, S, -VIEW.x * S, -VIEW.y * S);
     c.imageSmoothingEnabled = true;
-    c.clearRect(0, 0, CONFIG.game.W, CONFIG.game.H);
+    this.r.card = null;
     switch (this.state) {
       case STATE.MENU: this.drawMenu(dt); break;
       case STATE.CHAR_SELECT: this.drawCharSelect(dt); break;
@@ -1459,124 +1543,140 @@ class Game {
     }
     if (this.debug) this.drawDebug();
   }
-  button(x, y, w, h, label, size) {
-    const p = this.input.pointer;
+  // kind: 'go' = Hauptknopf (Amber), 'on' = gewählt (Mint), sonst hell; sub = kleine zweite Zeile
+  button(x, y, w, h, label, size, kind, sub) {
+    const p = this.input.pointer, c = this.ctx, r = this.r;
     const hover = p.x >= x && p.x <= x + w && p.y >= y && p.y <= y + h;
-    this.r.panel(x, y, w, h, hover);
-    this.r.text(label, x + w / 2, y + h / 2 - (size || 11) / 2, size || 11, '#fff3d6', 'center');
+    const press = hover && p.down ? 1.6 : 0, rad = Math.min(11, h * 0.36);
+    // auf einer hellen Karte braucht der helle Knopf einen eigenen Ton
+    const k = r.card, soft = k && x >= k[0] && y >= k[1] && x + w <= k[0] + k[2] && y + h <= k[1] + k[3];
+    const main = kind === 'go' ? UI.amber : kind === 'on' ? UI.mint : soft ? '#F0E6D2' : UI.cream;
+    const edge = kind === 'go' ? '#c9831c' : kind === 'on' ? '#1c7f6d' : '#c9bfae';
+    r.roundRect(x, y + 2.6, w, h, rad); c.fillStyle = edge; c.fill();
+    r.roundRect(x, y + press, w, h, rad); c.fillStyle = main; c.fill();
+    if (hover) { c.fillStyle = 'rgba(255,255,255,0.28)'; c.fill(); }
+    let z = size || 12;
+    c.font = UI.font(z);
+    const tw = c.measureText(label).width;
+    if (tw > w - 10) { z *= (w - 10) / tw; c.font = UI.font(z); }
+    c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = UI.ink;
+    c.fillText(label, x + w / 2, y + press + h / 2 + (sub ? -z * 0.36 : z * 0.05));
+    if (sub) { c.font = UI.font(9); c.fillText(sub, x + w / 2, y + press + h / 2 + z * 0.62); }
     if (hover && p.clicked) { Snd.play('ui_click'); return true; }
     return false;
   }
   voiceBar(x, y, w) {
     const n = this.voiceLevel(), c = this.ctx;
-    this.r.plate(x - 3, y - 3, w + 6, 18, 0.6);
-    this.r.roundRect(x, y, w, 11, 4); c.fillStyle = 'rgba(255,255,255,0.18)'; c.fill();
+    this.r.plate(x, y, w + 60, 22);
+    this.r.roundRect(x + 7, y + 6, w, 10, 5); c.fillStyle = 'rgba(43,38,89,0.16)'; c.fill();
     const fw = Math.max(0, w * clamp(n, 0, 1));
     if (fw > 2) {
-      this.r.roundRect(x, y, fw, 11, 4);
-      c.fillStyle = n < 0.45 ? '#7ede4a' : n < 0.78 ? '#ffd447' : '#ff7a4c'; c.fill();
+      this.r.roundRect(x + 7, y + 6, fw, 10, Math.min(5, fw / 2));
+      c.fillStyle = n < 0.45 ? UI.mint : n < 0.78 ? UI.amber : UI.coral; c.fill();
     }
-    this.r.text(['STILL', 'LEISE', 'WUUU', 'LAUT!'][n < 0.1 ? 0 : n < 0.3 ? 1 : n < 0.65 ? 2 : 3],
-      x + w + 8, y - 1, 11, '#ffffff');
+    this.r.ink(['Still', 'Leise', 'Wuuu', 'Laut!'][n < 0.1 ? 0 : n < 0.3 ? 1 : n < 0.65 ? 2 : 3], x + w + 13, y + 6, 11, 'left', 42);
   }
   starRow(x, y, got, total, scale) {
-    const s = 11 * (scale || 1);
+    const c = this.ctx, s = 11 * (scale || 1), R = s * 0.56;
     for (let i = 0; i < total; i++) {
-      this.ctx.globalAlpha = i < got ? 1 : 0.3;
-      this.r.stand(IMG.star, x + i * (s + 3) + s / 2, y + s, s);
-      this.ctx.globalAlpha = 1;
+      const cx = x + i * (s + 3) + s / 2, cy = y + s * 0.54;
+      c.beginPath();
+      for (let k = 0; k < 10; k++) {
+        const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? R * 0.5 : R;
+        c.lineTo(cx + Math.cos(a) * q, cy + Math.sin(a) * q);
+      }
+      c.closePath(); c.lineJoin = 'round';
+      if (i < got) { c.lineWidth = s * 0.2; c.strokeStyle = UI.ink; c.stroke(); c.fillStyle = UI.yellow; }
+      else c.fillStyle = 'rgba(43,38,89,0.20)';
+      c.fill();
     }
   }
   drawGame(dt) {
-    const lv = this.level, n = this.voiceLevel();
+    const lv = this.level, n = this.voiceLevel(), V = VIEW;
     this.r.world(lv, this.cam, this.player, n, dt);
-    this.voiceBar(8, 8, 96);
-    this.starRow(CONFIG.game.W - 52, 8, lv.stars.filter((s) => s.taken).length, lv.stars.length, 1);
-    this.r.text(lv.data.name, CONFIG.game.W / 2, 8, 10, '#fff3d6', 'center');
-    if (this.button(CONFIG.game.W - 32, 28, 26, 18, 'II', 10)) this.state = STATE.PAUSED;
+    this.voiceBar(V.l, V.t, 86);
+    const k = lv.stars.length;
+    if (k) {
+      this.r.plate(V.r - k * 14 - 10, V.t, k * 14 + 10, 22);
+      this.starRow(V.r - k * 14 - 4, V.t + 5, lv.stars.filter((s) => s.taken).length, k, 1);
+    }
+    this.r.text(lv.data.name, 240, V.t + 4, 13, '#ffffff', 'center');
+    if (this.button(V.r - 32, V.t + 28, 32, 26, 'II', 13)) this.state = STATE.PAUSED;
     if (this.input.pressed('Escape') && this.state === STATE.PLAYING) this.state = STATE.PAUSED;
     if (this.input.pressed('KeyR') && this.state === STATE.PLAYING) this.respawn();
     if (this.msgTimer > 0) {
       this.ctx.globalAlpha = clamp(this.msgTimer, 0, 1);
-      this.r.text(this.msg, CONFIG.game.W / 2, 206, 14, '#ffd447', 'center');
+      this.r.title(this.msg, 240, 60, 18);
       this.ctx.globalAlpha = 1;
     }
   }
   drawReady(dt) {
     this.readyT -= dt;
-    this.r.text('WUUUU!', CONFIG.game.W / 2, 96, 24, '#ffd447', 'center');
-    this.r.plate(130, 122, 220, 18, 0.55);
-    this.r.text('SPRICH: DIE BRÜCKE STEIGT', CONFIG.game.W / 2, 125, 10, '#fff3d6', 'center');
+    this.r.title('WUUUU!', 240, 84, 38);
+    this.r.plate(140, 128, 200, 24);
+    this.r.ink('Sprich: Die Brücke steigt', 240, 134, 13, 'center');
     if (this.readyT <= 0 || this.input.pointer.clicked) { this.state = STATE.PLAYING; this.level.time = 0; }
   }
   drawPause() {
-    this.ctx.fillStyle = 'rgba(12,8,18,0.65)'; this.ctx.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
-    this.r.panel(140, 56, 200, 152);
-    this.r.text('PAUSE', 240, 68, 16, '#ffd447', 'center');
-    if (this.button(160, 94, 160, 26, 'WEITER')) this.state = STATE.PLAYING;
-    if (this.button(160, 126, 160, 26, 'NEU STARTEN', 10)) this.startLevel(this.levelIndex);
-    if (this.button(160, 158, 160, 26, 'LEVELAUSWAHL', 10)) this.state = STATE.LEVEL_SELECT;
-    if (this.input.pressed('Escape')) this.state = STATE.PLAYING;
+    const b = this.pauseCard('Levelauswahl');
+    if (b === 1) this.state = STATE.PLAYING;
+    if (b === 2) this.startLevel(this.levelIndex);
+    if (b === 3) this.state = STATE.LEVEL_SELECT;
   }
   drawSuccess() {
     const d = this.completeData || { stars: 1, got: 0, total: 0, time: 0, deaths: 0 };
     const all = this.state === STATE.GAME_COMPLETE;
-    this.ctx.fillStyle = 'rgba(12,8,18,0.6)'; this.ctx.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
-    this.r.panel(118, 40, 244, 180);
-    this.r.text(all ? 'ALLE LEVEL GESCHAFFT!' : 'GESCHAFFT!', 240, 52, all ? 13 : 17, '#ffd447', 'center');
-    this.starRow(240 - 39, 76, d.stars, 3, 2);
-    this.r.text('Sterne ' + d.got + '/' + d.total + '   Stürze ' + d.deaths + '   ' + d.time.toFixed(1) + 's', 240, 112, 9, '#fff3d6', 'center');
-    if (!all && this.button(150, 132, 180, 28, 'NÄCHSTES LEVEL', 11)) this.startLevel(Math.min(this.levelIndex + 1, LEVELS.length - 1));
-    if (this.button(150, 166, 84, 24, 'NOCHMAL', 9)) this.startLevel(this.levelIndex);
-    if (this.button(246, 166, 84, 24, 'KARTE', 9)) this.state = STATE.LEVEL_SELECT;
+    this.r.dim(0.4);
+    this.r.panel(110, 34, 260, 200);
+    this.r.title(all ? 'Alle Level geschafft!' : 'Geschafft!', 240, 46, all ? 22 : 28);
+    this.starRow(240 - 47, 80, d.stars, 3, 2.6);
+    this.r.ink('Sterne ' + d.got + '/' + d.total + '  ·  Stürze ' + d.deaths + '  ·  ' + d.time.toFixed(1).replace('.', ',') + ' s', 240, 120, 12, 'center', 240);
+    if (!all && this.button(135, 142, 210, 36, 'Nächstes Level', 17, 'go')) this.startLevel(Math.min(this.levelIndex + 1, LEVELS.length - 1));
+    if (this.button(135, 188, 100, 30, 'Nochmal', 13)) this.startLevel(this.levelIndex);
+    if (this.button(245, 188, 100, 30, 'Karte', 13)) this.state = STATE.LEVEL_SELECT;
   }
 
   /* --- Endlos ---------------------------------------------------------- */
   drawEndless(dt) {
-    const n = this.voiceLevel();
+    const n = this.voiceLevel(), V = VIEW;
     this.r.endless(this.scene, n, dt);
-    this.voiceBar(8, 8, 96);
-    this.r.plate(170, 4, 140, 20, 0.5);
-    this.r.text('PUNKTE ' + this.scene.score + '  ·  ' + this.scene.diff.name, 240, 7, 11, '#ffd447', 'center');
+    this.voiceBar(V.l, V.t, clamp(44 - V.l, 36, 86));   // verdeckt das Farbschild oben links nicht
+    this.r.plate(170, V.t, 140, 22);
+    this.r.ink(this.scene.score + (this.scene.score === 1 ? ' Punkt' : ' Punkte') + '  ·  ' + UI.nice(this.scene.diff.name), 240, V.t + 5, 12, 'center', 130);
     // Leben als Reihe
-    this.r.plate(352, 4, 124, 20, 0.5);
+    this.r.plate(V.r - 126, V.t, 126, 22);
     for (let i = 0; i < 10; i++) {
       const on = i < this.scene.lives;
-      this.ctx.globalAlpha = on ? 1 : 0.22;
-      this.r.roundRect(357 + i * 11.6, 9, 9, 9, 2);
-      this.ctx.fillStyle = on ? '#ff6a7a' : '#ffffff';
+      this.r.roundRect(V.r - 120 + i * 11.6, V.t + 6.5, 9, 9, 3);
+      this.ctx.fillStyle = on ? UI.coral : 'rgba(43,38,89,0.16)';
       this.ctx.fill();
-      this.ctx.globalAlpha = 1;
     }
     if (this.worldT > 0) {
       this.worldT -= dt;
       this.ctx.globalAlpha = clamp(this.worldT, 0, 1);
       const nm = (THEME_DEFS[this.scene.data.theme] || THEME_DEFS.wald).name;
-      this.r.plate(130, 108, 220, 44, 0.62);
-      this.r.text(nm, 240, 112, 16, '#ffffff', 'center');
-      this.r.text(this.scene.diff.name + ' · bringe jede Figur zur gleichen Farbe', 240, 134, 9, '#ffd447', 'center');
+      this.r.panel(110, 98, 260, 58);
+      this.r.title(nm, 240, 107, 22);
+      this.r.ink('Bringe jede Figur zur gleichen Farbe', 240, 135, 12, 'center', 240);
       this.ctx.globalAlpha = 1;
     }
     if (this.state === STATE.ENDLESS
-      && (this.button(CONFIG.game.W - 30, 28, 26, 18, 'II', 10) || this.input.pressed('Escape'))) this.state = STATE.ENDLESS_PAUSED;
+      && (this.button(V.r - 32, V.t + 28, 32, 26, 'II', 13) || this.input.pressed('Escape'))) this.state = STATE.ENDLESS_PAUSED;
   }
   drawEndlessPause() {
-    this.ctx.fillStyle = 'rgba(12,8,18,0.65)'; this.ctx.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
-    this.r.panel(140, 56, 200, 152);
-    this.r.text('PAUSE', 240, 68, 16, '#ffd447', 'center');
-    if (this.button(160, 94, 160, 26, 'WEITER')) this.state = STATE.ENDLESS;
-    if (this.button(160, 126, 160, 26, 'NEU STARTEN', 10)) this.startEndless();
-    if (this.button(160, 158, 160, 26, 'MENÜ', 10)) this.state = STATE.MENU;
-    if (this.input.pressed('Escape')) this.state = STATE.ENDLESS;
+    const b = this.pauseCard('Menü');
+    if (b === 1) this.state = STATE.ENDLESS;
+    if (b === 2) this.startEndless();
+    if (b === 3) this.state = STATE.MENU;
   }
   drawEndlessOver() {
-    this.ctx.fillStyle = 'rgba(20,16,32,0.6)'; this.ctx.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
-    this.r.panel(130, 60, 220, 140);
-    this.r.text('RUNDE VORBEI', 240, 70, 15, '#ffd447', 'center');
-    this.r.text('Punkte: ' + this.scene.score, 240, 96, 12, '#ffffff', 'center');
-    this.r.text('Bestwert: ' + (Save.data.endlessBest || 0), 240, 114, 10, '#ffffff', 'center');
-    if (this.button(160, 134, 160, 26, 'NOCHMAL', 11)) this.state = STATE.ENDLESS_SETUP;
-    if (this.button(160, 166, 160, 26, 'MENÜ', 10)) this.state = STATE.MENU;
+    this.r.dim(0.4);
+    this.r.panel(130, 50, 220, 164);
+    this.r.title('Runde vorbei', 240, 62, 24);
+    this.r.ink('Punkte: ' + this.scene.score, 240, 96, 15, 'center');
+    this.r.ink('Bestwert: ' + (Save.data.endlessBest || 0), 240, 114, 12, 'center');
+    if (this.button(155, 134, 170, 32, 'Nochmal', 15, 'go')) this.state = STATE.ENDLESS_SETUP;
+    if (this.button(155, 174, 170, 30, 'Menü', 13)) this.state = STATE.MENU;
   }
   saveScore() {
     const name = (this.nameBuf || 'TEAM').trim().slice(0, 12) || 'TEAM';
@@ -1589,15 +1689,14 @@ class Game {
     this.state = STATE.RANKING;
   }
   drawName(dt) {
-    this.r.endless(this.scene, 0, dt);
-    this.ctx.fillStyle = 'rgba(20,16,32,0.72)'; this.ctx.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
-    this.r.text('RUNDE VORBEI', 240, 12, 15, '#ffd447', 'center');
-    this.r.text('Punkte: ' + this.scene.score + '   Falsch zugeordnet: ' + this.scene.wrong, 240, 34, 10, '#ffffff', 'center');
-    this.r.text('WIE HEISST EUER TEAM?', 240, 52, 12, '#ffffff', 'center');
+    this.r.scene(0, false); this.r.t += dt;
+    this.r.title('Runde vorbei', 240, 4, 22);
+    this.r.ink('Punkte: ' + this.scene.score + '  ·  Falsch zugeordnet: ' + this.scene.wrong, 240, 32, 12, 'center');
     // Eingabefeld
-    this.r.panel(140, 70, 200, 26);
+    this.r.ink('Wie heißt euer Team?', 176, 55, 14, 'right');
+    this.r.panel(186, 48, 200, 28, true);
     const caret = ((this.menuT * 2) | 0) % 2 ? '_' : ' ';
-    this.r.text((this.nameBuf || '') + caret, 240, 76, 14, '#ffd447', 'center');
+    this.r.ink((this.nameBuf || '') + caret, 286, 54, 17, 'center', 184);
     // Tastatur
     this.input.typed.forEach((ch) => {
       if (ch === '\b') this.nameBuf = this.nameBuf.slice(0, -1);
@@ -1607,145 +1706,132 @@ class Game {
     const rows = ['ABCDEFGHIJ', 'KLMNOPQRST', 'UVWXYZ0123', '456789 -'];
     rows.forEach((row, ri) => {
       for (let i = 0; i < row.length; i++) {
-        const x = 44 + i * 40, y = 104 + ri * 30;
-        if (this.button(x, y, 36, 26, row[i] === ' ' ? '␣' : row[i], 13) && this.nameBuf.length < 12) this.nameBuf += row[i];
+        const x = 42 + i * 40, y = 86 + ri * 33;
+        if (this.button(x, y, 36, 28, row[i] === ' ' ? '␣' : row[i], 15) && this.nameBuf.length < 12) this.nameBuf += row[i];
       }
     });
-    if (this.button(44, 226, 120, 28, 'LÖSCHEN', 10)) this.nameBuf = this.nameBuf.slice(0, -1);
-    if (this.button(316, 226, 120, 28, 'FERTIG', 12) && this.nameBuf.trim()) this.saveScore();
+    if (this.button(42, 224, 120, 32, 'Löschen', 14)) this.nameBuf = this.nameBuf.slice(0, -1);
+    if (this.button(298, 224, 140, 32, 'Fertig', 16, 'go') && this.nameBuf.trim()) this.saveScore();
   }
   drawEndlessSetup(dt) {
     this.menuBackdrop(dt);
-    this.r.text('ENDLOS – WIE SCHWER?', 240, 14, 15, '#ffd447', 'center');
+    this.r.title('Endlos – wie schwer?', 240, 6, 24);
     const info = [
-      'Höchstens 3 Figuren. Wer die Etage verfehlt,',
-      'Höchstens 4 Figuren. Wer die Etage verfehlt,',
-      'Bis zu 10 Figuren gleichzeitig unterwegs.',
-      'Bis zu 25 Figuren gleichzeitig unterwegs.'
-    ];
-    const info2 = [
-      'läuft zum Schacht zurück.',
-      'läuft ins falsche Haus.',
-      'Falsche Etage heißt falsches Haus.',
-      'Falsche Etage heißt falsches Haus.'
+      ['Höchstens 3 Figuren. Wer die Etage', 'verfehlt, läuft zum Schacht zurück.'],
+      ['Höchstens 4 Figuren. Wer die Etage', 'verfehlt, läuft ins falsche Haus.'],
+      ['Bis zu 10 Figuren gleichzeitig.', 'Falsche Etage heißt falsches Haus.'],
+      ['Bis zu 25 Figuren gleichzeitig.', 'Falsche Etage heißt falsches Haus.']
     ];
     DIFFS.forEach((d, i) => {
-      const y = 44 + i * 44;
-      const sel = (this.diffKey || Save.data.diff || 'leicht') === d.key;
-      if (this.button(60, y, 150, 34, d.name, 14)) { this.diffKey = d.key; Save.data.diff = d.key; Save.save(); }
-      if (sel) { this.ctx.strokeStyle = '#ffd447'; this.ctx.lineWidth = 2; this.r.roundRect(60, y, 150, 34, 5); this.ctx.stroke(); }
-      this.r.plate(220, y + 2, 200, 30, 0.5);
-      this.r.text(info[i], 226, y + 6, 9, '#ffffff');
-      if (info2[i]) this.r.text(info2[i], 226, y + 18, 9, '#ffffff');
+      const y = 42 + i * 44, sel = (this.diffKey || Save.data.diff || 'leicht') === d.key;
+      this.r.panel(50, y, 380, 37, sel);
+      if (this.button(56, y + 4, 140, 27, UI.nice(d.name), 14, sel ? 'on' : '')) { this.diffKey = d.key; Save.data.diff = d.key; Save.save(); }
+      this.r.ink(info[i][0], 208, y + 6, 11, 'left', 214);
+      this.r.ink(info[i][1], 208, y + 20, 11, 'left', 214);
     });
-    if (this.button(60, 228, 150, 30, 'LOS GEHT’S', 13)) {
+    if (this.button(165, 224, 150, 34, 'Los geht’s', 17, 'go')) {
       if (!Save.data.calib) this.beginCalibration(STATE.ENDLESS); else this.startEndless(this.diffKey || 'leicht');
     }
-    if (this.button(340, 228, 100, 30, 'MENÜ', 11)) this.state = STATE.MENU;
+    this.backButton('Menü', STATE.MENU);
   }
   drawCredits(dt) {
     this.menuBackdrop(dt);
-    this.r.text('CREDITS', 240, 14, 16, '#ffd447', 'center');
-    this.r.plate(40, 42, 400, 176, 0.62);
+    this.r.title('Credits', 240, 6, 24);
+    this.r.panel(60, 40, 360, 186);
     const L = [
-      ['GRAFIK', 16, '#ffd447'],
-      ['Platformer Graphics (Deluxe)', 12, '#ffffff'],
-      ['von Kenney Vleugels – kenney.nl', 12, '#ffffff'],
-      ['Lizenz: CC0 (Public Domain)', 10, '#e8dcc4'],
-      ['Nutzung frei, auch kommerziell.', 10, '#e8dcc4'],
-      ['', 6, '#ffffff'],
-      ['MUSIK UND GERÄUSCHE', 12, '#ffd447'],
-      ['als Chiptune im Spiel erzeugt', 10, '#ffffff'],
-      ['SPRACHANSAGEN', 12, '#ffd447'],
-      ['Sprachausgabe des Browsers', 10, '#ffffff']
+      ['Grafik', 14, UI.mintDark],
+      ['Platformer Graphics (Deluxe)', 13],
+      ['von Kenney Vleugels – kenney.nl', 13],
+      ['Lizenz: CC0, frei nutzbar, auch kommerziell', 11],
+      ['Musik und Geräusche', 14, UI.mintDark],
+      ['als Chiptune im Spiel erzeugt', 12],
+      ['Sprachansagen', 14, UI.mintDark],
+      ['Sprachausgabe des Browsers', 12],
+      ['Schrift', 14, UI.mintDark],
+      ['Gabarito, SIL Open Font License', 12]
     ];
-    let y = 52;
-    L.forEach((l) => { if (l[0]) this.r.text(l[0], 240, y, l[1], l[2], 'center'); y += l[1] + 5; });
-    // Kenney-Figuren als kleine Galerie
-    CHARS.forEach((c, i) => this.r.stand(ASSETS.frames(c.key).idle[0], 150 + i * 60, 214, 34));
-    if (this.button(8, 238, 90, 24, 'MENÜ', 10)) this.state = STATE.MENU;
+    let y = 48;
+    L.forEach((l) => { if (l[2] && y > 48) y += 3; this.r.ink(l[0], 240, y, l[1], 'center', 340, l[2]); y += l[1] + 3.6; });
+    this.backButton('Menü', STATE.MENU);
   }
   drawRanking(dt) {
     this.menuBackdrop(dt);
-    this.r.text('RANGLISTE ENDLOS', 240, 12, 15, '#ffd447', 'center');
+    this.r.title('Rangliste Endlos', 240, 6, 24);
     const list = Save.data.ranking || [];
-    if (!list.length) this.r.text('Noch keine Einträge – spiel eine Runde Endlos!', 240, 110, 11, '#ffffff', 'center');
+    if (!list.length) {
+      this.r.panel(100, 96, 280, 44);
+      this.r.ink('Noch keine Einträge – spiel eine Runde!', 240, 111, 14, 'center', 260);
+    }
     list.slice(0, 8).forEach((e, i) => {
-      const y = 40 + i * 24;
-      this.r.plate(70, y, 340, 22, 0.55);
-      this.r.text(String(i + 1) + '.', 84, y + 4, 12, '#ffd447');
-      this.r.text(e.name, 112, y + 4, 12, '#ffffff');
-      this.r.text((e.diff || '') + (e.world ? ' · ' + e.world : ''), 232, y + 6, 9, '#e8dcc4');
-      this.r.text(String(e.score), 396, y + 4, 12, '#ffd447', 'right');
+      const y = 38 + i * 24;
+      this.r.plate(70, y, 340, 21);
+      this.r.ink(String(i + 1) + '.', 82, y + 4, 13, 'left', 0, UI.mintDark);
+      this.r.ink(e.name, 106, y + 4, 13, 'left', 120);
+      this.r.ink(UI.nice(e.diff || '') + (e.world ? ' · ' + e.world : ''), 234, y + 5, 11, 'left', 130);
+      this.r.ink(String(e.score), 398, y + 3, 14, 'right');
     });
-    if (this.button(8, 240, 90, 22, 'MENÜ', 10)) this.state = STATE.MENU;
-    if (this.button(370, 240, 100, 22, 'NOCHMAL', 10)) this.state = STATE.ENDLESS_SETUP;
+    this.backButton('Menü', STATE.MENU);
+    if (this.button(VIEW.r - 100, VIEW.b - 30, 100, 28, 'Spielen', 14, 'go')) this.state = STATE.ENDLESS_SETUP;
   }
 
-  /* --- Menues ---  /* --- Menues ----------------------------------------------------------- */
-  menuBackdrop(dt) {
-    this.menuT += dt;
-    const lv = this.menuLevel;
-    lv.bridges.forEach((b) => b.update(dt, this.voiceLevel()));
-    const cam = { x: 120, y: 0 };
-    const dummy = { charKey: this.charKey, x: -999, y: 0, w: 10, h: 15, frame: () => ASSETS.frames(this.charKey).idle[0] };
-    this.r.t += dt;
-    this.r.background(lv.data.theme, cam);
-    this.r.clouds(lv, cam);
-    this.r.plane(lv, cam, dummy, this.voiceLevel(), dt);
-    this.r.foreground(lv, cam);
-    this.ctx.fillStyle = 'rgba(12,8,18,0.32)'; this.ctx.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
+  /* --- Menues ----------------------------------------------------------- */
+  menuBackdrop(dt, withMark) {
+    this.menuT += dt; this.r.t += dt;
+    const k = 1 - Math.pow(0.002, dt);
+    this.markN = lerp(this.markN || 0, this.voiceLevel(), k);
+    return this.r.scene(this.markN, withMark);
   }
   drawMenu(dt) {
-    this.menuBackdrop(dt);
-    const bob = Math.sin(this.menuT * 2) * 3;
-    this.r.text('WUUUU!', 240, 18 + bob, 40, '#ffd447', 'center');
-    this.r.plate(96, 60, 288, 18, 0.55);
-    this.r.text('Sprich: die Brücke steigt. Schweig: sie fällt.', 240, 63, 10, '#fff3d6', 'center');
+    const s = this.menuBackdrop(dt, true), V = VIEW;
+    // Schriftzug an derselben Stelle wie im Startbildschirm
+    const kS = V.h * 0.034, tS = Math.min(V.h * 0.17, V.w * 0.19), top = Math.max(V.y + V.h * 0.07, V.t);
+    const bob = Math.sin(this.menuT * 2) * 1.5;
+    this.r.ink('klickwinkel apps', 240, top, kS, 'center');
+    this.r.title('WUUUU!', 240, top + kS * 1.3 + bob, tS);
+    const low = top + kS * 1.3 + tS;
+    const y = low + 8 + Math.max(0, (s.land - low - 134) / 2);
+    this.r.ink('Sprich: Die Brücke steigt. Schweig: Sie fällt.', 240, y, 12, 'center');
     const f = ASSETS.frames(this.charKey).run;
-    this.r.stand(f[((this.menuT * 14) | 0) % f.length], 64, 214 + bob, 46);
-    if (this.button(166, 84, 148, 28, 'ABENTEUER', 13)) {
+    const other = CHARS[(CHARS.findIndex((c) => c.key === this.charKey) + 2) % CHARS.length].key;
+    this.r.stand(f[((this.menuT * 14) | 0) % f.length], Math.min(s.figL, 74), s.land + 1, s.t * 1.35);
+    this.r.stand(ASSETS.frames(other).idle[0], Math.max(s.figR, 406), s.land + 1, s.t * 1.35);
+    if (this.button(98, y + 18, 138, 40, 'Abenteuer', 18, 'go', Save.totalStars() + ' von ' + LEVELS.length * 3 + ' Sternen')) {
       if (!Save.data.char) this.state = STATE.CHAR_SELECT;
       else if (!Save.data.calib) this.beginCalibration();
       else this.state = STATE.LEVEL_SELECT;
     }
-    if (this.button(166, 116, 148, 26, 'ENDLOS', 12)) this.state = STATE.ENDLESS_SETUP;
-    if (this.button(166, 144, 148, 22, 'FIGUR WÄHLEN', 9)) this.state = STATE.CHAR_SELECT;
-    if (this.button(166, 168, 148, 22, 'RANGLISTE', 9)) this.state = STATE.RANKING;
-    if (this.button(166, 192, 148, 22, 'EINSTELLUNGEN', 9)) this.state = STATE.SETTINGS;
-    this.r.plate(150, 216, 180, 16, 0.5);
-    this.r.text('ENDLOS-BESTWERT ' + (Save.data.endlessBest || 0), 240, 218, 10, '#ffd447', 'center');
-    if (this.button(336, 238, 136, 22, 'GRAFIK: KENNEY.NL', 9)) this.state = STATE.CREDITS;
-    this.voiceBar(8, 244, 96);
-    this.r.text('Sterne ' + Save.totalStars() + '/' + LEVELS.length * 3, 472, 8, 9, '#fff3d6', 'right');
+    if (this.button(244, y + 18, 138, 40, 'Endlos', 18, 'go', 'Bestwert ' + (Save.data.endlessBest || 0))) this.state = STATE.ENDLESS_SETUP;
+    if (this.button(98, y + 66, 90, 27, 'Figur', 13)) this.state = STATE.CHAR_SELECT;
+    if (this.button(195, y + 66, 90, 27, 'Rangliste', 13)) this.state = STATE.RANKING;
+    if (this.button(292, y + 66, 90, 27, 'Einstellungen', 13)) this.state = STATE.SETTINGS;
+    if (this.button(V.r - 104, V.b - 26, 104, 24, 'Grafik: kenney.nl', 11)) this.state = STATE.CREDITS;
+    this.voiceBar(V.l, V.b - 24, 70);
   }
   drawCharSelect(dt) {
     this.menuBackdrop(dt);
-    this.r.text('WER SOLL LAUFEN?', 240, 14, 14, '#ffd447', 'center');
+    this.r.title('Wer soll laufen?', 240, 6, 24);
     CHARS.forEach((c, i) => {
-      const x = 20 + i * 115, y = 48, w = 104, h = 148;
+      const x = 65 + i * 120, y = 42, w = 110, h = 162;
       const p = this.input.pointer;
       const hover = p.x >= x && p.x <= x + w && p.y >= y && p.y <= y + h;
       const sel = this.charKey === c.key;
-      this.r.panel(x, y, w, h, hover || sel);
-      if (sel) { this.ctx.fillStyle = 'rgba(255,212,71,0.22)'; this.ctx.fillRect(x + 2, y + 2, w - 4, h - 4); }
+      this.r.panel(x, y, w, h, sel);
       const set = (hover || sel) ? ASSETS.frames(c.key).run : ASSETS.frames(c.key).idle;
       const img = set[((this.menuT * (hover || sel ? 14 : 4)) | 0) % set.length];
-      this.r.stand(img, x + w / 2, y + 64 + Math.sin(this.menuT * 3 + i) * 2, 52);
-      this.r.plate(x + 6, y + 68, w - 12, 40, 0.5);
-      this.r.text(c.name, x + w / 2, y + 70, 15, '#ffd447', 'center');
-      this.r.text(c.blurb, x + w / 2, y + 90, 9, '#fff3d6', 'center');
-      this.ctx.fillStyle = c.color; this.ctx.fillRect(x + w / 2 - 18, y + 114, 36, 5);
-      this.r.text('EIGENE TÜR', x + w / 2, y + 124, 9, '#e8dcc4', 'center');
+      this.r.stand(img, x + w / 2, y + 74 + Math.sin(this.menuT * 3 + i) * 2, 60);
+      this.r.ink(UI.nice(c.name), x + w / 2, y + 84, 18, 'center');
+      this.r.ink(c.blurb, x + w / 2, y + 106, 11, 'center', w - 12);
+      this.r.roundRect(x + w / 2 - 24, y + 128, 48, 8, 4); this.ctx.fillStyle = c.color; this.ctx.fill();
+      this.r.ink('Eigene Tür', x + w / 2, y + 141, 11, 'center');
       if (hover && p.clicked) {
         Snd.play('ui_click'); this.charKey = c.key; this.player = new Player(c.key);
         Save.data.char = c.key; Save.save();
       }
     });
-    if (this.button(170, 206, 140, 28, 'WEITER', 12)) {
+    if (this.button(165, 222, 150, 34, 'Weiter', 17, 'go')) {
       if (!Save.data.calib) this.beginCalibration(); else this.state = STATE.LEVEL_SELECT;
     }
-    if (this.button(8, 240, 70, 22, 'MENÜ', 9)) this.state = STATE.MENU;
+    this.backButton('Menü', STATE.MENU);
   }
   // next: wohin es nach dem Einmessen geht (Levelauswahl, Endlosrunde, Einstellungen)
   beginCalibration(next) {
@@ -1766,24 +1852,24 @@ class Game {
   drawMicSetup(dt) {
     this.menuBackdrop(dt);
     const cal = this.calib;
-    this.r.panel(58, 44, 364, 180);
-    this.r.text('MIKROFON EINSTELLEN', 240, 54, 13, '#ffd447', 'center');
-    this.voiceBar(180, 192, 96);
+    this.r.panel(70, 34, 340, 196);
+    this.r.title('Mikrofon einstellen', 240, 45, 22);
     if (cal.failed) {
-      this.r.text('Ich kann dein Mikrofon nicht hören.', 240, 82, 10, '#fff3d6', 'center');
-      if (this.button(84, 104, 150, 28, 'MIKRO ERLAUBEN', 9)) this.beginCalibration(cal.next);
-      if (this.button(246, 104, 150, 28, 'OHNE MIKRO SPIELEN', 8)) this.leaveCalibration();
-      this.r.text('ERSATZ: FINGER HALTEN ODER LEERTASTE', 240, 146, 9, '#e8dcc4', 'center');
+      this.r.ink('Ich kann dein Mikrofon nicht hören.', 240, 84, 15, 'center', 320);
+      if (this.button(90, 112, 145, 36, 'Mikro erlauben', 15, 'go')) this.beginCalibration(cal.next);
+      if (this.button(245, 112, 145, 36, 'Ohne Mikro spielen', 14)) this.leaveCalibration();
+      this.r.ink('Ersatz: Finger halten oder Leertaste', 240, 166, 12, 'center', 320);
       return;
     }
+    this.r.mark(240, 158, 46, this.voiceLevel());
     if (cal.step === 1 || cal.step === 2) {
       // Erst messen, wenn die Ansage vorbei ist, sonst hört das Mikrofon sie mit
       if (cal.hold > 0 || Snd.talking(3500)) cal.hold -= dt; else cal.timer -= dt;
       if (cal.timer < 1.6) cal.samples.push(this.voice.raw);
-      this.r.text(cal.step === 1 ? 'Sei kurz ganz still …' : 'Jetzt dein lautestes WUUUU!', 240, 86, 12, '#fff3d6', 'center');
+      this.r.ink(cal.step === 1 ? 'Sei kurz ganz still …' : 'Jetzt dein lautestes WUUUU!', 240, 88, 17, 'center', 320);
       const p = clamp(1 - cal.timer / 2.2, 0, 1);
-      this.r.panel(120, 114, 240, 18);
-      this.ctx.fillStyle = '#7fe06a'; this.ctx.fillRect(123, 117, 234 * p, 12);
+      this.r.roundRect(120, 122, 240, 14, 7); this.ctx.fillStyle = 'rgba(43,38,89,0.16)'; this.ctx.fill();
+      if (p > 0.03) { this.r.roundRect(120, 122, 240 * p, 14, Math.min(7, 120 * p)); this.ctx.fillStyle = UI.mint; this.ctx.fill(); }
       if (cal.timer <= 0) {
         const arr = cal.samples.slice().sort((a, b) => a - b);
         const val = arr.length ? arr[Math.floor(arr.length * (cal.step === 1 ? 0.8 : 0.75))] : 0;
@@ -1798,74 +1884,72 @@ class Game {
         }
       }
     } else if (cal.step === 3) {
-      this.r.text('FERTIG!', 240, 82, 18, '#ffd447', 'center');
-      this.r.text(['STILL', 'LEISES WUUU', 'WUUU', 'LAUTES WUUU!'][this.voice.band()], 240, 116, 13, '#ffd447', 'center');
-      if (this.button(160, 150, 160, 28, cal.next === STATE.SETTINGS ? 'FERTIG' : 'LOS GEHT’S', 11)) this.leaveCalibration();
+      this.r.ink('Fertig! ' + ['Still', 'Leises Wuuu', 'Wuuu', 'Lautes Wuuu!'][this.voice.band()], 240, 82, 18, 'center');
+      if (this.button(155, 110, 170, 36, cal.next === STATE.SETTINGS ? 'Fertig' : 'Los geht’s', 17, 'go')) this.leaveCalibration();
     } else {
-      this.r.text('Mikrofon wird gestartet …', 240, 100, 11, '#fff3d6', 'center');
-      if (this.button(160, 150, 160, 28, 'ÜBERSPRINGEN', 10)) this.leaveCalibration();
+      this.r.ink('Mikrofon wird gestartet …', 240, 86, 15, 'center');
+      if (this.button(155, 112, 170, 34, 'Überspringen', 14)) this.leaveCalibration();
     }
   }
   drawLevelSelect(dt) {
     this.menuBackdrop(dt);
-    this.r.text('ABENTEUER', 240, 6, 13, '#ffd447', 'center');
+    this.r.title('Abenteuer', 240, 4, 19);
     WORLDS.forEach((wld, wi) => {
-      const y = 26 + wi * 46;
+      const y = 28 + wi * 41;
       const T = THEME_DEFS[wld.key];
-      this.r.plate(6, y + 2, 138, 32, 0.5);
-      this.ctx.fillStyle = T.band; this.ctx.fillRect(8, y + 4, 5, 28);
-      this.r.text(T.name, 18, y + 10, 10, '#fff3d6');
+      this.r.panel(20, y, 118, 34);
+      this.r.roundRect(27, y + 8, 7, 18, 3.5); this.ctx.fillStyle = T.band; this.ctx.fill();
+      this.r.ink(T.name, 41, y + 10, 14, 'left', 92);
       for (let k = 0; k < 4; k++) {
-        const i = wld.from + k, x = 150 + k * 78;
+        const i = wld.from + k, x = 146 + k * 79;
         const unlocked = i < Save.data.unlocked;
         const stars = Save.data.stars[i + 1] || 0;
         const p = this.input.pointer;
-        const hover = unlocked && p.x >= x && p.x <= x + 70 && p.y >= y && p.y <= y + 34;
-        this.r.panel(x, y, 70, 34, hover);
-        this.ctx.globalAlpha = unlocked ? 1 : 0.4;
-        this.r.text(String(i + 1), x + 6, y + 17, 13, '#ffd447');
-        this.r.text(unlocked ? LEVELS[i].name : 'ZU', x + 35, y + 5, 8, '#fff3d6', 'center');
+        const hover = unlocked && p.x >= x && p.x <= x + 73 && p.y >= y && p.y <= y + 34;
+        this.ctx.globalAlpha = unlocked ? 1 : 0.6;
+        this.r.panel(x, y, 73, 34, hover);
+        this.r.ink(unlocked ? LEVELS[i].name : 'Noch zu', x + 36.5, y + 4, 10, 'center', 66);
+        this.r.ink(String(i + 1), x + 8, y + 16, 15, 'left', 0, UI.mintDark);
         this.ctx.globalAlpha = 1;
-        if (unlocked) this.starRow(x + 25, y + 18, stars, 3, 1);
+        if (unlocked) this.starRow(x + 28, y + 18, stars, 3, 1);
         if (hover && p.clicked) { Snd.play('ui_click'); this.startLevel(i); }
       }
     });
-    if (this.button(8, 240, 80, 22, 'MENÜ', 9)) this.state = STATE.MENU;
-    if (this.button(392, 240, 80, 22, 'ENDLOS', 9)) this.state = STATE.ENDLESS_SETUP;
+    this.backButton('Menü', STATE.MENU);
+    if (this.button(VIEW.r - 76, VIEW.b - 26, 76, 24, 'Endlos', 13)) this.state = STATE.ENDLESS_SETUP;
   }
   drawSettings(dt) {
     this.menuBackdrop(dt);
-    this.r.text('EINSTELLUNGEN', 240, 12, 13, '#ffd447', 'center');
+    this.r.title('Einstellungen', 240, 6, 24);
+    this.r.panel(20, 40, 440, 180);
     const S = Snd.settings;
-    const row = (y, label, value, minus, plus) => {
-      this.r.text(label, 40, y + 5, 10, '#fff3d6');
-      this.r.text(value, 300, y + 5, 10, '#ffd447', 'right');
-      if (this.button(312, y, 24, 18, '-', 11)) minus();
-      if (this.button(340, y, 24, 18, '+', 11)) plus();
+    const step = (y, label, value, change) => {
+      this.r.ink(label, 34, y + 7, 13, 'left', 92);
+      if (this.button(130, y, 28, 26, '–', 16)) change(-1);
+      this.r.ink(value, 183, y + 7, 13, 'center', 46);
+      if (this.button(208, y, 28, 26, '+', 16)) change(1);
     };
-    row(38, 'Empfindlichkeit', String(Math.round(CONFIG.voice.sensitivity * 64)),
-      () => this.voice.setSensitivity(CONFIG.voice.sensitivity - 0.1),
-      () => this.voice.setSensitivity(CONFIG.voice.sensitivity + 0.1));
-    row(62, 'Musik', S.music ? 'an' : 'aus', () => { S.music = !S.music; }, () => { S.music = !S.music; });
-    row(86, 'Geräusche', S.sfx ? 'an' : 'aus', () => { S.sfx = !S.sfx; }, () => { S.sfx = !S.sfx; });
-    row(110, 'Sprachansagen', S.speech ? 'an' : 'aus', () => { S.speech = !S.speech; }, () => { S.speech = !S.speech; });
-    row(134, 'Lautstärke', Math.round(S.volume * 100) + '%',
-      () => { S.volume = clamp(S.volume - 0.1, 0, 1); if (Snd.master) Snd.master.gain.value = S.volume; },
-      () => { S.volume = clamp(S.volume + 0.1, 0, 1); if (Snd.master) Snd.master.gain.value = S.volume; });
-    row(158, 'Figur', CHARS.find((c) => c.key === this.charKey).name,
-      () => { const i = CHARS.findIndex((c) => c.key === this.charKey); this.charKey = CHARS[(i + CHARS.length - 1) % CHARS.length].key; this.player = new Player(this.charKey); Save.data.char = this.charKey; Save.save(); },
-      () => { const i = CHARS.findIndex((c) => c.key === this.charKey); this.charKey = CHARS[(i + 1) % CHARS.length].key; this.player = new Player(this.charKey); Save.data.char = this.charKey; Save.save(); });
-    this.r.text('Mikrofon testen:', 40, 188, 9, '#fff3d6');
-    this.voiceBar(150, 186, 96);
-    if (this.button(300, 182, 80, 22, 'NEU MESSEN', 8)) this.beginCalibration(STATE.SETTINGS);
-    if (this.button(386, 182, 86, 22, this.voice.active ? 'MIKRO LÄUFT' : 'MIKRO AN', 8)) { Snd.ensure(); this.voice.start(); }
-    if (this.button(100, 240, 90, 22, 'CREDITS', 10)) this.state = STATE.CREDITS;
-    if (this.button(8, 240, 80, 22, 'ZURÜCK', 9)) this.state = STATE.MENU;
+    const toggle = (y, label, key) => {
+      this.r.ink(label, 262, y + 7, 13, 'left', 110);
+      if (this.button(382, y, 64, 26, S[key] ? 'An' : 'Aus', 13, S[key] ? 'on' : '')) S[key] = !S[key];
+    };
+    step(52, 'Empfindlich', String(Math.round(CONFIG.voice.sensitivity * 64)), (d) => this.voice.setSensitivity(CONFIG.voice.sensitivity + d * 0.1));
+    step(88, 'Lautstärke', Math.round(S.volume * 100) + '%', (d) => { S.volume = clamp(S.volume + d * 0.1, 0, 1); if (Snd.master) Snd.master.gain.value = S.volume; });
+    const ci = CHARS.findIndex((c) => c.key === this.charKey);
+    step(124, 'Figur', UI.nice(CHARS[ci].name), (d) => { this.charKey = CHARS[(ci + CHARS.length + d) % CHARS.length].key; this.player = new Player(this.charKey); Save.data.char = this.charKey; Save.save(); });
+    toggle(52, 'Musik', 'music'); toggle(88, 'Geräusche', 'sfx'); toggle(124, 'Sprachansagen', 'speech');
+    this.ctx.fillStyle = 'rgba(43,38,89,0.12)'; this.ctx.fillRect(34, 162, 412, 1.4);
+    this.r.ink('Mikrofon', 34, 182, 13, 'left');
+    this.voiceBar(100, 177, 80);
+    if (this.button(256, 175, 92, 28, 'Neu messen', 13)) this.beginCalibration(STATE.SETTINGS);
+    if (this.button(354, 175, 92, 28, this.voice.active ? 'Mikro läuft' : 'Mikro an', 13, this.voice.active ? 'on' : '')) { Snd.ensure(); this.voice.start(); }
+    if (this.button(VIEW.r - 76, VIEW.b - 30, 76, 28, 'Credits', 13)) this.state = STATE.CREDITS;
+    this.backButton('Zurück', STATE.MENU);
     // jede Änderung sofort sichern, egal wie man die Seite verlässt
     if (this.input.pointer.clicked) {
       Save.data.settings = Snd.settings; Save.data.sensitivity = CONFIG.voice.sensitivity; Save.save();
     }
-    this.r.text('F1 DEBUG · R NEUSTART · ESC PAUSE · LEERTASTE = STIMME', 240, 254, 9, '#e8dcc4', 'center');
+    if (UI.keys) this.r.text('Leertaste = Stimme  ·  R = Neustart  ·  Esc = Pause', 240, 240, 11, '#ffffff', 'center');
   }
   drawDebug() {
     const c = this.ctx;
@@ -1878,6 +1962,20 @@ class Game {
     L.forEach((s, i) => this.r.text(s, 4, 3 + i * 11, 8, '#9fff9f', 'left', false));
     if (this.button(4, 114, 30, 16, '-s', 9)) this.voice.setSensitivity(CONFIG.voice.sensitivity - 0.1);
     if (this.button(38, 114, 30, 16, '+s', 9)) this.voice.setSensitivity(CONFIG.voice.sensitivity + 0.1);
+  }
+  // gemeinsames Pausenfenster; liefert 0 = nichts, 1..3 = Knopf
+  pauseCard(third) {
+    this.r.dim(0.45);
+    this.r.panel(135, 44, 210, 180);
+    this.r.title('Pause', 240, 56, 26);
+    if (this.button(155, 94, 170, 34, 'Weiter', 16, 'go')) return 1;
+    if (this.button(155, 136, 170, 32, 'Neu starten', 14)) return 2;
+    if (this.button(155, 176, 170, 32, third, 14)) return 3;
+    return this.input.pressed('Escape') ? 1 : 0;
+  }
+  backButton(label, state) {
+    if (this.button(VIEW.l, VIEW.b - 30, 76, 28, label, 13)) { this.state = state; return true; }
+    return false;
   }
 }
 
@@ -1921,35 +2019,38 @@ function runSelfTest(game) {
 (function boot() {
   const canvas = document.getElementById('game');
   const S = CONFIG.game.scale;
-  canvas.width = CONFIG.game.W * S; canvas.height = CONFIG.game.H * S;
   const ctx = canvas.getContext('2d');
-  ctx.imageSmoothingEnabled = true;
-  if (ctx.imageSmoothingQuality) ctx.imageSmoothingQuality = 'high';
-  ctx.setTransform(S, 0, 0, S, 0, 0);
 
   function resize() {
-    const scale = Math.min(innerWidth / CONFIG.game.W, innerHeight / CONFIG.game.H);
-    canvas.style.width = Math.floor(CONFIG.game.W * scale) + 'px';
-    canvas.style.height = Math.floor(CONFIG.game.H * scale) + 'px';
+    const W = CONFIG.game.W, H = CONFIG.game.H, box = canvas.parentElement.getBoundingClientRect();
+    if (!box.width || !box.height) return;
+    const k = Math.min(box.width / W, box.height / H);      // Bühne passt immer ganz hinein
+    VIEW.w = box.width / k; VIEW.h = box.height / k;
+    VIEW.x = (W - VIEW.w) / 2; VIEW.y = (H - VIEW.h) / 2;
+    const cs = getComputedStyle(document.getElementById('safe'));
+    const pad = (side) => Math.max(8, 4 + (parseFloat(cs['padding' + side]) || 0) / k);
+    VIEW.l = VIEW.x + pad('Left'); VIEW.r = VIEW.x + VIEW.w - pad('Right');
+    VIEW.t = VIEW.y + pad('Top'); VIEW.b = VIEW.y + VIEW.h - pad('Bottom');
+    const cw = Math.round(VIEW.w * S), ch = Math.round(VIEW.h * S);
+    if (canvas.width !== cw || canvas.height !== ch) { canvas.width = cw; canvas.height = ch; }
+    ctx.imageSmoothingEnabled = true;
+    if (ctx.imageSmoothingQuality) ctx.imageSmoothingQuality = 'high';
     const rot = document.getElementById('rotate');
-    if (rot) rot.style.display = (innerHeight > innerWidth * 1.25) ? 'flex' : 'none';
+    if (rot) rot.style.display = (box.height > box.width * 1.25) ? 'flex' : 'none';
+    // Größe geändert heißt Bild gelöscht: gleich neu zeichnen, damit nichts blitzt
+    if (window.WUUU) {
+      const g = window.WUUU.game;
+      if (g.level) g.cam.snap(g.player, g.level);
+      g.draw(0);
+    }
   }
   addEventListener('resize', resize);
   addEventListener('orientationchange', () => setTimeout(resize, 200));
   resize();
 
-  function loadingScreen(done, total) {
-    ctx.setTransform(S, 0, 0, S, 0, 0);
-    ctx.fillStyle = '#1d2436'; ctx.fillRect(0, 0, CONFIG.game.W, CONFIG.game.H);
-    ctx.font = 'bold 22px "Trebuchet MS", sans-serif'; ctx.textAlign = 'center';
-    ctx.fillStyle = '#ffd447'; ctx.fillText('WUUUU!', 240, 110);
-    ctx.fillStyle = 'rgba(255,255,255,0.2)'; ctx.fillRect(150, 140, 180, 10);
-    ctx.fillStyle = '#7ede4a'; ctx.fillRect(150, 140, 180 * (done / total), 10);
-    ctx.font = 'bold 10px "Trebuchet MS", sans-serif'; ctx.fillStyle = '#ffffff';
-    ctx.fillText('Grafiken werden geladen \u2026 ' + done + '/' + total, 240, 160);
-  }
-  loadingScreen(0, MANIFEST.length);
-  loadImages(loadingScreen, () => {
+  // Den Ladebalken zeigt der Startbildschirm; hier nur Bilder und Schrift abwarten
+  const font = document.fonts ? Promise.race([document.fonts.load('800 20px Gabarito'), new Promise((ok) => setTimeout(ok, 3000))]).catch(() => { }) : Promise.resolve();
+  loadImages(() => { }, () => font.then(() => {
     const game = new Game(canvas);
     document.addEventListener('visibilitychange', () => game.onVisibility());
     window.WUUU = { game: game, CONFIG: CONFIG, LEVELS: LEVELS, IMG: IMG, CHARS: CHARS, THEMES: THEME_DEFS, selfTest: () => runSelfTest(game) };
@@ -1957,5 +2058,5 @@ function runSelfTest(game) {
     addEventListener('pointerdown', unlock); addEventListener('keydown', unlock);
     runSelfTest(game);
     requestAnimationFrame((t) => { game.last = t; game.loop(t); });
-  });
+  }));
 })();

@@ -18,6 +18,15 @@ Level, Physik und Grafiken sind unverändert. **Nach jeder Änderung** am Spiel
 die Versionsnummer in `sw.js` (`CACHE`) ändern, sonst behalten Geräte die alte
 Fassung.
 
+### Gestaltung (v1.1)
+
+- Das Spiel füllt jeden Bildschirm randlos. Die Bühne (480×270) liegt immer
+  ganz im Bild, breitere oder höhere Geräte zeigen mehr Welt (`VIEW`).
+- Menüs, Karten und Anzeigen nutzen Szene, Schrift und Farben des
+  Startbildschirms (`UI`, `Renderer.scene`). Farbe ändern: dort und in
+  `index.html` unter `#splash`.
+- Level und Physik sind unverändert.
+
 ### Behoben am 29.12.2026
 
 - Mikrofon geht bei jedem Spielstart wieder an, nicht nur beim ersten Einmessen

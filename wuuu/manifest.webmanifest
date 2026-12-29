@@ -7,10 +7,10 @@
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#7EC8F2",
-  "theme_color": "#1D2436",
+  "theme_color": "#7EC8F2",
   "categories": [
     "games",
     "education",
