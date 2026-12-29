@@ -25,6 +25,9 @@ Fassung.
 - Menüs, Karten und Anzeigen nutzen Szene, Schrift und Farben des
   Startbildschirms (`UI`, `Renderer.scene`). Farbe ändern: dort und in
   `index.html` unter `#splash`.
+- Das Brückenwesen ist jetzt auch im Spiel das klickwinkel-Gesicht
+  (`Renderer.bridge`); die `blocker`-Bilder in `assets/` werden nicht mehr genutzt.
+- Bilder, die beim Laden fehlschlagen, werden bis zu dreimal neu geholt.
 - Level und Physik sind unverändert.
 
 ### Behoben am 29.12.2026
@@ -78,7 +81,7 @@ an und muss unter den Deckenstacheln bleiben.
 | Darstellung | selbst erzeugte Pixel-Art | Kenney-PNGs aus `assets/` |
 | Auflösung | 480×270, harte Pixel | intern 1440×810, weich skaliert |
 | Figuren | vier | **drei** (Kenney liefert drei Spielerfiguren) |
-| Brückenwesen | blaues Pixelmonster | Kenney-Blockmonster, Gesicht wechselt mit der Lautstärke |
+| Brückenwesen | blaues Pixelmonster | klickwinkel-Gesicht, Mund öffnet sich mit der Lautstärke |
 | Ziel | Haus | Tür mit wehender Fahne in der Farbe deiner Figur |
 | Umgebungen | fünf | **sechs**: Gras, Sand, Stein, Schnee, Erde und Burg (Abenteuer nutzt fünf, Endlos alle sechs) |
 

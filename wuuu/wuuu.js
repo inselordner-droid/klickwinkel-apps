@@ -122,8 +122,7 @@ const MANIFEST = (function () {
     'hill_large', 'hill_small', 'hill_largeAlt', 'hill_smallAlt', 'fence',
     'bush', 'cactus', 'plant', 'plantPurple', 'mushroomRed', 'mushroomBrown', 'rock',
     'snowhill', 'spikes', 'star', 'cloud1', 'cloud2', 'cloud3',
-    'flagGreen', 'flagGreen2', 'flagBlue', 'flagBlue2', 'flagRed', 'flagRed2',
-    'blockerBody', 'blockerMad', 'blockerSad'
+    'flagGreen', 'flagGreen2', 'flagBlue', 'flagBlue2', 'flagRed', 'flagRed2'
   ];
   ['grass', 'sand', 'snow', 'stone', 'dirt', 'castle'].forEach((t) => {
     ['Mid', 'Center', 'Left', 'Right', 'CliffLeft', 'CliffRight', 'Half', 'HalfLeft', 'HalfRight', 'HalfMid']
@@ -141,8 +140,13 @@ function loadImages(onProgress, onDone) {
   let done = 0;
   MANIFEST.forEach((name) => {
     const im = new Image();
-    im.onload = im.onerror = () => { done++; onProgress(done, MANIFEST.length); if (done === MANIFEST.length) onDone(); };
-    im.src = 'assets/' + name + '.png';
+    const src = 'assets/' + name + '.png';
+    const ready = () => { done++; onProgress(done, MANIFEST.length); if (done === MANIFEST.length) onDone(); };
+    // Wackelige Verbindung: bis zu dreimal neu versuchen
+    let tries = 0;
+    im.onload = ready;
+    im.onerror = () => { if (++tries > 3) ready(); else setTimeout(() => { im.src = src + '?' + tries; }, 300 * tries); };
+    im.src = src;
     IMG[name] = im;
   });
 }
@@ -1161,20 +1165,46 @@ class Renderer {
       }
     }
   }
-  bridge(b, n) {
+  star(cx, cy, R, on) {
     const c = this.x;
-    const wob = Math.sin(b.wob) * CONFIG.bridge.wobble * 0.5;
-    const top = b.y;
-    c.save();
-    c.beginPath(); c.rect(b.x - 1, 28, b.w + 2, 720 - 28); c.clip();
-    for (let x = b.x; x < b.x + b.w; x += TILE) {
-      const w = Math.min(TILE, b.x + b.w - x);
-      for (let y = top; y < Math.max(320, this.cut.y1); y += TILE) this.tile(IMG.blockerBody, x + wob, y, w, TILE);
+    c.beginPath();
+    for (let k = 0; k < 10; k++) {
+      const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? R * 0.5 : R;
+      c.lineTo(cx + Math.cos(a) * q, cy + Math.sin(a) * q);
     }
-    // Gesicht in der Mitte der Oberkante
-    const face = (b.blinking > 0 || n < 0.12) ? IMG.blockerSad : IMG.blockerMad;
-    const fw = TILE * 2.2;
-    this.img(face, b.x + wob + b.w / 2 - fw / 2, top + 1, fw, fw);
+    c.closePath(); c.lineJoin = 'round';
+    if (on) { c.lineWidth = R * 0.36; c.strokeStyle = UI.ink; c.stroke(); }
+    c.fillStyle = on ? UI.yellow : 'rgba(43,38,89,0.20)'; c.fill();
+  }
+  // Das Brückenwesen ist das klickwinkel-Gesicht: heller Körper, Mint-Rahmen,
+  // Amber-Ecke. Oben bleibt es flach, denn dort laufen die Figuren.
+  bridge(b, n) {
+    const c = this.x, k = Math.min(1.35, b.w / 80), end = Math.max(320, this.cut.y1) + 20;
+    c.save();
+    c.beginPath(); c.rect(b.x - 2, 28, b.w + 4, 720 - 28); c.clip();
+    c.translate(b.x + Math.sin(b.wob) * CONFIG.bridge.wobble * 0.5, b.y);
+    this.roundRect(0, 0, b.w, end - b.y, 7); c.fillStyle = UI.cream; c.fill();
+    // Rahmen: links bis ins Wasser, rechts offen wie im Logo
+    const i = 6 * k, r = 9 * k, tabY = 44 * k;
+    c.beginPath(); c.moveTo(i, end); c.lineTo(i, i + r); c.arcTo(i, i, i + r, i, r);
+    c.lineTo(b.w - i - r, i); c.arcTo(b.w - i, i, b.w - i, i + r, r); c.lineTo(b.w - i, tabY - 11 * k);
+    c.lineWidth = 6 * k; c.lineCap = 'round'; c.strokeStyle = UI.mint; c.stroke();
+    c.save(); c.translate(b.w - 11 * k, tabY); c.rotate(-0.209);
+    this.roundRect(-8 * k, -7 * k, 16 * k, 14 * k, 3 * k); c.fillStyle = UI.amber; c.fill();
+    c.restore();
+    // Gesicht nah an der Oberkante, damit es früh aus dem Wasser schaut
+    c.translate(b.w / 2, 0); c.scale(k, k);
+    const oval = (x, y, rx, ry, col) => { c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 6.3); c.fillStyle = col; c.fill(); };
+    const lid = b.blinking > 0 ? 0.15 : 1;
+    oval(-12, 17, 2.7, 2.7 * lid, UI.ink); oval(12, 17, 2.7, 2.7 * lid, UI.ink);
+    oval(-18, 23, 2.3, 2.3, UI.amber); oval(18, 23, 2.3, 2.3, UI.amber);
+    if (n < 0.08) {
+      c.beginPath(); c.arc(0, 19, 5, 0.5, 2.64); c.lineWidth = 2; c.strokeStyle = UI.ink; c.stroke();
+    } else {
+      const o = clamp(n, 0, 1), rx = 3 + 2 * o, ry = 2.2 + 4.6 * o;
+      oval(0, 23 + ry * 0.35, rx, ry, UI.ink);
+      oval(0, 23 + ry * 0.95, rx * 0.62, ry * 0.3, UI.coral);
+    }
     c.restore();
     // Zielmarken
     c.fillStyle = 'rgba(255,212,71,0.75)';
@@ -1214,7 +1244,7 @@ class Renderer {
     level.stars.forEach((s) => {
       if (s.taken) return;
       s.t += dt;
-      this.stand(IMG.star, s.x + 6, s.y + 12 + Math.sin(s.t * 3) * 2, TILE);
+      this.star(s.x + 6, s.y + 6 + Math.sin(s.t * 3) * 2, 6.6, true);
     });
     (level.signs || []).forEach((sg) => this.stand(IMG.sign, sg.x + 8, sg.gy + 1, TILE * 1.2));
     this.goal(level, player.charKey);
@@ -1577,19 +1607,8 @@ class Game {
     this.r.ink(['Still', 'Leise', 'Wuuu', 'Laut!'][n < 0.1 ? 0 : n < 0.3 ? 1 : n < 0.65 ? 2 : 3], x + w + 13, y + 6, 11, 'left', 42);
   }
   starRow(x, y, got, total, scale) {
-    const c = this.ctx, s = 11 * (scale || 1), R = s * 0.56;
-    for (let i = 0; i < total; i++) {
-      const cx = x + i * (s + 3) + s / 2, cy = y + s * 0.54;
-      c.beginPath();
-      for (let k = 0; k < 10; k++) {
-        const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? R * 0.5 : R;
-        c.lineTo(cx + Math.cos(a) * q, cy + Math.sin(a) * q);
-      }
-      c.closePath(); c.lineJoin = 'round';
-      if (i < got) { c.lineWidth = s * 0.2; c.strokeStyle = UI.ink; c.stroke(); c.fillStyle = UI.yellow; }
-      else c.fillStyle = 'rgba(43,38,89,0.20)';
-      c.fill();
-    }
+    const s = 11 * (scale || 1);
+    for (let i = 0; i < total; i++) this.r.star(x + i * (s + 3) + s / 2, y + s * 0.54, s * 0.56, i < got);
   }
   drawGame(dt) {
     const lv = this.level, n = this.voiceLevel(), V = VIEW;

@@ -12,7 +12,7 @@ Apps direkt im Browser starten. Nach dem ersten Öffnen laufen sie auch offline.
 | [KLANGBANDE](klangbande/) | v3.4 |
 | [KRITZELWELT](kritzelwelt/) | v3 |
 | [PIXELWERK](pixelwerk/) | v5 |
-| [WUUUU!](wuuu/) | v1.1 |
+| [WUUUU!](wuuu/) | v1.2 |
 
 **Auf dem iPad installieren:** App in Safari öffnen, kurz warten, dann Teilen-Symbol > „Zum Home-Bildschirm“.
 
